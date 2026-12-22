@@ -91,7 +91,7 @@ function finish(){
 }
 
 /* ---------- pieces ---------- */
-const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD'};
+const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD',graphic:'GD',wood:'Wo',metal:'Me',building:'BC',clothing:'CT'};
 const ICON={home:'<path d="M3 11l9-7 9 7v9H3z M10 20v-6h4v6"/>',papers:'<path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/>',help:'<path d="M4 5h16v11h-9l-5 4v-4H4z M8.500 10.500h.01 M12 10.500h.01 M15.500 10.500h.01"/>',progress:'<path d="M4 20V11 M10 20V5 M16 20v-7 M21 20H3"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
 const brand='<div class="brand"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>WASSCE Sprint</div>';
@@ -227,7 +227,7 @@ theory(){
   </div>${nav('')}`},
 papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><p class="soft">Real WASSCE papers by year, on WAEC’s own free site.</p></div></header>
   <div class="wrap col has-nav"><p>Choose a subject, then a year.</p><div class="subs">${Object.keys(SUBJ).filter(s=>PAPERS[s]).map(s=>{const y=PAPERS[s][1].split(' ').map(v=>v.slice(0,4));return`<button class="sub" data-papers="${s}"><span class="mono" aria-hidden="true">${MONO[s]}</span><span>${SUBJ[s]}<br><small>${y.length} papers, ${y.at(-1)} to ${y[0]}</small></span></button>`}).join('')}</div>
-  <p class="soft">Integrated Science, Social Studies, Cost Accounting and Business Management are not on that site. <a class="b sec" target="_blank" rel="noopener" href="${GHREPORT}">WAEC Ghana examiners’ reports</a></p></div>${nav('papers')}`},
+  <p class="soft">Integrated Science, Social Studies, Cost Accounting, Business Management and Graphic Design are not on that site. <a class="b sec" target="_blank" rel="noopener" href="${GHREPORT}">WAEC Ghana examiners’ reports</a></p></div>${nav('papers')}`},
 about(){return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>About WASSCE Sprint</h1><button class="sec" data-go="home">Home</button></div><p class="soft">A revision app for senior high school students in Ghana.</p></div></header>
   <div class="wrap narrow has-nav kv">
     <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses.</p>

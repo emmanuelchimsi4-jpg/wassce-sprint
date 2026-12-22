@@ -22,7 +22,11 @@ const PAPERS={
  living:['Home/Homemain.html','2023:Home240mc 2021:Home233mc 2020:Home230mc 2019:Home228mc 2017:Home226mc 2016:Home225mc 2015:Home224mc 2014:Home223mc 2013:Home222mc 2012:Home221mc 2011:Home220mc 2010:Home219mc 2009:Home218mc','6,6,6,6,6,6,6,6o,6o,6o,6o,6o,6o'],
  foods:['Food/foodsmain.html','2023:Foods240mc 2022:Foods235mc 2021:Foods230mc 2020:Food231mc 2019:Foods229mc 2017:Foods226mc 2016:Foods225mc 2015:Foods224mc 2014:foods223Mc 2013:foods222Mc 2011:foods220Mc 2010:foods219Mc 2009:foods218Mc 2008:foods217mc','6,6,6,6,6,6,6,6,6o,6o,6o,6o,6o,6o'],
  gka:['Visual/VArtmain.html','2023:vart240mc 2022:vart235mc 2019:vart228mc 2016:vart225mc 2015:vart224mc 2013:vart222mc 2012:vart221mc 2011:vart220mc 2010:vart219mc 2009:vart118mc 2008:vart117mc','8,8,8,8,8,3o,3o,3o,3o,8o,8o'],
- techdraw:['Technical/TDmain.html','2023:Td240mc 2021:Td233mc 2020:Td230mc 2019:Td228mc 2018:Td227mc 2017:Td226mc 2016:Td225mc 2015:Td224mc 2014:Td223mc 2013:Td222Mc 2012:Td221Mc 2011:Td220Mc 2010:Td219mc 2009:Td218mc 2008:Td217mc','4,4,4,4,4,4,4,4,0o,10o,10o,10o,10o,10o,13o']};
+ techdraw:['Technical/TDmain.html','2023:Td240mc 2021:Td233mc 2020:Td230mc 2019:Td228mc 2018:Td227mc 2017:Td226mc 2016:Td225mc 2015:Td224mc 2014:Td223mc 2013:Td222Mc 2012:Td221Mc 2011:Td220Mc 2010:Td219mc 2009:Td218mc 2008:Td217mc','4,4,4,4,4,4,4,4,0o,10o,10o,10o,10o,10o,13o'],
+ building:['Building/Buildmain.html','2023:Build240mc 2021:build233mc 2019:Build228mc 2018:Build227mc 2017:Build226mc 2016:Build225mc 2015:Build224mc','5,5,5,5,5,5,5'],
+ wood:['Wood/woodmain.html','2023:wood240mc 2021:wood233mc 2020:wood230mc 2018:wood227mc 2017:wood226mc 2016:wood225mc 2015:wood224mc','3,4,3,3,3,3,3'],
+ metal:['Metal/metalmain.html','2023:Metal240mc 2021:Metal233mc 2020:Metal230mc 2018:Metal227mc 2017:Metal226mc 2015:Metal224mc','5,5,5,5,5,5'],
+ clothing:['Clothing/Clothmain.html','2023:Cloth240mc 2022:Cloth235mc 2021:Cloth233mc 2020:Cloth230mc 2019:Cloth228mc 2017:Cloth226mc 2016:Cloth225mc 2015:Cloth224mc','6,6,6,6,6,6,6,6']};
 const GHREPORT='https://waecgh.org/chief-examiners-report/';
 const ALIAS={emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
 // WAEC's pages open inside the app's reader on the live site. Where another site cannot be shown in the page, the year is a plain link.

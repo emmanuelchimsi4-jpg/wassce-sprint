@@ -1,0 +1,90 @@
+#graphic
+=Communication Design|A health centre wants a poster to teach people to wash their hands.
+a|State four stages in designing the poster.|Study the brief and find out about the audience @1|Make thumbnail sketches @1|Choose the best idea and make a rough layout @1|Make the finished (comprehensive) artwork @1
+b|State four qualities of a good poster.|The message is short and clear @1|The lettering is bold and easy to read @1|The picture is simple and fits the message @1|The colours contrast and attract attention @1
+c|Suggest a suitable slogan and picture.|A short slogan about clean hands, in the student’s own words @1|A picture of hands being washed with soap under running water @1
+=Lettering|This question is about lettering.
+a|Distinguish between serif and sans serif letters.|Serif letters have small strokes at the ends of the main strokes @1|Sans serif letters do not have them @1
+b|State three qualities of good lettering.|Legible: easy to read @1|Evenly spaced @1|Suitable for the message, with the same style and height @1
+c|Explain mechanical and optical spacing.|Mechanical: equal measured spaces between letters @1|Optical: spaces judged by eye so that they look equal @1
+d|Name three tools used for lettering.|Pen or brush @1|Ruler and set square @1|Pencil or craft knife @1
+=Printing Processes|This question is about screen printing.
+a|Name four materials or tools needed.|Wooden frame @1|Mesh @1|Squeegee @1|Printing ink and stencil @1
+b|Describe how to print a design on a T-shirt.|Stretch the mesh tightly on the frame @1|Block the areas that should not print with a stencil or photo emulsion @1|Place the screen on the shirt laid on a flat padded surface @1|Pour ink at one end and pull it across with the squeegee @1|Lift the screen, dry the print and wash the screen @1
+c|State two advantages of screen printing.|Many copies can be made @1|It can print on cloth, paper, plastic and wood @1
+=Paper Craft & Book Binding|This question is about books.
+a|Name four parts of a book.|Cover @1|Spine @1|Endpapers @1|Title page or text block @1
+b|Describe how to bind a small booklet by saddle stitching.|Fold the sheets in half and gather them in order @1|Add the cover @1|Staple or sew through the fold @1|Press and trim the edges @1
+c|State two ways to care for books.|Keep them dry and away from insects @1|Do not fold pages, and handle with clean hands @1
+#wood
+=Timber|This question is about seasoning timber.
+a|What is seasoning?|The removal of excess moisture from timber @2
+b|Give three reasons for seasoning timber.|To reduce shrinking and warping @1|To make it stronger and lighter @1|To make it take glue and finishes well @1
+c|Describe the air seasoning of timber.|Stack the boards on a raised, dry base under a roof @1|Put sticks (stickers) between layers so that air can pass @1|Leave the sides open and protect from sun and rain @1|Protect the ends with paint to stop splitting @1
+d|State one advantage of kiln seasoning and one of air seasoning.|Kiln seasoning is quick and well controlled @1|Air seasoning is cheap and needs little skill @1
+=Joints|You are to make a small table with four legs, rails and a wide top.
+a|Name a suitable joint for the rail and leg, and one for the wide top.|Rail and leg: mortise and tenon @1|Top: tongued and grooved, dowelled or butt joint with glue @1
+b|List the steps in making a mortise and tenon joint.|Mark the face side and face edge, and mark the length of the joint @1|Set a mortise gauge to one-third of the thickness and mark both pieces @2|Chop the mortise with a mortise chisel and mallet @1|Saw the cheeks and shoulders of the tenon @1|Try the fit, then glue and cramp @1
+c|State two ways of testing the finished frame.|Use a try square at the corners @1|Measure the diagonals, which must be equal @1
+=Workshop Safety|This question is about safety in the woodwork shop.
+a|State four items of protective wear and what each protects.|Goggles: eyes @1|Nose mask: lungs @1|Ear muffs: ears @1|Safety boots: feet @1
+b|State four safety rules for using a circular saw.|Keep the guard in place @1|Use a push stick for short pieces @1|Do not wear loose clothing @1|Switch off before cleaning or adjusting @1
+c|What should you do if a student has a deep cut?|Press a clean pad on the wound and raise the limb @1|Get medical help quickly @1
+=Design & Costing|A shelf needs 3 boards, each 1.2 m long, 0.25 m wide and 0.02 m thick. Timber costs GH₵5,000 per cubic metre.
+a|Find the volume of one board.|1.2 × 0.25 × 0.02 = 0.006 m³ @2
+b|Find the total volume and the cost of the timber.|3 × 0.006 = 0.018 m³ @1|0.018 × 5,000 = GH₵90 @2
+c|Allow 10% for waste and add GH₵60 for labour and GH₵21 for finish and fittings. Find the total cost.|90 × 1.10 = GH₵99 @1|99 + 60 + 21 = GH₵180 @2
+d|State two factors to consider when designing the shelf.|Its use and the load it will carry @1|Size, material, cost or appearance @1
+#metal
+=Heat Treatment|A cold chisel is made from high carbon steel.
+a|Describe how to harden the cutting end.|Heat the end to cherry red @1|Quench it quickly in water or oil, moving it about @1|Test with an old file, which should slide off @1
+b|Describe how to temper it.|Clean the end with emery cloth until it is bright @1|Heat it gently behind the cutting edge and watch the colours move @1|Quench when purple reaches the edge @1
+c|Why is tempering necessary?|Hardened steel is brittle and would chip @1|Tempering makes it tough @1
+d|State two safety precautions.|Wear goggles, gloves and an apron @1|Use tongs, and mark hot metal so that others do not touch it @1
+=Foundry Work|This question is about sand casting.
+a|Describe how to make a simple casting with a split pattern.|Place half of the pattern in the drag, add sand and ram it @1|Turn it over, add the other half and the cope with runner and riser pins @1|Ram the cope, remove the pins and separate the boxes @1|Remove the pattern and cut the channel for the metal @1|Close the box, pour the molten metal and let it cool @1
+b|State two reasons why a pattern is made larger than the casting.|The metal shrinks as it cools @1|Extra metal is needed for machining @1
+c|State three casting defects.|Blowholes @1|Cold shut @1|Shrinkage cavity or misplaced core @1
+=Joining Metals|This question is about joining metals.
+a|Distinguish between temporary and permanent joints, with one example of each.|Temporary: can be taken apart without damage, such as bolt and nut @2|Permanent: cannot be taken apart without damage, such as welding or riveting @2
+b|State the steps in soft soldering two pieces of tinplate.|Clean the surfaces @1|Apply flux @1|Heat and tin the soldering iron @1|Hold the parts together and run solder along the joint @1|Let it cool and wash off the flux @1
+c|State one advantage of welding over riveting.|It gives a stronger, leak-proof and lighter joint @1
+=Machine Tools|This question is about the centre lathe.
+a|State the function of the headstock, tailstock and carriage.|Headstock: holds and turns the work @1|Tailstock: supports long work or holds a drill @1|Carriage: carries and moves the cutting tool @1
+b|Explain facing, parallel turning and knurling.|Facing: cutting the end flat @1|Parallel turning: reducing the diameter along the length @1|Knurling: pressing a rough pattern for grip @1
+c|State four safety rules.|Remove the chuck key before starting @1|Wear goggles @1|Do not measure while the work is turning @1|Tie back long hair and loose clothing @1
+#building
+=Concrete|This question is about concrete.
+a|State the function of cement, sand, stones and water in concrete.|Cement: binds the materials @1|Sand: fills the gaps between the stones @1|Stones: give strength and bulk @1|Water: makes the cement set and the mix workable @1
+b|Describe how to mix concrete by hand.|Measure the sand and cement on a clean hard platform and mix them dry @1|Add the stones and mix again until even @1|Make a hollow, add water little by little and turn until the colour is the same @1
+c|How is concrete cured, and why?|Keep it wet with water, wet sacks or sand for at least 7 days @1|It gains strength and does not crack @1
+d|A mix of 1 : 2 : 4 uses 3 head pans of cement. Find the amount of sand and stones.|Sand = 6 head pans @1|Stones = 12 head pans @1
+=Site Work & Setting Out|This question is about setting out a rectangular building.
+a|List five tools needed.|Tape measure @1|Pegs and hammer @1|Line @1|Builder’s square @1|Profile boards @1
+b|Describe how to set out a right angle by the 3 : 4 : 5 method.|Measure 3 m along the base line from the corner peg @1|From the corner, measure 4 m towards the side @1|Move the second line until the distance between the two points is 5 m @1|The angle at the corner is then 90° @1
+c|How would you check that the building is square?|Measure both diagonals, which must be equal @1
+=Walls|This question is about walls.
+a|State four functions of an external wall.|Carries the load of the roof and floors @1|Keeps out rain, wind and sun @1|Gives privacy and security @1|Reduces noise and heat @1
+b|State two causes of dampness in walls and how to prevent each.|Moisture rising from the ground: provide a damp proof course @2|Rain on the wall: render it and use wide roof eaves @2
+c|State three rules for laying blocks.|Wet or clean the blocks and use the correct mortar @1|Stagger the vertical joints @1|Check each course with a line and spirit level @1
+=Roofs|This question is about pitched roofs.
+a|Name four members of a pitched roof and give the function of each.|Rafter: carries the purlins and covering @1|Purlin: supports the roofing sheets @1|Ridge board: joins the tops of the rafters @1|Wall plate: spreads the roof load on the wall @1
+b|State three qualities of a good roof covering.|Waterproof @1|Durable and light @1|Resists fire and heat @1
+c|Give two reasons why roofs are blown off and one way to prevent it.|The roof is not tied to the wall @1|Weak nails or low-quality timber @1|Use anchor straps or bolts and roofing screws @1
+#clothing
+=Fibres|This question is about textile fibres.
+a|Classify fibres and give one example of each class.|Natural plant: cotton or linen @1|Natural animal: wool or silk @1|Regenerated: viscose rayon @1|Synthetic: nylon or polyester @1
+b|State three properties of cotton that make it good for underwear.|It absorbs sweat @1|It is cool and lets air through @1|It can be washed often and boiled @1
+c|Describe how a burning test tells cotton, wool and nylon apart.|Cotton burns quickly, smells like burning paper and leaves grey ash @1|Wool burns slowly and smells like burning hair @1|Nylon melts and forms a hard bead @1
+=Sewing Tools & Machine|This question is about the sewing machine.
+a|State the function of the presser foot, feed dog, bobbin and tension disc.|Presser foot: holds the fabric flat @1|Feed dog: moves the fabric forward @1|Bobbin: holds the lower thread @1|Tension disc: controls the tightness of the upper thread @1
+b|State one cause of each fault: thread breaking, skipped stitches, puckered seam.|Thread breaking: tension too tight or wrong threading @1|Skipped stitches: bent or wrongly fixed needle @1|Puckered seam: tension too tight or a blunt needle @1
+c|State three ways to care for a sewing machine.|Clean off dust and fluff after use @1|Oil the moving parts regularly @1|Cover it when not in use @1
+=Stitches & Seams|This question is about seams.
+a|What is a seam?|A line of stitching that joins two or more pieces of fabric @2
+b|Describe how to work a French seam.|Put the wrong sides together and stitch near the edge @1|Trim the turnings and press @1|Turn so that the right sides are together and fold on the stitching @1|Stitch again to cover the raw edges @1
+c|State a suitable seam for a silk blouse, jeans and a cotton school dress.|Silk blouse: French seam @1|Jeans: double-stitched (run and fell) seam @1|School dress: open seam with neatened edges @1
+=Care of Clothes|This question is about laundry work.
+a|State the steps in washing a white cotton shirt.|Mend tears, empty pockets and remove stains @1|Soak, then wash in warm soapy water, paying attention to the collar and cuffs @1|Rinse well in clean water @1|Starch if needed, and dry in the sun @1|Iron while slightly damp and store @1
+b|State how to remove ink, oil and blood stains from cotton.|Ink: use methylated spirit, or salt and lemon juice @1|Oil: use warm soapy water or a grease solvent @1|Blood: soak in cold salt water @1
+c|State two reasons for reading the care label.|To use the right temperature and method @1|To avoid shrinking, fading or melting the fabric @1

@@ -272,3 +272,62 @@ Views|Isometric and oblique; orthographic projection; sections; developments; in
 Building Drawing|Plans, elevations and details of simple buildings
 Mechanical Drawing|Screw threads, fasteners and assembly drawings
 Computer-Aided Drawing|Basic CAD tools
+#graphic
+Scope & Careers|Importance of graphic design; its role in society; careers
+Tools & Materials|Tools, materials and equipment and how to care for them
+Lettering|History of the alphabet; block, serif, calligraphy and freestyle letters; spacing
+Drawing & Illustration|Composition; proportion; perspective; shading; cartoons
+Colour|Colour wheel; tints and shades; harmonies; colour symbolism
+Communication Design|Posters, banners, labels, packages, signs, book covers; design process and layout
+Printing Processes|Relief, stencil, lithography, gravure, photography and digital printing
+Book Design & Typography|Type styles; page layout; type measurement
+Paper Craft & Book Binding|Paper types and sizes; decorative papers; parts of a book; binding and repair
+Computer Graphics|Software; image types; resolution; file types
+Business & Exhibition|Costing; marketing; portfolio; planning and mounting an exhibition
+#wood
+Workshop Safety|Protective wear; safety with tools and machines; first aid
+Hand Tools|Measuring, marking, cutting, planing, boring and driving tools
+Machines & Turning|Portable power tools; woodworking machines; the lathe
+Timber|Tree structure; conversion; seasoning; defects; preservation; West African timbers
+Manufactured Boards|Plywood, blockboard, chipboard, hardboard and veneers
+Non-wood Materials|Nails, screws, fittings, abrasives and adhesives
+Joints|Widening, angle and framing joints
+Finishing|Surface preparation; paints, varnishes, lacquers and polishes
+Shaping & Upholstery|Bending and laminating wood; upholstery materials
+Design & Costing|Design process; cutting lists; volume and cost; mass production
+#metal
+Workshop Safety|Accidents; protective wear; workshop rules
+Metals & Properties|Ferrous and non-ferrous metals; alloys; properties; production from ores
+Bench Work & Hand Tools|Measuring, marking, holding, cutting, filing and threading
+Heat Treatment|Annealing, hardening, tempering, normalising and case hardening
+Forging|Drawing down, upsetting, bending, punching; forging tools
+Foundry Work|Patterns, moulding, cores, pouring and casting defects
+Joining Metals|Fasteners; riveting; soldering; brazing; welding
+Sheet Metalwork|Gauges; pattern development; bending, seams and hollowing
+Machine Tools|Drilling, grinding, shaping and the centre lathe; coolants
+Finishing & Design|Polishing, plating, lacquering; the design process
+#building
+Introduction & Safety|Types of building; the building team; site safety
+Site Work & Setting Out|Site clearing; levelling; site layout; setting out
+Foundations & Excavation|Soils; trenches; timbering; types of foundation
+Floors|Solid ground floors; suspended timber and concrete floors
+Concrete|Cement, aggregates and water; mixing, curing and testing; reinforcement
+Walls|Blocks and bricks; bonds; mortar; lintels and arches; damp proofing
+Doors, Windows & Stairs|Types; frames; parts of a staircase
+Roofs|Flat and pitched roofs; roof members; coverings
+Services|Plumbing; drainage; septic tanks; electrical and solar installation
+Finishes & External Works|Plastering, rendering, screeds, tiles, painting, ceilings and landscaping
+Contracts & Drawing|Contracts; building drawings; scales; business and simple costing
+#clothing
+Careers & Clothing|Career types; work ethics; functions and classes of clothing
+Fibres|Natural and man-made fibres; properties; burning tests
+Fabrics & Finishes|Yarns; weaving, knitting and other methods; finishes
+Wardrobe & Grooming|Wardrobe planning; good grooming; choosing accessories
+Sewing Tools & Machine|Sewing tools; parts, threading, care and faults of the machine
+Stitches & Seams|Temporary, permanent and decorative stitches; seams
+Fullness, Edges & Openings|Darts, gathers, pleats and tucks; edge finishes; fastenings; pockets
+Patterns & Measurement|Body measurement; pattern markings; laying out and cutting
+Clothing Design|Elements and principles of design; figure types
+Care of Clothes|Laundry; stains; care labels; repair and storage
+Fabric Craft|Patchwork, appliqué, embroidery, crochet and macramé
+Consumer & Business|Shopping; consumer rights; small business; fashion shows

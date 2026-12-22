@@ -1,0 +1,150 @@
+#building
+Introduction & Safety|Which person prepares the design and drawings of a building?|Architect|Mason|Quantity surveyor|Plumber|The architect also checks that the work follows the drawings.
+Introduction & Safety|Who prepares the bill of quantities and estimates the cost?|Quantity surveyor|Structural engineer|Clerk of works|Site foreman|The structural engineer designs the parts that carry loads.
+Introduction & Safety|A house joined to another by one common wall is ______.|semi-detached|detached|a bungalow|a high-rise|A detached house stands alone.
+Introduction & Safety|What should every worker wear on the head at a building site?|A safety helmet|A straw hat|A headphone|A cap|It protects against falling objects.
+Introduction & Safety|What should be fixed at the edge of a scaffold platform to stop people falling?|Guard rails and toe boards|Curtains|Ropes for drying|Window nets|Toe boards also stop tools from falling.
+Introduction & Safety|Which document must be obtained from the local assembly before building starts?|A building permit|A cheque book|A bill of lading|A driving licence|The drawings are checked against the building regulations.
+Site Work & Setting Out|What is the first operation on a new building site?|Clearing the site|Roofing|Plastering|Fixing doors|Bushes, trees and rubbish are removed.
+Site Work & Setting Out|How deep is the top soil usually removed before building?|About 150 mm|About 5 mm|About 2 m|About 1 m|Top soil has plants and is too soft to carry a building.
+Site Work & Setting Out|A temporary fence round a building site is a ______.|hoarding|hutment|parapet|batten|It protects the public and the materials.
+Site Work & Setting Out|Which method is used to set out a right angle with a tape?|The 3 : 4 : 5 method|The 1 : 2 : 4 method|The 2 : 2 : 2 method|The 5 : 5 : 5 method|A triangle with sides 3, 4 and 5 has a right angle.
+Site Work & Setting Out|Horizontal boards fixed to pegs at the corners to hold the setting-out lines are ______.|profiles|purlins|soffits|shutters|Nails or saw cuts in them mark the width of walls and trenches.
+Site Work & Setting Out|How is a rectangular building checked for squareness?|By measuring the diagonals|By weighing the blocks|By counting the pegs|By looking from the roof|The two diagonals must be equal.
+Foundations & Excavation|What is the main purpose of a foundation?|To spread the load of the building safely to the ground|To keep out insects|To decorate the building|To hold the roof|It also prevents uneven settlement.
+Foundations & Excavation|Which foundation is a continuous strip of concrete under a wall?|Strip foundation|Pad foundation|Pile foundation|Raft foundation|It is common for houses on firm soil.
+Foundations & Excavation|Which foundation supports a single column?|Pad foundation|Strip foundation|Raft foundation|Stepped foundation|It is a square or rectangular block of concrete.
+Foundations & Excavation|Which foundation covers the whole area under a building on weak soil?|Raft foundation|Pad foundation|Strip foundation|Stepped foundation|The load is spread over a large area.
+Foundations & Excavation|Which foundation is best on a sloping site?|Stepped foundation|Pad foundation|Raft foundation|Deep basement|The strip is made in level steps, which saves digging.
+Foundations & Excavation|Supporting the sides of a trench with boards and struts is ______.|timbering|ramming|blinding|curing|It stops loose soil from falling in on workers.
+Foundations & Excavation|Removing water from an excavation is called ______.|dewatering|battering|hoarding|screeding|It can be done with pumps.
+Floors|Broken stones placed and rammed under a concrete ground floor are called ______.|hardcore|screed|skirting|purlins|Hardcore gives a firm, dry base.
+Floors|What is placed over hardcore to stop moisture from rising?|Damp proof membrane|Plywood|Roofing felt nails|Ceiling board|It is usually a thick polythene sheet.
+Floors|The timber members that carry the boards of a suspended floor are ______.|joists|rafters|purlins|studs|They rest on walls or beams.
+Floors|Which joint is used between floor boards?|Tongued and grooved|Dovetail|Mitre|Bridle|It stops dust and draughts and keeps the boards level.
+Floors|Why are strutting pieces fixed between floor joists?|To stop the joists from twisting|To carry water pipes|To hold the paint|To let in air|They also make the floor stiffer.
+Concrete|What are the main materials of concrete?|Cement, sand, stones and water|Clay, lime and straw|Gypsum, water and paint|Cement, timber and nails|The cement and water form a paste that binds the rest.
+Concrete|In a 1 : 2 : 4 concrete mix, the number 4 stands for ______.|coarse aggregate|cement|fine aggregate|water|The order is cement, sand, stones.
+Concrete|Which material is a fine aggregate?|Sand|Granite chippings|Cement|Steel rods|Granite chippings are a coarse aggregate.
+Concrete|Keeping fresh concrete damp for several days is ______.|curing|batching|tamping|screeding|It helps concrete to gain strength and prevents cracks.
+Concrete|Which test measures how workable fresh concrete is?|Slump test|Cube test|Silt test|Bond test|The cube test measures the strength of hardened concrete.
+Concrete|Why are steel bars placed in concrete?|To resist tension|To make it lighter|To make it set faster|To colour it|Concrete is strong in compression but weak in tension.
+Concrete|The temporary mould that holds wet concrete in shape is ______.|formwork|a profile|a hoarding|a template beam|It must be strong and must not leak.
+Concrete|Too much water in a concrete mix makes it ______.|weak|stronger|harder|waterproof|The extra water leaves tiny holes when it dries.
+Concrete|Which local material can partly replace cement?|Pozzolana|Sawdust|Coconut oil|Palm fronds|Pozzolana is made from burnt clay or natural volcanic material.
+Walls|A wall that carries the weight of floors or a roof is ______.|load-bearing|a partition|a parapet|a hoarding|A partition only divides space.
+Walls|A brick laid with its long side showing on the face of the wall is a ______.|stretcher|header|closer|quoin|A header shows its short end.
+Walls|Which bond has alternate courses of headers and stretchers?|English bond|Stretcher bond|Stack bond|Open bond|It is one of the strongest bonds.
+Walls|Why are the vertical joints in a wall staggered?|To make the wall strong and spread the load|To save paint|To let in light|To make it easy to remove|Straight vertical joints can cause cracks.
+Walls|What is mortar made of?|Cement, sand and water|Cement, stones and steel|Clay and paint|Sand and oil|It holds the blocks together and spreads the load evenly.
+Walls|The horizontal member that carries the wall above a door or window is a ______.|lintel|sill|jamb|threshold|It may be made of reinforced concrete, steel or timber.
+Walls|Where is the damp proof course usually placed?|At least 150 mm above ground level|At the top of the roof|Under the foundation|At ceiling level|It stops moisture from the ground rising up the wall.
+Walls|What is a common size of sandcrete block used in Ghana?|450 × 225 × 150 mm|100 × 50 × 25 mm|900 × 900 × 300 mm|215 × 102 × 65 mm|The last size is that of a standard brick.
+Walls|Which tool is used to check if a wall is vertical?|Plumb rule or spirit level|Float|Steel square only|Bolster|A wall that is upright is said to be plumb.
+Doors, Windows & Stairs|The vertical side members of a door frame are the ______.|jambs|sills|heads|transoms|The head is the top member.
+Doors, Windows & Stairs|Which window has glass blades that open and close together?|Louvre window|Casement window|Fixed light|Dormer window|It gives good air flow in hot countries.
+Doors, Windows & Stairs|A door with a framework filled with thin boards or glass is a ______.|panelled door|flush door|battened door|roller shutter|A flush door has a smooth plywood face.
+Doors, Windows & Stairs|The part of a stair on which you place your foot is the ______.|tread|riser|string|newel|The riser is the upright part between two treads.
+Doors, Windows & Stairs|The post at the end of a flight that supports the handrail is the ______.|newel post|baluster|string|nosing|Balusters are the small uprights under the handrail.
+Doors, Windows & Stairs|The flat platform between two flights of stairs is the ______.|landing|going|pitch|well|It gives a rest and allows a change of direction.
+Roofs|The sloping timbers that run from the wall plate to the ridge are the ______.|rafters|purlins|struts|fascia|They carry the purlins and the roof covering.
+Roofs|Horizontal members fixed across rafters to carry roofing sheets are ______.|purlins|joists|wall plates|ties|Sheets are nailed or screwed to them.
+Roofs|A roof that slopes on all four sides is a ______ roof.|hipped|gable|lean-to|flat|A gable roof slopes on two sides.
+Roofs|A roof with one slope resting against a higher wall is a ______ roof.|lean-to|hipped|gable|mansard|It is used for porches and sheds.
+Roofs|The board fixed to the lower ends of the rafters is the ______.|fascia board|ridge board|skirting|wall plate|Gutters are fixed to it.
+Roofs|What holds the roof structure to the wall against strong winds?|Wall plate with anchor straps or bolts|Paint|Ceiling boards|Gutters|Many roofs are blown off when they are not tied down well.
+Services|Which fitting below a wash basin holds water to block bad smells?|A trap|A gate valve|A union|A cistern|The water seal stops gas from the drain.
+Services|Which chamber receives sewage and breaks it down with bacteria?|Septic tank|Soakaway|Gully|Overhead tank|The liquid then flows to a soakaway pit.
+Services|What allows a drain to be inspected and cleaned?|An inspection chamber (manhole)|A soakaway|A ball valve|A down pipe|It is placed where drains meet or change direction.
+Services|Which valve controls the water level in a cistern?|Ball (float) valve|Gate valve|Stop cock|Check valve|The float rises and closes the valve.
+Services|What changes the direct current from solar panels to alternating current?|An inverter|A battery|A charge controller|A fuse|The charge controller protects the battery.
+Services|Which device cuts off the electricity when there is a fault?|Circuit breaker|Socket|Switch|Conduit|It can be reset after the fault is repaired.
+Finishes & External Works|Covering an inside wall with a smooth coat of mortar is ______.|plastering|rendering|pointing|screeding|Rendering is done on outside walls.
+Finishes & External Works|A thin layer of cement and sand laid to level a concrete floor is a ______.|screed|render|hardcore|blinding|Tiles can be laid on it.
+Finishes & External Works|Which floor finish is best for a bathroom?|Non-slip ceramic tiles|Carpet|Polished wood|Paper|They do not soak up water and are easy to clean.
+Finishes & External Works|What is the first coat of paint on new wood called?|Primer|Gloss coat|Undercoat|Varnish stain|It seals the wood and helps other coats to stick.
+Finishes & External Works|Filling and finishing the joints of a brick wall is ______.|pointing|plastering|tamping|coursing|It keeps out rain and improves the look.
+Finishes & External Works|Planting grass and trees round a finished building is ______.|landscaping|hoarding|levelling only|dewatering|It improves the look and prevents erosion.
+Contracts & Drawing|The two main parties to a building contract are the ______.|client and contractor|mason and plumber|architect and painter|bank and tenant|The client pays and the contractor builds.
+Contracts & Drawing|Which document describes the quality of materials and workmanship?|Specification|Invoice|Payslip|Site diary|The drawings show sizes and positions.
+Contracts & Drawing|On a scale of 1 : 100, a wall 5 m long is drawn as ______.|50 mm|5 mm|500 mm|20 mm|5,000 mm ÷ 100 = 50 mm.
+Contracts & Drawing|Which drawing shows the inside of a building as if it were cut from top to bottom?|Section|Elevation|Site plan|Perspective|It shows heights, floor and roof construction.
+Contracts & Drawing|Inviting contractors to state their price for a job is ______.|tendering|auctioning|invoicing|retailing|The offers are compared before one is chosen.
+#clothing
+Careers & Clothing|Which is a career in clothing and textiles?|Fashion designing|Surveying|Plumbing|Masonry|Others include tailoring, teaching, modelling and textile design.
+Careers & Clothing|Which is the main reason for wearing clothes?|To protect the body|To hide money|To make the body heavier|To stop growth|Clothes are also worn for modesty, decoration and identification.
+Careers & Clothing|Which is an accessory?|A belt|A skirt|A shirt|A pair of trousers|Accessories are worn or carried to complete an outfit.
+Careers & Clothing|A tailor who delivers work on the promised date shows good ______.|work ethics|fashion|colour sense|embroidery|Honesty, punctuality and neatness are work ethics too.
+Fibres|Which fibre comes from the seed pod of a plant?|Cotton|Wool|Silk|Linen|Linen comes from the stem of the flax plant.
+Fibres|Which fibre is produced by the silkworm?|Silk|Rayon|Wool|Acrylic|It is the only natural continuous filament.
+Fibres|Which is a synthetic fibre?|Polyester|Linen|Wool|Cotton|It is made from chemicals obtained from petroleum.
+Fibres|Which is a regenerated fibre?|Viscose rayon|Nylon|Polyester|Silk|It is made from cellulose, such as wood pulp, treated with chemicals.
+Fibres|Which fibre smells of burning hair when it burns?|Wool|Cotton|Polyester|Rayon|Wool and silk are protein fibres.
+Fibres|Which fibre burns quickly with the smell of burning paper?|Cotton|Wool|Nylon|Silk|Cotton is a cellulose fibre and leaves a grey ash.
+Fibres|Which fibre melts and forms a hard bead when burnt?|Nylon|Cotton|Linen|Wool|Synthetic fibres are thermoplastic, so they melt.
+Fibres|Which property makes cotton good for hot weather?|It absorbs sweat|It melts easily|It stretches a lot|It does not crease|It also allows air to pass through.
+Fibres|Which is a disadvantage of linen?|It creases easily|It is weak when wet|It cannot be washed|It attracts moths|It is strong, cool and absorbent.
+Fibres|Which pest attacks wool?|Clothes moth larvae|Aphids|Weevils|Termites only|Woollen clothes should be stored clean with moth balls.
+Fabrics & Finishes|Fibres twisted together to make a long thread form ______.|a yarn|a fabric|a filament machine|a selvedge|Yarns are then woven or knitted into fabric.
+Fabrics & Finishes|The yarns that run along the length of a woven fabric are the ______.|warp|weft|bias|nap|The weft runs across the fabric.
+Fabrics & Finishes|The finished edge along both sides of a woven fabric is the ______.|selvedge|hem|notch|ply|It does not fray and lies along the warp.
+Fabrics & Finishes|Which weave passes the weft over one warp yarn and under the next?|Plain weave|Twill weave|Satin weave|Pile weave|It is the simplest weave.
+Fabrics & Finishes|Which weave gives diagonal lines, as in denim?|Twill weave|Plain weave|Satin weave|Leno weave|It is strong and hard-wearing.
+Fabrics & Finishes|Which weave gives a smooth, shiny surface?|Satin weave|Plain weave|Twill weave|Basket weave|Long floating yarns reflect the light, but they snag easily.
+Fabrics & Finishes|Making fabric from loops of yarn is called ______.|knitting|weaving|felting|bonding|Knitted fabrics stretch well.
+Fabrics & Finishes|Treating cotton with caustic soda under tension to make it stronger and shinier is ______.|mercerising|sanforising|bleaching|starching|Sanforising is a finish that controls shrinking.
+Fabrics & Finishes|Which finish prevents a fabric from shrinking much in washing?|Sanforising|Mercerising|Napping|Glazing|The fabric is shrunk before it is sold.
+Fabrics & Finishes|Why are cotton and polyester blended?|To get comfort and easy care|To make the fabric heavier|To make it rough|To attract moths|Cotton absorbs sweat and polyester resists creases.
+Wardrobe & Grooming|All the clothes and accessories a person owns make up the person’s ______.|wardrobe|trousseau|costume|uniform|It should suit the person’s needs, work and budget.
+Wardrobe & Grooming|What should be done first when planning a wardrobe?|List the clothes you already have|Buy new shoes|Throw everything away|Follow every new fashion|Then you can see what is really needed.
+Wardrobe & Grooming|Which habit is most important for good grooming?|Bathing and wearing clean clothes|Wearing many jewels|Using much perfume without bathing|Buying costly clothes|Cleanliness comes before decoration.
+Wardrobe & Grooming|Why are skin-bleaching creams harmful?|They damage the skin and can cause disease|They make clothes fade|They are too cheap|They dry quickly|They remove the skin’s natural protection from the sun.
+Sewing Tools & Machine|Which tool is used for taking body measurements?|Tape measure|Metre rule only|Tailor’s chalk|French curve|It is flexible and fits round the body.
+Sewing Tools & Machine|Which shears give a zigzag edge that reduces fraying?|Pinking shears|Embroidery scissors|Paper scissors|Buttonhole scissors|They are good for neatening firm fabrics.
+Sewing Tools & Machine|Which tool transfers pattern markings to fabric with tracing paper?|Tracing wheel|Bodkin|Thimble|Stiletto|It leaves a line of dots on the fabric.
+Sewing Tools & Machine|What does a thimble do?|Protects the finger when hand sewing|Holds the thread|Cuts fabric|Marks buttonholes|It is worn on the middle finger of the sewing hand.
+Sewing Tools & Machine|Which part of the sewing machine holds the fabric flat while stitching?|Presser foot|Bobbin case|Take-up lever|Balance wheel|It is lowered before sewing begins.
+Sewing Tools & Machine|Which part moves the fabric forward under the needle?|Feed dog|Presser foot|Spool pin|Throat plate|It has small teeth that grip the fabric.
+Sewing Tools & Machine|What holds the lower thread in a sewing machine?|The bobbin|The spool pin|The needle bar|The tension disc|The bobbin sits in the bobbin case under the needle plate.
+Sewing Tools & Machine|What is the most likely cause of skipped stitches?|A bent, blunt or wrongly fixed needle|Too much light|A clean machine|A new bobbin|Change the needle and check that it is set correctly.
+Sewing Tools & Machine|Why should a sewing machine be oiled regularly?|To reduce friction and wear|To make the thread shine|To stain the fabric|To make it heavier|Wipe off extra oil before sewing.
+Stitches & Seams|Which stitch is temporary?|Tacking|Backstitch|Hemming|Buttonhole stitch|Tacking holds layers together until the permanent stitching is done.
+Stitches & Seams|Which hand stitch is the strongest and looks like machine stitching?|Backstitch|Running stitch|Slip stitch|Tacking|It is used for seams that need strength.
+Stitches & Seams|Which stitch is used for gathering by hand?|Running stitch|Hemming stitch|Satin stitch|Blanket stitch|The thread is pulled to draw up the fabric.
+Stitches & Seams|Which of these is a decorative stitch?|Chain stitch|Tacking|Tailor’s tack|Slip basting|It is used in embroidery for outlines and stems.
+Stitches & Seams|Which seam is best for thin fabrics such as voile, because it hides the raw edges?|French seam|Open seam|Overlaid seam|Welt seam|It is sewn twice, so the raw edges are inside.
+Stitches & Seams|Which strong seam is used on jeans and shirts?|Double-stitched (run and fell) seam|French seam|Open seam|Pinked seam|Two rows of stitching show on the right side.
+Fullness, Edges & Openings|A stitched fold that tapers to a point to shape a garment is a ______.|dart|pleat|tuck|gather|Darts shape the bust, waist and hips.
+Fullness, Edges & Openings|Which method of fullness uses narrow stitched folds of equal width?|Tucks|Gathers|Easing|Darts|They can be both useful and decorative.
+Fullness, Edges & Openings|Which strip stretches and is best for finishing curved edges?|Bias strip|Selvedge strip|Straight strip|Ribbon|It is cut at 45° to the selvedge.
+Fullness, Edges & Openings|A shaped piece of fabric that finishes a neckline and turns inside is a ______.|facing|placket|gusset|yoke|It gives a neat, firm edge.
+Fullness, Edges & Openings|What is put between two layers of fabric to stiffen collars and cuffs?|Interfacing|Lining|Lace|Binding|It helps them to keep their shape.
+Fullness, Edges & Openings|Which fastening is best for the opening at the back of a skirt?|Zip|Lace trimming|Safety pin|Velcro on the hem|It lies flat and closes the opening firmly.
+Fullness, Edges & Openings|Which pocket is sewn on the outside of a garment?|Patch pocket|Seam pocket|Welt pocket|Bound pocket|It is easy to make and can be decorative.
+Patterns & Measurement|Where is the bust measurement taken?|Round the fullest part of the bust|Under the arms only|At the waist|Round the neck|The tape should be level at the back and not too tight.
+Patterns & Measurement|An arrow on a pattern piece that must lie parallel to the selvedge shows the ______.|straight grain|fold line|cutting line|hem line|Garments hang badly if they are cut off grain.
+Patterns & Measurement|What are notches on a pattern used for?|Matching pieces correctly|Showing the hem|Marking buttons|Decoration|Matching notches are joined together.
+Patterns & Measurement|The space between the cutting line and the stitching line is the ______.|seam allowance|hem|ease|dart|It is often 1.5 cm.
+Patterns & Measurement|Extra room added to body measurements so that one can move is ______.|ease|nap|drape|notch|Without ease a garment would be too tight.
+Patterns & Measurement|How should a pattern be laid on velvet or other napped fabric?|All pieces facing the same direction|Pieces in any direction|Across the selvedge|On the bias only|Napped fabric looks different in shade when turned round.
+Patterns & Measurement|What should be done before cutting out?|Pin all the pattern pieces and check the layout|Sew the hem|Press the seams|Attach the zip|A mistake in cutting cannot be put right easily.
+Clothing Design|Which lines make a short person look taller?|Vertical lines|Horizontal lines|Broken curves|Wide checks|The eye moves up and down along the line.
+Clothing Design|Which type of design makes a stout person look bigger?|Large prints and wide horizontal stripes|Narrow vertical stripes|Plain dark colours|Small prints|Bold patterns draw attention to size.
+Clothing Design|Which of these is an element of design?|Texture|Balance|Rhythm|Emphasis|The others are principles of design.
+Clothing Design|Using the same colour on the dress, belt and trimming gives ______.|harmony|contrast|imbalance|discord|The parts look as if they belong together.
+Clothing Design|Which principle makes one part of a garment stand out?|Emphasis|Proportion|Repetition|Unity|A bright collar on a plain dress is an example.
+Care of Clothes|A symbol of a wash tub with a cross through it means ______.|do not wash|hand wash only|do not iron|dry in the shade|Such items are usually dry cleaned.
+Care of Clothes|Why should clothes be sorted before washing?|To stop colours from running onto others|To make them heavier|To save soap powder only|To dry them|Sort by colour, type of fabric and amount of dirt.
+Care of Clothes|How should a fresh blood stain be removed from cotton?|Soak it in cold salt water|Iron it|Pour hot water on it|Put oil on it|Hot water sets the protein in blood.
+Care of Clothes|How can candle wax be removed from fabric?|Scrape it, then iron between absorbent papers|Boil it in vinegar|Rub it with ink|Leave it in the sun|The heat melts the wax and the paper soaks it up.
+Care of Clothes|What does starch do to cotton?|Makes it stiff and keeps it clean longer|Makes it stretch|Removes the colour|Makes it waterproof|Dirt does not stick easily to a starched surface.
+Care of Clothes|How should wool be washed?|Gently in lukewarm water, without rubbing|In boiling water with much rubbing|With strong bleach|By scrubbing with a brush|Heat and rubbing make wool shrink and felt.
+Care of Clothes|Which method is best for repairing a hole in a shirt?|Patching|Starching|Dyeing|Pressing|A small hole or thin area can be darned.
+Fabric Craft|Sewing cut-out shapes of fabric onto another fabric is ______.|appliqué|patchwork|smocking|crochet|Patchwork joins small pieces to make a larger piece.
+Fabric Craft|Making fabric with a yarn and a single hooked needle is ______.|crocheting|knitting|weaving|macramé|Knitting uses two needles or a machine.
+Fabric Craft|The craft of tying knots in cords to make bags and hangings is ______.|macramé|embroidery|appliqué|batik|No needle or hook is needed.
+Consumer & Business|Buying something without planning because it looks attractive is ______ buying.|impulse|bulk|credit|wise|A shopping list and a budget help to avoid it.
+Consumer & Business|Which is a right of the consumer?|To choose from a range of goods|To take goods without paying|To set every price|To damage goods|Others include the rights to safety and to be informed.
+Consumer & Business|Material for a dress costs GH₵120, trimmings GH₵30 and labour GH₵50. What is the price at 20% profit?|GH₵240|GH₵220|GH₵200|GH₵250|Cost = 200, and 20% of 200 = 40, so the price is 240.
+Consumer & Business|What is a fashion show mainly for?|Displaying garments on models to the public|Washing clothes|Repairing machines|Training doctors|It helps designers to advertise and sell their work.
+Consumer & Business|Finding out what customers want before starting a business is ______.|market research|bookkeeping|advertising|quality control|It reduces the risk of failure.

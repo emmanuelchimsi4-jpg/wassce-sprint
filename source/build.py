@@ -17,17 +17,17 @@ def r(a,c,n=1):
     global h
     assert h.count(a)==n,(a[:70],h.count(a));h=h.replace(a,c)
 r('/* ---------- app ---------- */',js+open('gens.js').read()+'/* ---------- app ---------- */')
-r("const SUBJ={maths:'Core Maths',english:'English',science:'Science'};","""const SUBJ={maths:'Core Maths',english:'English',science:'Integrated Science',social:'Social Studies',emaths:'Elective Maths',physics:'Physics',chemistry:'Chemistry',biology:'Biology',accounting:'Financial Accounting',costing:'Cost Accounting',busmgt:'Business Management',economics:'Economics',government:'Government',geography:'Geography',history:'History',literature:'Literature in English',crs:'Christian Religious Studies',irs:'Islamic Religious Studies',agric:'General Agriculture',ict:'Elective ICT',living:'Management in Living',foods:'Foods and Nutrition',gka:'General Knowledge in Art',techdraw:'Technical Drawing'};
+r("const SUBJ={maths:'Core Maths',english:'English',science:'Science'};","""const SUBJ={maths:'Core Maths',english:'English',science:'Integrated Science',social:'Social Studies',emaths:'Elective Maths',physics:'Physics',chemistry:'Chemistry',biology:'Biology',accounting:'Financial Accounting',costing:'Cost Accounting',busmgt:'Business Management',economics:'Economics',government:'Government',geography:'Geography',history:'History',literature:'Literature in English',crs:'Christian Religious Studies',irs:'Islamic Religious Studies',agric:'General Agriculture',ict:'Elective ICT',living:'Management in Living',foods:'Foods and Nutrition',gka:'General Knowledge in Art',techdraw:'Technical Drawing',graphic:'Graphic Design',wood:'Woodwork',metal:'Metalwork',building:'Building Construction',clothing:'Clothing and Textiles'};
 const CORE=['maths','english','science','social'];
 // [name, electives with questions, electives still to be written]
 const PROG={
  science:['General Science',['emaths','physics','chemistry','biology','geography','agric','ict'],'French, Music'],
  business:['Business',['accounting','costing','busmgt','economics','emaths','ict'],'French, Music, Typewriting, Clerical Office Duties'],
  arts:['General Arts',['economics','geography','government','history','literature','crs','irs','emaths','ict'],'French, Arabic, Ghanaian languages, West African Traditional Religion'],
- home:['Home Economics',['living','foods','gka','economics','biology','chemistry','physics','emaths','ict'],'Clothing and Textiles, Textiles, French, Music'],
- visual:['Visual Arts',['gka','economics','literature','biology','chemistry','physics','emaths','ict'],'Graphic Design, Picture Making, Textiles, Ceramics, Sculpture, Leatherwork, Basketry, Jewellery'],
+ home:['Home Economics',['living','foods','clothing','gka','economics','biology','chemistry','physics','emaths','ict'],'Textiles, French, Music'],
+ visual:['Visual Arts',['gka','graphic','economics','literature','biology','chemistry','physics','emaths','ict'],'Picture Making, Textiles, Ceramics, Sculpture, Leatherwork, Basketry, Jewellery'],
  agric:['Agriculture',['agric','biology','physics','emaths','geography','ict'],'Animal Husbandry, Crop Husbandry and Horticulture, Fisheries, Forestry'],
- technical:['Technical',['techdraw','physics','chemistry','ict'],'Building Construction, Woodwork, Metalwork, Applied Electricity, Electronics, Auto Mechanics']};
+ technical:['Technical',['techdraw','building','wood','metal','physics','chemistry','ict'],'Applied Electricity, Electronics, Auto Mechanics']};
 """)
 r("const MOCK={maths:[40,60]","const MOCK={maths:[50,90]")
 r("science:[40,45]}","science:[50,60]}")

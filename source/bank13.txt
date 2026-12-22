@@ -1,0 +1,180 @@
+#graphic
+Scope & Careers|Graphic design is mainly about ______.|communicating ideas with words and pictures|carving wood into shapes|weaving cloth on a loom|building houses|It combines type, image and colour to pass on a message.
+Scope & Careers|Who draws pictures to explain or decorate the text of a book?|An illustrator|A binder|A compositor|A proofreader|Illustrators make drawings that help the reader to understand the text.
+Scope & Careers|Which place would most likely employ a graphic designer?|An advertising agency|A sawmill|A flour mill|A fishing harbour|Advertising agencies need posters, labels and other visual messages.
+Scope & Careers|How do road signs help society?|They pass on information quickly without many words|They reduce the cost of fuel|They repair the roads|They replace drivers|Clear symbols and colours can be understood at a glance.
+Tools & Materials|Which tool is best for cutting straight lines in card?|A craft knife with a metal ruler|A pair of pinking shears|A chisel|A plastic ruler with a saw|A metal ruler guides the blade and is not cut by it.
+Tools & Materials|What is a cutting mat used for?|To protect the table and the blade|To mix paint|To dry prints|To hold paper upright|It lets the blade cut without damaging the table.
+Tools & Materials|Which tool is used to spray ink or paint for smooth colour changes?|Airbrush|Set square|Bone folder|Squeegee|An airbrush uses compressed air to spray a fine mist.
+Tools & Materials|What should be done to brushes after using poster colour?|Wash them in water and store them with bristles up|Leave them standing on the bristles|Dip them in glue|Dry them with paint on|This keeps the bristles in shape.
+Lettering|Letters with small strokes at the ends of the main strokes are called ______.|serif letters|sans serif letters|italic letters|block letters|“Sans serif” means without these small strokes.
+Lettering|Beautiful handwriting done with a broad pen or brush is ______.|calligraphy|typography|lithography|photography|The word comes from Greek words for “beautiful writing”.
+Lettering|Which early people are credited with the alphabet from which the Greek one developed?|The Phoenicians|The Vikings|The Romans|The Aztecs|The Greeks added vowels and the Romans later adapted it.
+Lettering|Capital letters are also called ______ letters.|upper case|lower case|italic|cursive|Printers used to keep capitals in the upper case of a type cabinet.
+Lettering|Spacing letters by eye so that the gaps look equal is ______ spacing.|optical|mechanical|double|ruled|Mechanical spacing uses equal measured gaps, which may look uneven.
+Lettering|Letters that slope to the right are described as ______.|italic|bold|condensed|roman|Italic letters are often used for emphasis or titles.
+Drawing & Illustration|A drawing that makes far objects look smaller uses ______.|perspective|symmetry|lettering|collage|Lines that go into the distance meet at a vanishing point.
+Drawing & Illustration|Shading with sets of parallel lines is called ______.|hatching|stippling|washing|embossing|Cross-hatching adds another set of lines across the first.
+Drawing & Illustration|Shading made up of many small dots is ______.|stippling|hatching|smudging|tracing|More dots close together make an area look darker.
+Drawing & Illustration|A funny drawing that exaggerates a person’s features is ______.|a caricature|a portrait|a logo|a diagram|Newspapers often use caricatures of public figures.
+Colour|Which colours are mixed to make green paint?|Blue and yellow|Red and yellow|Red and blue|Blue and orange|Green is a secondary colour.
+Colour|Colours that lie next to each other on the colour wheel are ______.|analogous|complementary|neutral|primary|Yellow, yellow-green and green are an example.
+Colour|Which pair of colours is complementary?|Red and green|Red and orange|Blue and green|Yellow and orange|They lie opposite each other on the wheel and give strong contrast.
+Colour|Which colours are used in full-colour printing?|Cyan, magenta, yellow and black|Red, green, blue and white|Red, yellow, blue and brown|Orange, green, violet and grey|This set is known as CMYK.
+Colour|On safety signs, red usually means ______.|danger or stop|safety|information only|first aid|Green is used for safe conditions and first aid.
+Communication Design|Which is the most important quality of a poster?|It can be read quickly from a distance|It has very small letters|It uses every colour|It has long paragraphs|A poster must catch the eye and pass on its message at once.
+Communication Design|A symbol or name design that identifies a company is ______.|a logo|a caption|a margin|a thumbnail|It should be simple and easy to remember.
+Communication Design|Small quick sketches made to try out ideas are ______.|thumbnails|final artworks|proofs|mock-ups|The best ones are developed into roughs.
+Communication Design|What should a food package label show?|Name, ingredients, weight and expiry date|Only a picture|The designer’s address only|A list of shops|Buyers need this information to choose safely.
+Communication Design|What comes first in the design process?|Understanding the problem or brief|Printing the work|Mounting the work|Paying the printer|You must know what is needed before you look for ideas.
+Communication Design|A short, catchy phrase used in advertising is a ______.|slogan|caption|colophon|headline rule|A good slogan is easy to remember.
+Printing Processes|In relief printing, the ink is carried by ______.|the raised parts of the block|the sunken lines|a mesh screen|a flat wet stone|The background is cut away so that it does not print.
+Printing Processes|Lino printing is an example of ______ printing.|relief|gravure|stencil|digital|Linoleum is cut so that the design stands up.
+Printing Processes|Lithography works because ______.|grease and water do not mix|ink is heavier than water|paper stretches|light bends|Greasy ink sticks to the image and is kept off the wet areas.
+Printing Processes|Which tool pushes ink through the mesh in screen printing?|Squeegee|Brayer|Burin|Spatula knife|Screen printing is a stencil process.
+Printing Processes|In gravure printing, the ink is held in ______.|tiny cells below the surface|raised letters|a paper stencil|a wet cloth|The surface is wiped clean and the ink left in the cells prints.
+Printing Processes|Which printer uses toner powder?|Laser printer|Inkjet printer|Screen press|Platen press|Heat fixes the toner to the paper.
+Book Design & Typography|About how many points make one inch in type measurement?|72|12|100|10|Point size is used to state the height of type.
+Book Design & Typography|The space between lines of type is called ______.|leading|kerning|bleeding|binding|The name comes from strips of lead once placed between lines.
+Book Design & Typography|Adjusting the space between two letters is ______.|kerning|leading|cropping|binding|It stops pairs such as “AV” from looking too far apart.
+Book Design & Typography|Text that is even on both the left and right sides is ______.|justified|centred|ragged|indented|Newspaper columns are often justified.
+Book Design & Typography|The blank space round the text on a page is the ______.|margin|gutter rule|spine|caption|Margins make a page easier to read and hold.
+Paper Craft & Book Binding|Which paper size is half of A4?|A5|A3|A2|A6|Each size in the A series is half of the one before it.
+Paper Craft & Book Binding|Floating colours on liquid and laying paper on them gives ______ paper.|marbled|waxed|embossed|tracing|No two marbled papers are exactly the same.
+Paper Craft & Book Binding|The part of a book where the pages are joined is the ______.|spine|fore-edge|jacket|title page|The spine often shows the title on the shelf.
+Paper Craft & Book Binding|Folding pages together and stapling through the fold is ______.|saddle stitching|perfect binding|case binding|ring binding|It is used for thin booklets and exercise books.
+Paper Craft & Book Binding|The sheets that join the book block to the cover boards are ______.|endpapers|bookmarks|margins|proofs|They also hide the inside of the boards.
+Paper Craft & Book Binding|Which people are credited with inventing paper?|The Chinese|The Egyptians|The Romans|The Greeks|The Egyptians used papyrus, which is different from true paper.
+Computer Graphics|Which type of image can be enlarged without losing quality?|Vector|Bitmap|Photograph|Scan|Vectors are made from lines and curves worked out by mathematics.
+Computer Graphics|What does dpi stand for?|Dots per inch|Design per image|Data print index|Depth per inch|300 dpi is a common setting for good printing.
+Computer Graphics|Which software is made mainly for editing photographs?|Adobe Photoshop|Microsoft Excel|Adobe Acrobat Reader|Google Chrome|It works mainly with bitmap images.
+Computer Graphics|Which colour mode is used for work shown on a screen?|RGB|CMYK|Greyscale only|Pantone only|Screens make colours from red, green and blue light.
+Business & Exhibition|A collection of an artist’s best work shown to clients is a ______.|portfolio|catalogue raisonné|receipt|dummy|It shows skill, style and experience.
+Business & Exhibition|Which cost must be added to materials and labour to set a fair price?|Overheads such as rent and electricity|The customer’s salary|The price of a rival’s house|School fees|A price that leaves out overheads may give a loss.
+Business & Exhibition|What is a main reason for holding an exhibition?|To show and sell works of art|To hide unfinished work|To store materials|To avoid the public|It also lets the artist hear what people think.
+Business & Exhibition|Which is most important when choosing a place for an exhibition?|Good light, space and security|A place with no visitors|A noisy workshop|A wet floor|Works must be seen well and kept safe.
+#wood
+Workshop Safety|What should be worn when using a grinding or sawing machine?|Safety goggles|Sandals|A loose scarf|Sunglasses|Flying chips can injure the eyes.
+Workshop Safety|How should a chisel be passed to another person?|With the handle towards them|With the cutting edge towards them|By throwing it|Over the shoulder|This keeps the sharp edge away from the hand.
+Workshop Safety|What should you do before changing a saw blade on a machine?|Switch off and disconnect the power|Wear a necktie|Increase the speed|Oil the floor|The machine may start by accident if it is still connected.
+Workshop Safety|Why should wood shavings be swept up regularly?|They can cause fire and slipping|They make tools sharper|They cool the machines|They attract customers|A clean workshop is a safer workshop.
+Hand Tools|Which tool is used to test if an edge is at right angles to the face?|Try square|Marking gauge|Spokeshave|Mallet|The stock is held against the face side.
+Hand Tools|Which tool marks lines parallel to an edge?|Marking gauge|Try square|Bevel|Dividers|Its spur scratches a line at a set distance from the edge.
+Hand Tools|Which saw is used for cutting along the grain?|Rip saw|Crosscut saw|Coping saw|Tenon saw|Its teeth are shaped like small chisels.
+Hand Tools|Which saw has a stiff back and is used for cutting joints?|Tenon saw|Bow saw|Compass saw|Rip saw|The brass or steel back keeps the thin blade straight.
+Hand Tools|Which saw is best for cutting curves in thin wood?|Coping saw|Rip saw|Panel saw|Tenon saw|It has a narrow blade held tight in a frame.
+Hand Tools|Which plane is used first to remove rough surfaces quickly?|Jack plane|Smoothing plane|Rebate plane|Plough plane|The smoothing plane is used last, for finishing.
+Hand Tools|Which plane is used to clean the bottom of a housing?|Router plane|Jack plane|Trying plane|Block plane|Its cutter reaches below the sole to an even depth.
+Hand Tools|What is a mallet mainly used for?|Striking chisels|Driving screws|Pulling nails|Marking lines|A wooden mallet does not damage the chisel handle.
+Hand Tools|Which tool is used to turn a twist bit by hand?|Ratchet brace|Pincers|G-cramp|Cabinet scraper|The ratchet lets it work in tight corners.
+Machines & Turning|Which machine makes the face of a board flat and true?|Surface planer|Mortiser|Bandsaw|Pillar drill|It is also called an overhand planer.
+Machines & Turning|Which machine brings boards to an even thickness?|Thicknesser|Jigsaw|Lathe|Mortiser|The board passes under a cutter at a set height.
+Machines & Turning|Which machine is used to make round articles such as table legs and bowls?|Wood lathe|Circular saw|Thicknesser|Router|The wood turns while the tool is held against it.
+Machines & Turning|Which tool is used for the first rough shaping on a wood lathe?|Gouge|Skew chisel|Parting tool|Rasp|It turns the square wood to a round shape.
+Machines & Turning|What does the guard on a circular saw do?|It covers the blade to protect the user|It sharpens the blade|It measures the wood|It increases the speed|Guards must always be in place when the saw is used.
+Machines & Turning|What should be used to push the last part of a short piece past a circular saw?|A push stick|The fingers|A wet cloth|A steel rule|It keeps the hands away from the blade.
+Timber|Wood from broad-leaved trees is called ______.|hardwood|softwood|plywood|sapwood|Mahogany and odum are hardwoods. Pine is a softwood.
+Timber|Which part of the trunk is the older, darker and more durable wood?|Heartwood|Sapwood|Bark|Cambium|Sapwood is younger and carries sap, so insects attack it more easily.
+Timber|What do the annual rings of a tree show?|Its rate of growth|Its price|Its height|The direction of the wind|Count the rings to find the approximate age.
+Timber|Cutting a log into planks is called ______.|conversion|seasoning|felling|preservation|Common methods are plain (through-and-through) and quarter sawing.
+Timber|What is seasoning of timber?|Removing excess moisture from it|Painting it|Cutting it into planks|Adding water to it|Seasoned timber is lighter, stronger and less likely to warp.
+Timber|Which method of seasoning is faster and more controlled?|Kiln seasoning|Air seasoning|Water storage|Sun drying on the ground|Heat, humidity and air flow are controlled in the kiln.
+Timber|A board that has bent across its width is ______.|cupped|bowed|checked|knotted|Bowing is a bend along the length.
+Timber|A hard, round place in a board where a branch grew is a ______.|knot|shake|check|wane|Knots can weaken the board.
+Timber|Which is a common oil-type wood preservative?|Creosote|Vinegar|French polish|PVA|It protects wood from insects and decay, but it smells and stains.
+Timber|Which Ghanaian timber is known for being very durable outdoors?|Odum|Wawa|Balsa|Ceiba|Odum, also called iroko, resists insects and decay.
+Timber|Which Ghanaian timber is light and soft?|Wawa|Odum|Ebony|Dahoma|Wawa is used for boxes, mouldings and plywood.
+Manufactured Boards|Plywood is made by gluing veneers with their grain ______.|at right angles to one another|in the same direction|in circles|at random|This makes the board strong in both directions.
+Manufactured Boards|Plywood is made with ______ number of veneers.|an odd|an even|a double|an unlimited|An odd number balances the sheet so that it stays flat.
+Manufactured Boards|Which board is made from wood chips pressed together with glue?|Chipboard|Plywood|Blockboard|Veneer|It is also called particle board.
+Manufactured Boards|Which board has a core of solid wood strips between veneers?|Blockboard|Hardboard|Chipboard|MDF|It is used for table tops and doors.
+Manufactured Boards|What does MDF stand for?|Medium density fibreboard|Machine drilled furniture|Mixed density form|Modern door frame|It is made from fine wood fibres and has a smooth surface.
+Non-wood Materials|Which nail has a small head that can be punched below the surface?|Oval nail or panel pin|Clout nail|Roofing nail|Drawing pin|The hole is then filled so that the nail cannot be seen.
+Non-wood Materials|Why is a pilot hole drilled before driving a screw?|To stop the wood from splitting|To make the screw shorter|To weaken the joint|To save glue|It also guides the screw and makes it easier to turn.
+Non-wood Materials|Which adhesive is white and is used straight from the bottle for indoor work?|PVA|Contact cement|Animal glue|Epoxy resin|PVA sets as the water in it dries.
+Non-wood Materials|Which glasspaper grade is the finest?|240|60|80|120|The higher the number, the finer the grit.
+Non-wood Materials|Which hinge is commonly used for hanging doors?|Butt hinge|Hasp and staple|Barrel bolt|Escutcheon|One leaf is fixed to the door and the other to the frame.
+Joints|Which joint is used to join boards edge to edge to make a wide top?|Tongued and grooved joint|Dovetail joint|Bridle joint|Mitre joint|It is one of the widening joints.
+Joints|Which is the strongest joint for a drawer front?|Lapped dovetail|Butt joint|Mitre joint|Housing joint|The tails resist being pulled apart, and the lap hides them from the front.
+Joints|Which joint is used to fix a shelf into the side of a cupboard?|Housing joint|Finger joint|Bridle joint|Scarf joint|The end of the shelf fits into a groove across the side.
+Joints|Which joint joins the rail to the leg of a table?|Mortise and tenon|Tongued and grooved|Rebated butt|Pin joint|The tenon on the rail fits the mortise in the leg.
+Joints|A joint cut at 45° for picture frames is a ______.|mitre joint|halving joint|housing joint|dowel joint|It hides the end grain at the corner.
+Joints|The thickness of a tenon is usually about ______ of the thickness of the rail.|one-third|one-half|one-tenth|three-quarters|This leaves enough wood on both sides of the mortise.
+Joints|Small round pieces of wood used to strengthen a butt joint are ______.|dowels|wedges|splines|battens|They fit into holes drilled in both pieces.
+Finishing|In which direction should wood be sanded?|Along the grain|Across the grain|In small circles|In any direction|Sanding across the grain leaves scratches that show.
+Finishing|Why is a grain filler used on open-grained wood?|To fill the pores and give a smooth surface|To make it heavier|To kill insects|To bend it|It is used before varnish or polish.
+Finishing|Which finish is made from shellac dissolved in methylated spirit?|French polish|Emulsion paint|Creosote|Linseed oil|It is applied with a pad called a rubber.
+Finishing|Which is a reason for applying a finish to wood?|To protect it from moisture and dirt|To make it shrink|To make it softer|To raise the grain|A finish also improves its appearance.
+Finishing|Which finish is clear and lets the grain show?|Varnish|Gloss paint|Undercoat|Primer|Paint covers the grain.
+Shaping & Upholstery|Gluing thin strips of wood together round a former to make a curve is ______.|lamination|seasoning|veneering|kerfing|The glue holds the strips in the new shape.
+Shaping & Upholstery|Why is wood steamed before bending?|To make it soft and flexible|To make it darker|To kill the grain|To remove knots|It is then held on a former until it dries.
+Shaping & Upholstery|Which material is stretched across a chair frame to support the padding?|Webbing|Hessian tacks|Glasspaper|Veneer|The strips are woven over and under each other.
+Shaping & Upholstery|Which material is commonly used for padding a seat?|Foam|Plywood|Tin plate|Formica|Foam is soft and returns to its shape.
+Design & Costing|What is the first step in designing an article?|Stating the need or problem|Applying varnish|Buying nails|Cutting the wood|Then ideas are sketched and the best one is chosen.
+Design & Costing|A list of all the parts with their sizes and quantities is a ______.|cutting list|price tag|design brief|time sheet|It helps to order and prepare the right amount of wood.
+Design & Costing|Find the volume of a board 2 m long, 0.3 m wide and 0.05 m thick.|0.03 m³|0.3 m³|0.6 m³|2.35 m³|2 × 0.3 × 0.05 = 0.03 m³.
+Design & Costing|A device used to guide a tool when making many identical parts is a ______.|jig|chuck|bench hook|former nail|It saves time and keeps all the parts the same.
+#metal
+Workshop Safety|What must be worn when grinding metal?|Safety goggles|Cotton gloves with loose ends|Sandals|A necktie|Sparks and metal bits can hurt the eyes.
+Workshop Safety|What should you use to protect your eyes and face during arc welding?|A welding shield with a dark filter|Clear reading glasses|A handkerchief|Swimming goggles|The arc gives off harmful ultraviolet light.
+Workshop Safety|Why must a chuck key never be left in the chuck?|It can fly out when the machine starts|It will rust|It cools the chuck|It makes noise|It could cause a serious injury.
+Workshop Safety|How should metal swarf be removed from a machine?|With a brush|With bare hands|By blowing with the mouth|With a wet finger|Swarf is sharp and may be hot.
+Metals & Properties|A metal that contains iron is described as ______.|ferrous|non-ferrous|noble|plastic|Steel and cast iron are ferrous. Copper and aluminium are non-ferrous.
+Metals & Properties|The ability of a metal to be drawn into wire is ______.|ductility|hardness|brittleness|toughness|Copper is very ductile.
+Metals & Properties|The ability of a metal to be hammered into thin sheets is ______.|malleability|elasticity|hardness|conductivity|Gold, copper and lead are very malleable.
+Metals & Properties|The ability to resist scratching and wear is ______.|hardness|ductility|elasticity|fusibility|Cutting tools must be hard.
+Metals & Properties|Brass is an alloy of ______.|copper and zinc|copper and tin|iron and carbon|lead and tin|Bronze is copper and tin. Soft solder is mainly lead and tin or lead-free tin alloy.
+Metals & Properties|Which furnace is used to produce pig iron from iron ore?|Blast furnace|Cupola|Muffle furnace|Crucible furnace|The cupola melts pig iron to make cast iron.
+Metals & Properties|In the blast furnace, limestone is added to ______.|remove impurities as slag|increase the carbon|cool the iron|make it rust|The slag floats on the molten iron and is run off.
+Metals & Properties|What are the main additions that make steel stainless?|Chromium, often with nickel|Lead and tin|Zinc only|Carbon only|Chromium forms a thin film that stops rust.
+Metals & Properties|Which steel has the highest carbon content?|High carbon steel|Mild steel|Medium carbon steel|Dead mild steel|More carbon makes steel harder but more brittle.
+Bench Work & Hand Tools|Which tool is used to scratch lines on metal?|Scriber|Centre punch|Ball-pein hammer|Hacksaw|A coat of marking blue makes the line easier to see.
+Bench Work & Hand Tools|What is a centre punch used for?|Making a dent to start a drill|Cutting threads|Smoothing edges|Bending sheet metal|The dent stops the drill from wandering.
+Bench Work & Hand Tools|In which direction should the teeth of a hacksaw blade point?|Forward, away from the handle|Backward, towards the handle|Upward|Either way|The saw cuts on the forward stroke.
+Bench Work & Hand Tools|Which file is used for the final smoothing of a surface?|Smooth file|Bastard file|Rough file|Rasp|Smooth files have fine teeth close together.
+Bench Work & Hand Tools|Filing along the length of the work with the file held across it is ______.|draw filing|cross filing|pinning|chiselling|It removes file marks and leaves a fine finish.
+Bench Work & Hand Tools|What is used to clean metal pins out of a file?|A file card|Emery cloth|Cutting oil|A scriber block|A file card is a brush with short wire bristles.
+Bench Work & Hand Tools|Which tool cuts an internal thread?|Tap|Die|Reamer|Countersink|A die cuts an external thread on a rod.
+Bench Work & Hand Tools|In what order are hand taps used?|Taper, second, plug|Plug, second, taper|Second, plug, taper|Plug, taper, second|The taper tap starts easily and the plug tap finishes the thread to the bottom.
+Bench Work & Hand Tools|Which instrument measures to 0.01 mm?|Micrometer|Steel rule|Try square|Inside calipers|It is used for accurate outside measurements.
+Bench Work & Hand Tools|Which hammer has one rounded face for spreading rivets?|Ball-pein hammer|Sledge hammer|Claw hammer|Raising mallet|The flat face is used for general work.
+Heat Treatment|Heating a metal and cooling it very slowly to make it soft is ______.|annealing|hardening|tempering|quenching|It removes stresses so that the metal can be worked easily.
+Heat Treatment|Heating high carbon steel to red heat and cooling it quickly in water is ______.|hardening|annealing|normalising|galvanising|The steel becomes very hard but brittle.
+Heat Treatment|Why is hardened steel tempered?|To reduce its brittleness|To make it rust|To melt it|To make it magnetic|Tempering makes it tougher, with a small loss of hardness.
+Heat Treatment|Heating steel and letting it cool in still air is ______.|normalising|hardening|case hardening|carburising|It refines the grain after forging or welding.
+Heat Treatment|Which steel is case hardened to give a hard skin and a tough core?|Mild steel|High speed steel|Cast iron|Stainless steel|Carbon is added to the surface because mild steel has too little to harden.
+Heat Treatment|Which temper colour appears at the lowest temperature?|Pale straw|Blue|Purple|Brown|Pale straw appears at about 230 °C and blue at about 300 °C.
+Forging|Making a bar longer and thinner by hammering is ______.|drawing down|upsetting|punching|fullering tools|Upsetting does the opposite: it makes the bar shorter and thicker.
+Forging|Making the end of a hot bar thicker and shorter is ______.|upsetting|drawing down|bending|twisting|It is also called jumping up.
+Forging|On what is hot metal hammered into shape?|An anvil|A surface plate|A vee block|A bench vice|The anvil has a flat face, a beak and a hardie hole.
+Forging|Which tool is used to hold hot metal during forging?|Tongs|Pliers with plastic handles|Vee blocks|Toolmaker’s clamp|The shape of the tongs should match the work.
+Forging|What is a main advantage of a forged part over a cast one?|It is stronger because the grain follows the shape|It is always cheaper|It is lighter|It never rusts|Hammering also closes up small holes in the metal.
+Foundry Work|What is a pattern in foundry work?|A copy of the article used to make the mould|The molten metal|The box that holds the sand|A sheet drawing only|It is made slightly larger to allow for shrinkage.
+Foundry Work|The two halves of a moulding box are the ______.|cope and drag|riser and runner|core and vent|top and tail stock|The cope is the upper part and the drag is the lower part.
+Foundry Work|Molten metal is poured into the mould through the ______.|runner|riser|vent|core print|The riser shows that the mould is full and feeds the casting as it shrinks.
+Foundry Work|What is a core used for?|Making a hollow part in a casting|Cooling the metal|Smoothing the sand|Lifting the box|It is made of baked sand and placed in the mould.
+Foundry Work|Small holes in a casting caused by trapped gas are ______.|blowholes|cold shuts|scabs|fins|Vent holes in the sand let the gas escape.
+Joining Metals|Which of these is a permanent joint?|Welded joint|Bolt and nut|Machine screw|Split pin|It cannot be taken apart without damage.
+Joining Metals|What is the purpose of flux in soldering?|To clean the joint and stop oxides forming|To cool the metal|To colour the solder|To harden the joint|It also helps the solder to flow.
+Joining Metals|Which joint is stronger?|A brazed joint|A soft soldered joint|A glued paper joint|A cold pressed joint|Brazing uses brass filler at a much higher temperature.
+Joining Metals|Which gases are used in oxy-acetylene welding?|Oxygen and acetylene|Oxygen and nitrogen|Hydrogen and chlorine|Carbon dioxide and argon only|The flame reaches over 3,000 °C.
+Joining Metals|Which flame is used for welding mild steel with gas?|Neutral flame|Oxidising flame|Carburising flame|Yellow smoky flame|It has equal amounts of oxygen and acetylene.
+Joining Metals|What does the coating on an arc welding electrode do?|It forms a gas shield and slag to protect the weld|It makes the electrode longer|It reduces the current to zero|It stops the arc|The slag is chipped off when the weld cools.
+Joining Metals|Which tool shapes the head of a rivet?|Rivet snap|Scriber|Reamer|Drift|The set pulls the plates together and the snap forms the round head.
+Sheet Metalwork|Which tool is used to cut thin sheet metal by hand?|Tinsnips|Tenon saw|Cold chisel only|Reamer|There are straight and curved snips.
+Sheet Metalwork|Tinplate is thin steel sheet coated with ______.|tin|zinc|copper|chromium|The tin stops rust and is safe for food cans.
+Sheet Metalwork|Galvanised iron is steel sheet coated with ______.|zinc|tin|lead|nickel|It is used for roofing sheets and buckets.
+Sheet Metalwork|As the standard wire gauge number gets bigger, the sheet gets ______.|thinner|thicker|wider|harder|For example, 24 s.w.g. is thinner than 18 s.w.g.
+Sheet Metalwork|Why is the edge of a sheet metal article wired or folded?|To make it stiff and safe|To make it lighter|To help it to rust|To make it longer|It removes sharp edges.
+Sheet Metalwork|Shaping a sheet into a bowl by hammering it into a hollow block is ______.|hollowing|raising|planishing|punching|Planishing then smooths the surface.
+Machine Tools|Which machine turns the work while a tool cuts it?|Centre lathe|Shaping machine|Pillar drill|Power hacksaw|It makes round parts.
+Machine Tools|Reducing the diameter of a bar along its length on the lathe is ______.|parallel turning|facing|knurling|parting off|Facing makes the end flat.
+Machine Tools|Making a rough diamond pattern on a handle for better grip is ______.|knurling|boring|reaming|chamfering|A tool with hard patterned wheels is pressed on the turning work.
+Machine Tools|Which chuck centres round work by itself?|Three-jaw chuck|Four-jaw independent chuck|Face plate|Angle plate|All three jaws move together.
+Machine Tools|Why is cutting fluid used?|To cool and lubricate the tool and work|To paint the work|To make the tool blunt|To hold the work|It also washes away swarf and gives a better finish.
+Machine Tools|What is the usual point angle of a twist drill for mild steel?|118°|60°|90°|150°|Both cutting edges must be of equal length.
+Finishing & Design|Using a soft wheel and a fine compound to give a bright shine is ______.|buffing|knurling|pickling|forging|It is done after polishing with finer and finer abrasives.
+Finishing & Design|Covering a metal with a thin layer of another metal using electricity is ______.|electroplating|lacquering|enamelling|annealing|The article is the cathode.
+Finishing & Design|Cleaning metal in dilute acid to remove oxide is ______.|pickling|plating|planishing|bluing only|Always add acid to water, never water to acid.
+Finishing & Design|A clear coating that keeps polished brass from going dull is ______.|lacquer|grease paint|flux|marking blue|It keeps air away from the metal.
+Finishing & Design|A full-size trial model made to test a design is a ______.|prototype|template drawing|cutting list|jig|Faults can be corrected before the final article is made.
