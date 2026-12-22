@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WASSCE Sprint</title>
-<meta name="claude:search" content="Practice app for the WASSCE objective papers in Ghana. Students pick their SHS programme, such as General Science, Business or General Arts, and get the four core subjects plus its electives. Students shade answers on a pink answer sheet, see worked solutions, sit timed mock exams, play 90-second sprints and track weak topics. A quiz app, exam prep app or past-questions trainer.">
+<meta name="claude:search" content="Practice app for the WASSCE objective papers in Ghana. The four core subjects come first, then each SHS course, such as General Science, Business or General Arts, opens to show its electives. Students shade answers on a pink answer sheet, see worked solutions, sit timed mock exams, play 90-second sprints and track weak topics. A quiz app, exam prep app or past-questions trainer.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -30,7 +30,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;min-height:48px;border-radi
 /* home */
 .tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
 .tabs button{border:2px solid var(--line);background:var(--paper);font-weight:700;padding:8px 10px;font-size:16px;line-height:1.2;text-align:left}
-.tabs button[aria-pressed=true]{border-color:var(--red);background:var(--red);color:var(--onred)}
+.course{border:2px solid var(--line);border-radius:12px;overflow:hidden}.course>button{display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center;width:100%;padding:14px 16px;border:0;border-radius:0;background:none;text-align:left;font-weight:700;font-size:19px}.course>button[aria-expanded=true]{background:var(--field)}.course svg{width:20px;height:20px;fill:none;stroke:var(--red);stroke-width:3}.course [aria-expanded=true] svg{transform:rotate(180deg)}.course>div{padding:14px 16px;display:grid;gap:10px}
 .sheet{background:var(--paper);border:2px solid var(--red);border-radius:6px;padding:10px 14px;display:grid;gap:4px 18px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .sheet div{display:grid;grid-template-columns:1.6em repeat(4,minmax(0,1fr));gap:6px;align-items:center;font-size:13px;line-height:1.3;color:var(--red);font-weight:700}
 .sheet i{height:11px;border:2px solid var(--line);border-radius:8px}
@@ -777,7 +777,21 @@ living:[
 ["Child & Consumer", "Care given to a woman during pregnancy is called ______ care.", "antenatal", "postnatal", "paediatric", "geriatric", "Postnatal care is given after the birth."],
 ["Child & Consumer", "Children aged about 1 to 3 years are called ______.", "toddlers", "adolescents", "neonates", "teenagers", "A neonate is a baby in the first month of life."],
 ["Child & Consumer", "Which of these is a right of the consumer?", "The right to be informed", "The right to take goods without paying", "The right to fix all prices", "The right to refuse to queue", "Consumers should be told the contents, price and expiry date."],
-["Child & Consumer", "Before buying packaged food, you should first check the ______.", "expiry date", "colour of the shop", "size of the queue", "seller’s age", "Also check that the package is not swollen or damaged."]],
+["Child & Consumer", "Before buying packaged food, you should first check the ______.", "expiry date", "colour of the shop", "size of the queue", "seller’s age", "Also check that the package is not swollen or damaged."],
+["Home & Family", "What is the first step in the management process?", "Planning", "Organising", "Implementing", "Evaluating", "You must decide on goals before you act."],
+["Home & Family", "Something a family wants to achieve is called a ______.", "goal", "resource", "standard", "decision", "Goals can be short-term or long-term."],
+["Home & Family", "Choosing one course of action from several is ______.", "decision making", "budgeting", "delegating", "evaluating", "A good decision compares the possible results first."],
+["Home & Family", "Income received in goods or services and not in cash is ______ income.", "real", "money", "gross", "net", "Food from the family’s own farm is an example."],
+["Home & Family", "Money kept for future use is called ______.", "savings", "debt", "expenditure", "credit", "It helps a family to meet emergencies."],
+["Home & Family", "Which of these is a fixed expense for a family?", "Monthly rent", "Clothing", "Entertainment", "Gifts", "A fixed expense is the same amount each time."],
+["Housing & Safety", "Which is most important when choosing a house for health?", "Good ventilation", "A bright gate", "A large signboard", "Expensive curtains", "Fresh air reduces damp and the spread of disease."],
+["Housing & Safety", "Where should medicines be kept in the home?", "In a locked cupboard out of children’s reach", "On the kitchen table", "Beside the child’s bed", "On the floor", "Children may mistake medicines for sweets."],
+["Housing & Safety", "What should you do first for a small burn from a hot pot?", "Cool it under running water", "Put butter on it", "Burst the blister", "Cover it with sand", "Cool it for about 20 minutes. A large or deep burn needs medical help at once."],
+["Housing & Safety", "A chemical used to kill germs on floors and toilets is ______.", "a disinfectant", "a perfume", "a polish", "a starch", "Always follow the directions on the label."],
+["Child & Consumer", "What is the first thick yellowish breast milk called?", "Colostrum", "Formula", "Cream", "Whey", "It protects the baby against infection."],
+["Child & Consumer", "What helps a child’s physical growth most?", "A balanced diet", "Many toys", "Late nights", "Long punishments", "Sleep, play and health care are also needed."],
+["Child & Consumer", "A written promise by a maker to repair or replace a faulty product is ______.", "a guarantee", "an invoice", "a cheque", "an advertisement", "Keep it with the receipt."],
+["Child & Consumer", "Buying things without planning because they look attractive is ______ buying.", "impulse", "bulk", "seasonal", "comparative", "A shopping list helps to avoid it."]],
 foods:[
 ["Nutrients", "Which nutrient is the main source of energy in most Ghanaian diets?", "Carbohydrate", "Vitamins", "Mineral salts", "Protein", "It comes from foods such as cassava, yam, rice and maize."],
 ["Nutrients", "Which vitamin is needed for good night vision?", "Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K", "Palm oil, carrots and liver supply it."],
@@ -797,7 +811,22 @@ foods:[
 ["Cooking & Preservation", "Heating milk to kill harmful germs and then cooling it quickly is ______.", "pasteurisation", "fermentation", "dehydration", "homogenisation", "The process is named after Louis Pasteur."],
 ["Cooking & Preservation", "Raw meat should be kept away from cooked food to prevent ______.", "cross-contamination", "evaporation", "dehydration", "browning", "Germs can pass from raw food to food that is ready to eat."],
 ["Cooking & Preservation", "Kenkey gets its sour taste from ______.", "fermentation", "frying", "freezing", "smoking", "Bacteria in the maize dough make acid."],
-["Cooking & Preservation", "Drying preserves food because it removes the ______ that germs need.", "water", "air", "light", "salt", "Dried pepper, fish and maize keep for a long time."]],
+["Cooking & Preservation", "Drying preserves food because it removes the ______ that germs need.", "water", "air", "light", "salt", "Dried pepper, fish and maize keep for a long time."],
+["Nutrients", "Which nutrient builds and repairs body tissues?", "Protein", "Carbohydrate", "Fat", "Water", "Fish, beans, eggs and meat supply protein."],
+["Nutrients", "A lack of vitamin D in children causes ______.", "rickets", "scurvy", "beriberi", "pellagra", "The bones become soft and the legs may bend."],
+["Nutrients", "A lack of vitamin B1 (thiamine) causes ______.", "beriberi", "rickets", "goitre", "night blindness", "Whole grains and beans supply this vitamin."],
+["Nutrients", "Eating beans with rice gives a better mix of ______.", "amino acids", "vitamins A and D", "fats", "sugars", "Each food supplies amino acids that the other is short of."],
+["Meals & Hygiene", "A meal that contains all the nutrients in the right amounts is ______.", "balanced", "heavy", "light", "festive", "It should suit the age, work and health of the person."],
+["Meals & Hygiene", "A vegetarian who eats no animal food at all is a ______.", "vegan", "lacto-vegetarian", "lacto-ovo-vegetarian", "pescatarian", "A lacto-vegetarian takes milk but not meat or eggs."],
+["Meals & Hygiene", "What should a food handler do first before cooking?", "Wash the hands with soap", "Taste the food", "Put on perfume", "Light the stove", "Clean hands stop germs from reaching the food."],
+["Meals & Hygiene", "A list of dishes to be served at a meal is a ______.", "menu", "recipe", "course", "buffet", "A recipe gives the ingredients and the method."],
+["Meals & Hygiene", "Which chopping board practice is safest?", "One for raw meat and another for vegetables", "One board for everything", "Wiping with a dry cloth only", "Cutting meat first, then salad", "Separate boards stop germs from raw meat reaching other foods."],
+["Meals & Hygiene", "A small dish served first to stimulate the appetite is ______.", "a starter", "a dessert", "a main course", "a beverage", "It is also called an appetiser."],
+["Cooking & Preservation", "Cooking food slowly in a little liquid in a covered pan is ______.", "stewing", "roasting", "grilling", "deep frying", "The liquid is served with the food."],
+["Cooking & Preservation", "What happens to starch when it is heated with water?", "It gelatinises", "It evaporates", "It turns to fat", "It coagulates", "The grains swell and burst, and the mixture thickens."],
+["Cooking & Preservation", "What happens to egg white when it is heated?", "It coagulates", "It caramelises", "It melts", "It ferments", "The protein sets and changes from clear to white."],
+["Cooking & Preservation", "Blanching vegetables before freezing helps to ______.", "stop enzyme action", "add vitamins", "make them sour", "remove all water", "It keeps their colour, flavour and texture."],
+["Cooking & Preservation", "Jam keeps for a long time mainly because of its high ______ content.", "sugar", "water", "fat", "protein", "The sugar ties up the water that germs need."]],
 gka:[
 ["Elements & Principles", "Which of these are the primary colours in painting?", "Red, yellow and blue", "Red, green and orange", "Blue, green and violet", "Black, white and grey", "They cannot be made by mixing other paints."],
 ["Elements & Principles", "Mixing blue and yellow paint gives ______.", "green", "orange", "violet", "brown", "Green is a secondary colour."],
@@ -820,7 +849,22 @@ gka:[
 ["Ghanaian Art", "The smock (fugu) is a traditional dress mainly from ______ Ghana.", "northern", "coastal", "western", "eastern", "It is sewn from strips of handwoven cotton."],
 ["Materials & Art History", "Baked clay without glaze is called ______.", "terracotta", "porcelain", "plaster", "bronze", "The Nok culture of Nigeria is famous for terracotta heads."],
 ["Materials & Art History", "Pouring melted metal into a mould is called ______.", "casting", "carving", "weaving", "engraving", "The lost-wax method is a traditional example."],
-["Materials & Art History", "Who painted the Mona Lisa?", "Leonardo da Vinci", "Michelangelo", "Pablo Picasso", "Vincent van Gogh", "It was painted in Italy during the Renaissance."]],
+["Materials & Art History", "Who painted the Mona Lisa?", "Leonardo da Vinci", "Michelangelo", "Pablo Picasso", "Vincent van Gogh", "It was painted in Italy during the Renaissance."],
+["Elements & Principles", "Which of these is an element of design?", "Line", "Balance", "Rhythm", "Unity", "Balance, rhythm and unity are principles."],
+["Elements & Principles", "Mixing red and yellow paint gives ______.", "orange", "green", "violet", "brown", "Orange is a secondary colour."],
+["Elements & Principles", "The part of a design that attracts the eye first shows ______.", "dominance", "repetition", "harmony", "texture", "It is also called emphasis or the centre of interest."],
+["Elements & Principles", "A design with two matching halves has ______ balance.", "formal", "informal", "radial only", "no", "It is also called symmetrical balance."],
+["Elements & Principles", "The use of light and dark areas to show form in a drawing is ______.", "shading", "lettering", "tracing", "mounting", "It makes flat shapes look solid."],
+["Ghanaian Art", "Which Ghanaian town is known for Adinkra cloth printing?", "Ntonso", "Sirigu", "Ahwiaa", "Krobo Odumase", "Ntonso is in the Ashanti Region."],
+["Ghanaian Art", "The Krobo people are well known for making ______.", "glass beads", "smocks", "canoes", "kente", "Many are made from crushed recycled glass."],
+["Ghanaian Art", "The Akua’ba doll is linked with ______.", "fertility", "war", "harvest", "death", "Women hoping for a child traditionally carried it."],
+["Ghanaian Art", "What does gold in kente traditionally stand for?", "Wealth and royalty", "Mourning", "Growth", "Peace only", "Green is linked with growth and black with maturity."],
+["Ghanaian Art", "A linguist staff (okyeame poma) is carried by ______.", "a chief’s spokesperson", "a hunter", "a drummer", "a market queen", "Its carved top often shows a proverb."],
+["Materials & Art History", "Decorating a surface with small coloured pieces of stone or glass is ______.", "mosaic", "fresco", "collage", "batik", "The pieces are set in cement or plaster."],
+["Materials & Art History", "Painting on wet plaster is called ______.", "fresco", "mosaic", "gouache", "pastel", "The colour becomes part of the wall as it dries."],
+["Materials & Art History", "The earliest known paintings were mostly made on ______.", "cave walls", "canvas", "paper", "glass", "Early people painted animals and hunting scenes."],
+["Materials & Art History", "Firing clay objects in a kiln makes them ______.", "hard", "soft", "soluble", "elastic", "Heat changes clay permanently into a hard ceramic."],
+["Materials & Art History", "The great pyramids are works of ancient ______.", "Egypt", "Greece", "Rome", "Nigeria", "They were built as tombs for the pharaohs."]],
 techdraw:[
 ["Instruments & Lines", "Which instrument is used to draw horizontal lines on a drawing board?", "T-square", "Protractor", "Compass", "French curve", "The set square rests on it to draw vertical lines."],
 ["Instruments & Lines", "Which instrument is used to draw arcs and circles?", "Compasses", "Dividers", "Set square", "Scale rule", "Dividers transfer measurements."],
@@ -842,7 +886,21 @@ techdraw:[
 ["Geometry", "Cutting a cone parallel to its base gives a ______.", "circle", "parabola", "hyperbola", "triangle", "A slanting cut right through the cone gives an ellipse."],
 ["Views", "A view that shows the inside of an object as if it were cut is ______.", "a sectional view", "a plan", "an isometric view", "an auxiliary view", "The cut surfaces are hatched."],
 ["Views", "Hatching lines are normally drawn at ______.", "45°", "30°", "60°", "90°", "They are thin and evenly spaced."],
-["Views", "The flat shape that folds to form a solid is its ______.", "development", "elevation", "projection", "locus", "Tinsmiths use developments to cut sheet metal."]],
+["Views", "The flat shape that folds to form a solid is its ______.", "development", "elevation", "projection", "locus", "Tinsmiths use developments to cut sheet metal."],
+["Instruments & Lines", "Which instrument is used to measure angles?", "Protractor", "Dividers", "T-square", "Compasses", "It is marked in degrees."],
+["Instruments & Lines", "Which instrument is used to draw smooth curves that are not arcs of circles?", "French curve", "Set square", "Scale rule", "Dividers", "It is moved along the points until the curve is complete."],
+["Instruments & Lines", "Which set of drawing paper sizes runs from larger to smaller?", "A2, A3, A4", "A4, A3, A2", "A3, A2, A4", "A4, A2, A3", "Each size is half the area of the one before it."],
+["Instruments & Lines", "On a drawing with scale 2 : 1, a 30 mm length is drawn as ______.", "60 mm", "15 mm", "30 mm", "32 mm", "2 : 1 is an enlargement, so 30 × 2 = 60 mm."],
+["Geometry", "Dividing an angle into two equal parts is called ______.", "bisecting", "trisecting", "projecting", "developing", "It can be done with compasses."],
+["Geometry", "The interior angle of a regular hexagon is ______.", "120°", "60°", "108°", "135°", "(6 − 2) × 180° ÷ 6 = 120°."],
+["Geometry", "A triangle with all three sides equal is ______.", "equilateral", "isosceles", "scalene", "right-angled", "Each of its angles is 60°."],
+["Geometry", "Two circles with the same centre are ______.", "concentric", "eccentric", "tangential", "congruent", "They can have different radii."],
+["Geometry", "The locus of a point that moves so that the sum of its distances from two fixed points is constant is ______.", "an ellipse", "a circle", "a parabola", "a cycloid", "The two fixed points are the foci."],
+["Geometry", "A straight line joining two points on a circle is a ______.", "chord", "tangent", "radius", "sector", "The diameter is the longest one."],
+["Views", "How many faces of a cube are normally seen in an isometric drawing?", "3", "1", "2", "6", "They are the top and two sides."],
+["Views", "Which drawing shows the parts of an object separated but in line for assembly?", "Exploded view", "Sectional view", "Plan", "Sketch", "It shows how the parts fit together."],
+["Views", "What is the development of the curved surface of a cylinder?", "A rectangle", "A circle", "A triangle", "A sector", "Its length equals the circumference of the base."],
+["Views", "The development of the curved surface of a cone is a ______.", "sector", "rectangle", "square", "full circle", "Its radius equals the slant height of the cone."]],
 english:[
 ["Concord", "Bread and butter ______ my favourite breakfast.", "is", "are", "were", "have been", "Two things taken as one item use a singular verb."],
 ["Concord", "Every boy and every girl ______ a uniform.", "has", "have", "are having", "were having", "“Every” makes the subject singular, even with “and”."],
@@ -952,7 +1010,46 @@ science:[
 ["Light & Sound", "A repeated sound heard after reflection from a surface is ______.", "an echo", "a noise", "a tone", "a pitch", "Bats use echoes to find their way."],
 ["Electricity", "Which of these is a good conductor of electricity?", "Copper", "Rubber", "Plastic", "Dry wood", "Copper has free electrons that carry current."],
 ["Electricity", "What is the colour of the earth wire in a three-pin plug?", "Green and yellow", "Brown", "Blue", "Red and black", "Brown is live and blue is neutral."],
-["Electricity", "Two like poles of magnets brought together will ______.", "repel", "attract", "lose their magnetism", "have no effect", "Like poles repel and unlike poles attract."]]};
+["Electricity", "Two like poles of magnets brought together will ______.", "repel", "attract", "lose their magnetism", "have no effect", "Like poles repel and unlike poles attract."],
+["Cells", "Which instrument is used to see cells clearly?", "Microscope", "Telescope", "Periscope", "Stethoscope", "Most cells are too small to see with the eye alone."],
+["Cells", "Which of these organisms is made up of only one cell?", "Amoeba", "Earthworm", "Mosquito", "Moss", "Amoeba carries out all life processes in a single cell."],
+["Transport", "Which part of the blood carries oxygen?", "Red blood cells", "Platelets", "Plasma", "White blood cells", "Haemoglobin in the red cells joins with oxygen in the lungs."],
+["Transport", "Which chamber of the heart pumps blood to the whole body?", "Left ventricle", "Right ventricle", "Left atrium", "Right atrium", "It has the thickest wall because it pumps blood the farthest."],
+["Nutrition", "What colour does Benedict’s solution turn when heated with plenty of glucose?", "Brick red", "Blue-black", "Purple", "Colourless", "This is the test for reducing sugars."],
+["Nutrition", "Which mineral is needed to make haemoglobin?", "Iron", "Iodine", "Sodium", "Fluorine", "Liver, beans and dark green leaves supply iron."],
+["Nutrition", "Plants take in carbon dioxide for photosynthesis mainly through the ______.", "stomata", "root hairs", "bark", "petals", "Stomata are tiny pores, mostly on the lower side of leaves."],
+["Respiration", "Which gas do we breathe out more of than we breathe in?", "Carbon dioxide", "Oxygen", "Nitrogen", "Argon", "It is a waste product of respiration."],
+["Respiration", "What happens to the diaphragm when we breathe in?", "It contracts and flattens", "It relaxes and rises", "It stops moving", "It becomes thinner and rises", "This makes the chest larger, so air enters the lungs."],
+["Respiration", "Yeast respiring without oxygen produces alcohol and ______.", "carbon dioxide", "oxygen", "hydrogen", "nitrogen", "This is fermentation, used in baking and brewing."],
+["Respiration", "What builds up in the muscles during very hard exercise without enough oxygen?", "Lactic acid", "Ethanol", "Glucose", "Starch", "It can cause tiredness in the muscles."],
+["Health & Disease", "Which of these protects a child against measles?", "Vaccination", "Antibiotics", "Vitamin tablets", "Deworming", "A vaccine prepares the body to fight the disease."],
+["Health & Disease", "HIV mainly attacks the body’s ______.", "immune system", "digestive system", "skeleton", "excretory system", "It destroys the white blood cells that fight infection."],
+["Health & Disease", "Which of these is a non-communicable disease?", "Diabetes", "Cholera", "Tuberculosis", "Measles", "It cannot be passed from one person to another."],
+["Reproduction", "What is the male part of a flower called?", "Stamen", "Pistil", "Sepal", "Petal", "The stamen is made up of the anther and the filament."],
+["Reproduction", "The male sex cell in humans is the ______.", "sperm", "ovum", "zygote", "embryo", "A sperm and an ovum join to form a zygote."],
+["Genetics", "Where are genes found?", "On chromosomes", "In the cell wall", "In the vacuole", "In the blood plasma", "Chromosomes are in the nucleus and carry the genes."],
+["Ecology", "Which of these is a cause of water pollution?", "Dumping waste in rivers", "Planting trees", "Filtering water", "Building latrines away from streams", "Waste adds germs and poisons to the water."],
+["Ecology", "Which process puts water vapour into the air from the sea?", "Evaporation", "Condensation", "Precipitation", "Infiltration", "Heat from the sun changes liquid water to vapour."],
+["Agriculture", "Which of these is a root tuber?", "Cassava", "Yam", "Onion", "Ginger", "Yam is a stem tuber, onion is a bulb and ginger is a rhizome."],
+["Agriculture", "Unwanted plants growing among crops are called ______.", "weeds", "pests", "legumes", "cuttings", "They compete with crops for water, light and nutrients."],
+["Agriculture", "Which farm animal is kept mainly for eggs?", "Layer", "Broiler", "Cockerel", "Turkey poult", "Broilers are kept for meat."],
+["Matter", "A change from gas to liquid is called ______.", "condensation", "evaporation", "melting", "freezing", "Water drops on a cold bottle are formed this way."],
+["Matter", "Which method separates the colours in ink?", "Chromatography", "Filtration", "Decanting", "Magnetic separation", "The colours travel different distances on the paper."],
+["Matter", "Sugar dissolved in water forms a solution. The sugar is the ______.", "solute", "solvent", "residue", "filtrate", "The solvent is the liquid that dissolves it."],
+["Atoms & Elements", "What charge does the nucleus of an atom have?", "Positive", "Negative", "No charge", "It changes all the time", "It contains positive protons and neutral neutrons."],
+["Atoms & Elements", "What is the chemical formula of common salt?", "NaCl", "NaOH", "KCl", "Na₂CO₃", "Its chemical name is sodium chloride."],
+["Atoms & Elements", "How many atoms are in one molecule of CO₂?", "3", "2", "1", "4", "There is one carbon atom and two oxygen atoms."],
+["Acids & Bases", "Which of these can neutralise acid in the stomach?", "Milk of magnesia", "Vinegar", "Orange juice", "Lemon juice", "It contains magnesium hydroxide, a weak base."],
+["Gases", "About what percentage of the air is oxygen?", "21%", "78%", "50%", "1%", "Nitrogen makes up about 78%."],
+["Forces & Motion", "Speed is calculated as distance divided by ______.", "time", "mass", "force", "area", "Its SI unit is the metre per second."],
+["Forces & Motion", "Why do cutting tools have sharp edges?", "To increase pressure", "To reduce force to zero", "To increase area", "To reduce weight", "A small area gives a larger pressure for the same force."],
+["Forces & Motion", "Which of these is used to reduce friction in a machine?", "Oil", "Sand", "Rubber", "Water with grit", "Oil forms a thin layer between the moving parts."],
+["Energy", "Which energy change takes place in an electric iron?", "Electrical to heat", "Heat to electrical", "Chemical to heat", "Light to heat", "Current passing through the element makes it hot."],
+["Energy", "What does the Akosombo Dam use to produce electricity?", "Falling water", "Steam from coal", "Wind", "Nuclear fuel", "Moving water turns the turbines, which drive the generators."],
+["Light & Sound", "An object that does not let light pass through it is ______.", "opaque", "transparent", "translucent", "luminous", "It forms a dark shadow."],
+["Light & Sound", "What happens during an eclipse of the sun?", "The moon comes between the earth and the sun", "The earth comes between the sun and the moon", "The sun stops shining", "Clouds cover the sun", "The moon’s shadow falls on part of the earth."],
+["Electricity", "Which material is often used as the filament of a filament bulb?", "Tungsten", "Copper", "Lead", "Iron", "It has a very high melting point."],
+["Electricity", "A circuit with a gap in it, so that no current flows, is ______ circuit.", "an open", "a closed", "a short", "a parallel", "A switch opens and closes the circuit."]]};
 const wr=(v,st,u='',ex=[],f=x=>x)=>[...ex,v+st,v+2*st,v-st>0?v-st:v+4*st,v+3*st].filter(x=>x!==v&&x>0).map(x=>f(x)+u);
 const mk=(q,v,u,st,ex,e,tip)=>({q,a:v+u,w:wr(v,st,u,ex),e,tip});
 const mc=(q,v,st,ex,e,tip)=>({q,a:money(v),w:wr(v,st,'',ex,money),e,tip});
@@ -1005,7 +1102,7 @@ const PROG={
  visual:['Visual Arts',['gka','economics','literature','biology','chemistry','physics','emaths','ict'],'Graphic Design, Picture Making, Textiles, Ceramics, Sculpture, Leatherwork, Basketry, Jewellery'],
  agric:['Agriculture',['agric','biology','physics','emaths','geography','ict'],'Animal Husbandry, Crop Husbandry and Horticulture, Fisheries, Forestry'],
  technical:['Technical',['techdraw','physics','chemistry','ict'],'Building Construction, Woodwork, Metalwork, Applied Electricity, Electronics, Auto Mechanics']};
-const mine=()=>[...CORE,...(PROG[S.prog]?.[1]||[])];
+
 const MOCK={maths:[50,90],english:[40,30],science:[50,60]}; // questions, minutes
 const KEY='wassce-sprint-2',L='ABCD';
 const app=document.getElementById('app');
@@ -1016,7 +1113,7 @@ try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const BANK={maths:[],...EBANK,english:[...ENGLISH,...EBANK.english],science:[...SCIENCE,...EBANK.science]},GENS={maths:GEN,science:SCI_GEN,...EGEN};
 for(const s in SUBJ){GENS[s]=GENS[s]||{};if(!MOCK[s]){const n=Math.min(20,BANK[s].length+10*Object.keys(GENS[s]).length);MOCK[s]=[n,n]}}
-if(!mine().includes(S.subj))S.subj='maths';
+if(!SUBJ[S.subj])S.subj='maths';
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
 const topics=s=>[...new Set([...Object.keys(GENS[s]),...BANK[s].map(x=>x[0])])].sort();
 const rec=(s,t)=>S.hist[s+'|'+t]||[0,0];
@@ -1055,8 +1152,17 @@ function mark(q,ok){
 const grade=p=>[[80,'A1'],[70,'B2'],[65,'B3'],[60,'C4'],[55,'C5'],[50,'C6'],[45,'D7'],[40,'E8']].find(g=>p>=g[0])?.[1]||'F9';
 
 /* ---------- screens ---------- */
-let view=S.prog?'home':'prog',tick=0,ask=false;
-const go=v=>{view=v;ask=false;render();scrollTo(0,0)};
+let view='home',tick=0,ask=false;
+// The phone's Back button returns to the home screen before it leaves the app.
+let backing=false;
+const inside=()=>{try{return !!history.state?.inside}catch{return false}};
+const go=v=>{view=v;ask=false;
+  try{if(v!=='home'&&!inside())history.pushState({inside:1},'');else if(v==='home'&&inside()&&!backing){backing=true;history.back()}}catch{}
+  render();scrollTo(0,0)};
+addEventListener('popstate',()=>{
+  if(backing){backing=false;if(view!=='home'&&!inside())history.pushState({inside:1},'');return}
+  if(view!=='home'){if(S.sess?.mode==='sprint')S.sess=null;save();view='home';ask=false;render();scrollTo(0,0)}
+});
 function start(mode,topic){
   const s=S.subj;let qs,mins=0;
   if(mode==='mock'){qs=makeSet(s,MOCK[s][0]);mins=MOCK[s][1]}
@@ -1079,12 +1185,8 @@ function finish(){
 const work=q=>`<ol>${q.e.map(e=>`<li>${esc(e)}</li>`).join('')}</ol>${q.tip?`<p class="soft"><b>Remember:</b> ${esc(q.tip)}</p>`:''}`;
 
 const V={
-prog(){return`<div class="field"><div class="wrap col"><h1>${S.prog?'Change your programme':'WASSCE Sprint'}</h1><p>What are you studying at SHS? You will get the core subjects and your own electives.</p></div></div>
-  <div class="wrap col"><div class="modes">${Object.entries(PROG).map(([id,[n,e]])=>`<button data-prog="${id}" class="${id===S.prog?'pri':''}"><b>${n}</b><span>${e.slice(0,4).map(x=>SUBJ[x]).join(', ')}${e.length>4?' and more':''}</span></button>`).join('')}</div>
-  <p class="soft">Everyone also gets Core Maths, English, Integrated Science and Social Studies. You can change this at any time.</p></div>`},
 home(){
-  const s=S.subj,d=S.days[day()]||[0,0],n=S.miss.filter(q=>q.s===s).length,k=streak(),x=S.sess;
-  const weak=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]>=3&&t[2]/t[1]<.7).sort((a,b)=>a[2]/a[1]-b[2]/b[1]).slice(0,3);
+  const d=S.days[day()]||[0,0],k=streak(),x=S.sess;
   const cells=Array.from({length:20},(_,i)=>`<div>${i+1}${[0,1,2,3].map(j=>`<i class="${i<d[0]&&j===(i*7+3)%4?'on':''}"></i>`).join('')}</div>`).join('');
   return`<div class="field"><div class="wrap col">
     <div class="row sp"><h1>WASSCE Sprint</h1><button class="sec" data-go="progress">Progress</button></div>
@@ -1093,10 +1195,17 @@ home(){
   </div></div>
   <div class="wrap col">
     ${x?`<div class="work"><b>You did not finish your ${x.mode==='mock'?'mock exam':'practice'} in ${SUBJ[x.s]}.</b><div class="row"><button class="pri" data-go="quiz">Continue</button><button class="sec" data-act="drop">Remove it</button></div></div>`:''}
-    <div class="row sp"><h2>${PROG[S.prog]?.[0]||'Core subjects'}</h2><button class="sec" data-go="prog">Change</button></div>
-    <span class="soft">Core subjects</span><div class="tabs">${CORE.map(chip).join('')}</div>
-    ${S.prog?`<span class="soft">Electives</span><div class="tabs">${PROG[S.prog][1].map(chip).join('')}</div><p class="soft">Coming later: ${PROG[S.prog][2]}.</p>`:''}
-    <h2 id="now" style="margin-top:14px">${SUBJ[s]}</h2>
+    <div><h2>Core subjects</h2><p class="soft">Every student takes these four.</p></div>
+    <div class="tabs core">${CORE.map(chip).join('')}</div>
+    <div style="margin-top:14px"><h2>Courses and electives</h2><p class="soft">Tap your course to see its electives.</p></div>
+    ${Object.entries(PROG).map(([id,[n,e,soon]])=>{const on=id===S.prog;return`<div class="course"><button data-prog="${id}" aria-expanded="${on}"><span>${n}</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg></button>${on?`<div><div class="tabs">${e.map(chip).join('')}</div><p class="soft">Coming later: ${soon}.</p></div>`:''}</div>`}).join('')}
+    <p class="soft">Practice questions written for WASSCE students. Not an official WAEC app.</p>
+  </div>`},
+subject(){
+  const s=S.subj,n=S.miss.filter(q=>q.s===s).length;
+  const weak=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]>=3&&t[2]/t[1]<.7).sort((a,b)=>a[2]/a[1]-b[2]/b[1]).slice(0,3);
+  return`<div class="field"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>${SUBJ[s]}</h1><button class="sec" data-go="home">Home</button></div><p>${CORE.includes(s)?'Core subject':'Elective'}</p></div></div>
+  <div class="wrap col">
     <div class="modes">
       <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
@@ -1106,7 +1215,6 @@ home(){
     ${weak.length?`<h2 style="margin-top:14px">Work on these</h2><div>${weak.map(topicRow).join('')}</div>`:''}
     <h2 style="margin-top:14px">Choose a topic</h2>
     <div>${topics(s).map(t=>topicRow([t,...rec(s,t)])).join('')}</div>
-    <p class="soft">Practice questions written for WASSCE students. Not an official WAEC app.</p>
   </div>`},
 quiz(){
   const x=S.sess;if(!x)return V.home();
@@ -1137,7 +1245,7 @@ result(){
     <div class="big">${ok} / ${n}</div>
     <h2>${x.mode==='mock'?`${p}%. That is about grade ${grade(p)}.`:x.mode==='sprint'?(x.record?'Your best sprint so far!':`Your best is ${S.best[x.s]||0}.`):p>=80?'Very good work.':p>=50?'Good. Read the working below and try again.':'Read the working below, then try again.'}</h2>
     ${x.mode==='mock'?'<p class="soft">This is only an estimate. WAEC sets the real grade limits.</p>':''}
-    <div class="row"><button class="pri" data-again="${x.mode}">Go again</button><button class="sec" data-go="home">Home</button><a class="b sec" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msg)}">Challenge a friend on WhatsApp</a></div>
+    <div class="row"><button class="pri" data-again="${x.mode}">Go again</button><button class="sec" data-go="subject">${SUBJ[x.s]}</button><button class="sec" data-go="home">Home</button><a class="b sec" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msg)}">Challenge a friend on WhatsApp</a></div>
   </div></div>
   <div class="wrap col">
     ${x.mode==='mock'?`<h2>By topic</h2><div>${Object.entries(by).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).map(([t,b])=>topicRow([t,...b],1)).join('')}</div>`:''}
@@ -1150,12 +1258,12 @@ progress(){
     <div class="row" style="gap:28px"><span><b class="big" style="font-size:44px">${all[0]}</b><br>questions done</span><span><b class="big" style="font-size:44px">${all[0]?Math.round(all[1]/all[0]*100):0}%</b><br>correct</span><span><b class="big" style="font-size:44px">${streak()}</b><br>${streak()===1?'day':'days'} in a row</span></div></div></div>
   <div class="wrap col">
     ${S.mocks.length?`<h2>Mock exams</h2><div>${S.mocks.slice(0,8).map(m=>topicRow([`${SUBJ[m.s]}, ${m.d}`,m.n,m.ok],1)).join('')}</div>`:''}
-    ${Object.keys(SUBJ).filter(s=>mine().includes(s)||Object.keys(S.hist).some(k=>k.startsWith(s+'|'))).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]).sort((a,b)=>a[2]/a[1]-b[2]/b[1]);return`<h2>${SUBJ[s]}</h2>${t.length?`<div>${t.map(r=>topicRow(r,1)).join('')}</div>`:'<p class="soft">Answer some questions to see your topics here.</p>'}`}).join('')}
+    ${Object.keys(SUBJ).filter(s=>CORE.includes(s)||Object.keys(S.hist).some(k=>k.startsWith(s+'|'))).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]).sort((a,b)=>a[2]/a[1]-b[2]/b[1]);return`<h2>${SUBJ[s]}</h2>${t.length?`<div>${t.map(r=>topicRow(r,1)).join('')}</div>`:'<p class="soft">Answer some questions to see your topics here.</p>'}`}).join('')}
     <p class="soft">Your progress is saved on this phone only.</p>
     ${ask?'<div class="work"><b>Delete all your progress on this phone?</b><div class="row"><button class="pri" data-act="wipe">Delete</button><button class="sec" data-act="keep">Keep it</button></div></div>':'<button class="sec" data-act="ask">Start afresh</button>'}
   </div>`}
 };
-const chip=id=>`<button data-subj="${id}" aria-pressed="${id===S.subj}">${SUBJ[id]}</button>`;
+const chip=id=>`<button data-subj="${id}">${SUBJ[id]}</button>`;
 function topicRow([t,n,ok],plain){
   const p=n?Math.round(ok/n*100):0,inner=`<span>${esc(t)}</span><span class="soft">${n?`${ok} of ${n}`:'New'}</span>${n?`<span class="bar"><u style="width:${p}%"></u></span>`:''}`;
   return plain?`<div class="topic">${inner}</div>`:`<button class="topic" data-topic="${esc(t)}">${inner}</button>`;
@@ -1176,8 +1284,8 @@ const ACT={
 app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
   if(d.go){if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
-  else if(d.prog){S.prog=d.prog;if(!mine().includes(S.subj))S.subj=PROG[d.prog][1][0];save();go('home')}
-  else if(d.subj){S.subj=d.subj;save();render();app.querySelector(`[data-subj=${d.subj}]`)?.focus({preventScroll:true});document.getElementById('now')?.scrollIntoView({block:'start'})}
+  else if(d.prog){const y=scrollY;S.prog=S.prog===d.prog?'':d.prog;save();render();scrollTo(0,y);app.querySelector(`[data-prog=${d.prog}]`)?.focus({preventScroll:true})}
+  else if(d.subj){S.subj=d.subj;save();go('subject')}
   else if(d.start)start(d.start);
   else if(d.again){S.subj=S.last.s;const m=d.again;m==='fix'&&!S.miss.some(q=>q.s===S.subj)?go('home'):start(m,S.last.topic)}
   else if(d.topic)start('practice',topics(S.subj).find(t=>t===d.topic));
