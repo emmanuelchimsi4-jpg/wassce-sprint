@@ -2151,6 +2151,7 @@ function checkView(){
 
 /* ---------- past paper reader ---------- */
 let PP={s:'',i:0,n:1,z:0};
+const side=()=>!S.flat&&innerWidth<700&&innerHeight>innerWidth;
 function paperView(){
   const x=paperList(PP.s)[PP.i],w=innerWidth,z=paperZoom(),H=2200*z,W=816*z,turn=x.old&&PP.turn;
   // The whole WAEC page is there: it opens scrolled to the question, and the student can scroll back up to WAEC's heading and menu.
@@ -2162,7 +2163,7 @@ function paperView(){
   return`<div class="reader"><div class="rtop"><button class="sec" data-pp="back" aria-label="Back to ${SUBJ[PP.s]}">Back</button><b>${SUBJ[PP.s]} ${x.year}</b><a class="b sec" target="_blank" rel="noopener" href="${x.at(PP.n)}">WAEC site</a></div>
     ${x.n?`<div class="qs" role="group" aria-label="Questions">${Array.from({length:x.n},(_,k)=>`<button data-pp="${k+1}" ${PP.n===k+1?'aria-current="true"':''}>${k+1}</button>`).join('')}<button data-pp="0" ${PP.n===0?'aria-current="true"':''}>Comments</button></div>`:'<p class="qs soft">Use the numbers on WAEC’s page to move between questions.</p>'}
     <div class="rbox ${x.old||w<700?'wide':''}" tabindex="0">${box}</div>
-    <div class="rfoot"><span>© WAEC${x.old&&!PP.turn&&w<700?'. Small? Tap Turn.':''}</span>${x.old?`<button class="sec" data-pp="out" aria-label="Smaller">−</button><button class="sec" data-pp="in" aria-label="Bigger">+</button><button class="sec" data-pp="turn" aria-pressed="${!!PP.turn}">${PP.turn?'Upright':'Turn'}</button>`:''}${x.n&&PP.n<x.n?'<button class="pri" data-pp="next">Next</button>':''}</div></div>`;
+    <div class="rfoot"><span>© WAEC${x.old&&w<700?(PP.turn?'. Hold your phone sideways.':'. Small? Tap Turn.'):''}</span>${x.old?`<button class="sec" data-pp="out" aria-label="Smaller">−</button><button class="sec" data-pp="in" aria-label="Bigger">+</button><button class="sec" data-pp="turn" aria-pressed="${!!PP.turn}">${PP.turn?'Upright':'Turn'}</button>`:''}${x.n&&PP.n<x.n?'<button class="pri" data-pp="next">Next</button>':''}</div></div>`;
 }
 // WAEC's older pages are 800 px wide: enlarge them so that the question column fills the screen, or its height when turned
 function paperZoom(){return PP.z||Math.max(.5,(PP.turn?innerHeight-190:innerWidth)/625)}
@@ -2171,7 +2172,7 @@ function paperPlace(){const b=app.querySelector('.rbox.wide'),x=paperList(PP.s)[
   else if(b&&x.old){b.scrollLeft=194*z;b.scrollTop=top*z}
   else if(b)b.scrollTop=PP.n?300:0;
   app.querySelector('.qs [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'})}
-addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.z=0;PP.turn=false;render()}});
+addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.z=0;PP.turn=side();render()}});
 
 /* ---------- screens ---------- */
 const V={
@@ -2366,10 +2367,10 @@ const ACT={
 };
 app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
-  if(d.paper){PP={s:S.subj,i:+d.paper,n:0,z:0,turn:false,w:innerWidth};if(paperList(PP.s)[PP.i].n)PP.n=1;go('paper')}
+  if(d.paper){PP={s:S.subj,i:+d.paper,n:0,z:0,turn:side(),w:innerWidth};if(paperList(PP.s)[PP.i].n)PP.n=1;go('paper')}
   else if(d.pp){const k=d.pp;
     if(k==='back'){go('subject');document.getElementById('papers')?.scrollIntoView()}
-    else{if(k==='turn'){PP.turn=!PP.turn;PP.z=0}
+    else{if(k==='turn'){PP.turn=!PP.turn;PP.z=0;S.flat=!PP.turn;save()}
       else if(k==='in'||k==='out')PP.z=Math.min(2.5,Math.max(.35,paperZoom()*(k==='in'?1.25:.8)));else PP.n=k==='next'?PP.n+1:+k;render()}}
   else if(d.v!==undefined){const k=b.closest('[data-k]').dataset.k,v=+d.v;if(S.chk[k]===v)delete S.chk[k];else S.chk[k]=v;save();
     b.parentNode.querySelectorAll('button').forEach(e=>{const on=S.chk[k]===+e.dataset.v;e.className=on?'pri':'sec';e.setAttribute('aria-pressed',on)});
