@@ -491,3 +491,41 @@ Timber Harvesting|Felling; logging; log marks; safety
 Timber & Non-Timber Products|Seasoning; processing; non-timber forest products; marketing
 Policy & Institutions|Forestry Commission; land ownership; reserves; laws
 Mushrooms & Beekeeping|Growing mushrooms; keeping bees; harvesting and marketing
+#music
+Notation & Rhythm|Staff; clefs; note values; rests; dots, ties and triplets
+Scales & Keys|Major, minor and chromatic scales; key signatures; African modes
+Time Signatures|Simple and compound time; bar lines; syncopation
+Intervals & Transposition|Naming intervals; inversion; tonic solfa; transposition
+Terms & Signs|Tempo; dynamics; ornaments; repeat signs
+Harmony|Triads; inversions; cadences; four-part writing; modulation
+Form & Texture|Binary, ternary, rondo and other forms; texture
+Traditional African Music|Role in society; call and response; dances of Ghana
+Musical Instruments|African and Western classification; families; ranges
+Ghanaian Musicians|Art, popular and traditional musicians
+Western Music History|Periods; composers; types of music
+Popular & Diaspora Music|Highlife; hiplife; jazz, blues, reggae and gospel
+#watr
+Nature & Study|Meaning; features; terms used; reasons for study
+Sources & Approaches|Oral and non-oral sources; approaches to study
+God, Divinities & Ancestors|Names and attributes of God; divinities; ancestors
+Worship|Prayer; libation; sacrifice; spirit possession; sacred places
+Religious Personalities|Priests, diviners, herbalists and others; how they are chosen
+Festivals|Types; examples from Ghana; importance
+Rites of Passage|Birth and naming; puberty; marriage; death
+Humanity, Destiny & Morality|Parts of a person; destiny; values; taboos; covenants
+Medicine & Harmful Powers|Herbal medicine; charms; beliefs about witchcraft
+Chieftaincy & Asafo|Selection of chiefs; regalia; asafo companies
+Contemporary Society|Tourism; conflict; environment; other religions; new movements
+#clerical
+The Office|Functions; departments; staff; layout
+Organisation|Principles; types of structure; charts; professional image
+Business Documents|Enquiry, quotation, order, invoice, notes and receipts
+Payments & Wages|Cash, cheques, transfers; petty cash; wages and deductions
+Banking|Types of banks; accounts; cheques and crossing
+Stock Control|Requisition; stock records; levels; stocktaking
+Office Machines & Computers|Uses; choice; care; internet
+Communication & Mail|Forms; barriers; letters and memos; mail handling
+Meetings|Notice; agenda; minutes; terms
+Filing & Reference|Classification; indexing; filing equipment; reference books
+Post & Courier Services|Registered, express and other mail; money transfer
+People, Safety & Work|Human relations; office safety; applying for a job; small business

@@ -1,0 +1,37 @@
+#music
+=Harmony|This question is about chords and cadences in C major.
+a|Write the notes of chords I, IV and V.|I: C E G @1|IV: F A C @1|V: G B D @1
+b|Name and describe the four cadences.|Perfect: V to I @1|Plagal: IV to I @1|Imperfect: any chord, often I, II or IV, to V @1|Interrupted: V to VI, or another chord instead of I @1
+c|State three rules of four-part writing.|Avoid consecutive fifths and octaves @1|Double the root where possible and do not leave out the third @1|Keep each voice in its range without crossing @1
+=Traditional African Music|This question is about traditional music in Ghana.
+a|State four roles of music in society.|For ceremonies such as naming and funerals @1|To teach history and good conduct @1|To make work lighter @1|For entertainment and worship @1
+b|Name the four classes of African instruments with one example each.|Idiophones: bell or gyil @1|Membranophones: atumpan or kete drums @1|Chordophones: seperewa or gonje @1|Aerophones: atenteben or horn @1
+c|State two features of traditional African music.|Call and response @1|Polyrhythm, or a bell time-line @1
+=Scales & Keys|This question is about scales.
+a|Write the notes of the G major scale going up.|G A B C D E F♯ G @2
+b|Write the notes of A harmonic minor going up.|A B C D E F G♯ A @2
+c|Explain key signature and relative minor.|Key signature: sharps or flats at the start of the staff that show the key @1|Relative minor: the minor key with the same key signature, starting on the sixth degree of the major @1
+d|Name the major keys with three sharps and three flats.|Three sharps: A major @1|Three flats: E flat major @1
+#watr
+=Nature & Study|This question is about the nature of the religion.
+a|State four features of West African Traditional Religion.|Belief in a Supreme Being @1|Belief in divinities @1|Belief in ancestors @1|Belief in mystical powers, or no founder and no written scripture @1
+b|Explain why “fetishism” and “ancestor worship” are wrong names.|“Fetishism” suggests that people worship man-made objects, but objects are only symbols @2|Ancestors are honoured and remembered, but God is supreme @2
+c|State two reasons for studying the religion.|To understand our culture and values @1|To promote respect and peace between religions @1
+=Rites of Passage|This question is about naming.
+a|Describe an Akan naming ceremony.|It is held early in the morning on the eighth day @1|An elder prays and may pour libation @1|Water and drink are put on the child’s tongue to teach truth @1|The name is announced, and gifts are given @1
+b|State three reasons why the ceremony is important.|It makes the child a member of the family and community @1|It gives the child an identity @1|It gives thanks to God and unites the family @1
+c|State three moral lessons taught during puberty rites.|Self-control @1|Respect for elders @1|Hard work and home care @1
+=Festivals|This question is about festivals.
+a|Name four festivals and the people who celebrate them.|Homowo: Ga @1|Aboakyer: Effutu of Winneba @1|Hogbetsotso: Anlo Ewe @1|Damba: Dagomba @1
+b|State three religious and two social reasons for festivals.|To thank God and the divinities for harvest and protection @1|To remember the ancestors @1|To cleanse the community @1|To unite families and settle quarrels @1|To raise money for development and attract tourists @1
+#clerical
+=Business Documents|This question is about buying on credit.
+a|State, in order, five documents used from the first contact to payment.|Letter of enquiry @1|Quotation or price list @1|Order @1|Invoice, with a delivery note @1|Receipt, after the statement of account and payment @1
+b|Distinguish between a debit note and a credit note.|A debit note increases what the buyer owes, when there is an undercharge @2|A credit note reduces what the buyer owes, when there is an overcharge or goods are returned @2
+=Meetings|You are the secretary of a club.
+a|State three duties before, two during and two after a meeting.|Before: send the notice and agenda @1|Before: prepare the room @1|Before: bring the minutes and papers @1|During: record attendance and take minutes @1|During: read the last minutes and correspondence @1|After: write and send out the minutes @1|After: follow up decisions @1
+b|Explain quorum, motion and minutes.|Quorum: least number of members for a valid meeting @1|Motion: a proposal put forward for discussion and vote @1|Minutes: written record of the meeting @1
+=Filing & Reference|This question is about filing.
+a|What is filing? State three reasons for it.|Storing documents in order so that they can be found easily @1|Papers can be found quickly @1|Papers are kept safe and clean @1|They serve as evidence and for future reference @1
+b|Explain three methods of classification.|Alphabetical: by names in A to Z order @1|Numerical: by numbers with an index @1|Geographical: by place @1
+c|Arrange in filing order: Owusu, Ofori, Osei, Oppong, Obeng.|Obeng, Ofori, Oppong, Osei, Owusu @3
