@@ -63,6 +63,7 @@ addEventListener('popstate',()=>{
   if(backing){backing=false;if(view!=='home'&&!inside())history.pushState({inside:1},'');return}
   if(H.el.open){H.el.close();if(view!=='home')history.pushState({inside:1},'');return}
   if(view==='paper'){history.pushState({inside:1},'');view='subject';render();document.getElementById('papers')?.scrollIntoView();return}
+  if(view==='revise'){history.pushState({inside:1},'');view='subject';render();scrollTo(0,0);return}
   if(view!=='home'){if(S.sess?.mode==='sprint')S.sess=null;save();view='home';ask=false;render();scrollTo(0,0)}
 });
 function start(mode,topic){
@@ -148,6 +149,8 @@ function paperPlace(){const b=app.querySelector('.rbox.wide'),x=paperList(PP.s)[
 addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.z=0;PP.turn=side();render()}});
 
 /* ---------- screens ---------- */
+let RV='';
+const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
 const V={
 paper:paperView,
 check:checkView,
@@ -176,6 +179,7 @@ subject(){
   <div class="wrap col has-nav">
     <div class="modes">
       <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
+      ${cards(s).length>9?`<button data-revise=""><b>Revise key points</b><span>${cards(s).length} cards. Read, remember, then tap to check.</span></button>`:''}
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
@@ -184,6 +188,16 @@ subject(){
     <div class="gap"><h2>Topics</h2><p class="soft">Follows the WASSCE syllabus. Tap a topic to practise it.</p></div>
     <div>${Object.entries(OUTLINE[s]).map(([t,sub])=>topicRow([t,...rec(s,t)],!has.includes(t),sub)).join('')}</div>
     ${papers(s)}
+  </div>${nav('')}`},
+revise(){
+  const s=S.subj,all=cards(s),ts=topics(s).filter(t=>all.some(x=>x[0]===t));
+  const t=ts.includes(RV)?RV:ts[0],list=all.filter(x=>x[0]===t),sub=OUTLINE[s][t],nx=ts[ts.indexOf(t)+1];
+  return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Revise</h1><button class="sec" data-go="subject">Back</button></div><p class="soft">${SUBJ[s]}. Say the answer first, then tap the card.</p></div></header>
+  <div class="wrap narrow col has-nav">
+    <label class="pickt">Topic<select id="rvt">${ts.map(x=>`<option ${x===t?'selected':''}>${esc(x)}</option>`).join('')}</select></label>
+    ${sub?`<p class="soft">${esc(sub)}</p>`:''}
+    <div class="cards">${list.map(x=>`<details class="kc"><summary>${esc(x[1])}</summary><p><b>${esc(x[2])}</b></p><p>${esc(x[6])}</p></details>`).join('')}</div>
+    <div class="row"><button class="pri" data-topic="${esc(t)}">Practise this topic</button>${nx?`<button class="sec" data-revise="${esc(nx)}">Next topic</button>`:''}</div>
   </div>${nav('')}`},
 papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><p class="soft">Real WASSCE papers by year, on WAEC’s own free site.</p></div></header>
   <div class="wrap col has-nav"><p>Choose a subject, then a year.</p><div class="subs">${Object.keys(SUBJ).filter(s=>PAPERS[s]).map(s=>{const y=PAPERS[s][1].split(' ').map(v=>v.slice(0,4));return`<button class="sub" data-papers="${s}"><span class="mono" aria-hidden="true">${MONO[s]}</span><span>${SUBJ[s]}<br><small>${y.length} papers, ${y.at(-1)} to ${y[0]}</small></span></button>`}).join('')}</div>
@@ -352,6 +366,7 @@ app.addEventListener('click',e=>{
   else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
   else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.revise!==undefined){RV=d.revise;go('revise')}
   else if(d.papers){S.subj=d.papers;save();go('subject');document.getElementById('papers')?.scrollIntoView()}
   else if(d.prog){const y=scrollY;S.prog=S.prog===d.prog?'':d.prog;save();render();scrollTo(0,y);app.querySelector(`[data-prog=${d.prog}]`)?.focus({preventScroll:true})}
   else if(d.subj){S.subj=d.subj;save();go('subject')}
@@ -365,6 +380,7 @@ app.addEventListener('click',e=>{
     if(x.mode!=='mock')mark(q,+d.pick===q.c);
     save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
 });
+app.addEventListener('change',e=>{if(e.target.id==='rvt'){RV=e.target.value;render();document.getElementById('rvt').focus({preventScroll:true})}});
 // a topic's questions are drawn only when the teacher opens it
 app.addEventListener('toggle',e=>{const d=e.target,t=d.dataset?.group;if(!t||!d.open||view!=='check')return;
   app.querySelectorAll('details[data-group][open]').forEach(o=>{if(o!==d)o.open=false});chkOpen=t;

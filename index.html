@@ -56,7 +56,7 @@ button:active,a.b:active{transform:translateY(1px)}
 .course small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
 .course svg{width:20px;height:20px;fill:none;stroke:var(--red);stroke-width:3}.course [aria-expanded=true]{background:var(--field)}.course [aria-expanded=true] svg{transform:rotate(180deg)}
 .course>div{padding:16px 18px;display:grid;gap:12px}
-.modes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.modes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(172px,1fr))}
 .modes button{text-align:left;padding:18px;border:1px solid var(--line);background:var(--card);box-shadow:var(--sh);display:grid;gap:4px;align-content:start}
 .modes button.pri{background:var(--red);border-color:var(--red)}.modes b{font-size:19px}.modes span{font-size:15px}.modes button:disabled{opacity:.55;box-shadow:none}
 .years{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}.years a.b{padding:8px}
@@ -107,6 +107,14 @@ body.full{overflow:hidden}
 .msg{position:absolute;inset:0 0 auto;padding:28px 20px;color:#4a3a42;margin:0}
 .rfoot{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);background:var(--card);padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-size:13px;line-height:1.3;color:var(--soft)}.rfoot span{flex:1}.rfoot button{min-height:44px;min-width:46px;padding:6px 14px}
 @media(max-height:480px){.rtop{padding-block:4px}.qs{padding-block:4px}.rfoot{padding-block:4px}.rtop .sec,.qs button,.rfoot button{min-height:38px}}
+
+/* revise cards */
+.pickt{display:grid;gap:6px;font-weight:650}.pickt select{font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--omr);border-radius:12px;padding:10px 14px;min-height:50px;width:100%}
+.cards{display:grid;gap:12px}
+.kc{border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--sh);padding:0}
+.kc summary{padding:18px;font-weight:600;list-style:none;display:flex;gap:14px;justify-content:space-between;align-items:center}.kc summary::-webkit-details-marker{display:none}
+.kc summary::after{content:"";flex:none;width:22px;height:12px;border:2px solid var(--omr);border-radius:8px}.kc[open] summary::after{background:var(--lead);border-color:var(--lead)}
+.kc p{padding:0 18px;margin:0 0 8px}.kc p:last-child{padding-bottom:12px}.kc b{color:var(--red);font-size:19px}
 </style>
 </head>
 <body>
@@ -546,7 +554,53 @@ chemistry:[
 ["Industry & Environment", "What is the main raw material for making cement?", "Limestone", "Bauxite", "Gold ore", "Coal", "It is heated with clay in a kiln."],
 ["Practical Chemistry", "What colour does sodium give in a flame test?", "Golden yellow", "Lilac", "Brick red", "Green", "Potassium gives lilac and calcium gives brick red."],
 ["Practical Chemistry", "Which piece of apparatus delivers a fixed volume of solution in a titration?", "Pipette", "Beaker", "Conical flask", "Measuring cylinder", "The burette delivers a volume that can change."],
-["Practical Chemistry", "Which ion gives a blue precipitate that dissolves in excess ammonia to form a deep blue solution?", "Cu²⁺", "Fe²⁺", "Fe³⁺", "Ca²⁺", "Fe²⁺ gives a green precipitate and Fe³⁺ gives a reddish-brown one."]],
+["Practical Chemistry", "Which ion gives a blue precipitate that dissolves in excess ammonia to form a deep blue solution?", "Cu²⁺", "Fe²⁺", "Fe³⁺", "Ca²⁺", "Fe²⁺ gives a green precipitate and Fe³⁺ gives a reddish-brown one."],
+["Atomic Structure", "Which particle has almost no mass compared with a proton?", "Electron", "Neutron", "Nucleus", "Alpha particle", "An electron’s mass is about 1/1840 of a proton’s mass."],
+["Atomic Structure", "What is the maximum number of electrons in the third shell (n = 3)?", "18", "8", "2", "32", "The maximum in a shell is 2n² = 2 × 9 = 18."],
+["Atomic Structure", "Which instrument is used to find the masses and amounts of isotopes?", "Mass spectrometer", "Barometer", "Colorimeter", "pH meter", "It separates ions according to their mass-to-charge ratio."],
+["Atomic Structure", "The rule that electrons fill orbitals of equal energy singly before pairing is ______.", "Hund’s rule", "Pauli’s principle", "Boyle’s law", "Hess’s law", "Pauli’s principle says that two electrons in one orbital must have opposite spins."],
+["Atomic Structure", "Chlorine has 75% of ³⁵Cl and 25% of ³⁷Cl. What is its relative atomic mass?", "35.5", "36.0", "35.0", "37.0", "(0.75 × 35) + (0.25 × 37) = 26.25 + 9.25 = 35.5."],
+["Separation Techniques", "Which method separates the dyes in black ink?", "Paper chromatography", "Simple distillation", "Decantation", "Sublimation", "The dyes move up the paper at different speeds."],
+["Separation Techniques", "In chromatography, the spot moves 4 cm and the solvent front 8 cm. What is the Rf value?", "0.5", "2.0", "4.0", "32", "Rf = distance moved by the spot ÷ distance moved by the solvent."],
+["Separation Techniques", "Which method gives pure solid copper(II) sulphate from its solution?", "Crystallisation", "Filtration", "Chromatography", "Using a separating funnel", "The solution is concentrated by heating and then cooled."],
+["Separation Techniques", "How do impurities affect the boiling point of a liquid?", "They raise it", "They lower it", "They do not change it", "They make it zero", "Impurities raise the boiling point and lower the melting point."],
+["Periodic Table", "Elements in the same period have the same number of ______.", "electron shells", "valence electrons", "neutrons", "isotopes", "The period number tells the number of occupied shells."],
+["Periodic Table", "Which group contains the alkali metals?", "Group 1", "Group 2", "Group 17", "Group 18", "They include lithium, sodium and potassium."],
+["Periodic Table", "Which is a typical property of transition metals?", "They form coloured compounds", "They are all gases", "They have only one oxidation state", "They have very low melting points", "They also have variable oxidation states and act as catalysts."],
+["Periodic Table", "Which halogen is a liquid at room temperature?", "Bromine", "Chlorine", "Iodine", "Fluorine", "Fluorine and chlorine are gases and iodine is a solid."],
+["Bonding", "What is the shape of a carbon dioxide molecule?", "Linear", "Bent", "Tetrahedral", "Pyramidal", "The two double bonds point in opposite directions."],
+["Bonding", "What is the shape of an ammonia molecule?", "Trigonal pyramidal", "Linear", "Tetrahedral", "Trigonal planar", "The lone pair on nitrogen pushes the three bonds down."],
+["Bonding", "A bond in which both shared electrons come from one atom is ______.", "a dative covalent bond", "an ionic bond", "a metallic bond", "a hydrogen bond", "It is also called a coordinate bond, as in NH₄⁺."],
+["Bonding", "Metals conduct electricity because they have ______.", "mobile (delocalised) electrons", "free protons", "fixed ions only", "lone pairs", "The outer electrons move freely among the metal ions."],
+["Moles & Solutions", "How many moles are in 8 g of sodium hydroxide, NaOH? (Na = 23, O = 16, H = 1)", "0.2", "5", "0.4", "2", "Molar mass = 40 g, so 8 ÷ 40 = 0.2 mol."],
+["Moles & Solutions", "What is the volume of 0.5 mol of a gas at s.t.p.? (Molar volume = 22.4 dm³)", "11.2 dm³", "22.4 dm³", "44.8 dm³", "5.6 dm³", "0.5 × 22.4 = 11.2 dm³."],
+["Moles & Solutions", "What is the concentration when 0.1 mol of solute is dissolved to make 250 cm³ of solution?", "0.4 mol/dm³", "0.025 mol/dm³", "2.5 mol/dm³", "0.1 mol/dm³", "0.1 ÷ 0.25 dm³ = 0.4 mol/dm³."],
+["Moles & Solutions", "What is the empirical formula of C₆H₁₂O₆?", "CH₂O", "C₆H₁₂O₆", "CHO", "C₂H₄O₂", "Divide each number by 6 to get the simplest ratio."],
+["States of Matter", "Graham’s law says that the rate of diffusion of a gas is inversely proportional to ______.", "the square root of its density", "its temperature", "its volume", "its colour", "Lighter gases diffuse faster."],
+["States of Matter", "Under which conditions does a real gas behave most like an ideal gas?", "High temperature and low pressure", "Low temperature and high pressure", "Low temperature and low volume", "High pressure only", "The particles are then far apart and hardly attract one another."],
+["Energy Changes", "What is the sign of ΔH for an exothermic reaction?", "Negative", "Positive", "Zero", "It has no sign", "The products have less energy than the reactants."],
+["Energy Changes", "Breaking a chemical bond ______ energy.", "absorbs", "releases", "destroys", "does not need", "Energy is released when bonds are formed."],
+["Acids & Salts", "What is the pH of 0.01 mol/dm³ HCl?", "2", "1", "12", "0.01", "pH = −log 0.01 = 2."],
+["Acids & Salts", "A solution that resists a change in pH when a little acid or base is added is ______.", "a buffer", "an indicator", "a salt bridge", "a catalyst", "A weak acid with its salt is an example."],
+["Acids & Salts", "Which salt solution is acidic?", "Ammonium chloride", "Sodium chloride", "Sodium ethanoate", "Potassium nitrate", "It is the salt of a strong acid and a weak base."],
+["Rates & Equilibrium", "What is needed for a collision between particles to cause a reaction?", "Enough energy and the right direction", "A large container", "A bright colour", "A low temperature", "Such collisions are called effective collisions."],
+["Rates & Equilibrium", "N₂ + 3H₂ ⇌ 2NH₃. Raising the pressure will ______.", "give more ammonia", "give less ammonia", "have no effect", "stop the reaction", "The side with fewer moles of gas is favoured: 4 moles become 2."],
+["Rates & Equilibrium", "How does a catalyst affect the position of equilibrium?", "It does not change it", "It moves it to the right", "It moves it to the left", "It reverses it", "It speeds up both directions equally."],
+["Redox & Electrolysis", "What is formed at the cathode when copper(II) sulphate solution is electrolysed?", "Copper", "Oxygen", "Sulphur", "Hydrogen sulphide", "Cu²⁺ ions gain electrons and are deposited."],
+["Redox & Electrolysis", "A substance that gains electrons in a reaction is ______.", "an oxidising agent", "a reducing agent", "a catalyst", "an indicator", "It is itself reduced."],
+["Redox & Electrolysis", "What is the oxidation number of any free element?", "0", "+1", "−1", "+2", "For example, it is 0 in O₂, Na and Cl₂."],
+["Organic Chemistry", "What is the general formula of the alkenes?", "CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₊₁OH", "Alkenes have one carbon-carbon double bond."],
+["Organic Chemistry", "What is the IUPAC name of CH₃COOH?", "Ethanoic acid", "Methanoic acid", "Ethanol", "Propanoic acid", "It is the acid in vinegar."],
+["Organic Chemistry", "What gas is made when calcium carbide reacts with water?", "Ethyne", "Ethene", "Methane", "Ethane", "Ethyne is used in welding."],
+["Organic Chemistry", "Ethanol is oxidised by excess acidified potassium dichromate(VI) to ______.", "ethanoic acid", "ethene", "methane", "ethane", "The dichromate changes from orange to green."],
+["Organic Chemistry", "Breaking large alkane molecules into smaller ones is called ______.", "cracking", "polymerisation", "esterification", "hydration", "Cracking gives more petrol and useful alkenes."],
+["Industry & Environment", "Which process is used to make sulphuric acid?", "Contact process", "Haber process", "Solvay process", "Bayer process", "The Haber process makes ammonia and the Bayer process purifies bauxite."],
+["Industry & Environment", "Which gases damaged the ozone layer?", "Chlorofluorocarbons (CFCs)", "Noble gases", "Water vapour and oxygen", "Nitrogen and hydrogen", "They were used in old fridges and sprays."],
+["Industry & Environment", "Which gas from car exhausts stops the blood from carrying oxygen?", "Carbon monoxide", "Nitrogen", "Oxygen", "Water vapour", "It joins to haemoglobin more strongly than oxygen does."],
+["Practical Chemistry", "Which gas turns moist red litmus paper blue?", "Ammonia", "Chlorine", "Carbon dioxide", "Hydrogen chloride", "Ammonia is the common alkaline gas."],
+["Practical Chemistry", "What forms when silver nitrate solution is added to a chloride solution?", "A white precipitate", "A blue precipitate", "A brown gas", "A yellow flame", "The white solid is silver chloride. It dissolves in ammonia solution."],
+["Practical Chemistry", "Which ion gives a white precipitate with barium chloride in dilute HCl?", "SO₄²⁻", "Cl⁻", "NO₃⁻", "Na⁺", "The precipitate is barium sulphate."],
+["Practical Chemistry", "Which apparatus is used to add acid drop by drop in a titration?", "Burette", "Pipette", "Beaker", "Measuring cylinder", "The burette readings give the volume used, called the titre."]],
 physics:[
 ["Mechanics", "Which of these is a scalar quantity?", "Energy", "Force", "Momentum", "Displacement", "Energy has size only."],
 ["Mechanics", "Which law says that every action has an equal and opposite reaction?", "Newton’s third law", "Newton’s first law", "Newton’s second law", "Hooke’s law", "The two forces act on different bodies."],
@@ -1216,7 +1270,51 @@ government:[
 ["Public Administration", "What is the main work of the civil service?", "To carry out government policy", "To make laws", "To judge disputes", "To contest elections", "It also advises ministers."],
 ["Public Administration", "Which body in Ghana promotes the right to know and educates citizens about the Constitution?", "NCCE", "SSNIT", "ECG", "COCOBOD", "NCCE is the National Commission for Civic Education."],
 ["Citizenship", "Holding the citizenship of two countries at once is ______ citizenship.", "dual", "honorary", "natural", "associate", "Ghana’s law allows it, with limits on some public offices."],
-["Pre-Colonial & Colonial Rule", "Which Gold Coast constitution first introduced elected African members to the Legislative Council, in 1925?", "Guggisberg Constitution", "Burns Constitution", "Clifford Constitution", "Coussey Constitution", "Three municipal members were elected."]],
+["Pre-Colonial & Colonial Rule", "Which Gold Coast constitution first introduced elected African members to the Legislative Council, in 1925?", "Guggisberg Constitution", "Burns Constitution", "Clifford Constitution", "Coussey Constitution", "Three municipal members were elected."],
+["Concepts", "Rule by one person with total power is called ______.", "dictatorship", "democracy", "federalism", "theocracy", "A dictator does not allow opposition."],
+["Concepts", "Government by religious leaders is called ______.", "theocracy", "aristocracy", "oligarchy", "monarchy", "The laws are based on religious teaching."],
+["Concepts", "Which of these is an essential feature of a state?", "A defined territory", "A single language", "A large army", "A seaport", "A state also has a population, a government and sovereignty."],
+["Concepts", "Who is linked with the modern idea of the rule of law?", "A. V. Dicey", "Karl Marx", "Montesquieu", "Aristotle", "He stressed equality before the law and fair trial."],
+["Concepts", "A system in which land and power are held by lords who give protection for service is ______.", "feudalism", "socialism", "capitalism", "communism", "It was common in Europe in the Middle Ages."],
+["Concepts", "An economic and political system based on private ownership is ______.", "capitalism", "communism", "feudalism", "fascism", "Businesses compete to make a profit."],
+["Systems", "Which country has an unwritten constitution?", "United Kingdom", "Ghana", "Nigeria", "United States", "Its rules are found in many laws, court decisions and customs."],
+["Systems", "In which system is power held mainly by one central government?", "Unitary", "Federal", "Confederal", "Colonial", "Ghana is a unitary state."],
+["Systems", "What is the main function of the judiciary?", "To interpret the law", "To make the law", "To carry out the law", "To collect taxes", "Judges settle disputes and explain what the law means."],
+["Systems", "The power of a court to declare a law unconstitutional is ______.", "judicial review", "veto", "prorogation", "impeachment", "It protects the constitution."],
+["Systems", "The formal process of removing a president for serious wrongdoing is ______.", "impeachment", "adjournment", "by-election", "recall of parliament", "It follows steps laid down in the constitution."],
+["Systems", "In the first-past-the-post system, the winner is the candidate with ______.", "the most votes", "more than two-thirds of votes", "the oldest party", "the most money", "More than half of the votes is not needed."],
+["Systems", "Which electoral system shares seats according to each party’s share of votes?", "Proportional representation", "Simple majority", "Second ballot", "Appointment", "A party with 30% of votes gets about 30% of seats."],
+["Systems", "An election in which the whole people vote on one important question is a ______.", "referendum", "primary", "by-election", "census", "Voters usually answer yes or no."],
+["Political Parties & Groups", "A system with two strong parties that take turns to rule is a ______ system.", "two-party", "one-party", "zero-party", "coalition", "Smaller parties may exist but rarely win."],
+["Political Parties & Groups", "Which is a pressure group in Ghana?", "Ghana National Association of Teachers", "Electoral Commission", "Supreme Court", "Parliament", "GNAT speaks for the interests of teachers."],
+["Political Parties & Groups", "The press is sometimes called the ______ estate of the realm.", "fourth", "first", "second", "third", "It watches the other arms of government for the people."],
+["Political Parties & Groups", "Party members choose their candidate for an election in a ______.", "primary", "referendum", "cabinet meeting", "census", "The winner then stands for the party in the main election."],
+["Public Administration", "Who is the political head of a ministry in Ghana?", "The Minister", "The Chief Director", "The Auditor-General", "The Speaker", "The Chief Director is the head of the civil servants in the ministry."],
+["Public Administration", "The feature of the civil service by which workers are not named for their work is ______.", "anonymity", "permanence", "expertise", "neutrality", "The minister takes the praise or blame in public."],
+["Public Administration", "Too much attention to rules and paperwork, causing delay, is called ______.", "red tape", "lobbying", "gerrymandering", "devolution", "It is a common criticism of the civil service."],
+["Public Administration", "Which is a source of revenue for a District Assembly?", "Market tolls and property rates", "Income tax on all Ghanaians", "Import duties", "Printing money", "Assemblies also receive a share of the District Assemblies Common Fund."],
+["Public Administration", "Which officer investigates complaints by citizens against public officials?", "Ombudsman", "Speaker", "Prime Minister", "Bailiff", "In Ghana, CHRAJ does this work."],
+["Citizenship", "Which of these is a political right?", "The right to vote", "The right to own a car", "The right to eat", "The right to marry", "Political rights allow citizens to take part in government."],
+["Citizenship", "Becoming a citizen because your parents are citizens is citizenship by ______.", "descent (birth)", "naturalisation", "conquest", "adoption by a party", "Ghana’s constitution gives citizenship through a Ghanaian parent."],
+["Citizenship", "Which is a limit on freedom of speech?", "The law against defamation", "The right to vote", "Freedom of worship", "The right to education", "You may not tell damaging lies about another person."],
+["Pre-Colonial & Colonial Rule", "Which body advised the chief in the traditional Akan state?", "Council of elders", "House of Lords", "Security Council", "Executive Council", "The chief was expected to rule with their advice."],
+["Pre-Colonial & Colonial Rule", "Removing a chief from office is called ______.", "destoolment", "enstoolment", "installation", "nomination", "In northern Ghana it is called deskinment."],
+["Pre-Colonial & Colonial Rule", "Which group organised young men for defence and communal work among the Fante?", "Asafo", "Legon", "Wesleyans", "Sagrenti", "Asafo companies also took part in choosing and removing chiefs."],
+["Pre-Colonial & Colonial Rule", "The French policy that replaced assimilation was called ______.", "association", "indirect rule", "apartheid", "federation", "It worked with African leaders but kept them under strict French control."],
+["Pre-Colonial & Colonial Rule", "In a stateless (acephalous) society, there was no ______.", "central ruler", "family", "farming", "religion", "Family heads, elders and priests kept order."],
+["Ghana’s Politics", "Which constitution gave the Gold Coast its first African majority in the Legislative Council, in 1946?", "Burns Constitution", "Clifford Constitution", "Guggisberg Constitution", "Coussey Constitution", "It is named after Governor Alan Burns."],
+["Ghana’s Politics", "Which committee drew up the 1951 constitution after the 1948 riots?", "Coussey Committee", "Watson Committee", "Lyttleton Committee", "Berlin Committee", "All its members were Africans, and Justice Coussey was the chairman."],
+["Ghana’s Politics", "Which law of 1958 allowed detention without trial in Ghana?", "Preventive Detention Act", "Avoidance of Discrimination Act", "Companies Act", "Citizenship Act", "It allowed people to be held for up to five years."],
+["Ghana’s Politics", "Which law of 1957 banned parties based on tribe, region or religion?", "Avoidance of Discrimination Act", "Preventive Detention Act", "Lands Bill", "Education Act", "It led opposition groups to join as the United Party."],
+["Ghana’s Politics", "Who led the Armed Forces Revolutionary Council in 1979?", "J. J. Rawlings", "I. K. Acheampong", "F. W. K. Akuffo", "J. A. Ankrah", "The AFRC handed over to Hilla Limann in September 1979."],
+["Ghana’s Politics", "On which date did the 1992 Constitution come into force?", "7 January 1993", "28 April 1992", "6 March 1992", "31 December 1992", "The people approved it in a referendum on 28 April 1992."],
+["Ghana’s Politics", "Which body advises the President of Ghana on national matters?", "Council of State", "House of Chiefs", "Public Accounts Committee", "Bar Association", "It includes eminent citizens and elected regional members."],
+["World Bodies", "In which year was the United Nations formed?", "1945", "1919", "1957", "1963", "It took the place of the League of Nations after the Second World War."],
+["World Bodies", "How many permanent members does the UN Security Council have?", "5", "15", "10", "4", "China, France, Russia, the United Kingdom and the United States have the veto."],
+["World Bodies", "The first Secretary-General of the UN from sub-Saharan Africa was ______.", "Kofi Annan", "Boutros Boutros-Ghali", "Kwame Nkrumah", "Nelson Mandela", "Boutros-Ghali of Egypt was the first from the African continent."],
+["World Bodies", "Which is an aim of the Commonwealth?", "Cooperation among member states", "One currency for all members", "A single army", "One president", "Most members were once under British rule."],
+["World Bodies", "What was ECOMOG?", "The ECOWAS monitoring group that kept peace", "A trade bank", "A court in The Hague", "A political party", "It served in Liberia and Sierra Leone."],
+["World Bodies", "What mainly guides a country’s foreign policy?", "Its national interest", "The colour of its flag", "Its sports teams", "The size of its schools", "Countries deal with others in ways that protect their own needs."]],
 geography:[
 ["Physical Geography", "Which rock is formed when molten magma cools?", "Igneous", "Sedimentary", "Metamorphic", "Limestone", "Granite and basalt are examples."],
 ["Physical Geography", "Which layer is at the centre of the earth?", "Core", "Mantle", "Crust", "Moho", "The crust is the thin outer layer."],
@@ -1398,7 +1496,46 @@ literature:[
 ["Poetry & Prose", "A line that runs on to the next without a pause is called ______.", "enjambment", "caesura", "refrain", "scansion", "A caesura is a pause within a line."],
 ["Poetry & Prose", "A line or group of lines repeated at intervals in a poem is a ______.", "refrain", "couplet", "theme", "foot", "It is like the chorus of a song."],
 ["Poetry & Prose", "A long story in prose about invented characters and events is a ______.", "novel", "biography", "ballad", "sonnet", "A biography tells the story of a real person’s life."],
-["Poetry & Prose", "The writer’s attitude to the subject is the ______.", "tone", "setting", "plot", "rhyme", "It may be angry, playful, sad or serious."]],
+["Poetry & Prose", "The writer’s attitude to the subject is the ______.", "tone", "setting", "plot", "rhyme", "It may be angry, playful, sad or serious."],
+["Figures of Speech", "“The pen is mightier than the sword.” Here “pen” stands for writing. This is ______.", "metonymy", "simile", "hyperbole", "onomatopoeia", "A thing closely linked with an idea is used in place of it."],
+["Figures of Speech", "“Many hands make light work.” Using “hands” for people is ______.", "synecdoche", "irony", "simile", "paradox", "A part is used to stand for the whole."],
+["Figures of Speech", "“It was not a small problem,” meaning it was a big one, is ______.", "litotes", "hyperbole", "metaphor", "pun", "Litotes makes a point by denying its opposite."],
+["Figures of Speech", "“Did we not build this nation with our own hands?” asked for effect is ______.", "a rhetorical question", "an allusion", "a refrain", "an epilogue", "No answer is expected."],
+["Figures of Speech", "“I came to the farm, I came to the river, I came to the hill.” Repeating the opening words is ______.", "anaphora", "assonance", "euphemism", "antithesis", "Anaphora repeats a word or phrase at the start of clauses."],
+["Figures of Speech", "A roundabout way of saying something, using many words, is ______.", "periphrasis (circumlocution)", "litotes", "ellipsis", "caesura", "“The house where the sick are cared for” for “hospital” is an example."],
+["Figures of Speech", "Words that appeal to sight, sound, smell, taste or touch create ______.", "imagery", "plot", "rhyme", "dialogue", "Imagery helps the reader to imagine the scene."],
+["Drama", "A speech at the start of a play that introduces it is the ______.", "prologue", "epilogue", "climax", "aside", "An epilogue comes at the end."],
+["Drama", "A conversation between characters is called ______.", "dialogue", "monologue", "narration", "chorus", "Plays are told mainly through dialogue."],
+["Drama", "A play that is light and ends happily is a ______.", "comedy", "tragedy", "dirge", "epic", "Its aim is mainly to amuse."],
+["Drama", "A play with exaggerated action and silly situations meant to cause laughter is a ______.", "farce", "tragedy", "tragicomedy", "history play", "The events are often impossible in real life."],
+["Drama", "The events that show how the conflict is settled at the end are the ______.", "denouement", "exposition", "prologue", "rising action", "It is also called the resolution."],
+["Drama", "Excessive pride in a tragic hero is called ______.", "hubris", "catharsis", "pathos", "mime", "It often leads to the hero’s fall."],
+["Drama", "Acting with movement and gesture but no words is ______.", "mime", "soliloquy", "dialogue", "opera", "The audience must follow the body and face of the actor."],
+["Drama", "The part of a play that introduces the characters and situation is the ______.", "exposition", "climax", "resolution", "epilogue", "It gives the audience the background they need."],
+["Drama", "A play that mixes serious and comic events is a ______.", "tragicomedy", "farce", "pantomime", "monologue", "It may seem heading for disaster but often ends well."],
+["Drama", "All the clothes worn by actors in a play are the ______.", "costume", "scenery", "props", "script", "Costume can show a character’s time, place and status."],
+["Poetry & Prose", "A long poem about the deeds of a hero is ______.", "an epic", "a sonnet", "a lyric", "a limerick", "Sundiata is a famous African epic."],
+["Poetry & Prose", "A poem that tells a story, often in simple stanzas, is a ______.", "ballad", "sonnet", "ode", "haiku", "Many ballads were first sung."],
+["Poetry & Prose", "A poem of praise addressed to a person or thing is ______.", "an ode", "an elegy", "a satire", "a parody", "An elegy mourns the dead."],
+["Poetry & Prose", "The pattern of rhymes at the ends of lines is the ______.", "rhyme scheme", "metre", "stanza", "tone", "It is shown with letters such as abab."],
+["Poetry & Prose", "A stanza of eight lines is ______.", "an octave", "a sestet", "a quatrain", "a couplet", "A sestet has six lines and a quatrain has four."],
+["Poetry & Prose", "Unrhymed verse in iambic pentameter is ______.", "blank verse", "free verse", "a couplet", "prose", "Shakespeare used it in many plays."],
+["Poetry & Prose", "A pause in the middle of a line of poetry is called a ______.", "caesura", "refrain", "stanza", "metre", "It is often marked with a comma or full stop."],
+["Poetry & Prose", "A narrator who knows the thoughts of all the characters is ______.", "omniscient", "first person", "unreliable", "a minor character", "Omniscient means all-knowing."],
+["Poetry & Prose", "Hints of what will happen later in a story are called ______.", "foreshadowing", "flashback", "suspense", "setting", "They prepare the reader for coming events."],
+["Poetry & Prose", "The main idea or message in a work of literature is its ______.", "theme", "plot", "setting", "diction", "A work may have more than one theme."],
+["Poetry & Prose", "A character who changes and develops in a story is a ______ character.", "round", "flat", "stock", "minor", "A flat character shows only one side and hardly changes."],
+["Poetry & Prose", "A writer’s choice of words is called ______.", "diction", "plot", "metre", "theme", "Diction helps to create tone and mood."],
+["Poetry & Prose", "Writing that makes fun of people’s faults in order to correct them is ______.", "satire", "an elegy", "an ode", "a fable", "It often uses irony and exaggeration."],
+["Poetry & Prose", "A short story with animals as characters and a moral is a ______.", "fable", "novel", "biography", "sonnet", "Ananse stories work in a similar way."],
+["Poetry & Prose", "A person’s own story of his or her life is ______.", "an autobiography", "a biography", "a fable", "a novella", "A biography is written by someone else."],
+["Unseen Prose & Poetry", "“The moon combed the river’s hair.” Which device is used?", "Personification", "Simile", "Litotes", "Irony", "The moon does a human action and the river has hair."],
+["Unseen Prose & Poetry", "“Ama’s laughter fell like rain on a tin roof.” What does the simile suggest?", "It was loud and quick", "It was silent", "It was sad and slow", "It was cold", "Rain on a tin roof makes loud, fast sounds."],
+["Unseen Prose & Poetry", "“Grandfather’s hands were maps of every farm he had cleared.” What does this suggest?", "A long life of hard work", "Skill at drawing", "A love of travel", "Poor health from birth", "The lines on his hands tell the story of his work."],
+["Unseen Prose & Poetry", "“No light, no song, no footstep on the stair.” The mood of this line is ______.", "lonely", "joyful", "playful", "proud", "The repeated “no” shows that the place is empty."],
+["Unseen Prose & Poetry", "“‘I am not afraid,’ said Kwaku, and his knees knocked together.” What does the writer show?", "Kwaku is hiding his fear", "Kwaku is dancing", "Kwaku is brave and calm", "Kwaku is angry", "His body shows the opposite of his words."],
+["Unseen Prose & Poetry", "“The road swallowed the last lorry, and the village was left with its dust.” What does “swallowed” suggest?", "The lorry went out of sight", "The road was flooded", "The lorry was eaten", "The village was destroyed", "It is personification: the road seems to take the lorry in."],
+["Unseen Prose & Poetry", "“Rise, tired hands; the seed will not wait.” The speaker’s tone is ______.", "urging", "mocking", "bored", "frightened", "The command and the reason push the listener to act."]],
 crs:[
 ["Old Testament", "On which day did God rest, according to Genesis?", "The seventh day", "The sixth day", "The first day", "The third day", "God finished his work and rested on the seventh day."],
 ["Old Testament", "Who was asked by God to sacrifice his son Isaac?", "Abraham", "Jacob", "Moses", "Noah", "God provided a ram in place of Isaac (Genesis 22)."],
@@ -2753,6 +2890,7 @@ addEventListener('popstate',()=>{
   if(backing){backing=false;if(view!=='home'&&!inside())history.pushState({inside:1},'');return}
   if(H.el.open){H.el.close();if(view!=='home')history.pushState({inside:1},'');return}
   if(view==='paper'){history.pushState({inside:1},'');view='subject';render();document.getElementById('papers')?.scrollIntoView();return}
+  if(view==='revise'){history.pushState({inside:1},'');view='subject';render();scrollTo(0,0);return}
   if(view!=='home'){if(S.sess?.mode==='sprint')S.sess=null;save();view='home';ask=false;render();scrollTo(0,0)}
 });
 function start(mode,topic){
@@ -2838,6 +2976,8 @@ function paperPlace(){const b=app.querySelector('.rbox.wide'),x=paperList(PP.s)[
 addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.z=0;PP.turn=side();render()}});
 
 /* ---------- screens ---------- */
+let RV='';
+const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
 const V={
 paper:paperView,
 check:checkView,
@@ -2866,6 +3006,7 @@ subject(){
   <div class="wrap col has-nav">
     <div class="modes">
       <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
+      ${cards(s).length>9?`<button data-revise=""><b>Revise key points</b><span>${cards(s).length} cards. Read, remember, then tap to check.</span></button>`:''}
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
@@ -2874,6 +3015,16 @@ subject(){
     <div class="gap"><h2>Topics</h2><p class="soft">Follows the WASSCE syllabus. Tap a topic to practise it.</p></div>
     <div>${Object.entries(OUTLINE[s]).map(([t,sub])=>topicRow([t,...rec(s,t)],!has.includes(t),sub)).join('')}</div>
     ${papers(s)}
+  </div>${nav('')}`},
+revise(){
+  const s=S.subj,all=cards(s),ts=topics(s).filter(t=>all.some(x=>x[0]===t));
+  const t=ts.includes(RV)?RV:ts[0],list=all.filter(x=>x[0]===t),sub=OUTLINE[s][t],nx=ts[ts.indexOf(t)+1];
+  return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Revise</h1><button class="sec" data-go="subject">Back</button></div><p class="soft">${SUBJ[s]}. Say the answer first, then tap the card.</p></div></header>
+  <div class="wrap narrow col has-nav">
+    <label class="pickt">Topic<select id="rvt">${ts.map(x=>`<option ${x===t?'selected':''}>${esc(x)}</option>`).join('')}</select></label>
+    ${sub?`<p class="soft">${esc(sub)}</p>`:''}
+    <div class="cards">${list.map(x=>`<details class="kc"><summary>${esc(x[1])}</summary><p><b>${esc(x[2])}</b></p><p>${esc(x[6])}</p></details>`).join('')}</div>
+    <div class="row"><button class="pri" data-topic="${esc(t)}">Practise this topic</button>${nx?`<button class="sec" data-revise="${esc(nx)}">Next topic</button>`:''}</div>
   </div>${nav('')}`},
 papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><p class="soft">Real WASSCE papers by year, on WAEC’s own free site.</p></div></header>
   <div class="wrap col has-nav"><p>Choose a subject, then a year.</p><div class="subs">${Object.keys(SUBJ).filter(s=>PAPERS[s]).map(s=>{const y=PAPERS[s][1].split(' ').map(v=>v.slice(0,4));return`<button class="sub" data-papers="${s}"><span class="mono" aria-hidden="true">${MONO[s]}</span><span>${SUBJ[s]}<br><small>${y.length} papers, ${y.at(-1)} to ${y[0]}</small></span></button>`}).join('')}</div>
@@ -3042,6 +3193,7 @@ app.addEventListener('click',e=>{
   else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
   else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.revise!==undefined){RV=d.revise;go('revise')}
   else if(d.papers){S.subj=d.papers;save();go('subject');document.getElementById('papers')?.scrollIntoView()}
   else if(d.prog){const y=scrollY;S.prog=S.prog===d.prog?'':d.prog;save();render();scrollTo(0,y);app.querySelector(`[data-prog=${d.prog}]`)?.focus({preventScroll:true})}
   else if(d.subj){S.subj=d.subj;save();go('subject')}
@@ -3055,6 +3207,7 @@ app.addEventListener('click',e=>{
     if(x.mode!=='mock')mark(q,+d.pick===q.c);
     save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
 });
+app.addEventListener('change',e=>{if(e.target.id==='rvt'){RV=e.target.value;render();document.getElementById('rvt').focus({preventScroll:true})}});
 // a topic's questions are drawn only when the teacher opens it
 app.addEventListener('toggle',e=>{const d=e.target,t=d.dataset?.group;if(!t||!d.open||view!=='check')return;
   app.querySelectorAll('details[data-group][open]').forEach(o=>{if(o!==d)o.open=false});chkOpen=t;
