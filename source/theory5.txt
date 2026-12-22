@@ -1,0 +1,114 @@
+#picture
+=Drawing & Perspective|This question is about perspective.
+a|Explain linear perspective and aerial perspective.|Linear perspective uses lines that meet at a vanishing point to show depth @2|Aerial perspective uses paler colours and less detail to show distance @2
+b|Define horizon line and vanishing point.|Horizon line: the line at the viewer’s eye level @1|Vanishing point: the point where parallel lines seem to meet @1
+c|State three other ways to show depth in a picture.|Make distant objects smaller @1|Let near objects overlap far ones @1|Place distant objects higher on the picture @1
+=Colour|This question is about colour.
+a|Name the primary and secondary colours.|Primary: red, yellow and blue @1|Secondary: orange, green and violet @1
+b|Explain tint, shade and complementary colours.|Tint: a colour with white added @1|Shade: a colour with black added @1|Complementary: colours opposite on the colour wheel @1
+c|State the Ghanaian meaning of white, red, black and gold.|White: joy, victory and purity @1|Red: danger, or the loss of a close relative @1|Black: mourning, or age and maturity @1|Gold: wealth and royalty @1
+=Collage, Mosaic & Marquetry|You are asked to make a mosaic for the school entrance.
+a|What is a mosaic?|A picture made from small pieces of hard material fixed on a surface @2
+b|List four materials or tools you need.|Broken tiles, glass or stones @1|Cement or strong adhesive @1|Tile cutter or pliers @1|Board or prepared wall @1
+c|Describe the steps.|Make a sketch and enlarge it on the surface @1|Sort and cut the pieces by colour @1|Fix the pieces with small gaps @1|Fill the gaps with grout and clean the surface @1
+#textiles
+=Dyeing|A student wants to make tie-dye cloth.
+a|List four materials or tools.|White cotton cloth @1|Dye with its chemicals @1|Raffia, thread or rubber bands @1|Basin, gloves and stirring stick @1
+b|Describe the process.|Wash the cloth to remove starch @1|Fold or tie the cloth tightly in the chosen pattern @1|Prepare the dye bath and dip the cloth, turning it @1|Remove, let the colour develop in air, untie, rinse and dry in the shade @2
+c|State three safety rules.|Wear gloves, apron and nose mask @1|Work where there is good air flow @1|Do not use cooking pots for dyeing, and dispose of dye safely @1
+=Weave Design|This question is about basic weaves.
+a|Describe plain, twill and satin weaves.|Plain: each weft goes over one warp and under the next @1|Twill: the interlacing moves one step each row and gives diagonal lines @1|Satin: long warp floats give a smooth, shiny surface @1
+b|Give one use of each.|Plain: calico or shirts @1|Twill: jeans or uniforms @1|Satin: dresses or linings @1
+c|State the function of the shuttle, reed and heddles.|Shuttle: carries the weft @1|Reed: spaces the warp and beats up the weft @1|Heddles: raise and lower the warp @1
+=Fibres|This question is about fibres.
+a|Classify cotton, wool, nylon, viscose, silk and flax.|Natural cellulose: cotton and flax @1|Natural protein: wool and silk @1|Man-made: viscose is regenerated and nylon is synthetic @1
+b|Describe the burning test for cotton, wool and nylon.|Cotton burns quickly, smells of burning paper and leaves soft grey ash @1|Wool burns slowly, smells of burning hair and leaves a black bead that crushes @1|Nylon melts and leaves a hard bead @1
+c|State three properties of cotton that make it good for school uniforms.|It is strong @1|It absorbs sweat and is cool @1|It can be washed often and ironed hot @1
+#ceramics
+=Clay & Raw Materials|This question is about clay.
+a|State three differences between primary and secondary clay.|Primary clay is found where it formed, and secondary clay has been carried away @1|Primary clay is purer and whiter @1|Secondary clay is finer and more plastic @1
+b|Describe how to prepare dug clay for use.|Dry it and break it into small pieces @1|Soak it in water to form slip @1|Sieve it to remove stones and roots @1|Dry it to a plastic state, then wedge and store it covered @1
+c|A tile is 20 cm long when wet and 18 cm after drying. Calculate the percentage shrinkage.|(20 − 18) ÷ 20 × 100 @1|10% @1
+=Drying & Firing|This question is about firing pots.
+a|Distinguish between bisque firing and glost firing.|Bisque is the first firing and makes clay hard but porous @1|Glost is the firing that melts the glaze @1
+b|State four causes of pots cracking or bursting in firing.|Pots are not fully dry @1|Air pockets or stones are in the clay @1|Heat rises too fast at first @1|Walls are too thick or uneven, or cooling is too fast @1
+c|State three advantages of kiln firing over open firing.|Temperature can be controlled @1|Higher temperatures are reached @1|Pots are protected from wind and fewer break @1
+=Forming Methods|This question is about making pots.
+a|Describe how to make a pot by coiling.|Make a flat base @1|Roll even coils @1|Score, add slip and place each coil on the one below @1|Join the coils inside and outside, then smooth and dry slowly @1
+b|Explain why plaster is used for slip-casting moulds.|It is porous and absorbs water from the slip, so a wall of clay forms @2
+c|Name three methods of decorating a leather-hard pot.|Incising @1|Sgraffito or inlay @1|Burnishing or sprigging @1
+#sculpture
+=Carving|This question is about wood carving.
+a|Name four carving tools and the use of each.|Mallet: strikes the chisel @1|Gouge: scoops out wood @1|Flat chisel: makes flat cuts @1|Adze: does rough shaping @1
+b|Describe the steps in carving a figure in the round.|Make sketches and a small model @1|Choose a seasoned block and mark the outline @1|Rough out the main shape @1|Carve the details, smooth with sandpaper and polish @2
+c|State two safety rules.|Keep both hands behind the cutting edge @1|Clamp the work and use sharp tools @1
+=Casting|This question is about lost-wax casting.
+a|Describe the lost-wax process.|Make the model in wax with runners and vents @1|Cover it with fine clay, then coarser clay, and dry @1|Heat the mould so that the wax runs out @1|Pour in molten metal and let it cool @1|Break the mould, cut off the runners and clean the cast @1
+b|State two advantages and one disadvantage.|It gives fine detail @1|Complex shapes and undercuts can be cast @1|The mould is destroyed, so each mould gives only one cast @1
+c|Name two groups in West Africa known for this method.|The Asante with gold-weights @1|Benin or Ife in Nigeria @1
+=Modelling|This question is about modelling in clay.
+a|Distinguish between modelling and carving.|Modelling adds and shapes soft material @1|Carving removes material from a hard block @1
+b|What is an armature, and why is it used?|It is a framework inside the model @1|It supports the weight and stops the figure from falling @1
+c|State four things to do so that a clay head fires safely.|Wedge the clay to remove air @1|Hollow it to an even thickness @1|Make a small hole for air and steam @1|Dry it slowly and completely @1
+#leather
+=Tanning|This question is about making leather.
+a|What is tanning?|Changing raw hide or skin to leather that does not rot, using a tanning material @2
+b|Describe the stages from raw skin to tanned leather.|Soak in water to clean and soften @1|Put in lime and remove the hair @1|Scrape off the flesh and remove the lime @1|Put in tanning liquid until it passes through @1|Wash, oil, stretch and dry @1
+c|State two differences between vegetable and chrome tanning.|Vegetable tanning uses plant tannin and chrome tanning uses chromium salts @1|Vegetable tanning is slow and chrome tanning is fast @1
+=Construction|A student is to make a simple leather purse.
+a|List five tools.|Knife or shears @1|Steel rule @1|Revolving punch @1|Awl @1|Needles, or a pricking wheel @1
+b|Describe the steps.|Make the design and paper template @1|Lay the template on the leather and cut out the parts @1|Decorate, skive the edges and glue the parts @1|Punch holes, stitch or thong, and fix the fastener @1|Finish the edges and polish @1
+c|Why is skiving done?|To thin the edges so that they fold and join without being bulky @2
+=Decoration|This question is about decorating leather.
+a|Describe three methods of decorating leather.|Tooling: pressing lines on damp leather with a tool @1|Pyrography: burning a design with a hot point @1|Appliqué: sticking or sewing on cut shapes @1
+b|State four ways to care for leather goods.|Clean with a soft cloth @1|Polish or cream them often @1|Keep them away from water and strong heat @1|Store them in a cool, dry place @1
+#basketry
+=Preparing Materials|This question is about cane and straw.
+a|Describe how cane is prepared for weaving.|Sort it by thickness and quality @1|Split or scrape it if needed @1|Soak it in water until it bends easily @1|Keep it damp in a cloth while you work @1
+b|State three ways to store materials well.|Dry them before storage @1|Keep them off the floor in an airy, dry place @1|Treat them against insects @1
+c|State two ways to protect the source of cane.|Cut only mature canes and replant @1|Prevent bush burning @1
+=Weaving & Construction|This question is about making a round basket.
+a|Name four tools.|Side cutters @1|Bodkin @1|Rapping iron @1|Round-nose pliers or knife @1
+b|Describe the stages.|Make the base and open out the stakes @1|Insert side stakes and bend them up @1|Weave the sides, pressing the rows close @1|Finish with a border, trim the ends and varnish @1
+c|Distinguish between randing and waling.|Randing uses one weaver in front of one stake and behind the next @1|Waling uses three or more weavers and is stronger @1
+=Business & Exhibition|A weaver makes 20 baskets. Straw costs GH₵200, dye GH₵60, labour GH₵300 and rent GH₵40.
+a|Calculate the total cost and the cost of one basket.|200 + 60 + 300 + 40 = GH₵600 @1|600 ÷ 20 = GH₵30 @1
+b|Find the selling price of one basket at 40% profit.|40% of 30 = GH₵12 @1|30 + 12 = GH₵42 @1
+c|State four things to do when planning an exhibition.|Choose a theme, date and place @1|Select and label the works @1|Prepare a budget and invite people @1|Arrange display, lighting and security @1
+#jewellery
+=Metals & Alloys|This question is about metals.
+a|What is an alloy? Give two reasons for alloying gold.|A mixture of two or more metals @1|To make it harder @1|To change its colour or reduce the cost @1
+b|A ring weighs 8 g and is 18 carat gold. Calculate the mass of pure gold.|8 × 18 ÷ 24 @1|6 g @1
+c|Define malleability and ductility.|Malleability: can be beaten into sheets @1|Ductility: can be drawn into wire @1
+=Joining|This question is about soldering a ring.
+a|Name four materials or tools.|Solder @1|Flux such as borax @1|Torch @1|Tweezers and a soldering block @1
+b|Describe the process.|File the ends so that they meet closely @1|Clean the joint and apply flux @1|Place the solder and heat the whole ring evenly until it flows @1|Cool, pickle in dilute acid, rinse, file and polish @1
+c|State three safety measures.|Keep a fire extinguisher near and tie back hair @1|Work with good ventilation @1|Wear goggles and add acid to water, not water to acid @1
+=Beads of Ghana|This question is about powder-glass beads.
+a|Describe how they are made.|Collect, wash and sort bottles by colour @1|Pound and sieve the glass to powder @1|Fill clay moulds and put a cassava stalk in the centre for the hole @1|Fire until the glass melts together, then cool @1|Wash, polish and string the beads @1
+b|State three uses of beads in Ghana.|As body ornament @1|In ceremonies such as Dipo and naming @1|To show wealth or status, or as gifts and souvenirs @1
+#fisheries
+=Pond Construction|A farmer wants to build a fish pond.
+a|State five factors to consider in choosing the site.|A good supply of clean water @1|Clay soil that holds water @1|Gentle slope for draining @1|Nearness to market and road @1|Safety from floods, pollution and theft @1
+b|A pond is 25 m by 20 m and the stocking rate is 4 fish per m². How many fingerlings are needed?|Area = 500 m² @1|500 × 4 = 2,000 @1
+c|State three things to do before stocking.|Lime the pond @1|Fill it with screened water @1|Add fertiliser and wait for plankton to grow @1
+=Water Quality|This question is about water in ponds.
+a|State four conditions that reduce oxygen in a pond.|Too many fish @1|Too much feed or manure @1|High temperature @1|Rotting plants or algae @1
+b|State two signs of low oxygen and two actions to take.|Fish gasp at the surface @1|Fish gather at the inlet or stop eating @1|Add fresh water or use an aerator @1|Stop feeding and reduce the number of fish @1
+=Processing & Marketing|This question is about fish preservation.
+a|Give three reasons for preserving fish.|To prevent spoilage @1|To have fish all year @1|To make transport and sale easier @1
+b|Explain how smoking, salting and freezing preserve fish.|Smoking removes water and adds substances that slow bacteria @1|Salting draws out water so that bacteria cannot grow @1|Freezing is too cold for bacteria to grow @1
+c|State three signs of spoilt fish.|Bad smell @1|Sunken, cloudy eyes and pale or brown gills @1|Soft flesh that stays dented @1
+#forestry
+=Deforestation & Reforestation|This question is about loss of forests.
+a|State four causes of deforestation in Ghana.|Farming by clearing forest @1|Illegal logging @1|Mining @1|Bush fires or fuelwood collection @1
+b|State four effects.|Soil erosion @1|Loss of wildlife @1|Drying of rivers @1|Change of climate or less rainfall @1
+c|State three ways to control it.|Plant trees @1|Enforce forest laws @1|Educate people and use other fuels such as LPG @1
+=Nursery Practice|This question is about raising tree seedlings.
+a|State four factors in choosing a nursery site.|Water supply @1|Level or gently sloping land @1|Good, well-drained soil @1|Easy to reach and safe from animals @1
+b|Describe how seedlings are raised in polythene bags.|Fill bags with topsoil, sand and manure @1|Treat the seeds and sow them @1|Water, shade, weed and control pests @1|Harden off before planting out @1
+c|Calculate the number of seedlings for 2 hectares at 4 m × 4 m.|20,000 ÷ 16 @1|1,250 @1
+=Mushrooms & Beekeeping|This question is about earning income from the forest.
+a|State four benefits of beekeeping.|Honey for food and sale @1|Wax for candles and polish @1|Pollination of crops @1|Jobs and less cutting of trees @1
+b|State three factors in placing beehives.|Near flowers and clean water @1|Shaded and quiet @1|Away from houses, schools and roads @1
+c|Describe three steps in growing oyster mushrooms.|Compost and bag the sawdust @1|Sterilise the bags, cool them and add spawn @1|Keep them in the dark until white, then open them in a cool, moist house @1

@@ -30,9 +30,11 @@ const PAPERS={
  elec:['Applied/Applmain.html','2021:Appl230mc 2019:Appl228mc 2018:Appl227mc 2017:Appl226mc 2016:Appl225mc 2015:Appl224mc','7,7,7,7,7,7'],
  electron:['Electronics/electmain.html','2023:Elect240mc 2022:Elect235mc 2021:Elect233mc 2019:Elect228mc 2017:Elect226mc 2016:Elect225mc 2015:Elect224mc','7,7,7,7,6,6,7'],
  auto:['Auto/Automain.html','2023:Auto240mc 2020:Auto230mc 2018:Auto227mc 2017:Auto226mc 2016:Auto225mc','5,5,4,5,5'],
- animal:['AHusbandry/AHusbandrymain.html','2023:AHusbandry240mc 2022:AHusbandry235mc 2021:AHusbandry230mc 2018:AHusbandry227mc 2017:AHusbandry226mc 2016:AHusbandry225mc 2015:AHusbandry224mc','6,6,6,6,6,6,6']};
+ animal:['AHusbandry/AHusbandrymain.html','2023:AHusbandry240mc 2022:AHusbandry235mc 2021:AHusbandry230mc 2018:AHusbandry227mc 2017:AHusbandry226mc 2016:AHusbandry225mc 2015:AHusbandry224mc','6,6,6,6,6,6,6'],
+ fisheries:['Fisheries/Fishmain.html','2023:Fish240mc 2022:Fish235mc 2021:Fish230mc 2019:Fish228mc 2018:Fish227mc 2017:Fish226mc 2016:Fish225mc 2014:Fish223mc','6,6,6,6,6,6,6,6o'],
+ leather:['Leather/Leathermain.html','2023:Leather240mc 2022:Leather235mc 2021:Leather230mc 2019:Leather228mc 2018:Leather227mc 2017:Leather226mc 2016:Leather225mc 2015:Leather224mc 2014:Leather223mc','6,6,6,6,6,6,6,6,4o']};
 const GHREPORT='https://waecgh.org/chief-examiners-report/';
-const ALIAS={elec:'Basic Electricity',electron:'Basic Electronics',emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
+const ALIAS={leather:'Leather Goods Manufacturing and Repairs',elec:'Basic Electricity',electron:'Basic Electronics',emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
 // WAEC's pages open inside the app's reader on the live site. Where another site cannot be shown in the page, the year is a plain link.
 const READER=/github\.io$|^localhost$/.test(location.hostname);
 const paperList=s=>{const[p,y,q]=PAPERS[s],dir=WAEC+p.split('/')[0]+'/',c=q.split(',');return y.split(' ').map((x,i)=>{const[year,f]=x.split(':'),m=c[i].match(/^(?:(.+)\*)?(\d+)(o?)$/);return{year,n:+m[2],old:!!m[3],main:dir+f+'.html',at:k=>k?dir+(m[1]||f.replace(/c$/,'q'))+k+'.html':dir+f+'.html'}})};

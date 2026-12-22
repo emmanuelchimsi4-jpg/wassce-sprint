@@ -388,3 +388,106 @@ Vegetables|Nursery; beds; tomato, onion, cabbage and carrot; cropping patterns
 Pests, Diseases & Weeds|Common pests and diseases; weed control; safe use of chemicals
 Ornamentals & Landscaping|House plants; lawns; hedges; design principles
 Harvesting & Marketing|Maturity; storage; grading; quality; farm enterprises
+#picture
+Vocation & Artists|Importance of picture making; careers; Ghanaian artists
+Design & Composition|Elements and principles; types and qualities of good composition
+Drawing & Perspective|Tools; types of drawing; linear and aerial perspective; illustration
+Colour|Colour wheel; mixing; harmonies; psychology and symbolism
+Painting|Media, tools and techniques; styles; care of materials
+Printmaking|Relief, intaglio, serigraphy and pyrography
+Collage, Mosaic & Marquetry|Collage, mosaic, montage, appliqué and marquetry
+Murals & Body Art|Fresco, frieze and relief murals; body decoration in Ghana
+History of Painting|Prehistoric art to modern movements
+Digital Painting|Hardware; software; layers and file types
+Exhibition & Business|Portfolio; mounting; museums; costing and pricing
+#textiles
+Introduction & Careers|Meaning and importance; careers; Ghanaian textiles and culture
+Fibres|Classification; properties; identification; processing
+Yarns|Spinning; twist; ply; fancy yarns; blends; yarn numbers
+Weave Design|Point paper; plain, twill, satin and sateen weaves
+Looms & Weaving|Types and parts of looms; warping; motions; traditional weaving
+Other Fabrics|Knitting, crocheting, tapestry and non-woven fabrics
+Dyeing|Dyes; mordants; tie-dye and batik
+Printing|Block, screen, roller, discharge and resist printing; adinkra
+Finishing & Care|Mechanical and chemical finishes; care of fabrics
+Textile Calculations & Business|Yarn weight and cost; pricing; exhibition; safe studio practice
+#ceramics
+Scope & Pottery in Ghana|Meaning; uses; careers; pottery centres and artists
+Clay & Raw Materials|Formation; kinds; plasticity; shrinkage; testing and preparation
+Tools & Equipment|Hand tools; wheel; pug mill; ball mill; kilns; care
+Forming Methods|Pinching, coiling, slab, throwing, casting and pressing
+Decoration|Incising, sgraffito, slip trailing, sprigging, inlay and stamping
+Drying & Firing|Stages of drying; bisque and glost firing; open firing and kilns; faults
+Glazes|Composition; oxides; application; defects
+Studio Safety & Environment|Dust; harmful materials; land reclamation; saving energy
+Business & Exhibition|Small industry; costing; packaging; exhibition and museums
+#sculpture
+Scope & History|Meaning; types; careers; African and world sculpture
+Materials|Wood, stone, clay, metal, plaster, cement and fibreglass
+Tools & Equipment|Carving, modelling, casting and construction tools; care
+Carving|Subtractive method; relief and in the round; process
+Modelling|Additive method; armature; hollowing; building up
+Casting|Moulds; lost-wax; slip and sand casting; undercuts
+Construction & Assemblage|Joining; welding; found objects; mobiles and stabiles
+Finishing & Lettering|Decoration; polishing; patina; lettering
+Safety & Studio|Protective clothing; hazards; storage
+Appreciation & Business|Criticism; portfolio; costing; exhibition; museums
+#leather
+Scope & Uses|Meaning; history; uses; centres; careers
+Hides, Skins & Structure|Hides, skins and kips; layers; faults
+Tanning|Pre-tanning; vegetable, chrome and oil tanning; after-tanning
+Materials|Types of leather; adhesives; threads; dyes; fittings
+Tools & Equipment|Cutting, marking, punching and stitching tools; care
+Designing & Patterns|Idea development; templates; laying out; cutting
+Construction|Skiving; stitching; thonging; gluing; seams
+Decoration|Tooling; embossing; appliqué; pyrography; marbling; dyeing
+Finishing & Care|Edges; polishing; storage; care of leather goods
+Business & Exhibition|Costing; packaging; portfolio; exhibition
+#basketry
+Scope & Importance|Meaning; areas of basketry; social, cultural and economic uses; careers
+History & Centres|Origin of basketry; basketry centres in Ghana
+Materials|Natural and synthetic; pliable and rigid materials
+Preparing Materials|Harvesting, splitting, soaking, dyeing, storing and preserving
+Tools|Cutting, piercing, shaping and measuring tools; care and safety
+Weaving & Construction|Bases, stakes and weavers; types of weave; frames
+Coiling, Plaiting & Macramé|Coiled work; mats and hats; knots
+Design|Elements and principles; colour symbolism; idea development
+Decoration & Finishing|Colour, borders, trimming, singeing and varnishing
+Sustainable Basketry|Replanting; competition from plastics; cooperatives
+Business & Exhibition|Business plan; costing; packaging; exhibition
+#jewellery
+Scope & Importance|Types and uses; careers; ethics
+History & Symbolism|African and Ghanaian jewellery; symbols; centres
+Metals & Alloys|Precious and base metals; carat; alloys
+Gemstones & Other Materials|Stones; beads; shells, bone, seeds and wood
+Tools & Equipment|Cutting, holding, forming, heating and measuring tools
+Making Processes|Annealing, drawing, sawing, forming and casting
+Joining|Soldering, flux, pickling, riveting and findings
+Decoration & Finishing|Repoussé, engraving, filigree, enamelling and polishing
+Beads of Ghana|Krobo powder-glass beads; stringing; uses
+Workshop & Safety|Layout; fire, acids and fumes; care of tools
+Business & Sustainability|Costing; hallmarking; packaging; responsible mining
+#fisheries
+Fisheries & the Economy|Meaning; types of fisheries; importance; careers
+Fish Biology|External parts; body systems; feeding; reproduction
+Aquatic Environments|Marine, brackish and fresh water; food chain; seasons
+Fishing Gear & Crafts|Nets, hooks and traps; canoes and boats; care
+Pond Construction|Site selection; soil; parts of a pond; types of culture
+Water Quality|Oxygen, temperature, pH, turbidity; liming and fertilising
+Stocking & Breeding|Culture species; hatchery; stocking density
+Feeding & Growth|Natural and artificial feed; feed conversion; sampling
+Fish Health|Diseases, parasites and predators; prevention
+Processing & Marketing|Spoilage; smoking, drying, salting and freezing; marketing
+Management & Conservation|Laws; mesh size; closed season; pollution
+#forestry
+Forests & Forestry|Meaning; importance; careers; parts of a tree
+Ecological Zones|Vegetation zones of Ghana; factors; forest layers
+Wildlife|Importance; national parks; endangered species; conservation
+Deforestation & Reforestation|Causes; effects; control; natural and artificial regeneration
+Nursery Practice|Site; seed treatment; potting; care of seedlings
+Plantations & Agroforestry|Planting; spacing; tending; taungya
+Forest Mensuration|Diameter, height, volume; instruments; sampling
+Timber Harvesting|Felling; logging; log marks; safety
+Timber & Non-Timber Products|Seasoning; processing; non-timber forest products; marketing
+Policy & Institutions|Forestry Commission; land ownership; reserves; laws
+Mushrooms & Beekeeping|Growing mushrooms; keeping bees; harvesting and marketing
