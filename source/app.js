@@ -62,6 +62,7 @@ const go=v=>{view=v;ask=false;
 addEventListener('popstate',()=>{
   if(backing){backing=false;if(view!=='home'&&!inside())history.pushState({inside:1},'');return}
   if(H.el.open){H.el.close();if(view!=='home')history.pushState({inside:1},'');return}
+  if(view==='paper'){history.pushState({inside:1},'');view='subject';render();document.getElementById('papers')?.scrollIntoView();return}
   if(view!=='home'){if(S.sess?.mode==='sprint')S.sess=null;save();view='home';ask=false;render();scrollTo(0,0)}
 });
 function start(mode,topic){
@@ -121,8 +122,24 @@ function checkView(){
     <h2 class="gap">Send your result</h2><div class="work" id="chksend">${chkSend(s)}</div></div>${nav('')}`;
 }
 
+/* ---------- past paper reader ---------- */
+let PP={s:'',i:0,n:1,z:0};
+function paperView(){
+  const L=paperList(PP.s),x=L[PP.i],w=innerWidth;
+  // WAEC's older pages are 800 px wide: start at the question, enlarged so that its column fills the screen
+  const z=PP.z||Math.max(.5,w/655),box=navigator.onLine===false?'<p class="msg">You are offline. Past papers come from WAEC’s website, so turn on your data and open this year again.</p>'
+    :`<p class="msg">Opening the paper from WAEC’s website…</p>${x.old?`<div style="width:${Math.max(w,816*z)}px;height:${2200*z}px"><iframe title="WAEC ${SUBJ[PP.s]} ${x.year}" src="${x.at(PP.n)}" sandbox="allow-scripts allow-same-origin allow-popups" style="width:816px;height:2200px;transform:scale(${z})"></iframe></div>`:`<iframe title="WAEC ${SUBJ[PP.s]} ${x.year}" src="${x.at(PP.n)}" sandbox="allow-scripts allow-same-origin allow-popups" style="width:100%;height:100%"></iframe>`}`;
+  return`<div class="reader"><div class="rtop"><button class="sec" data-pp="back" aria-label="Back to ${SUBJ[PP.s]}">Back</button><b>${SUBJ[PP.s]} ${x.year}</b><a class="b sec" target="_blank" rel="noopener" href="${x.at(PP.n)}">WAEC site</a></div>
+    ${x.n?`<div class="qs" role="group" aria-label="Questions">${Array.from({length:x.n},(_,k)=>`<button data-pp="${k+1}" ${PP.n===k+1?'aria-current="true"':''}>${k+1}</button>`).join('')}<button data-pp="0" ${PP.n===0?'aria-current="true"':''}>Comments</button></div>`:'<p class="qs soft">Use the numbers on WAEC’s page to move between questions.</p>'}
+    <div class="rbox ${x.old?'wide':''}" tabindex="0">${box}</div>
+    <div class="rfoot"><span>From WAEC’s website. © WAEC${x.old&&w<600?'. Turn your phone sideways for bigger text.':''}</span>${x.old?'<button class="sec" data-pp="out" aria-label="Smaller">−</button><button class="sec" data-pp="in" aria-label="Bigger">+</button>':''}${x.n&&PP.n<x.n?'<button class="pri" data-pp="next">Next</button>':''}</div></div>`;
+}
+function paperPlace(){const b=app.querySelector('.rbox.wide');if(b){const z=PP.z||Math.max(.5,innerWidth/655);b.scrollLeft=142*z;b.scrollTop=(PP.n?158:120)*z}app.querySelector('.qs [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'})}
+addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.z=0;render()}});
+
 /* ---------- screens ---------- */
 const V={
+paper:paperView,
 check:checkView,
 home(){
   const d=S.days[day()]||[0,0],k=streak(),x=S.sess;
@@ -221,7 +238,7 @@ progress(){
   </div>${nav('progress')}`}
 };
 function render(){
-  clearInterval(tick);app.innerHTML=V[view]();
+  clearInterval(tick);app.innerHTML=V[view]();document.body.classList.toggle('full',view==='paper');if(view==='paper')paperPlace();
   const x=S.sess,c=document.getElementById('clock');
   if(view==='quiz'&&x?.end){const f=()=>{const s=Math.max(0,Math.ceil((x.end-Date.now())/1000));if(c)c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};tick=setInterval(f,500);f()}
 }
@@ -313,7 +330,11 @@ const ACT={
 };
 app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
-  if(d.v!==undefined){const k=b.closest('[data-k]').dataset.k,v=+d.v;if(S.chk[k]===v)delete S.chk[k];else S.chk[k]=v;save();
+  if(d.paper){PP={s:S.subj,i:+d.paper,n:0,z:0,w:innerWidth};if(paperList(PP.s)[PP.i].n)PP.n=1;go('paper')}
+  else if(d.pp){const k=d.pp,w=innerWidth;
+    if(k==='back'){go('subject');document.getElementById('papers')?.scrollIntoView()}
+    else{if(k==='in'||k==='out')PP.z=Math.min(2.5,Math.max(.35,(PP.z||Math.max(.5,w/655))*(k==='in'?1.25:.8)));else PP.n=k==='next'?PP.n+1:+k;render()}}
+  else if(d.v!==undefined){const k=b.closest('[data-k]').dataset.k,v=+d.v;if(S.chk[k]===v)delete S.chk[k];else S.chk[k]=v;save();
     b.parentNode.querySelectorAll('button').forEach(e=>{const on=S.chk[k]===+e.dataset.v;e.className=on?'pri':'sec';e.setAttribute('aria-pressed',on)});
     const g=BANK[chkS].filter(x=>x[0]===chkOpen);b.closest('details').querySelector('summary .soft').textContent=`${g.filter(x=>S.chk[ck(chkS,x)]!==undefined).length} of ${g.length}`;
     document.getElementById('chkn').textContent=chkCount(chkS);document.getElementById('chksend').innerHTML=chkSend(chkS)}

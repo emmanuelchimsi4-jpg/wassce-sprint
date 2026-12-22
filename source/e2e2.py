@@ -5,8 +5,8 @@ src=open('out/index.html').read();i=src.rindex('}\n</script>')
 probe=src[:i]+"globalThis.T={GENS,BANK,SUBJ,PROG,MOCK,OUTLINE,PAPERS,MONO,build,makeSet,topics,lookup,HELP,oneFrom,FACTS};"+src[i:]
 U='http://localhost:8124/'
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);c=b.new_context(viewport={'width':375,'height':760},device_scale_factor=1);g=c.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)));g.on('console',lambda m:er.append(m.text) if m.type=='error' else None)
-    g.route('**/probe',lambda r:r.fulfill(body=probe,content_type='text/html'));g.goto(U+'probe')
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);c=b.new_context(viewport={'width':375,'height':760},device_scale_factor=1);g=c.new_page();er=[];g.on('pageerror',lambda e:er.append(str(e)));g.on('console',lambda m:er.append(m.text) if m.type=='error' and 'ERR_' not in m.text and 'waeconline' not in m.text and '403' not in m.text else None)
+    g.route('**waeconline**',lambda r:r.fulfill(body='<table width=800 height=900 bgcolor=#ccd><tr><td>WAEC header<td>Question 1 text</table>',content_type='text/html'));g.set_default_timeout(15000);g.route('**/probe',lambda r:r.fulfill(body=probe,content_type='text/html'));g.goto(U+'probe')
     print(g.evaluate('''()=>{const bad={};let helped=0;for(const s in T.SUBJ){if(!T.MONO[s])bad['mono'+s]=1;
       for(const t in T.GENS[s])for(let i=0;i<1500;i++){const r=T.GENS[s][t](),q=T.build(s,t,r);if(q.o.length!==4||new Set(q.o).size!==4||q.c<0||/NaN|undefined|Infinity/.test(JSON.stringify(r)))bad[s+t]=JSON.stringify(q)}
       const c=new Set;for(const x of T.BANK[s]){const k=x[1]+x[2];if(c.has(k))bad['dup '+k]=1;c.add(k);if(x.length!==7||new Set(x.slice(2,6)).size!==4)bad[x[1]]='opts';
@@ -46,7 +46,7 @@ with sync_playwright() as p:
     g.click('summary >> nth=1');g.wait_for_timeout(200);assert g.locator('details[open]').count()==1;g.click('.hero [data-check]');g.screenshot(path='a10.png');assert '2 of' in g.inner_text('[data-check=crs]')
     for s in ['maths','physics','techdraw']:g.click(f'[data-check={s}]');w(s);g.click('.hero [data-check]')
     g.click('.hero [data-go=home]');g.wait_for_timeout(250);print('teacher page ok')
-    g.click('.nav [data-go=papers]');g.click('[data-papers=history]');assert g.locator('.years a').count()==11;g.click('.hero [data-go=home]');g.wait_for_timeout(250)
+    g.click('.nav [data-go=papers]');g.click('[data-papers=history]');assert g.locator('.years button').count()==11;g.click('.years button >> nth=-1');g.wait_for_timeout(300);w('paper');assert 'hist217' in g.get_attribute('iframe','src').lower();g.screenshot(path='a11.png');g.click('[data-pp=next]');assert g.get_attribute('iframe','src').endswith('q2.html');g.click('[data-pp=in]');g.click('[data-pp="0"]');assert g.get_attribute('iframe','src').endswith('mc.html');g.go_back();g.wait_for_timeout(300);assert g.locator('#papers').count() and not g.locator('.reader').count();g.click('.years button >> nth=0');g.wait_for_timeout(200);g.screenshot(path='a12.png');g.click('[data-pp=back]');g.click('.hero [data-go=home]');g.wait_for_timeout(250)
     g.click('[data-subj=english]');g.click('[data-start=mock]');g.wait_for_timeout(200);assert not g.locator('main [data-help]').count();g.go_back();g.wait_for_timeout(300);assert g.locator('text=You did not finish').count();g.click('[data-act=drop]')
     g.emulate_media(color_scheme='dark');g.screenshot(path='a7.png');g.set_viewport_size({'width':1200,'height':800});g.emulate_media(color_scheme='light');g.wait_for_timeout(200);g.screenshot(path='a8.png')
     g.goto(U);g.evaluate('navigator.serviceWorker.ready');g.reload();time.sleep(1);c.set_offline(True);sv.kill();g.reload();print('plays',plays,'offline',g.locator('h1').inner_text(),g.evaluate("document.fonts.check('16px \"Schibsted Grotesk\"')"),'errors',er);b.close()
