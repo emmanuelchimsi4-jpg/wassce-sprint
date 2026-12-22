@@ -49,5 +49,17 @@ with sync_playwright() as p:
     g.click('.nav [data-go=papers]');g.click('[data-papers=history]');assert g.locator('.years button').count()==11;g.click('.years button >> nth=-1');g.wait_for_timeout(300);w('paper');assert 'hist217' in g.get_attribute('iframe','src').lower();g.screenshot(path='a11.png');g.click('[data-pp=next]');assert g.get_attribute('iframe','src').endswith('q2.html');g.click('[data-pp=in]');g.click('[data-pp=turn]');g.wait_for_timeout(200);w('turned');g.screenshot(path='a13.png');g.click('[data-pp=turn]');g.click('[data-pp="0"]');assert g.get_attribute('iframe','src').endswith('mc.html');g.go_back();g.wait_for_timeout(300);assert g.locator('#papers').count() and not g.locator('.reader').count();g.click('.years button >> nth=0');g.wait_for_timeout(200);g.screenshot(path='a12.png');g.click('[data-pp=back]');g.click('.hero [data-go=home]');g.wait_for_timeout(250)
     g.click('[data-subj=english]');g.click('[data-start=mock]');g.wait_for_timeout(200);assert not g.locator('main [data-help]').count();g.go_back();g.wait_for_timeout(300);assert g.locator('text=You did not finish').count();g.click('[data-act=drop]')
     g.click('[data-subj=social]');g.screenshot(path='r0.png');g.click('[data-revise]');w('revise');assert g.locator('.kc').count()>3;g.click('.kc summary >> nth=0');g.click('.kc summary >> nth=2');g.wait_for_timeout(200);g.screenshot(path='r1.png');g.select_option('#rvt','Population');assert g.locator('.kc').count()>3;g.click('.row [data-revise]') if g.locator('.row [data-revise]').count() else None;g.go_back();g.wait_for_timeout(300);assert g.locator('.modes').count();g.click('[data-revise]');g.click('main [data-topic]');assert g.locator('.q').count();g.click('[data-act=leave]');g.wait_for_timeout(300);g.goto(U);g.click('[data-subj=social]');g.screenshot(path='r0.png');g.click('.hero [data-go=home]');g.wait_for_timeout(250);print('revise ok')
+    g.click('[data-subj=maths]');g.click('[data-revise]')
+    for v in g.eval_on_selector_all('#rvt option','e=>e.map(x=>x.value)'):
+        g.select_option('#rvt',v);assert g.locator('.rule').count(),v;w('rev '+v)
+    g.select_option('#rvt','Circle Theorems')
+    for _ in range(12):
+        if g.locator('#ex .fig').count():break
+        g.click('[data-ex]')
+    g.screenshot(path='r2.png',full_page=True);g.click('main [data-topic]')
+    for _ in range(10):
+        if g.locator('.fig').count():break
+        g.click('main .opt >> nth=0');g.click('[data-act=next]')
+    g.click('main .opt >> nth=0');g.screenshot(path='r3.png',full_page=True);g.click('[data-help=quiz]');g.click('[data-do=teach]');assert 'Rules to know' in g.inner_text('.log');g.click('[data-help=close]');g.reload();g.wait_for_timeout(200);g.goto(U);print('maths rules ok')
     g.emulate_media(color_scheme='dark');g.screenshot(path='a7.png');g.set_viewport_size({'width':1200,'height':800});g.emulate_media(color_scheme='light');g.wait_for_timeout(200);g.screenshot(path='a8.png')
     g.goto(U);g.evaluate('navigator.serviceWorker.ready');g.reload();time.sleep(1);c.set_offline(True);sv.kill();g.reload();print('plays',plays,'offline',g.locator('h1').inner_text(),g.evaluate("document.fonts.check('16px \"Schibsted Grotesk\"')"),'errors',er);b.close()

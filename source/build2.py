@@ -15,10 +15,16 @@ for l in open('outline.txt'):
     if not l:continue
     if l[0]=='#':cur=l[1:];OUT[cur]={};continue
     k,v=l.split('|');assert k not in OUT[cur];OUT[cur][k]=v
+NOTES={};cur=None
+for l in open('notes.txt'):
+    l=l.rstrip('\n')
+    if not l:continue
+    if l[0]=='#':cur=l[1:];NOTES[cur]={};continue
+    v=l.replace('|a||b|','∣a∣∣b∣').split('|');assert len(v)==4,l;assert v[0] in OUT[cur],(cur,v[0]);NOTES[cur][v[0]]=v[1:]
 old=open('build.py').read()
 subj=old[old.index('"""const SUBJ={')+3:old.index("const mine=()")] if "const mine=()" in old else re.search(r'"""(const SUBJ=\{.*?)"""',old,re.S)[1]
 pap=open('papers.js').read().replace('<h2 style="margin-top:14px">Past papers by year</h2>','<h2 class="gap" id="papers">Past papers by year</h2>')
-data='const EBANK={\n'+',\n'.join(k+':[\n'+',\n'.join(json.dumps(q,ensure_ascii=False) for q in v)+']' for k,v in B.items())+'};\nconst OUTLINE='+json.dumps(OUT,ensure_ascii=False,indent=0)+';\n'
+data='const EBANK={\n'+',\n'.join(k+':[\n'+',\n'.join(json.dumps(q,ensure_ascii=False) for q in v)+']' for k,v in B.items())+'};\nconst OUTLINE='+json.dumps(OUT,ensure_ascii=False,indent=0)+';\nconst NOTES='+json.dumps(NOTES,ensure_ascii=False,indent=0)+';\n'
 h='''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -38,7 +44,7 @@ h='''<!DOCTYPE html>
 <main id="app"></main>
 <dialog id="helper" aria-label="Study assistant"></dialog>
 <script>
-'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('app.js').read()+'''</script>
+'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+open('app.js').read()+'''</script>
 </body>
 </html>
 '''

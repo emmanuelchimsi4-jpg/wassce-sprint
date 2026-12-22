@@ -8,6 +8,8 @@ let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],ses
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const BANK={...EBANK,english:[...ENGLISH,...EBANK.english],science:[...SCIENCE,...EBANK.science]},GENS={maths:GEN,science:SCI_GEN,...EGEN};
+// a topic can have worked-out questions, picture questions, or both
+for(const s in FGEN)for(const t in FGEN[s]){GENS[s]=GENS[s]||{};const old=GENS[s][t],figs=FGEN[s][t];GENS[s][t]=old?()=>Math.random()<.4?old():P(figs)():()=>P(figs)()}
 for(const s in SUBJ){GENS[s]=GENS[s]||{};if(!MOCK[s])MOCK[s]=[20,20]}
 if(!SUBJ[S.subj])S.subj='maths';
 const WRITTEN=Object.values(BANK).reduce((a,b)=>a+b.length,0);
@@ -18,12 +20,12 @@ const rec=(s,t)=>S.hist[s+'|'+t]||[0,0];
 
 function build(s,t,raw){
   const wrong=shuffle([...new Set(raw.w)].filter(x=>x!==raw.a)).slice(0,3),o=shuffle([raw.a,...wrong]);
-  return{s,t,q:raw.q,o,c:o.indexOf(raw.a),e:raw.e,tip:raw.tip||''};
+  return{s,t,q:raw.q,o,c:o.indexOf(raw.a),e:raw.e,tip:raw.tip||'',...(raw.fig?{fig:raw.fig}:{})};
 }
 const fromBank=(s,x)=>build(s,x[0],{q:x[1],a:x[2],w:x.slice(3,6),e:[x[6]]});
 function oneFrom(s,t,used){
   const gen=GENS[s][t],bank=BANK[s].filter(x=>x[0]===t&&!used.has(x[1]+x[2]));
-  if(gen&&(!bank.length||Math.random()<.45))for(let i=0;i<30;i++){const raw=gen();if(!used.has(raw.q)){used.add(raw.q);return build(s,t,raw)}}
+  if(gen&&(!bank.length||Math.random()<.45))for(let i=0;i<30;i++){const raw=gen(),id=raw.q+(raw.fig?.alt||'');if(!used.has(id)){used.add(id);return build(s,t,raw)}}
   if(!bank.length)return null;
   const last=x=>S.seen.lastIndexOf(x[1]+x[2]);
   const x=shuffle(bank).sort((a,b)=>last(a)-last(b))[0],id=x[1]+x[2];
@@ -43,7 +45,8 @@ function makeSet(s,n,topic,smart){
   return out;
 }
 const streak=()=>{let n=0;const d=new Date;if(!S.days[day(d)])d.setDate(d.getDate()-1);while(S.days[day(d)]){n++;d.setDate(d.getDate()-1)}return n};
-const qid=q=>q.q+q.o[q.c];
+const qid=q=>q.q+q.o[q.c]+(q.fig?.alt||'');
+const pic=q=>q.fig?FIG(q.fig):'';
 function mark(q,ok){
   const k=q.s+'|'+q.t,h=S.hist[k]||[0,0];S.hist[k]=[h[0]+1,h[1]+(ok?1:0)];
   const d=S.days[day()]||[0,0];S.days[day()]=[d[0]+1,d[1]+(ok?1:0)];
@@ -119,7 +122,7 @@ function checkView(){
   return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Check ${SUBJ[s]}</h1><button class="sec" data-check="">Subjects</button></div><p class="soft" id="chkn">${chkCount(s)}</p></div></header>
   <div class="wrap narrow col has-nav"><p class="soft">Open a topic, then tap “Correct” or “Needs fixing” for each question.</p>
     <div>${Object.entries(by).map(([t,b])=>`<details data-group="${esc(t)}" ${chkOpen===t?'open':''}><summary>${esc(t)} <span class="soft">${b.filter(x=>S.chk[ck(s,x)]!==undefined).length} of ${b.length}</span></summary>${chkOpen===t?chkList(s,b):''}</details>`).join('')}</div>
-    ${Object.keys(GENS[s]).length?`<h2 class="gap">Calculations the app makes itself</h2><p class="soft">The numbers change each time. These are examples of the method.</p><div>${Object.keys(GENS[s]).map(t=>{const q=build(s,t,GENS[s][t]());return`<div style="border-top:1px solid var(--line);padding:14px 0" class="col"><p><span class="soft">${esc(t)}</span><br><b>${esc(q.q)}</b></p><p>Answer: <b>${esc(q.o[q.c])}</b></p>${work(q)}</div>`}).join('')}</div>`:''}
+    ${Object.keys(GENS[s]).length?`<h2 class="gap">Calculations the app makes itself</h2><p class="soft">The numbers change each time. These are examples of the method.</p><div>${Object.keys(GENS[s]).map(t=>{const q=build(s,t,GENS[s][t]());return`<div style="border-top:1px solid var(--line);padding:14px 0" class="col"><p><span class="soft">${esc(t)}</span><br><b>${esc(q.q)}</b></p>${pic(q)}<p>Answer: <b>${esc(q.o[q.c])}</b></p>${work(q)}</div>`}).join('')}</div>`:''}
     <h2 class="gap">Send your result</h2><div class="work" id="chksend">${chkSend(s)}</div></div>${nav('')}`;
 }
 
@@ -150,6 +153,7 @@ addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)
 
 /* ---------- screens ---------- */
 let RV='';
+const example=(s,t)=>{const q=build(s,t,GENS[s][t]());return`<div class="work"><b>Worked example</b><p>${esc(q.q)}</p>${pic(q)}${work(q)}<p>Answer: <b>${esc(q.o[q.c])}</b></p><button class="sec" data-ex="${esc(t)}">Show another</button></div>`};
 const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
 const V={
 paper:paperView,
@@ -179,7 +183,7 @@ subject(){
   <div class="wrap col has-nav">
     <div class="modes">
       <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
-      ${cards(s).length>9?`<button data-revise=""><b>Revise key points</b><span>${cards(s).length} cards. Read, remember, then tap to check.</span></button>`:''}
+      ${cards(s).length>9||NOTES[s]?`<button data-revise=""><b>Revise key points</b><span>${NOTES[s]?`Rules, examples and ${cards(s).length} cards`:`${cards(s).length} cards. Read, remember, then tap to check.`}</span></button>`:''}
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
@@ -190,12 +194,14 @@ subject(){
     ${papers(s)}
   </div>${nav('')}`},
 revise(){
-  const s=S.subj,all=cards(s),ts=topics(s).filter(t=>all.some(x=>x[0]===t));
+  const s=S.subj,all=cards(s),ts=Object.keys(OUTLINE[s]).filter(t=>all.some(x=>x[0]===t)||NOTES[s]?.[t]);
   const t=ts.includes(RV)?RV:ts[0],list=all.filter(x=>x[0]===t),sub=OUTLINE[s][t],nx=ts[ts.indexOf(t)+1];
   return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Revise</h1><button class="sec" data-go="subject">Back</button></div><p class="soft">${SUBJ[s]}. Say the answer first, then tap the card.</p></div></header>
   <div class="wrap narrow col has-nav">
     <label class="pickt">Topic<select id="rvt">${ts.map(x=>`<option ${x===t?'selected':''}>${esc(x)}</option>`).join('')}</select></label>
     ${sub?`<p class="soft">${esc(sub)}</p>`:''}
+    ${NOTES[s]?.[t]?`<div class="rule"><p><b>Rules to know</b></p><ul>${NOTES[s][t].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+    ${GENS[s][t]?`<div id="ex">${example(s,t)}</div>`:''}
     <div class="cards">${list.map(x=>`<details class="kc"><summary>${esc(x[1])}</summary><p><b>${esc(x[2])}</b></p><p>${esc(x[6])}</p></details>`).join('')}</div>
     <div class="row"><button class="pri" data-topic="${esc(t)}">Practise this topic</button>${nx?`<button class="sec" data-revise="${esc(nx)}">Next topic</button>`:''}</div>
   </div>${nav('')}`},
@@ -223,7 +229,7 @@ quiz(){
     <span class="bar w" style="flex-basis:100%"><u style="width:${(x.i+(a!==null?1:0))/x.qs.length*100}%"></u></span></div></div>
   <div class="wrap narrow col">
     ${x.mode==='mock'?'':`<span class="soft">${esc(q.t)}</span>`}
-    <p class="q">${esc(q.q)}</p>
+    <p class="q">${esc(q.q)}</p>${pic(q)}
     <div class="opts">${q.o.map((o,i)=>{const good=show&&i===q.c,bad=show&&i===a&&i!==q.c;return`<button class="opt ${i===a?'sel':''} ${good?'good':''} ${bad?'bad':''}" data-pick="${i}" ${show?'disabled':''}><em>${L[i]}</em><span>${esc(o)}${good?'<small>Correct answer</small>':bad?'<small>Your answer</small>':''}</span></button>`}).join('')}</div>
     ${show?`<div class="work" role="status"><b>${a===q.c?'Correct!':'Not this time.'}</b>${work(q)}</div>`:''}
     <div class="row">${show?`<button class="pri" data-act="next">${x.i+1===x.qs.length?'See my score':'Next question'}</button>`:''}${learn?askBtn('quiz',show?'Explain more':'Help me with this'):''}${show?report(q):''}</div>
@@ -248,7 +254,7 @@ result(){
   <div class="wrap narrow col">
     ${x.mode==='mock'?`<h2>By topic</h2><div>${Object.entries(by).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).map(([t,b])=>topicRow([t,...b],1)).join('')}</div>`:''}
     <h2>${wrong.length?'Questions to look at again':'You got every question right.'}</h2>
-    <div>${wrong.map(([q,a,i])=>`<details><summary>${esc(q.q)}</summary><div class="col" style="padding-top:12px"><p>Correct answer: <b>${esc(q.o[q.c])}</b><br><span class="soft">${a===null?'You left it blank.':'You chose '+esc(q.o[a])+'.'}</span></p><div class="work">${work(q)}</div><div class="row">${askBtn(i,'Explain more')}${report(q)}</div></div></details>`).join('')}</div>
+    <div>${wrong.map(([q,a,i])=>`<details><summary>${esc(q.q)}</summary><div class="col" style="padding-top:12px">${pic(q)}<p>Correct answer: <b>${esc(q.o[q.c])}</b><br><span class="soft">${a===null?'You left it blank.':'You chose '+esc(q.o[a])+'.'}</span></p><div class="work">${work(q)}</div><div class="row">${askBtn(i,'Explain more')}${report(q)}</div></div></details>`).join('')}</div>
   </div>`},
 progress(){
   const all=Object.values(S.days).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]],[0,0]),k=streak();
@@ -293,7 +299,7 @@ const HELP={
     const rest=q.o.filter((o,i)=>i!==q.c);
     return`${found.length?`<ul>${found.join('')}</ul>`:`<p>${rest.map(o=>`<b>${esc(o)}</b>`).join(', ')} do not fit this question.</p>`}<p>Only <b>${esc(q.o[q.c])}</b> fits. ${esc(q.e[q.e.length-1])}</p>${q.tip?`<p>${esc(q.tip)}</p>`:''}`},
   teach(q){const f=shuffle(FACTS.filter(f=>f.s===q.s&&f.x[0]===q.t&&f.x[1]!==q.q)).slice(0,4),sub=OUTLINE[q.s]?.[q.t];
-    return`<p><b>${esc(q.t)}</b>${sub?` covers: ${esc(sub.charAt(0).toLowerCase()+sub.slice(1))}.`:''}</p>${f.length?`<p>Key points to know:</p><ul>${f.map(f=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}.</b> ${esc(f.x[6])}</li>`).join('')}</ul>`:`<p>The method for this question:</p>${work(q)}`}`}
+    const nt=NOTES[q.s]?.[q.t];return`${nt?`<p><b>Rules to know</b></p><ul>${nt.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p><b>${esc(q.t)}</b>${sub?` covers: ${esc(sub.charAt(0).toLowerCase()+sub.slice(1))}.`:''}</p>${f.length?`<p>Key points to know:</p><ul>${f.map(f=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}.</b> ${esc(f.x[6])}</li>`).join('')}</ul>`:`<p>The method for this question:</p>${work(q)}`}`}
 };
 function openHelp(q,done){
   if(q?H.q!==q:H.q||!H.log.length){H.q=q;H.log=[{h:q?`<p class="soft">${SUBJ[q.s]}, ${esc(q.t)}</p><p><b>${esc(q.q)}</b></p><p>${done?'What would you like me to explain?':'Would you like a hint, or the full answer?'}</p>`:`<p>Hello. Ask me about anything in your subjects, such as <b>osmosis</b>, <b>break-even point</b> or <b>who founded the CPP</b>.</p><p>I answer from the ${WRITTEN.toLocaleString('en-GB')} questions in this app, so I work without data.</p>`}]}
@@ -366,6 +372,7 @@ app.addEventListener('click',e=>{
   else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
   else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.ex){const y=scrollY,e=document.getElementById('ex');e.innerHTML=example(S.subj,d.ex);scrollTo(0,y);e.querySelector('[data-ex]').focus({preventScroll:true})}
   else if(d.revise!==undefined){RV=d.revise;go('revise')}
   else if(d.papers){S.subj=d.papers;save();go('subject');document.getElementById('papers')?.scrollIntoView()}
   else if(d.prog){const y=scrollY;S.prog=S.prog===d.prog?'':d.prog;save();render();scrollTo(0,y);app.querySelector(`[data-prog=${d.prog}]`)?.focus({preventScroll:true})}

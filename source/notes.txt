@@ -1,0 +1,72 @@
+#maths
+Number Bases|To base ten: multiply each digit by its place value and add. Example: 213₅ = 2×25 + 1×5 + 3 = 58.|From base ten: divide by the new base again and again, then read the remainders from the bottom up.|To add in base n, carry when the total reaches n.
+Modular Arithmetic|a (mod n) is the remainder when a is divided by n. Example: 17 (mod 5) = 2.|Add or multiply as usual, then take the remainder.|Days of the week are modulo 7. A 12-hour clock is modulo 12.
+Standard Form|Write the number as A × 10ⁿ, where A is from 1 up to, but not including, 10.|Large numbers have a positive power. Numbers less than 1 have a negative power.|Example: 0.0045 = 4.5 × 10⁻³.
+Indices|aᵐ × aⁿ = a^(m+n), and aᵐ ÷ aⁿ = a^(m−n).|(aᵐ)ⁿ = a^(mn). Also a⁰ = 1 and a⁻ⁿ = 1/aⁿ.|a^(1/n) is the nth root of a. Example: 8^(1/3) = 2.
+Logarithms|If aˣ = N, then logₐ N = x.|log MN = log M + log N, and log (M/N) = log M − log N.|log Mⁿ = n log M. Also logₐ a = 1 and log 1 = 0.
+Sequences|A.P. (linear): Uₙ = a + (n − 1)d. Sₙ = n/2 [2a + (n − 1)d].|G.P. (exponential): Uₙ = ar^(n−1).|a is the first term, d is the common difference and r is the common ratio.
+Sets|n(A ∪ B) = n(A) + n(B) − n(A ∩ B).|∪ means “or”. ∩ means “and”. A′ means everything not in A.|In a Venn diagram, fill in the middle first.
+Logical Reasoning|“If P then Q” does not mean “If Q then P”.|“If P then Q” is the same as “If not Q then not P”.|Draw a Venn diagram to test if a conclusion must be true.
+Surds|√(ab) = √a × √b. Example: √12 = √4 × √3 = 2√3.|Add only surds with the same root: 2√3 + 5√3 = 7√3.|To rationalise 1/√a, multiply top and bottom by √a.
+Matrices|Order = rows × columns.|To multiply, take rows of the first times columns of the second.|For rows (a, b) and (c, d), the determinant is ad − bc.
+Ratio & Sharing|Add the parts of the ratio to find the total parts.|One part = total ÷ total parts. Then multiply by each share.|Scale 1 : n means 1 cm stands for n cm on the ground.
+Percentages & Profit|Percentage profit = profit ÷ cost price × 100.|Selling price at a profit = cost × (100 + p)/100. At a loss, use (100 − p)/100.|Percentage change = change ÷ original × 100.
+Discount|Discount = rate × marked price ÷ 100.|Amount paid = marked price − discount.|Hire purchase price = deposit + all the instalments.
+Simple Interest|I = PRT ÷ 100. T must be in years.|Amount = principal + interest.|Compound interest: A = P(1 + r/100)ⁿ.
+Variation|Direct: y = kx. Inverse: y = k/x.|Joint: z = kxy. Partial: y = a + bx.|Find k (or a and b) first, then answer the question.
+Algebraic Expressions|a² − b² = (a − b)(a + b).|(a + b)² = a² + 2ab + b².|To change the subject, do the same thing to both sides until the letter is alone.
+Linear Equations|Do the same thing to both sides.|Put terms with x on one side and numbers on the other.|Clear fractions first by multiplying by the L.C.M.
+Simultaneous Equations|Elimination: make one letter have the same number in both equations, then add or subtract.|Substitution: make one letter the subject, then put it in the other equation.|On a graph, the answer is where the two lines cross.
+Quadratic Equations|Factorise x² + bx + c with two numbers that add to b and multiply to c.|Formula: x = [−b ± √(b² − 4ac)] ÷ 2a.|Sum of roots = −b/a. Product of roots = c/a.
+Inequalities|Solve like an equation.|Turn the sign round when you multiply or divide by a negative number.|On a number line, a filled circle includes the number and an open circle does not.
+Functions & Graphs|Straight line: y = mx + c. m is the gradient and c is where it cuts the y-axis.|A quadratic graph opens up if a is positive and down if a is negative.|The line of symmetry of y = ax² + bx + c is x = −b/2a.
+Polygons|Angles in a triangle add up to 180°. Angles on a straight line add up to 180°.|Sum of interior angles = (n − 2) × 180°.|Exterior angles add up to 360°, so each one in a regular polygon is 360° ÷ n.
+Circle Theorems|The angle at the centre is twice the angle at the circumference on the same arc.|The angle in a semicircle is 90°. Angles in the same segment are equal.|Opposite angles of a cyclic quadrilateral add up to 180°. A tangent meets the radius at 90°.
+Construction & Loci|Same distance from one point: a circle.|Same distance from two points: the perpendicular bisector of the line joining them.|Same distance from two lines that meet: the bisector of the angle.
+Pythagoras|c² = a² + b², where c is the side opposite the right angle.|To find a shorter side, subtract: a² = c² − b².|Know these: 3, 4, 5; 5, 12, 13; 8, 15, 17; 7, 24, 25.
+Circles|Circumference = 2πr. Area = πr².|Length of arc = θ/360 × 2πr.|Area of sector = θ/360 × πr².
+Volume|Cylinder: πr²h. Cone: ⅓πr²h. Sphere: 4/3 πr³.|Prism: area of end × length. Pyramid: ⅓ × area of base × height.|Curved surface: cylinder 2πrh, cone πrl.
+Coordinate Geometry|Gradient = (y₂ − y₁) ÷ (x₂ − x₁).|Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2).|Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]. Line: y − y₁ = m(x − x₁).
+Trigonometry|sin θ = opposite ÷ hypotenuse. cos θ = adjacent ÷ hypotenuse. tan θ = opposite ÷ adjacent.|sin 30° = ½, cos 60° = ½, tan 45° = 1.|Elevation is measured up from the horizontal and depression is measured down.
+Bearings|Measure clockwise from north and write three digits, such as 045°.|Back bearing: add 180° if the bearing is less than 180°. Subtract 180° if it is more.|Draw a north line at every point.
+Speed & Distance|Speed = distance ÷ time.|Average speed = total distance ÷ total time.|To change km/h to m/s, multiply by 5/18.
+Averages (Mean)|Mean = total ÷ how many. With frequencies, mean = Σfx ÷ Σf.|Median is the middle value when in order. Mode is the most common value.|Range = highest − lowest.
+Probability|Probability = number of ways you want ÷ total number of ways.|P(not A) = 1 − P(A).|“And” for independent events: multiply. “Or” for events that cannot happen together: add.
+Vectors & Transformation|Reflection in the x-axis: (x, y) → (x, −y). In the y-axis: (x, y) → (−x, y).|Rotation of 180° about the origin: (x, y) → (−x, −y). Anticlockwise 90°: (x, y) → (−y, x).|Magnitude of (x, y) = √(x² + y²).
+#emaths
+Algebra & Functions|Remainder theorem: when f(x) is divided by x − a, the remainder is f(a).|If α and β are the roots of ax² + bx + c = 0, then α + β = −b/a and αβ = c/a.|b² − 4ac: more than 0 gives two real roots, 0 gives equal roots, less than 0 gives no real roots.
+Logical Reasoning|“P and Q” is true only when both are true.|“P or Q” is false only when both are false.|“If P then Q” is false only when P is true and Q is false.
+Coordinate Geometry|Circle with centre (a, b) and radius r: (x − a)² + (y − b)² = r².|Parallel lines have equal gradients. For perpendicular lines, m₁ × m₂ = −1.|Parabola y² = 4ax has its focus at (a, 0).
+Sequences & Series|A.P.: Uₙ = a + (n − 1)d. Sₙ = n/2 [2a + (n − 1)d].|G.P.: Uₙ = ar^(n−1). Sₙ = a(rⁿ − 1) ÷ (r − 1).|Sum to infinity = a ÷ (1 − r), when r is between −1 and 1.
+Matrices|For rows (a, b) and (c, d): determinant = ad − bc.|Inverse = 1/(ad − bc) × the matrix with rows (d, −b) and (−c, a).|If the determinant is 0, there is no inverse.
+Trigonometry|sin²θ + cos²θ = 1. tan θ = sin θ ÷ cos θ.|sin (A + B) = sin A cos B + cos A sin B. cos (A + B) = cos A cos B − sin A sin B.|π radians = 180°.
+Calculus|If y = axⁿ, then dy/dx = anx^(n−1).|∫axⁿ dx = ax^(n+1) ÷ (n + 1) + C, for n ≠ −1.|At a turning point dy/dx = 0. If d²y/dx² is negative it is a maximum, and if positive it is a minimum.
+Permutations & Combinations|nPr = n! ÷ (n − r)! when order matters.|nCr = n! ÷ [r!(n − r)!] when order does not matter.|“Arrange” usually means permutation. “Choose” usually means combination.
+Statistics|Variance = Σ(x − mean)² ÷ n.|Standard deviation = √variance.|Spearman’s rank correlation = 1 − 6Σd² ÷ [n(n² − 1)].
+Probability|P(A or B) = P(A) + P(B) − P(A and B).|Independent events: P(A and B) = P(A) × P(B).|Binomial: P(r) = nCr pʳq^(n−r), where q = 1 − p.
+Vectors|Magnitude of ai + bj = √(a² + b²).|a · b = |a||b| cos θ = x₁x₂ + y₁y₂.|If a · b = 0, the vectors are perpendicular. Unit vector = vector ÷ magnitude.
+Mechanics|v = u + at. s = ut + ½at². v² = u² + 2as.|F = ma. Momentum = mv. Impulse = change in momentum.|Moment = force × perpendicular distance from the pivot.
+#physics
+Mechanics|v = u + at. s = ut + ½at². v² = u² + 2as.|F = ma. Momentum = mv. Work = force × distance. Power = work ÷ time.|Kinetic energy = ½mv². Potential energy = mgh.
+Matter & Heat|Density = mass ÷ volume. Pressure = force ÷ area. In a liquid, pressure = hρg.|Heat = mcθ. For melting or boiling, heat = mL.|Gas law: P₁V₁/T₁ = P₂V₂/T₂, with T in kelvin.
+Waves & Optics|v = fλ. f = 1/T.|1/f = 1/u + 1/v. Magnification = v ÷ u.|Refractive index n = sin i ÷ sin r = 1 ÷ sin C, going from air into the material.
+Gravitational Field|F = Gm₁m₂ ÷ r².|g = GM ÷ r².|Weight = mg.
+Electricity & Magnetism|V = IR. Power = IV = I²R = V²/R. Energy = IVt.|Series: R = R₁ + R₂. Parallel: 1/R = 1/R₁ + 1/R₂.|Transformer: Vs/Vp = Ns/Np.
+Modern Physics|E = hf. E = mc².|After n half-lives, the fraction left is (½)ⁿ.|Photoelectric effect: hf = work function + maximum kinetic energy.
+#chemistry
+Moles & Solutions|Moles = mass ÷ molar mass.|Moles of gas at s.t.p. = volume ÷ 22.4 dm³.|Concentration = moles ÷ volume in dm³. Dilution: C₁V₁ = C₂V₂.
+States of Matter|Boyle: P₁V₁ = P₂V₂. Charles: V₁/T₁ = V₂/T₂.|Ideal gas: PV = nRT.|Always use kelvin: K = °C + 273.
+Acids & Salts|pH = −log[H⁺].|[H⁺] × [OH⁻] = 1 × 10⁻¹⁴ at 25 °C.|pH + pOH = 14 at 25 °C.
+Energy Changes|ΔH = energy to break bonds − energy released in making bonds.|Heat = mcθ.|Negative ΔH: exothermic. Positive ΔH: endothermic.
+Redox & Electrolysis|Oxidation is loss of electrons. Reduction is gain of electrons.|Charge Q = It. One faraday is about 96,500 C.|Reduction is at the cathode and oxidation is at the anode.
+#science
+Density & Pressure|Density = mass ÷ volume.|Pressure = force ÷ area. The unit is the pascal (Pa).|An object floats if its density is less than that of the liquid.
+Work, Energy & Power|Work = force × distance. The unit is the joule.|Power = work ÷ time. The unit is the watt.|Kinetic energy = ½mv². Potential energy = mgh.
+Forces & Motion|Speed = distance ÷ time. Acceleration = change in velocity ÷ time.|Force = mass × acceleration.|For balance: effort × its distance = load × its distance.
+Electricity|V = IR. Power = IV.|Series: add the resistances. Parallel: 1/R = 1/R₁ + 1/R₂.|Energy in kWh = kilowatts × hours.
+#accounting
+Calculations|Capital = assets − liabilities.|Cost of sales = opening stock + purchases − closing stock. Gross profit = sales − cost of sales.|Net profit = gross profit + other income − expenses. Straight-line depreciation = (cost − residual value) ÷ years.
+#costing
+Calculations|Contribution = selling price − variable cost.|Break-even units = fixed costs ÷ contribution per unit.|Units for a target profit = (fixed costs + profit) ÷ contribution per unit.
+#economics
+Calculations|Price elasticity of demand = % change in quantity ÷ % change in price.|Average cost = total cost ÷ output. Marginal cost = change in total cost ÷ change in output.|Income per head = national income ÷ population.
