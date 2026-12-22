@@ -1,0 +1,203 @@
+#physics
+Mechanics|A car starts from rest and reaches 20 m/s in 5 s. What is its acceleration?|4 m/s²|100 m/s²|15 m/s²|0.25 m/s²|a = (20 − 0) ÷ 5 = 4 m/s².
+Mechanics|A net force of 12 N acts on a mass of 3 kg. What is the acceleration?|4 m/s²|36 m/s²|9 m/s²|15 m/s²|a = F ÷ m = 12 ÷ 3.
+Mechanics|Which quantity is found by multiplying force by the time for which it acts?|Impulse|Work|Power|Pressure|Impulse equals the change in momentum.
+Mechanics|Two forces of 6 N and 8 N act at right angles. What is their resultant?|10 N|14 N|2 N|48 N|√(6² + 8²) = √100 = 10 N.
+Mechanics|A machine has an efficiency of less than 100% mainly because of ______.|friction|gravity|its colour|its speed|Some of the energy put in is changed to heat by friction.
+Mechanics|The slope of a displacement-time graph gives ______.|velocity|acceleration|force|distance|Slope = change in displacement ÷ time.
+Matter & Heat|Pressure in a liquid depends on its density, the depth and ______.|gravity|the shape of the container|the colour of the liquid|the width of the container|Pressure = density × g × depth.
+Matter & Heat|A body floating in a liquid displaces its own weight of the liquid. This is the law of ______.|flotation|gravitation|refraction|cooling|It follows from Archimedes’ principle.
+Matter & Heat|Which device keeps liquids hot or cold by reducing all three ways of heat transfer?|Vacuum flask|Thermometer|Calorimeter|Hydrometer|The vacuum stops conduction and convection, and the silvered walls reduce radiation.
+Matter & Heat|A hydrometer is used to measure the ______ of a liquid.|relative density|temperature|boiling point|volume|It floats higher in a denser liquid.
+Matter & Heat|How much heat raises the temperature of 2 kg of water by 5 °C? (c = 4,200 J/kg °C)|42,000 J|21,000 J|8,400 J|4,200 J|Q = mcθ = 2 × 4,200 × 5.
+Matter & Heat|Gaps are left between railway lines to allow for ______.|expansion|rusting|friction|vibration of sound|The rails get longer on hot days.
+Waves & Optics|A wave has a frequency of 50 Hz and a wavelength of 4 m. What is its speed?|200 m/s|12.5 m/s|54 m/s|46 m/s|v = fλ = 50 × 4.
+Waves & Optics|Total internal reflection can happen when light travels from ______.|glass to air|air to glass|air to water|a vacuum to glass|Light must go from a denser to a less dense medium, at more than the critical angle.
+Waves & Optics|The splitting of white light into its colours by a prism is ______.|dispersion|diffraction|interference|polarisation|Each colour is bent by a different amount.
+Waves & Optics|Which mirror is used as a driving mirror because it gives a wide view?|Convex|Concave|Plane|Parabolic|It gives small, upright images of a large area.
+Waves & Optics|Which effect shows that light is a transverse wave?|Polarisation|Reflection|Refraction|Interference|Only transverse waves can be polarised.
+Waves & Optics|The focal length of a concave mirror is 10 cm. What is its radius of curvature?|20 cm|10 cm|5 cm|100 cm|Radius of curvature = 2 × focal length.
+Gravitational Field|What is the SI unit of gravitational field strength?|N/kg|kg/N|N m|J/s|It is the force on each kilogram of mass.
+Gravitational Field|When a person goes from the earth to the moon, what does NOT change?|Mass|Weight|Pull of gravity|Reading on a spring balance|Mass is the amount of matter. Weight depends on gravity.
+Gravitational Field|What force keeps the planets moving round the sun?|Gravitational force|Magnetic force|Frictional force|Nuclear force|The pull of the sun provides the centripetal force.
+Electricity & Magnetism|A current of 2 A flows through a 6 Ω resistor. What is the potential difference?|12 V|3 V|8 V|4 V|V = IR = 2 × 6.
+Electricity & Magnetism|A bulb is marked 60 W, 240 V. What current does it take?|0.25 A|4 A|180 A|2.5 A|I = P ÷ V = 60 ÷ 240.
+Electricity & Magnetism|A voltmeter is connected in ______ with the component being measured.|parallel|series|line with the battery only|a short circuit|A voltmeter has a very high resistance and is connected across the component.
+Electricity & Magnetism|What is the best way to demagnetise a bar magnet?|Heating it strongly or using a decreasing a.c. coil|Painting it|Cooling it gently|Keeping it with a keeper|Heating or a changing field mixes up the magnetic domains.
+Electricity & Magnetism|A transformer has 100 turns on the primary and 500 on the secondary. If the input is 20 V, the output is ______.|100 V|4 V|520 V|25 V|Vs ÷ 20 = 500 ÷ 100, so Vs = 100 V.
+Electricity & Magnetism|Electric power is sent over long distances at high voltage to ______.|reduce power loss|increase the current|make the cables heavier|slow down the electrons|High voltage means low current, so less heat is lost in the cables.
+Electronics|Which of these is a semiconductor?|Silicon|Copper|Rubber|Silver|Its conductivity lies between that of conductors and insulators.
+Electronics|What is the output of an OR gate when its inputs are 1 and 0?|1|0|2|10|An OR gate gives 1 if any input is 1.
+Electronics|Which logic gate changes 1 to 0 and 0 to 1?|NOT|AND|OR|NAND|A NOT gate is also called an inverter.
+Electronics|What are the three terminals of a bipolar transistor?|Emitter, base and collector|Anode, cathode and gate|Source, earth and live|Positive, negative and neutral|A small base current controls a larger collector current.
+Modern Physics|The joining of light nuclei to form a heavier one is nuclear ______.|fusion|fission|decay|emission|Fusion is the source of the sun’s energy.
+Modern Physics|When a nucleus emits an alpha particle, its mass number ______.|goes down by 4|goes up by 4|goes down by 2|does not change|An alpha particle has 2 protons and 2 neutrons.
+Modern Physics|Which equation links mass and energy?|E = mc²|F = ma|V = IR|v = fλ|It was given by Albert Einstein.
+Modern Physics|X-rays are produced when fast electrons ______.|hit a metal target|pass through water|slow down in air|enter a magnet|Some of the kinetic energy of the electrons becomes X-rays.
+Practical Physics|Which instrument measures the diameter of a thin wire most accurately?|Micrometer screw gauge|Metre rule|Vernier calipers|Measuring tape|It reads to 0.01 mm.
+Practical Physics|In a pendulum experiment, why are 20 swings timed instead of one?|To reduce the error in the period|To make the bob heavier|To increase gravity|To shorten the string|The error in starting and stopping the clock is shared by 20 swings.
+Practical Physics|If length L is plotted on the x-axis and T² on the y-axis for a pendulum, the graph is ______.|a straight line through the origin|a circle|a horizontal line|a curve that falls|T² is directly proportional to L.
+#biology
+Cells|Which organelle releases energy from food in aerobic respiration?|Mitochondrion|Ribosome|Vacuole|Golgi body|Active cells such as muscle cells have many mitochondria.
+Cells|Which structure is found in plant cells but not in animal cells?|Cellulose cell wall|Nucleus|Mitochondrion|Cytoplasm|Plant cells also have chloroplasts and a large vacuole.
+Cells|Movement of substances against a concentration gradient using energy is ______.|active transport|diffusion|osmosis|transpiration|Root hairs take in some mineral salts this way.
+Cells|In which stage of mitosis do chromosomes line up at the middle of the cell?|Metaphase|Prophase|Anaphase|Telophase|They separate in anaphase.
+Classification|Which is the smallest unit of classification?|Species|Genus|Family|Kingdom|Members of a species can breed to give fertile young.
+Classification|Which animal is a mollusc?|Snail|Earthworm|Crab|Starfish|Molluscs have soft bodies, and many have shells.
+Classification|Which plants reproduce by spores and have true roots, stems and leaves?|Ferns|Mosses|Algae|Grasses|Ferns have no flowers or seeds.
+Classification|How many legs does an insect have?|6|8|10|4|Insects have three pairs of legs. Spiders have four pairs.
+Human Biology|Which enzyme digests protein in the stomach?|Pepsin|Amylase|Lipase|Maltase|Pepsin works best in acid.
+Human Biology|Bile helps digestion by ______.|breaking fat into small droplets|changing starch to sugar|killing red blood cells|absorbing water|This is called emulsification.
+Human Biology|Which blood vessel carries oxygenated blood from the lungs to the heart?|Pulmonary vein|Pulmonary artery|Vena cava|Aorta|It is the only vein that carries blood rich in oxygen.
+Human Biology|Which gland is called the master gland?|Pituitary|Thyroid|Pancreas|Adrenal|Its hormones control many other glands.
+Human Biology|On which part of the eye is the image formed?|Retina|Cornea|Iris|Lens|The retina has rods and cones that are sensitive to light.
+Human Biology|The release of an egg from the ovary is called ______.|ovulation|fertilisation|implantation|menstruation|It happens about the middle of the menstrual cycle.
+Plants|Which part of the seed grows into the root?|Radicle|Plumule|Cotyledon|Testa|The plumule grows into the shoot.
+Plants|Which factor increases the rate of transpiration?|Wind|High humidity|Darkness|Low temperature|Wind blows away water vapour from the leaf surface.
+Plants|Which plant hormone causes the bending of a shoot towards light?|Auxin|Insulin|Ethene|Adrenaline|Auxin gathers on the shaded side and makes it grow faster.
+Plants|In a leaf, most photosynthesis takes place in the ______.|palisade mesophyll|lower epidermis|xylem|cuticle|Its cells are full of chloroplasts and lie near the upper surface.
+Plants|Which type of fruit is a mango?|Drupe|Berry|Legume|Capsule|A drupe has a hard, stony inner layer round the seed.
+Microorganisms & Health|Which disease is caused by a virus?|AIDS|Cholera|Tuberculosis|Typhoid|AIDS is caused by HIV. The others are caused by bacteria.
+Microorganisms & Health|What does a vaccine do?|Makes the body produce antibodies|Kills all germs in food|Lowers body temperature|Feeds the blood cells|The body is then ready to fight the real germ.
+Microorganisms & Health|Which insect spreads sleeping sickness?|Tsetse fly|Housefly|Mosquito|Blackfly|The blackfly spreads river blindness.
+Microorganisms & Health|Bilharzia parasites pass part of their life cycle in ______.|water snails|mosquitoes|dogs|houseflies|Removing the snails helps to control the disease.
+Ecology|Which is a producer?|Grass|Goat|Lion|Mushroom|Producers make their own food by photosynthesis.
+Ecology|A relationship in which one organism benefits and the other is harmed is ______.|parasitism|mutualism|commensalism|neutralism|A tick on a cow is an example.
+Ecology|Which is an abiotic factor?|Temperature|Predators|Decomposers|Parasites|Abiotic factors are non-living.
+Ecology|The gradual change of plant and animal communities in a place until it becomes stable is ______.|succession|migration|pollution|erosion|The final stable community is called the climax community.
+Ecology|Which plant feature helps it to live in a dry place?|Thick waxy cuticle|Large thin leaves|Many open stomata|Shallow small roots|The wax reduces loss of water.
+Genetics|Two parents with genotype AS have a child. What is the chance that the child is AA?|1/4|1/2|3/4|0|AS × AS gives AA, AS, AS and SS.
+Genetics|An organism with two different alleles for a trait is ______.|heterozygous|homozygous|haploid|recessive|Tt is heterozygous. TT and tt are homozygous.
+Genetics|Which base pairs with adenine in DNA?|Thymine|Guanine|Cytosine|Uracil|A pairs with T, and C pairs with G. Uracil is found in RNA.
+Genetics|What decides the sex of a human baby?|The sperm|The egg|The mother’s blood group|The mother’s food|A sperm carries X or Y, but every egg carries X.
+Evolution|The preserved remains of organisms from long ago are ______.|fossils|clones|mutants|hybrids|They are evidence that living things have changed over time.
+Evolution|Who suggested that features gained during life are passed to offspring?|Lamarck|Darwin|Mendel|Pasteur|His example was the long neck of the giraffe. This idea is no longer accepted.
+Evolution|Wings of birds and wings of insects have the same function but different origin. They are ______.|analogous|homologous|vestigial|identical|Homologous structures have the same origin.
+Biology & Industry|Which bacteria are used to make yoghurt?|Lactobacillus|Salmonella|Vibrio|Rhizobium|They change milk sugar to lactic acid.
+Biology & Industry|Growing whole new plants from small pieces of tissue in the laboratory is ______.|tissue culture|cross breeding|budding|pollination|Many identical, disease-free plants can be produced.
+Biology & Industry|Why do people use DNA fingerprinting?|To identify a person|To cure malaria|To measure blood pressure|To test eyesight|Except for identical twins, each person’s DNA is different.
+#accounting
+Basics|Assets are GH₵20,000 and liabilities are GH₵8,000. What is the capital?|GH₵12,000|GH₵28,000|GH₵8,000|GH₵20,000|Capital = assets − liabilities.
+Basics|Which concept matches income with the expenses of the same period?|Accruals|Consistency|Business entity|Money measurement|Income and costs are recorded when they happen, not when cash moves.
+Basics|Using the same accounting method every year follows the ______ concept.|consistency|prudence|realisation|materiality|It makes the results of different years easy to compare.
+Basics|People and firms to whom a business owes money are ______.|creditors|debtors|shareholders|auditors|They are also called trade payables.
+Books of Account|Which book records both cash and bank transactions?|Cash book|Sales day book|General journal|Purchases day book|It is both a book of original entry and a ledger account.
+Books of Account|Goods bought for cash are entered as ______.|debit purchases, credit cash|debit cash, credit purchases|debit sales, credit cash|debit cash, credit sales|Purchases increase and cash decreases.
+Books of Account|Moving money from the cash till to the bank is a ______ entry.|contra|suspense|closing|correction|Both sides of the entry are in the same cash book.
+Books of Account|Omitting a transaction completely from the books is an error of ______.|omission|commission|principle|reversal|The trial balance will still agree.
+Books of Account|An invoice for GH₵540 is entered as GH₵450 in both accounts. This is an error of ______.|original entry|principle|omission|reversal|The wrong amount was used from the start, so both sides are wrong.
+Books of Account|Bank charges appear in the bank statement but not in the cash book. The cash book should be ______.|credited|debited|left alone|closed|The charges reduce the bank balance.
+Final Accounts|Opening stock + purchases − closing stock = ______.|cost of sales|gross profit|net profit|turnover|Cost of sales is taken from sales to find gross profit.
+Final Accounts|Sales are GH₵50,000 and cost of sales is GH₵30,000. What is the gross profit?|GH₵20,000|GH₵80,000|GH₵30,000|GH₵15,000|50,000 − 30,000.
+Final Accounts|A van costs GH₵40,000 and is depreciated at 10% a year on cost. What is its book value after 2 years?|GH₵32,000|GH₵36,000|GH₵32,400|GH₵8,000|Depreciation is 4,000 a year, so 40,000 − 8,000.
+Final Accounts|A debt that cannot be collected is a ______.|bad debt|current liability|prepaid expense|reserve|It is written off as an expense.
+Final Accounts|Subscriptions received in advance by a club are ______.|a current liability|a current asset|an expense|capital expenditure|The club still owes its members the service.
+Final Accounts|The capital of a non-profit club is called the ______ fund.|accumulated|share|sinking|imprest|A club has no owner who puts in capital.
+Final Accounts|Which is revenue expenditure?|Repairing a van|Buying a van|Building an office|Buying land|Repairs keep an asset working and do not add a new one.
+Control Accounts|Which total is credited to the sales ledger control account?|Cash received from customers|Credit sales|Dishonoured cheques|Interest charged to customers|It reduces what customers owe.
+Control Accounts|The purchases ledger control account shows the total amount owed to ______.|suppliers|customers|workers|owners|It summarises all suppliers’ accounts.
+Control Accounts|Setting off a debt due from a person against a debt owed to the same person is a ______.|contra entry|bad debt|petty cash entry|loan|It appears in both the sales and purchases control accounts.
+Incomplete Records|Debtors: opening GH₵2,000, closing GH₵3,000, cash received GH₵9,000. What were the credit sales?|GH₵10,000|GH₵8,000|GH₵14,000|GH₵9,000|9,000 + 3,000 − 2,000.
+Incomplete Records|Cost is GH₵100 and mark-up is 25%. What is the selling price?|GH₵125|GH₵75|GH₵133|GH₵150|Mark-up is worked on cost: 100 + 25.
+Incomplete Records|Selling price is GH₵200 and margin is 20%. What is the cost?|GH₵160|GH₵240|GH₵180|GH₵40|Margin is worked on sales: 200 − 40.
+Manufacturing Accounts|Which of these is a factory overhead?|Factory rent|Raw materials used|Salesmen’s commission|Wages of machine operators|Raw materials and operators’ wages are direct costs. Commission is a selling cost.
+Manufacturing Accounts|Carriage inwards on raw materials is ______.|added to the cost of raw materials|a selling expense|deducted from wages|shown as income|It is part of the cost of getting the materials.
+Partnership Accounts|Interest charged on partners’ drawings is ______ the partnership’s divisible profit.|added to|deducted from|left out of|half of|It is paid by the partners to the firm.
+Partnership Accounts|When a partnership closes, losses and gains on assets are found in the ______ account.|realisation|appropriation|suspense|imprest|Each partner then shares the profit or loss on realisation.
+Partnership Accounts|A partner’s share of profit is normally credited to the ______ account.|current|purchases|cash|goodwill|Capital accounts are often kept fixed.
+Company Accounts|The highest amount of shares a company is allowed to issue is its ______ shares.|authorised|paid-up|called-up|bonus|Issued shares cannot be more than this.
+Company Accounts|Shares given free to existing shareholders from reserves are ______ shares.|bonus|preference|deferred|rights|Rights issues are paid for, usually at a lower price.
+Company Accounts|Profit kept in a company and not shared as dividend is ______.|retained earnings|share premium|a debenture|goodwill|It is used to help the company grow.
+Departmental & Branch Accounts|Advertising cost is best shared among departments by ______.|sales|floor area|number of windows|number of workers|Departments that sell more gain more from advertising.
+Departmental & Branch Accounts|Goods on the way from head office to a branch at the year end are goods in ______.|transit|suspense|dispute|reserve|They are included in stock.
+Departmental & Branch Accounts|Lighting is best shared among departments by ______.|floor area or number of lights|value of purchases|number of customers|sales returns|It should follow how much light each department uses.
+Public Sector Accounting|Government accounts have traditionally been kept mainly on which basis, before moving to accruals?|Cash basis|Fair value basis|Barter basis|Replacement cost basis|Cash accounting records money only when it is received or paid.
+Public Sector Accounting|A plan of government income and spending for a year is the national ______.|budget|audit|ledger|warrant|It is presented to Parliament.
+Public Sector Accounting|Which committee of Parliament examines the Auditor-General’s reports?|Public Accounts Committee|Appointments Committee|Privileges Committee|Business Committee|It asks public officers to explain how money was used.
+Value Added Tax|VAT paid by a business on its purchases is called ______.|input tax|output tax|income tax|excise duty|It is taken from output tax to find the amount to pay.
+Value Added Tax|If input tax is more than output tax, the business has ______.|a VAT credit or refund due|a bad debt|a trading loss|a bank overdraft|It paid more VAT than it collected.
+Value Added Tax|Who finally bears the burden of VAT?|The final consumer|The manufacturer|The wholesaler|The government|Businesses collect the tax, but the consumer pays it in the price.
+#economics
+Basic Concepts|Which are the four factors of production?|Land, labour, capital and entrepreneurship|Money, banks, shops and tax|Price, place, product and promotion|Rent, wages, food and water|Their rewards are rent, wages, interest and profit.
+Basic Concepts|The reward for capital is ______.|interest|wages|rent|profit|Wages are for labour, rent for land and profit for the entrepreneur.
+Basic Concepts|An economy with both private and state ownership is a ______ economy.|mixed|command|traditional|closed|Ghana has a mixed economy.
+Basic Concepts|A point inside a production possibility curve shows ______.|unused resources|full employment|economic growth|an impossible output|More could be produced with the same resources.
+Demand & Supply|A movement along a demand curve is caused by a change in ______.|the price of the good|income|taste|population|The other factors shift the whole curve.
+Demand & Supply|Price rises by 10% and quantity demanded falls by 5%. Price elasticity of demand is ______.|0.5|2|5|50|5 ÷ 10 = 0.5, so demand is inelastic.
+Demand & Supply|Which good is likely to have inelastic demand?|Salt|Holiday trips|Gold rings|Restaurant meals|It is a necessity, takes little income and has no close substitute.
+Demand & Supply|Good weather for cocoa farming will shift the supply curve of cocoa ______.|to the right|to the left|to the vertical axis|nowhere|More is supplied at each price.
+Demand & Supply|Mutton and sheepskin are in ______ supply.|joint|competitive|fixed|composite|Producing one also produces the other.
+Consumer Behaviour|The curve showing combinations of two goods that give equal satisfaction is ______.|an indifference curve|a demand curve|a cost curve|a Lorenz curve|The consumer is indifferent among all points on it.
+Consumer Behaviour|The difference between what a consumer is willing to pay and what is paid is consumer’s ______.|surplus|equilibrium|budget|sovereignty|If you would pay GH₵10 but pay GH₵7, the surplus is GH₵3.
+Consumer Behaviour|The extra satisfaction from one more unit of a good is ______ utility.|marginal|total|average|zero|Marginal means one more.
+Production & Markets|Total cost is GH₵500 for 100 units. What is the average cost?|GH₵5|GH₵50|GH₵600|GH₵0.20|500 ÷ 100.
+Production & Markets|A market with a few large firms is called ______.|an oligopoly|a monopoly|perfect competition|a monopsony|The mobile phone network market is a common example.
+Production & Markets|A firm maximises profit where marginal cost equals ______.|marginal revenue|average cost|total revenue|fixed cost|Beyond this point each extra unit costs more than it brings in.
+Production & Markets|The addition to total cost from making one more unit is ______ cost.|marginal|average|fixed|sunk|It is the change in total cost.
+Production & Markets|The law of diminishing returns applies in the ______.|short run|long run only|very long run|stock market|At least one factor must be fixed.
+Business Organisations|Two firms at the same stage of making the same product join. This is ______ integration.|horizontal|vertical backward|vertical forward|conglomerate|Two bakeries joining is an example.
+Business Organisations|Which is a main advantage of a sole proprietor?|Quick decisions|Unlimited capital|Limited liability|Shared losses|There is no need to ask partners or a board.
+Business Organisations|Which of these can a public limited company sell to raise capital?|Shares|Taxes|Currency|Import licences|Buyers of the shares become part owners.
+Population & Labour|The movement of workers from one job to another kind of job is ______ mobility.|occupational|geographical|seasonal|natural|Geographical mobility is moving from place to place.
+Population & Labour|Birth rate minus death rate gives the rate of ______.|natural increase|migration|dependency|employment|Net migration is added to find total growth.
+Population & Labour|An ageing population is likely to lead to ______.|higher spending on pensions|more primary schools|a larger share of children|a falling dependency burden|There are fewer workers for each retired person.
+Population & Labour|Farm workers who have no work in the dry season suffer ______ unemployment.|seasonal|structural|frictional|cyclical|Their work depends on the time of year.
+Agriculture & Industry|The setting up of many firms of the same industry in one area is ______.|localisation of industry|privatisation|devaluation|diversification|It can bring skilled labour and shared services.
+Agriculture & Industry|Which policy helps to keep farmers’ incomes steady?|Guaranteed minimum price|High taxes on fertiliser|Removing storage|Banning exports|Farmers know the lowest price they will receive.
+Agriculture & Industry|Making at home goods that were formerly imported is import ______.|substitution|duty|quota|dumping|It saves foreign exchange and creates jobs.
+National Income|GDP minus depreciation gives ______.|net domestic product|gross national product|personal income|disposable income|Depreciation is the wearing out of capital goods.
+National Income|Which is NOT a method of measuring national income?|Population method|Output method|Income method|Expenditure method|The three methods should give the same total.
+National Income|Income left after paying direct tax is ______ income.|disposable|gross|real|national|It can be spent or saved.
+National Income|National income that has been adjusted for price changes is ______.|real national income|nominal national income|money supply|gross profit|It shows the true change in output.
+Money & Trade|Exchanging goods directly for goods is called ______.|barter|credit|dumping|hoarding|Its main problem is the need for a double coincidence of wants.
+Money & Trade|Which is a function of a commercial bank?|Accepting deposits|Issuing currency|Setting taxes|Making laws|Only the central bank issues currency.
+Money & Trade|Central bank purchase or sale of government securities is ______.|open market operations|fiscal policy|dumping|devaluation|It changes the amount of money in the economy.
+Money & Trade|When a government spends more than it receives, there is a budget ______.|deficit|surplus|balance|dividend|The gap is often filled by borrowing.
+Money & Trade|Exports are GH₵600 million and imports are GH₵800 million. The balance of trade is ______.|a deficit of GH₵200 million|a surplus of GH₵200 million|a deficit of GH₵1,400 million|balanced|600 − 800 = −200.
+Economic Development|Which is a good measure of economic development?|Human Development Index|Number of banknotes|Size of the army|Land area|It combines health, education and income.
+Economic Development|A group of countries with no tariffs among members and one common tariff on others is a ______.|customs union|free trade area|command economy|cartel|A free trade area has no common external tariff.
+Economic Development|Which regional body does Ghana belong to?|ECOWAS|SADC|European Union|ASEAN|ECOWAS promotes trade among West African states.
+#crs
+Old Testament|How many days did God use to create the world, according to Genesis 1?|Six|Seven|Forty|Three|God rested on the seventh day.
+Old Testament|From where did God call Moses in Exodus 3?|A burning bush|A cloud|A boat|A well|The bush was on fire but was not burnt up.
+Old Testament|Which plague made Pharaoh finally let Israel go?|Death of the firstborn|Frogs|Locusts|Darkness|It was the tenth plague, on the night of the Passover.
+Old Testament|What did the Israelites eat in the wilderness?|Manna and quails|Bread and honey|Fish and rice|Figs and wine|God gave them manna in the morning and quails in the evening.
+Old Testament|Which city’s walls fell after the Israelites marched round it?|Jericho|Ai|Jerusalem|Samaria|They marched for seven days and shouted on the seventh.
+Old Testament|Who was the priest who brought up Samuel at Shiloh?|Eli|Aaron|Zadok|Abiathar|Samuel first thought that Eli was calling him.
+Old Testament|Why did God reject Saul as king?|He disobeyed God’s command|He was too old|He lost his crown|He built no palace|He spared Agag and the best animals of the Amalekites.
+Old Testament|Who was David’s close friend, the son of Saul?|Jonathan|Joab|Absalom|Abner|Jonathan warned David of Saul’s plan to kill him.
+Old Testament|Which son of David rebelled against him?|Absalom|Solomon|Jonathan|Joab|He was caught by his hair in a tree and killed.
+Old Testament|Why did the kingdom of Israel divide after Solomon?|Rehoboam refused to reduce the burdens|There was a great flood|The temple was burnt|David returned|The northern tribes chose Jeroboam as king.
+Old Testament|Who took over as prophet after Elijah?|Elisha|Amos|Isaiah|Samuel|He received a double share of Elijah’s spirit.
+Old Testament|Which Syrian commander was healed of leprosy in the Jordan?|Naaman|Sisera|Uriah|Haman|Elisha told him to wash seven times.
+Old Testament|Who was thrown into the lions’ den?|Daniel|Jeremiah|Joseph|Ezra|He kept praying to God in spite of the king’s order.
+Old Testament|Which king of Persia allowed the Jews to return home from exile?|Cyrus|Nebuchadnezzar|Pharaoh|Sennacherib|He also let them rebuild the temple.
+Old Testament|In his vision, what did Isaiah answer when God asked whom to send?|Here am I, send me|Send my brother|I am only a boy|Let me first go home|This is the call of Isaiah in Isaiah 6. Jeremiah said he was too young.
+Old Testament|Which prophet was sent to Nineveh?|Jonah|Hosea|Amos|Ezekiel|He first ran away and was swallowed by a great fish.
+Old Testament|In Ezekiel’s vision, the valley was full of ______.|dry bones|water|soldiers|gold|The bones came to life, a sign that Israel would be restored.
+New Testament|Which angel told Mary that she would give birth to Jesus?|Gabriel|Michael|Raphael|Uriel|Gabriel also spoke to Zechariah.
+New Testament|How many loaves and fish did Jesus use to feed the five thousand?|Five loaves and two fish|Seven loaves and three fish|Two loaves and five fish|Twelve loaves and one fish|Twelve baskets of pieces were left over.
+New Testament|Whom did Jesus raise from the dead after four days?|Lazarus|Stephen|Jairus|Bartimaeus|Lazarus was the brother of Martha and Mary.
+New Testament|Who came to Jesus by night and was told about being born again?|Nicodemus|Zacchaeus|Pilate|Caiaphas|He was a Pharisee and a leader of the Jews.
+New Testament|Which tax collector climbed a tree to see Jesus?|Zacchaeus|Matthew|Nicodemus|Simon|He promised to pay back four times what he had cheated.
+New Testament|In the parable of the sower, what does the seed stand for?|The word of God|Money|The devil|Good works|The different soils are the different ways people receive it.
+New Testament|Which three disciples saw the Transfiguration?|Peter, James and John|Andrew, Philip and Thomas|Matthew, Mark and Luke|Peter, Judas and Simon|They saw Moses and Elijah talking with Jesus.
+New Testament|Which governor sentenced Jesus to be crucified?|Pontius Pilate|Herod the Great|Felix|Festus|He washed his hands to say that he was not guilty.
+New Testament|For how many days did Jesus appear to his disciples after the resurrection?|Forty|Seven|Three|Fifty|He was then taken up to heaven, as Acts 1 says.
+New Testament|Why were the seven men chosen in Acts 6?|To share food fairly among the widows|To guard the temple|To collect taxes|To write letters|Stephen and Philip were among the seven.
+New Testament|To whom did Philip explain the scriptures on the road to Gaza?|The Ethiopian eunuch|Cornelius|The jailer|Lydia|The man was reading from Isaiah and was baptised.
+New Testament|Where were the disciples first called Christians?|Antioch|Jerusalem|Rome|Corinth|This is recorded in Acts 11.
+New Testament|What happened when Paul and Silas sang in prison at Philippi?|An earthquake opened the doors|They were sent to Rome|The prison caught fire|The guards ran away|The jailer and his family then believed and were baptised.
+New Testament|What did the Council of Jerusalem discuss?|Whether Gentile Christians must be circumcised|Who should be high priest|How to rebuild the temple|The date of Easter|They decided not to put this burden on Gentile believers.
+Epistles|In Romans, Paul says that people are put right with God through ______.|faith|wealth|circumcision|birth|This teaching is called justification by faith.
+Epistles|According to Romans 6:23, the wages of sin is ______.|death|poverty|sickness|sorrow|The gift of God is eternal life in Christ.
+Epistles|In 1 Corinthians 13, which is the greatest of faith, hope and love?|Love|Faith|Hope|They are equal|Paul says that without love, other gifts are worth nothing.
+Epistles|Paul compares the church to a ______ with many parts.|body|house of wood|river|garden|Each member has a different gift, but all are needed.
+Epistles|Which of these is a fruit of the Spirit in Galatians 5?|Self-control|Wealth|Fame|Strength in war|The list includes love, joy, peace, patience and kindness.
+Epistles|In the letter to Philemon, Paul pleads for a slave called ______.|Onesimus|Timothy|Titus|Silas|Paul asks Philemon to receive him as a brother.
+Epistles|In 1 Thessalonians, Paul teaches about the ______ of the Lord.|second coming|birth|baptism|temptation|He tells believers to be ready and not to grieve without hope.
+Epistles|What did Paul tell those who refused to work in 2 Thessalonians?|They should not eat|They should pay a fine|They should leave the city|They should be put in prison|Paul himself worked so as not to be a burden.
+Epistles|According to Ephesians 6, children should ______ their parents.|obey|teach|judge|leave|Fathers are also told not to provoke their children.
+Epistles|In Philippians 2, Christians should copy the ______ of Christ.|humility|clothing|speech|travels|Christ humbled himself and became obedient to death.
+Epistles|According to James, true religion includes caring for ______.|orphans and widows|kings and priests|merchants|soldiers|It also means keeping oneself clean from the world.
+Epistles|In 1 John, God is described as ______.|love|fire|a rock|a lion|So those who know God must love one another.
