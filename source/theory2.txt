@@ -1,0 +1,229 @@
+#busmgt
+=Management|This question is about the functions of management.
+a|Explain four functions of management.|Planning: deciding the goals and how to reach them @2|Organising: sharing work, people and resources @2|Directing: leading and motivating workers @2|Controlling: checking results and correcting mistakes @2
+b|State two benefits and one problem of delegation.|It reduces the manager’s work @1|It trains subordinates @1|A subordinate may make poor decisions @1
+=Ownership|Kwame wants to change his sole proprietorship into a private limited company.
+a|State three advantages of a sole proprietorship.|Easy to start @1|Quick decisions @1|The owner keeps all the profit @1
+b|Explain three advantages Kwame will gain from the change.|Limited liability: his personal property is safe @2|More capital from selling shares @2|The business continues even after his death @2
+c|State two disadvantages of a company.|Profit is shared with other owners @1|There are more legal rules and costs @1
+=People & Marketing|A shop wants to increase its sales.
+a|What is marketing?|Finding out what customers need @1|and supplying it at a profit @1
+b|Explain the four Ps of marketing.|Product: what is sold and its quality @2|Price: the amount charged @2|Place: where and how customers get it @2|Promotion: how customers are told about it @2
+=Legal Environment|This question is about contracts.
+a|What is a contract?|An agreement between two or more people @1|that the law will enforce @1
+b|Explain four things that make a contract valid.|Offer: one party makes a clear proposal @1|Acceptance: the other party agrees to it fully @1|Consideration: each side gives something of value @1|Capacity: the parties are old enough and of sound mind @1
+c|State three ways in which a contract can end.|By performance: both sides do what they promised @1|By agreement @1|By breach or frustration @1
+#economics
+=Demand & Supply|The demand for a good is Qd = 100 − 5P and the supply is Qs = 20 + 3P, where P is the price in cedis.
+a|Find the equilibrium price and quantity.|100 − 5P = 20 + 3P @1|80 = 8P, so P = GH₵10 @2|Q = 100 − 50 = 50 units @1
+b|Find the shortage or surplus if the price is fixed at GH₵6.|Qd = 70 and Qs = 38 @2|Shortage of 32 units @1
+c|State four factors that change demand other than the price of the good.|Income @1|Prices of related goods @1|Taste or fashion @1|Population @1
+=Money & Trade|This question is about inflation.
+a|What is inflation?|A continuous rise in the general level of prices @2
+b|Distinguish between demand-pull and cost-push inflation.|Demand-pull: total demand is more than the supply of goods @2|Cost-push: rising costs of production push prices up @2
+c|Explain three effects of inflation.|The value of money and savings falls @1|People on fixed incomes suffer @1|Exports become more expensive for foreign buyers @1
+d|Suggest two ways to control it.|Raise interest rates to reduce borrowing @1|Increase the production of goods and food @1
+=Agriculture & Industry|Agriculture is important to West African economies.
+a|State four contributions of agriculture.|It provides food @1|It provides jobs @1|It earns foreign exchange @1|It gives raw materials to industry @1
+b|Explain three problems of agriculture in Ghana.|Dependence on rainfall @2|Poor storage and roads, so food goes bad @2|Little capital for machines and fertiliser @2
+c|Suggest two solutions.|Build irrigation and storage facilities @1|Give farmers loans and training @1
+=Production & Markets|This question is about costs and markets.
+a|A firm has fixed costs of GH₵200 and makes 50 units at a variable cost of GH₵6 each. Find the total cost and average cost.|Total cost = 200 + 300 = GH₵500 @2|Average cost = 500 ÷ 50 = GH₵10 @1
+b|State four features of perfect competition.|Many buyers and sellers @1|Identical goods @1|Free entry and exit @1|Perfect knowledge of the market @1
+c|Explain two reasons why a monopoly may exist.|One firm owns the main raw material @1|A patent or government law protects it @1
+#government
+=Concepts|This question is about the rule of law.
+a|What is the rule of law?|Everyone in the state is under the law @1|and is treated equally before it @1
+b|Explain three principles of the rule of law.|No one is punished unless a court finds that a law was broken @2|Everyone is equal before the law @2|The rights of people are protected by the courts @2
+c|State three things that can weaken the rule of law.|Dictatorship or military rule @1|Corrupt or controlled courts @1|Ignorance of the law @1
+=Systems|Ghana’s 1992 Constitution mixes features of two systems.
+a|State four features of a presidential system.|The president is both head of state and head of government @1|The president is elected by the people @1|The president has a fixed term @1|Ministers are responsible to the president @1
+b|State four features of a parliamentary system.|The head of state and head of government are different people @1|The prime minister comes from parliament @1|Ministers are members of parliament @1|Parliament can remove the government by a vote of no confidence @1
+c|Give one feature of each system that is found in Ghana.|Presidential: an executive president elected by the people @1|Parliamentary: a majority of ministers come from Parliament @1
+=Ghana’s Politics|The events of 1948 changed the politics of the Gold Coast.
+a|State three causes of the 1948 riots.|High prices of imported goods, which led to the boycott @1|The shooting of ex-servicemen on 28 February @1|The cutting down of cocoa trees with swollen shoot @1
+b|State four results of the riots.|The Big Six were arrested @1|The Watson Commission was set up @1|The Coussey Committee prepared a new constitution @1|Demand for self-government grew stronger @1
+c|Give three reasons for the success of the CPP.|Good leadership by Kwame Nkrumah @1|Strong organisation across the country @1|A clear message: “Self-government now” @1
+=World Bodies|Ghana is a member of the United Nations.
+a|State three aims of the United Nations.|To keep world peace @1|To build friendship among nations @1|To promote human rights and development @1
+b|Name four main organs of the UN.|General Assembly @1|Security Council @1|International Court of Justice @1|Secretariat, or Economic and Social Council @1
+c|Explain two achievements and two weaknesses of the UN.|It has sent peacekeepers to many countries @1|Its agencies fight disease and hunger @1|The veto can stop action @1|It depends on money and troops from members @1
+#geography
+=Physical Geography|This question is about rivers.
+a|Describe three processes of river erosion.|Hydraulic action: the force of the water breaks the rock @2|Abrasion: stones carried by the river scrape the bed and banks @2|Solution: some rocks dissolve in the water @2
+b|Explain how an oxbow lake is formed.|A river bends (meanders) in its lower or middle course @1|Erosion on the outside of the bends makes the neck narrow @1|The river cuts through the neck, often in a flood @1|Deposits seal off the old bend, leaving a lake @1
+=Ghana & Africa|This question is about cocoa in Ghana.
+a|State four physical conditions needed for cocoa.|Rainfall of about 1,150 to 1,500 mm or more a year @1|Temperature of about 21 to 32 °C @1|Deep, well-drained fertile soil @1|Shade and shelter from strong wind @1
+b|Name two regions that produce cocoa.|Western North @1|Ashanti, or any other correct region @1
+c|Explain three problems of cocoa farmers.|Diseases such as black pod and swollen shoot @2|Changes in the world price @2|Old trees, old farmers or loss of farmland to galamsey @2
+=Maps & Weather|On a map of scale 1 : 50,000, two towns are 8 cm apart.
+a|Calculate the real distance in kilometres.|8 × 50,000 = 400,000 cm @1|= 4 km @1
+b|One town is at 420 m and the other is at 220 m. Calculate the gradient.|Height difference = 200 m and distance = 4,000 m @1|200/4,000 = 1/20, or 1 in 20 @2
+c|State three ways of showing relief on a map.|Contours @1|Spot heights @1|Hill shading or layer colouring @1
+=Human & Economic Geography|Many people move from rural to urban areas in Ghana.
+a|State four causes of rural-urban migration.|Search for jobs @1|Better schools @1|Better health care @1|Poor farm income in villages @1
+b|Explain three effects on the towns.|Overcrowding and slums @2|Pressure on water, schools and hospitals @2|Unemployment and crime @2
+c|Suggest two solutions.|Provide jobs and services in rural areas @1|Improve farming and roads @1
+#history
+=Early States|This question is about the rise of the Asante kingdom.
+a|Explain four factors that led to the rise of Asante.|Good leaders such as Osei Tutu I and Okomfo Anokye @2|The Golden Stool, which united the people @2|A strong and well-organised army @2|Wealth from gold and trade @2
+b|State three reasons for its decline in the nineteenth century.|Wars with the British, such as in 1874 @1|Revolts by conquered states @1|Disputes over the stool @1
+=Contact with Europe|This question is about the Atlantic slave trade.
+a|State three reasons why the trade grew.|Need for workers on plantations in the Americas @1|Profit for European traders @1|Some African rulers and traders sold captives for guns and goods @1
+b|Explain four effects on West Africa.|Loss of many strong young people @2|Wars and raids increased @2|Farming and crafts suffered @2|Fear and insecurity spread @2
+c|State two reasons for its abolition.|Campaigns by people such as William Wilberforce @1|Changes in industry made it less profitable @1
+=Road to Independence|This question is about the UGCC and the CPP.
+a|State three aims of the UGCC.|To win self-government in the shortest possible time @1|To replace chiefs with educated people in the Legislative Council @1|To protect the interests of the people @1
+b|Explain three reasons why Nkrumah broke away.|He wanted “Self-government now”, but the leaders wanted a slower pace @2|His youth group and newspapers worried the leaders @2|He was removed as General Secretary @2
+c|State three steps from 1951 to independence.|CPP won the 1951 election @1|Nkrumah became Prime Minister in 1952 @1|Independence came on 6 March 1957 @1
+=African History & Pre-history|This question is about sources of history.
+a|Name four sources of African history.|Oral tradition @1|Archaeology @1|Written records @1|Linguistics, or art and music @1
+b|State three advantages and two problems of oral tradition.|It gives information where there are no written records @1|It gives the people’s own view @1|It keeps culture alive @1|Details may be forgotten or changed @1|Dates are often not exact @1
+#literature
+=Unseen Prose & Poetry|Read the lines, then answer the questions. “The harmattan has come again / with its dry, grey breath. / It paints my mother’s lips with cracks / and folds the leaves to death.”
+a|What is the poem about?|The coming of the harmattan and the harm it does @2
+b|Identify and explain two figures of speech.|Personification: the harmattan has breath and paints @2|Metaphor: “paints … with cracks” compares dryness to paint @2
+c|What is the mood of the lines?|Sad or harsh, shown by “dry”, “grey”, “cracks” and “death” @2
+d|Comment on the sound of the lines.|“Breath” and “death” rhyme, which links the wind with dying @2
+=Drama|This question is about the features of drama.
+a|Explain the terms soliloquy, aside and dramatic irony.|Soliloquy: a character alone on stage speaks his or her thoughts @2|Aside: words meant for the audience, not the other characters @2|Dramatic irony: the audience knows something a character does not @2
+b|State three features of a tragic hero.|A person of high rank or importance @1|He or she has a weakness (tragic flaw) @1|He or she falls from greatness, often to death @1
+c|How do stage directions help a reader?|They show movement, setting and tone, so the reader can picture the play @2
+=Poetry & Prose|Choose a novel you have studied.
+a|How do you write a good answer on a character?|Name the novel, the writer and the character @2|State three or more qualities of the character @3|Support each quality with an event from the story @3
+b|How do you write a good answer on a theme?|State the theme in one clear sentence @2|Show it through at least three events or characters @3|End by saying what the writer wants us to learn @2
+=Unseen Prose & Poetry|Read the passage, then answer the questions. “Old Baidoo counted the canoes twice. Six had gone out before dawn; five lay on the sand. The women had stopped singing. Someone’s child asked for food and was told to hush.”
+a|What has happened?|One canoe has not returned from the sea @2
+b|How does the writer create tension?|Baidoo counts twice, which shows worry @1|Short sentences @1|The women’s silence and the child told to hush @1
+c|What do the words “was told to hush” suggest about the adults?|They are too afraid or worried to think of anything else @2
+d|Describe the narrator’s point of view.|Third person: the narrator is outside the story @2
+#crs
+=Old Testament|This question is about the call of Moses in Exodus 3 and 4.
+a|Describe how God called Moses.|Moses was looking after Jethro’s sheep at Mount Horeb @1|He saw a bush on fire that was not burnt up @1|God called him by name and told him to remove his sandals @1|God sent him to bring Israel out of Egypt @1
+b|State three excuses that Moses gave.|He was nobody important @1|The people would not believe him @1|He was not a good speaker @1
+c|State three lessons Christians learn from this.|God cares about people who suffer @1|God can use ordinary people @1|God gives strength to those he sends @1
+=Old Testament|This question is about King Solomon.
+a|Describe how Solomon showed wisdom in the case of the two women.|Both women claimed the living baby @1|He ordered that the baby be cut in two @1|The real mother begged him to let the child live @1|He gave the baby to her @1
+b|State three of his achievements.|He built the temple @1|He organised the kingdom and trade @1|He kept peace with other nations @1
+c|State three mistakes he made.|He married many foreign wives @1|He worshipped other gods @1|He used forced labour and heavy taxes @1
+=New Testament|This question is about the parable of the prodigal son in Luke 15.
+a|Tell the parable in outline.|The younger son asked for his share and left home @1|He wasted it and became poor, and fed pigs @1|He decided to return and confess @1|The father welcomed him with a robe, a ring and a feast @1|The elder brother was angry, and the father explained his joy @1
+b|State four lessons.|God forgives those who repent @1|We should admit our wrongs @1|We should forgive and not be jealous @1|We should not waste what we are given @1
+=Epistles|This question is about faith and works in the letter of James.
+a|What does James teach about faith and works?|Faith without actions is dead @2|It does not help to wish a hungry person well and give nothing @2|Abraham and Rahab showed faith by what they did @2
+b|State three ways a student can show faith in action.|Helping classmates in need @1|Being honest in examinations @1|Visiting the sick or doing voluntary work @1
+#irs
+=Worship|This question is about Salah.
+a|What is Salah?|The formal prayer performed five times a day @1|It is the second pillar of Islam @1
+b|State four conditions that must be met before Salah.|Purity through wudu or ghusl @1|Clean body, clothes and place @1|The right time @1|Facing the Qiblah and covering the body properly @1
+c|State four benefits of Salah.|It brings a Muslim closer to Allah @1|It teaches discipline and punctuality @1|It promotes unity when prayed together @1|It keeps a person from bad deeds @1
+=Worship|This question is about Zakah.
+a|What is Zakah?|A compulsory payment by Muslims with enough wealth @1|to people who have a right to it @1
+b|Name five groups who may receive it.|The poor @1|The needy @1|People in debt @1|Stranded travellers @1|New Muslims, or those who collect Zakah @1
+c|State three benefits to society.|It reduces poverty @1|It reduces envy and crime @1|It builds love between rich and poor @1
+=History of Islam|This question is about the Hijrah.
+a|Give three reasons for the Hijrah.|The Muslims were persecuted in Mecca @1|The Quraysh planned to kill the Prophet (S.A.W.) @1|The people of Yathrib invited him @1
+b|State four results.|The first Muslim community was formed in Medina @1|A mosque was built @1|The Emigrants and Helpers became brothers @1|The Islamic calendar is counted from it @1
+c|State two lessons.|Patience and trust in Allah @1|Careful planning @1
+=Moral Lessons|This question is about honesty.
+a|Why is honesty important in Islam?|Allah commands truth @1|The Prophet (S.A.W.) was called Al-Amin, the trustworthy @1
+b|State three ways to show honesty in business.|Give full weight and measure @1|Tell buyers about faults in goods @1|Keep promises and pay debts @1
+c|State three effects of dishonesty.|Loss of trust @1|Quarrels and court cases @1|Punishment from Allah @1
+#agric
+=Soil & Crops|This question is about growing maize.
+a|Describe how to grow maize, from land preparation to harvest.|Clear and plough the land @1|Plant 2 to 3 good seeds in each hole at the start of the rains, in rows @2|Thin out and weed early @1|Apply fertiliser and control pests @1|Harvest when the cobs are dry @1
+b|State two pests or diseases of maize and how to control each.|Fall armyworm: use recommended insecticide and check the field early @2|Maize streak: plant resistant varieties and control leafhoppers @2
+c|State two ways to store maize.|In a crib or silo when dry @1|In airtight bags @1
+=Animals|This question is about keeping poultry.
+a|State three systems of keeping poultry.|Extensive (free range) @1|Semi-intensive @1|Intensive (deep litter or battery cage) @1
+b|State three advantages of the deep litter system.|Birds are protected from predators and bad weather @1|Many birds are kept in a small space @1|The litter gives good manure @1
+c|State four signs of a sick bird.|It does not eat well @1|It stands alone with drooping wings @1|Its droppings are watery or bloody @1|It lays fewer eggs @1
+=Farm Business|This question is about farm records.
+a|Name four records that a farmer should keep.|Farm diary @1|Input records @1|Production records @1|Sales and purchases records @1
+b|Give four reasons for keeping records.|To know the profit or loss @1|To plan for the next season @1|To get loans from banks @1|To check theft and waste @1
+c|A farmer spends GH₵3,500 and sells produce for GH₵5,250. Find the profit and the percentage profit.|5,250 − 3,500 = GH₵1,750 @1|1,750 ÷ 3,500 × 100 = 50% @1
+=Farm Basics|This question is about soil erosion.
+a|What is soil erosion?|The wearing away of the top soil by water or wind @2
+b|State four causes.|Cutting down trees @1|Overgrazing @1|Bush burning @1|Ploughing down the slope @1
+c|Explain four ways to control it.|Plant cover crops to protect the soil @1|Plough across the slope (contour ploughing) @1|Mulch the soil @1|Plant trees as windbreaks @1
+#ict
+=Computer Basics|This question is about computer hardware.
+a|Distinguish between hardware and software.|Hardware: the parts you can touch @1|Software: the programs that tell the computer what to do @1
+b|Name two input devices, two output devices and two storage devices.|Input: keyboard and mouse @1|Output: monitor and printer @1|Storage: hard disk and flash drive @1
+c|State three differences between RAM and ROM.|RAM loses its contents when power is off and ROM does not @1|RAM can be read and written, but ROM is mainly read @1|RAM holds programs in use and ROM holds start-up instructions @1
+=Internet & Networks|A school wants to connect its computers in a network.
+a|State four benefits.|Files can be shared @1|Printers can be shared @1|Internet access can be shared @1|Users can communicate easily @1
+b|State two risks and how to reduce each.|Viruses can spread: install and update antivirus software @2|Unauthorised access: use strong passwords and a firewall @2
+c|Distinguish between LAN and WAN.|LAN covers a small area such as a school @1|WAN covers a large area such as a country @1
+=Programming|This question is about algorithms.
+a|Write an algorithm to find the average of three numbers.|Start and input A, B and C @1|Sum = A + B + C @1|Average = Sum ÷ 3 @1|Output Average and stop @1
+b|Name the flowchart symbols for start, process, decision and input.|Start: oval @1|Process: rectangle @1|Decision: diamond @1|Input: parallelogram @1
+c|Convert 25 to binary.|25 = 16 + 8 + 1 @1|11001 @1
+=Software|A teacher keeps marks in a spreadsheet. The marks of 30 students are in cells C2 to C31.
+a|Write the formula for the total, the average and the highest mark.|=SUM(C2:C31) @1|=AVERAGE(C2:C31) @1|=MAX(C2:C31) @1
+b|Write a formula to show “Pass” if the mark in C2 is 50 or more, and “Fail” if not.|=IF(C2>=50,"Pass","Fail") @2
+c|State three advantages of a spreadsheet over paper.|Calculations are automatic @1|Changes update the results at once @1|Charts are easy to make @1
+#living
+=Home & Family|This question is about managing resources.
+a|What is home management?|Using the resources a family has @1|to reach its goals @1
+b|Explain the four steps of the management process.|Planning: decide what to do @1|Organising: arrange people and resources @1|Implementing (controlling): carry out and check the plan @1|Evaluating: judge the results @1
+c|State four human resources.|Energy @1|Skills @1|Knowledge @1|Abilities or attitudes @1
+=Child & Consumer|This question is about breastfeeding and weaning.
+a|State four benefits of breast milk.|It has all the food a baby needs for six months @1|It protects the baby from disease @1|It is clean and at the right temperature @1|It costs nothing and builds a bond @1
+b|State three rules for weaning.|Start with small amounts of soft food @1|Introduce one new food at a time @1|Prepare food in a clean way @1
+c|State three rights of a consumer.|The right to safety @1|The right to be informed @1|The right to choose, or to be heard @1
+=Housing & Safety|This question is about safety in the home.
+a|State four common accidents in the home.|Burns and scalds @1|Falls @1|Cuts @1|Poisoning or electric shock @1
+b|State how to prevent each one.|Keep children away from fire and hot water @1|Wipe spills and keep floors clear @1|Store sharp tools safely @1|Lock away chemicals and repair faulty wires @1
+c|Describe first aid for a small burn.|Cool it under running water for about 20 minutes @1|Cover it with a clean, non-fluffy dressing @1|Get medical help if it is large or deep @1
+=Family Relationships|A family has a monthly income of GH₵3,000.
+a|What is a family budget?|A plan for how the family will spend and save its income @2
+b|State four reasons for making a budget.|To live within the income @1|To avoid debt @1|To save for the future @1|To meet the most important needs first @1
+c|The family spends 40% on food and 25% on rent. How much is left?|40% + 25% = 65%, so 35% is left @1|35% of 3,000 = GH₵1,050 @1
+d|State two ways to increase family income.|Start a small business @1|Grow vegetables or keep poultry to eat and sell @1
+#foods
+=Nutrients|This question is about food nutrients.
+a|Name the six classes of food and give one source of each.|Carbohydrate: rice, and protein: fish @1|Fats and oils: palm oil, and vitamins: fruit @1|Mineral salts: milk, and water: drinking water or fruit @1
+b|State the function of protein, calcium and vitamin C.|Protein: builds and repairs the body @1|Calcium: makes strong bones and teeth @1|Vitamin C: heals wounds and keeps gums healthy @1
+c|Describe three signs of kwashiorkor.|Swollen belly and feet @1|Thin, pale or reddish hair @1|Poor growth and loss of interest @1
+=Cooking & Preservation|This question is about cooking methods.
+a|Give four reasons for cooking food.|To make it safe @1|To make it soft and easy to digest @1|To improve the taste and smell @1|To add variety @1
+b|State two advantages and two disadvantages of deep frying.|It is quick @1|It gives good flavour and colour @1|It adds much fat @1|Hot oil can cause burns or fire @1
+c|Explain how drying and salting preserve food.|Drying removes the water that germs need @1|Salt draws out water and stops germs from growing @1
+=Meals & Hygiene|This question is about planning meals.
+a|State five points to consider when planning meals.|Nutritional needs of the family @1|Money available @1|Time and equipment @1|Season and food available @1|Age, health and likes of the people @1
+b|Plan a balanced lunch with Ghanaian foods and explain why it is balanced.|For example, rice, kontomire stew with fish and beans, and an orange @2|Rice gives energy, and fish and beans give protein @1|Kontomire and orange give vitamins and minerals @1
+c|State three rules of personal hygiene for a cook.|Wash hands before handling food @1|Wear a clean apron and cover the hair @1|Do not cough or sneeze over food @1
+=Food Business|You want to sell pastries in school.
+a|A tray of 40 meat pies costs GH₵160 to make. Find the cost of each pie.|160 ÷ 40 = GH₵4 @2
+b|Find the selling price for a 25% profit on cost.|4 × 1.25 = GH₵5 @2
+c|State four ways to attract and keep customers.|Good quality and taste @1|Clean stall and packaging @1|Fair prices @1|Polite service @1
+#gka
+=Elements & Principles|This question is about design.
+a|Name four elements and four principles of design.|Elements: line, shape, colour and texture @2|Principles: balance, rhythm, contrast and dominance @2
+b|Explain the difference between a tint and a shade.|Tint: a colour mixed with white @1|Shade: a colour mixed with black @1
+c|Explain how to create the feeling of distance in a picture.|Draw far objects smaller @1|Use paler colours for far objects @1|Overlap objects @1
+=Ghanaian Art|This question is about kente.
+a|Name two towns known for kente weaving.|Bonwire @1|Agotime-Kpetoe @1
+b|State the meaning of gold, green and red in kente.|Gold: wealth or royalty @1|Green: growth or harvest @1|Red: sacrifice or bloodshed @1
+c|State four uses of kente today.|Worn at festivals and ceremonies @1|Worn as graduation stoles @1|Used for bags and decoration @1|Sold to tourists and exported @1
+=Materials & Art History|This question is about pottery and textiles.
+a|Describe how to make a pot by the coil method.|Knead the clay to remove air @1|Make a flat base @1|Roll long coils and build them up in rings @1|Join and smooth the coils, dry the pot and fire it @1
+b|Describe how to make a batik design.|Draw the design on cotton cloth @1|Put hot wax on parts that should not take dye @1|Dye the cloth and let it dry @1|Remove the wax with hot water @1
+=Art & Entrepreneurship|You have left school and want to live from your art.
+a|State four careers in visual art.|Graphic designer @1|Textile designer @1|Sculptor or potter @1|Art teacher or fashion designer @1
+b|State four qualities of a good entrepreneur.|Creative @1|Hardworking @1|Honest @1|Ready to take risks @1
+c|You use materials of GH₵80 and 5 hours of work at GH₵12 an hour. Add 25% profit and find the price.|Cost = 80 + 60 = GH₵140 @1|140 × 1.25 = GH₵175 @2
+#techdraw
+=Geometry|Do this drawing on paper with your instruments.
+a|Construct a triangle ABC with AB = 80 mm, BC = 60 mm and angle ABC = 60°. Then draw its inscribed circle.|AB drawn 80 mm long @1|Angle of 60° constructed at B with compasses @2|BC marked 60 mm and AC joined @1|Two angles bisected to find the centre @2|Perpendicular from the centre to one side gives the radius @1|Circle touches all three sides @2|Construction lines are thin and still visible @1
+=Geometry|Do this drawing on paper with your instruments.
+a|Construct a regular hexagon of side 40 mm.|Circle of radius 40 mm drawn @2|Radius stepped off six times round the circle @2|Points joined with thick lines @2|All sides measure 40 mm @1
+b|State the size of each interior angle.|120° @1
+c|State two ways to divide a line into equal parts.|Draw a line at an angle, mark equal steps and draw parallels @1|Bisect it again and again, for 2, 4 or 8 parts @1
+=Views|A rectangular block is 80 mm long, 50 mm wide and 40 mm high. It has a hole of diameter 20 mm drilled down through the centre of the top.
+a|Draw the front view, plan and end view in first-angle projection.|Front view: rectangle 80 by 40 @1|Plan: rectangle 80 by 50, placed below the front view @2|Circle of diameter 20 at the centre of the plan @1|End view: rectangle 50 by 40, in line with the front view @1|Hidden lines for the hole in the front and end views @2|Centre lines drawn @1|Four main dimensions shown correctly @2
+=Instruments & Lines|This question is about drawing practice.
+a|State the use of a T-square, set squares and dividers.|T-square: horizontal lines @1|Set squares: vertical and slanting lines @1|Dividers: stepping off distances @1
+b|Describe the lines used for visible edges, hidden edges and centres.|Visible: thick and continuous @1|Hidden: thin short dashes @1|Centre: thin long and short dashes @1
+c|A wall 6 m long is drawn 120 mm long. Find the scale.|6 m = 6,000 mm @1|120 : 6,000 = 1 : 50 @1

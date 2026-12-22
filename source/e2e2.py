@@ -61,5 +61,12 @@ with sync_playwright() as p:
         if g.locator('.fig').count():break
         g.click('main .opt >> nth=0');g.click('[data-act=next]')
     g.click('main .opt >> nth=0');g.screenshot(path='r3.png',full_page=True);g.click('[data-help=quiz]');g.click('[data-do=teach]');assert 'Rules to know' in g.inner_text('.log');g.click('[data-help=close]');g.reload();g.wait_for_timeout(200);g.goto(U);print('maths rules ok')
+    g.click('[data-subj=maths]');g.click('[data-theory]');w('theory');g.screenshot(path='t1.png');g.click('.tq >> nth=1');w('tq');g.click('[data-show] >> nth=0');g.click('.tick >> nth=0');g.click('[data-show] >> nth=0');g.click('[data-show] >> nth=0');g.click('.tick >> nth=2');assert 'Your marks: 2 out of 9' in g.inner_text('#thn'),g.inner_text('#thn');w('tq2');g.evaluate('scrollTo(0,300)');g.screenshot(path='t2.png');g.go_back();g.wait_for_timeout(200);assert 'Your marks: 2' in g.inner_text('.tq >> nth=1');g.go_back();g.wait_for_timeout(200);assert g.locator('.modes').count();g.click('.hero [data-go=home]');g.wait_for_timeout(250)
+    g.click('[data-prog=visual]');g.click('.course [data-subj=gka]');g.click('[data-theory]')
+    for i in range(g.locator('.tq').count()):
+        g.click(f'.tq >> nth={i}');w(i)
+        while g.locator('[data-show]').count():g.click('[data-show] >> nth=0')
+        w(i);g.click('.hero [data-theory]')
+    g.goto(U);print('theory ok')
     g.emulate_media(color_scheme='dark');g.screenshot(path='a7.png');g.set_viewport_size({'width':1200,'height':800});g.emulate_media(color_scheme='light');g.wait_for_timeout(200);g.screenshot(path='a8.png')
     g.goto(U);g.evaluate('navigator.serviceWorker.ready');g.reload();time.sleep(1);c.set_offline(True);sv.kill();g.reload();print('plays',plays,'offline',g.locator('h1').inner_text(),g.evaluate("document.fonts.check('16px \"Schibsted Grotesk\"')"),'errors',er);b.close()

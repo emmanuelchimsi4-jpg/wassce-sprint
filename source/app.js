@@ -4,7 +4,7 @@ const KEY='wassce-sprint-2',L='ABCD';
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\^\(([^)]+)\)/g,'<sup>$1</sup>');
 const day=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{}};
+let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{},th:{}};
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const BANK={...EBANK,english:[...ENGLISH,...EBANK.english],science:[...SCIENCE,...EBANK.science]},GENS={maths:GEN,science:SCI_GEN,...EGEN};
@@ -66,7 +66,8 @@ addEventListener('popstate',()=>{
   if(backing){backing=false;if(view!=='home'&&!inside())history.pushState({inside:1},'');return}
   if(H.el.open){H.el.close();if(view!=='home')history.pushState({inside:1},'');return}
   if(view==='paper'){history.pushState({inside:1},'');view='subject';render();document.getElementById('papers')?.scrollIntoView();return}
-  if(view==='revise'){history.pushState({inside:1},'');view='subject';render();scrollTo(0,0);return}
+  if(view==='theory'&&TQ>=0){history.pushState({inside:1},'');TQ=-1;TO={};render();scrollTo(0,0);return}
+  if(view==='revise'||view==='theory'){history.pushState({inside:1},'');view='subject';render();scrollTo(0,0);return}
   if(view!=='home'){if(S.sess?.mode==='sprint')S.sess=null;save();view='home';ask=false;render();scrollTo(0,0)}
 });
 function start(mode,topic){
@@ -153,6 +154,11 @@ addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)
 
 /* ---------- screens ---------- */
 let RV='';
+let TQ=-1,TO={}; // the open theory question, and which model answers are showing
+const thMax=q=>q[2].reduce((n,p)=>n+p[1].reduce((m,x)=>m+x[1],0),0);
+const thId=(s,q)=>s+'|'+q[1].slice(0,60);
+const thGot=(s,q)=>{const m=S.th[thId(s,q)]||{};return q[2].reduce((n,p,i)=>n+p[1].reduce((k,x,j)=>k+(m[i+'.'+j]?x[1]:0),0),0)};
+const thScore=(s,q)=>`Your marks: ${thGot(s,q)} out of ${thMax(q)}`;
 const example=(s,t)=>{const q=build(s,t,GENS[s][t]());return`<div class="work"><b>Worked example</b><p>${esc(q.q)}</p>${pic(q)}${work(q)}<p>Answer: <b>${esc(q.o[q.c])}</b></p><button class="sec" data-ex="${esc(t)}">Show another</button></div>`};
 const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
 const V={
@@ -185,6 +191,7 @@ subject(){
       <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
       ${cards(s).length>9||NOTES[s]?`<button data-revise=""><b>Revise key points</b><span>${NOTES[s]?`Rules, examples and ${cards(s).length} cards`:`${cards(s).length} cards. Read, remember, then tap to check.`}</span></button>`:''}
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
+      <button data-theory=""><b>Theory practice</b><span>${THEORY[s].length} written questions with model answers</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
     </div>
@@ -204,6 +211,19 @@ revise(){
     ${GENS[s][t]?`<div id="ex">${example(s,t)}</div>`:''}
     <div class="cards">${list.map(x=>`<details class="kc"><summary>${esc(x[1])}</summary><p><b>${esc(x[2])}</b></p><p>${esc(x[6])}</p></details>`).join('')}</div>
     <div class="row"><button class="pri" data-topic="${esc(t)}">Practise this topic</button>${nx?`<button class="sec" data-revise="${esc(nx)}">Next topic</button>`:''}</div>
+  </div>${nav('')}`},
+theory(){
+  const s=S.subj,list=THEORY[s],q=list[TQ];
+  if(!q)return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Theory practice</h1><button class="sec" data-go="subject">Back</button></div><p class="soft">${SUBJ[s]}. Write your answer on paper, then mark it yourself.</p></div></header>
+  <div class="wrap narrow col has-nav"><div class="cards">${list.map((x,i)=>{const d=S.th[thId(s,x)];return`<button class="tq" data-theory="${i}"><b>${esc(x[0])}</b><span>${esc(x[1].length>120?x[1].slice(0,117).replace(/\s\S*$/,'')+' …':x[1])}</span><small>${d?thScore(s,x):`${thMax(x)} marks`}</small></button>`}).join('')}</div>
+  <p class="soft">These questions were written for this app. They are not WAEC past questions. For real theory papers, open Past papers.</p></div>${nav('')}`;
+  const m=S.th[thId(s,q)]||{},all=q[2].every((_,i)=>TO[i]);
+  return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>${esc(q[0])}</h1><button class="sec" data-theory="">Back</button></div><p class="soft">${SUBJ[s]}, question ${TQ+1} of ${list.length}, ${thMax(q)} marks</p></div></header>
+  <div class="wrap narrow col has-nav"><p class="q" style="font-size:20px">${esc(q[1])}</p>
+    ${q[2].map((p,i)=>`<div class="col tp"><p><b>${q[2].length>1?`(${'abcdef'[i]}) `:''}${esc(p[0])}</b> <span class="soft">[${p[1].reduce((n,x)=>n+x[1],0)} mark${p[1].reduce((n,x)=>n+x[1],0)>1?'s':''}]</span></p>
+      ${TO[i]?`<div class="rule"><p class="soft">Tick each point that is in your answer.</p>${p[1].map((x,j)=>`<label class="tick"><input type="checkbox" data-tick="${i}.${j}" ${m[i+'.'+j]?'checked':''}><span>${esc(x[0])}</span><b>${x[1]}</b></label>`).join('')}</div>`:`<button class="sec" data-show="${i}">I have written it. Show the answer</button>`}</div>`).join('')}
+    ${all?`<div class="work" role="status"><b id="thn">${thScore(s,q)}</b><p>Be honest with yourself. Your own words are fine if the meaning is the same.</p></div>`:'<p class="soft">Write your answer on paper before you open the model answer.</p>'}
+    <div class="row">${TQ+1<list.length?`<button class="${all?'pri':'sec'}" data-theory="${TQ+1}">Next question</button>`:''}<button class="sec" data-theory="">All questions</button></div>
   </div>${nav('')}`},
 papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><p class="soft">Real WASSCE papers by year, on WAEC’s own free site.</p></div></header>
   <div class="wrap col has-nav"><p>Choose a subject, then a year.</p><div class="subs">${Object.keys(SUBJ).filter(s=>PAPERS[s]).map(s=>{const y=PAPERS[s][1].split(' ').map(v=>v.slice(0,4));return`<button class="sub" data-papers="${s}"><span class="mono" aria-hidden="true">${MONO[s]}</span><span>${SUBJ[s]}<br><small>${y.length} papers, ${y.at(-1)} to ${y[0]}</small></span></button>`}).join('')}</div>
@@ -372,6 +392,8 @@ app.addEventListener('click',e=>{
   else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
   else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.theory!==undefined){TQ=d.theory===''?-1:+d.theory;TO={};go('theory')}
+  else if(d.show!==undefined){const y=scrollY;TO[d.show]=1;render();scrollTo(0,y);app.querySelector(`[data-tick="${d.show}.0"]`)?.focus({preventScroll:true})}
   else if(d.ex){const y=scrollY,e=document.getElementById('ex');e.innerHTML=example(S.subj,d.ex);scrollTo(0,y);e.querySelector('[data-ex]').focus({preventScroll:true})}
   else if(d.revise!==undefined){RV=d.revise;go('revise')}
   else if(d.papers){S.subj=d.papers;save();go('subject');document.getElementById('papers')?.scrollIntoView()}
@@ -387,7 +409,8 @@ app.addEventListener('click',e=>{
     if(x.mode!=='mock')mark(q,+d.pick===q.c);
     save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
 });
-app.addEventListener('change',e=>{if(e.target.id==='rvt'){RV=e.target.value;render();document.getElementById('rvt').focus({preventScroll:true})}});
+app.addEventListener('change',e=>{const k=e.target.dataset.tick;if(k){const q=THEORY[S.subj][TQ],id=thId(S.subj,q),m=S.th[id]=S.th[id]||{};if(e.target.checked)m[k]=1;else delete m[k];save();const n=document.getElementById('thn');if(n)n.textContent=thScore(S.subj,q);return}
+  if(e.target.id==='rvt'){RV=e.target.value;render();document.getElementById('rvt').focus({preventScroll:true})}});
 // a topic's questions are drawn only when the teacher opens it
 app.addEventListener('toggle',e=>{const d=e.target,t=d.dataset?.group;if(!t||!d.open||view!=='check')return;
   app.querySelectorAll('details[data-group][open]').forEach(o=>{if(o!==d)o.open=false});chkOpen=t;

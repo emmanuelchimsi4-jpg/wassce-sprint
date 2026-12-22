@@ -1,0 +1,233 @@
+#maths
+=Percentages & Profit|A trader bought 80 bags of rice at GH₵450 each. She sold 60 bags at GH₵540 each and the rest at GH₵420 each.
+a|Find the total cost price.|80 × 450 = GH₵36,000 @2
+b|Find the total selling price.|60 × 540 = GH₵32,400 @1|20 × 420 = GH₵8,400 @1|Total = GH₵40,800 @1
+c|Find her percentage profit, correct to one decimal place.|Profit = 40,800 − 36,000 = GH₵4,800 @1|4,800 ÷ 36,000 × 100 @1|= 13.3% @1
+=Simultaneous Equations|Three pens and two books cost GH₵23. One pen and four books cost GH₵31.
+a|Write two equations, using p for a pen and b for a book.|3p + 2b = 23 @1|p + 4b = 31 @1
+b|Solve the equations.|Multiply the first equation by 2: 6p + 4b = 46 @1|Subtract the second: 5p = 15, so p = 3 @2|Put p = 3 into p + 4b = 31: 4b = 28, so b = 7 @2
+c|Find the cost of 5 pens and 6 books.|5 × 3 + 6 × 7 = 15 + 42 @1|= GH₵57 @1
+=Quadratic Equations|The length of a rectangular garden is 4 m more than its width. Its area is 96 m².
+a|If the width is x metres, show that x² + 4x − 96 = 0.|Length = x + 4 @1|x(x + 4) = 96, so x² + 4x − 96 = 0 @2
+b|Solve the equation and state the width and the length.|(x + 12)(x − 8) = 0 @2|x = −12 or x = 8 @1|A width cannot be negative, so the width is 8 m and the length is 12 m @2
+c|Find the perimeter of the garden.|2(8 + 12) = 40 m @2
+=Sets|In a class of 50 students, 30 study Biology, 25 study Chemistry and 5 study neither.
+a|Find the number who study both subjects.|50 − 5 = 45 study at least one @1|30 + 25 − x = 45 @2|x = 10 @1
+b|Draw a Venn diagram to show this information.|Two overlapping circles inside a rectangle, labelled @1|Biology only = 20, both = 10 @1|Chemistry only = 15, neither = 5 @1
+c|A student is chosen at random. Find the probability that the student studies only one subject.|20 + 15 = 35 @1|35/50 = 7/10 @2
+=Trigonometry|From a point P on level ground, the angle of elevation of the top of a tower is 30°. From a point Q, 40 m nearer to the tower, the angle of elevation is 60°.
+a|Draw a diagram to show this information.|Vertical tower and level ground with a right angle @1|Angles 30° at P and 60° at Q, with PQ = 40 m @1
+b|Find the height of the tower. Leave your answer in surd form.|Let the height be h and the distance from Q to the tower be d @1|tan 60° = h/d, so h = d√3 @1|tan 30° = h/(d + 40), so d + 40 = h√3 = 3d @2|d = 20 @1|h = 20√3 m @1
+c|Write the height correct to one decimal place. [√3 = 1.732]|20 × 1.732 = 34.64 @1|= 34.6 m @1
+=Averages (Mean)|The marks of 20 students in a test were: mark 4 (3 students), mark 5 (5 students), mark 6 (6 students), mark 7 (4 students) and mark 8 (2 students).
+a|State the modal mark.|6 @1
+b|Find the median mark.|The median is between the 10th and 11th marks @1|Both are 6, so the median is 6 @1
+c|Calculate the mean mark.|Σfx = 12 + 25 + 36 + 28 + 16 = 117 @3|Mean = 117 ÷ 20 @1|= 5.85 @1
+d|Find the probability that a student chosen at random scored more than 6.|4 + 2 = 6 students @1|6/20 = 3/10 @1
+=Bearings|A ship sails 12 km from port A on a bearing of 090° to port B. It then sails 9 km on a bearing of 180° to port C.
+a|Draw a diagram of the journey.|AB drawn due east, 12 km @1|BC drawn due south, 9 km, with a right angle at B @1
+b|Calculate the distance AC.|AC² = 12² + 9² = 225 @2|AC = 15 km @1
+c|Calculate the bearing of C from A, to the nearest degree. [tan 37° = 0.75]|tan BAC = 9/12 = 0.75, so angle BAC = 37° @2|Bearing = 090° + 37° = 127° @2
+=Circles|A sector of a circle has radius 21 cm and angle 120°. [Take π = 22/7]
+a|Find the length of the arc.|120/360 × 2 × 22/7 × 21 @2|= 44 cm @1
+b|Find the perimeter of the sector.|44 + 21 + 21 = 86 cm @2
+c|Find the area of the sector.|120/360 × 22/7 × 21 × 21 @2|= 462 cm² @1
+d|The sector is folded to make a cone. Find the radius of its base.|2πr = 44 @1|r = 7 cm @2
+#english
+=Essay Writing|Write a letter to your District Chief Executive about the poor state of roads in your district. Discuss at least three effects and suggest what should be done. (About 450 words.)
+a|Check your layout.|Your address and the date at the top right @2|The DCE’s address on the left @1|“Dear Sir” or “Dear Madam”, then a clear heading @2|“Yours faithfully”, signature and full name @1
+b|Check your points.|First effect explained, such as high transport fares or damaged vehicles @3|Second effect explained, such as accidents or sick people reaching hospital late @3|Third effect explained, such as farm produce going bad @3|Practical suggestions, such as filling potholes and building gutters @3
+c|Check your language.|Each paragraph has one main idea @2|Formal words, with no slang or short forms @2|Tenses, spelling and punctuation are correct @3
+=Essay Writing|You are a speaker in a school debate on the motion: “Mobile phones should be allowed in senior high schools.” Write your speech for or against the motion. (About 450 words.)
+a|Check your opening.|Greeting to the chairman, judges, opponents and audience @2|The motion and your side stated clearly @2
+b|Check your points.|First point with a reason and an example @3|Second point with a reason and an example @3|Third point with a reason and an example @3|You answer at least one point from the other side @2
+c|Check your ending and language.|A short closing that repeats your position @2|Persuasive language, such as questions to the audience @2|Tenses, spelling and punctuation are correct @3
+=Comprehension|Read the passage, then answer the questions. “When the rains failed for the second year, Adjoa’s father sold his two cows. He said nothing at supper that night. He pushed his plate towards the younger children and told them that he had eaten at the farm. Adjoa looked at his dusty, empty food bag hanging behind the door and knew that he had not. The next morning she took the small box from under her bed, counted the coins she had saved for new shoes and placed them quietly on his stool.”
+a|Why did Adjoa’s father sell his cows?|The rains had failed, so his farm produced little and the family needed money @2
+b|What shows that the father’s words at supper were not true?|His food bag was empty and dusty, so he had not taken food to the farm @2
+c|What two qualities does the father show?|He is caring or selfless, because he gave his food to the children @2|He is proud or protective, because he hid the problem from them @2
+d|What does Adjoa’s action in the last sentence tell us about her?|She is kind and gives up what she wants to help her family @2
+e|“When the rains failed for the second year” is a clause. State its type and its function.|It is an adverbial clause of time @1|It modifies the verb “sold” @1
+f|Give another word or phrase that can replace “quietly” in the passage.|silently, or without a sound @1
+=Summary|Read the passage, then answer the question. “Many families in our towns now buy sachet water every day. It is easy to carry and it saves people from walking to a tap. Sellers also earn a living from it. But the empty sachets are a growing problem. They block gutters, so streets flood when it rains. Mosquitoes breed in the dirty water that collects. Goats and sheep swallow the plastic and die. When the sachets are burnt, the smoke harms people’s lungs.”
+a|In three sentences, one for each, state three problems caused by empty water sachets.|They block gutters and cause floods, or let mosquitoes breed @2|Animals die after swallowing them @2|Burning them gives off smoke that harms people @2
+b|In two sentences, one for each, state two benefits of sachet water.|It is easy to carry or saves people a walk to the tap @2|It gives sellers an income @2
+c|Check your answer.|You wrote exactly the number of sentences asked for @1|You used your own words and left out examples @1
+=Essay Writing|Write a story that ends with the words: “I have never told a lie again since that day.” (About 450 words.)
+a|Check your story.|An interesting beginning that shows who, where and when @3|A clear problem that comes from telling a lie @4|A turning point where the truth comes out @3|The story ends with the exact words given @2
+b|Check your style.|Events follow in a clear order @2|Some description or dialogue makes the story lively @2|Past tense is used all through @2
+c|Check your accuracy.|Speech marks, full stops and capital letters are correct @2|Spelling is correct @2
+#science
+=Nutrition|This question is about photosynthesis.
+a|What is photosynthesis?|The process by which green plants make food @1|from carbon dioxide and water, using light energy trapped by chlorophyll @2
+b|Write a word equation for it.|carbon dioxide + water → glucose + oxygen @2
+c|Describe how to test a leaf for starch.|Boil the leaf in water to kill it @1|Warm it in alcohol in a water bath to remove chlorophyll @2|Rinse it in warm water to soften it @1|Add iodine solution @1|A blue-black colour shows that starch is present @1
+=Electricity|A 12 V battery is connected to two resistors of 4 Ω and 2 Ω in series.
+a|Calculate the total resistance.|4 + 2 = 6 Ω @2
+b|Calculate the current in the circuit.|I = V ÷ R = 12 ÷ 6 @1|= 2 A @1
+c|Calculate the voltage across the 4 Ω resistor.|V = IR = 2 × 4 @1|= 8 V @1
+d|State two ways to save electricity at home.|Switch off lights and appliances that are not in use @1|Use energy-saving bulbs @1
+e|Why is a fuse fitted in a plug?|It melts and breaks the circuit when too much current flows @1|This protects the appliance and prevents fire @1
+=Acids & Bases|This question is about acids, bases and salts.
+a|Define an acid and give one example.|A substance that gives hydrogen ions in water @1|Hydrochloric acid, or any other correct example @1
+b|State three properties of acids.|They have a sour taste @1|They turn blue litmus paper red @1|They react with carbonates to give carbon dioxide @1
+c|Complete the equation: HCl + NaOH → ______ + ______.|NaCl @1|H₂O @1
+d|A farmer’s soil has a pH of 4.5. What can the farmer add, and why?|Lime or wood ash @1|It is alkaline and neutralises the acid in the soil @2
+=Forces & Motion|A car starts from rest and reaches 20 m/s in 10 seconds. Its mass is 800 kg.
+a|Calculate the acceleration.|(20 − 0) ÷ 10 @1|= 2 m/s² @1
+b|Calculate the force on the car.|F = ma = 800 × 2 @1|= 1,600 N @1
+c|Calculate the distance covered in the 10 seconds.|Average speed = 10 m/s @1|10 × 10 = 100 m @1
+d|State two advantages and two disadvantages of friction.|Advantages: it helps us to walk, and it helps brakes to stop a car @2|Disadvantages: it wears out parts, and it wastes energy as heat @2
+=Health & Disease|Malaria is a common disease in Ghana.
+a|Name the organism that causes malaria and the insect that spreads it.|Plasmodium @1|Female Anopheles mosquito @1
+b|State three signs or symptoms of malaria.|Fever or high temperature @1|Headache and body pains @1|Chills, sweating or vomiting @1
+c|Explain four ways to prevent malaria.|Sleep under a treated mosquito net, to avoid bites @1|Clear stagnant water, so mosquitoes cannot breed @1|Fit window nets, to keep mosquitoes out @1|Spray rooms or use repellent, to kill or drive away mosquitoes @1
+=Reproduction|This question is about flowers and seeds.
+a|Name the male and female parts of a flower.|Male: stamen, made of anther and filament @1|Female: pistil or carpel, made of stigma, style and ovary @1
+b|What is the difference between pollination and fertilisation?|Pollination is the transfer of pollen from anther to stigma @2|Fertilisation is the joining of the male and female nuclei @2
+c|State three conditions needed for seeds to germinate.|Water @1|Oxygen @1|A suitable temperature @1
+d|Give two ways in which seeds are dispersed, with an example of each.|By wind, such as cotton @1|By animals, such as mango, or by explosion, such as flamboyant @1
+#social
+=Our Nation|Ghana is a democratic state.
+a|Explain the term “democracy”.|Government in which the people choose their leaders @1|through free and fair elections, and have a say in how they are ruled @1
+b|State the three arms of government and one function of each.|Legislature: makes laws @2|Executive: carries out laws and runs the country @2|Judiciary: interprets the law and settles disputes @2
+c|Explain three ways in which a citizen can help democracy to work.|Voting in elections, so that good leaders are chosen @2|Obeying the law and respecting others’ rights @2|Paying taxes, or reporting corruption @2
+=Environment|Illegal small-scale mining is a serious problem in Ghana.
+a|What is the local name for illegal small-scale mining?|Galamsey @1
+b|Explain three effects of this activity on the environment.|Rivers are polluted with mud and mercury, so water is unsafe @2|Forests and farmlands are destroyed @2|Open pits are left, which cause deaths and breed mosquitoes @2
+c|Suggest three ways to solve the problem.|Enforce the mining laws strictly @2|Create other jobs for the youth @2|Educate communities and restore damaged lands @2
+=Adolescence|Adolescents face many challenges.
+a|Define adolescence.|The stage between childhood and adulthood @1|when the body, mind and feelings change quickly @1
+b|State two physical changes in boys and two in girls.|Boys: voice deepens and hair grows on the face or body @2|Girls: breasts develop and menstruation begins @2
+c|Explain three ways to avoid teenage pregnancy.|Practise abstinence and learn to say no @2|Choose good friends and avoid risky places @2|Seek advice from parents, teachers or counsellors @2
+=Youth & National Development|Many young people in Ghana have no jobs.
+a|What is unemployment?|A situation in which people who are able and willing to work cannot find jobs @2
+b|Explain three causes of youth unemployment.|Many young people lack practical skills @2|There are few industries to employ them @2|The population grows faster than the number of jobs @2
+c|Explain two effects and suggest two solutions.|Effects: poverty, and social vices such as stealing @2|Solutions: vocational training, and support for young people to start businesses @2
+=Marriage & Family|The family is an important institution in society.
+a|Distinguish between the nuclear family and the extended family.|Nuclear: parents and their children only @1|Extended: also grandparents, uncles, aunts and cousins @1
+b|Explain three functions of the family.|Having and bringing up children @2|Teaching children good behaviour @2|Giving food, shelter and love @2
+c|State three causes of broken marriages.|Unfaithfulness @1|Money problems @1|Poor communication or interference by relatives @1
+=Conflict & Peace|Peace is needed for development.
+a|Explain the term “conflict”.|A serious disagreement between people or groups @1|over things such as land, power or ideas @1
+b|State three causes of conflict in Ghana.|Chieftaincy disputes @1|Land disputes @1|Political or ethnic intolerance @1
+c|Explain three ways of settling conflicts peacefully.|Negotiation: the two sides talk and agree @2|Mediation: a neutral person helps them to agree @2|Arbitration or court: a third party hears the case and decides @2
+#physics
+=Mechanics|A ball is thrown straight up with a velocity of 20 m/s. [g = 10 m/s²]
+a|Calculate the greatest height reached.|v² = u² − 2gh, with v = 0 @1|0 = 400 − 20h @1|h = 20 m @1
+b|Calculate the time taken to return to the starting point.|Time to the top = u ÷ g = 20 ÷ 10 = 2 s @2|Total time = 4 s @1
+c|State the law of conservation of linear momentum.|The total momentum of a system stays constant @1|if no external force acts on it @1
+d|A 2 kg trolley moving at 6 m/s hits and sticks to a 4 kg trolley at rest. Find their common velocity.|2 × 6 + 0 = (2 + 4)v @1|v = 2 m/s @1
+=Matter & Heat|A 0.5 kg metal block at 100 °C is put into 0.2 kg of water at 20 °C. The final temperature is 40 °C. [c of water = 4,200 J/kg K]
+a|Define specific heat capacity.|The heat needed to raise the temperature of 1 kg of a substance @1|by 1 K (or 1 °C) @1
+b|Calculate the heat gained by the water.|Q = mcθ = 0.2 × 4,200 × 20 @1|= 16,800 J @1
+c|Calculate the specific heat capacity of the metal, ignoring heat losses.|Heat lost by metal = heat gained by water @1|0.5 × c × 60 = 16,800 @1|c = 560 J/kg K @1
+d|State two ways to reduce heat loss in this experiment.|Lag the container with an insulator @1|Cover it with a lid @1
+=Waves & Optics|An object is placed 30 cm from a converging lens of focal length 10 cm.
+a|Calculate the image distance.|1/f = 1/u + 1/v @1|1/v = 1/10 − 1/30 = 2/30 @1|v = 15 cm @1
+b|Find the magnification.|m = v ÷ u = 15 ÷ 30 @1|= 0.5 @1
+c|State three properties of the image.|Real @1|Upside down (inverted) @1|Smaller than the object @1
+d|State the two laws of refraction.|The incident ray, the refracted ray and the normal are in the same plane @1|sin i ÷ sin r is constant for a given pair of media @1
+=Electricity & Magnetism|Two resistors of 6 Ω and 3 Ω are connected in parallel to a 12 V supply of negligible internal resistance.
+a|Calculate the total resistance.|R = (6 × 3) ÷ (6 + 3) @1|= 2 Ω @1
+b|Calculate the total current.|I = 12 ÷ 2 = 6 A @2
+c|Calculate the power used by the 3 Ω resistor.|P = V² ÷ R = 144 ÷ 3 @1|= 48 W @1
+d|State Ohm’s law.|The current through a conductor is directly proportional to the potential difference across it @1|if temperature and other physical conditions are constant @1
+e|Give two differences between an ammeter and a voltmeter.|An ammeter is connected in series and a voltmeter in parallel @1|An ammeter has very low resistance and a voltmeter has very high resistance @1
+#chemistry
+=Moles & Solutions|25.0 cm³ of sodium hydroxide solution was neutralised by 20.0 cm³ of 0.10 mol/dm³ hydrochloric acid.
+a|Write a balanced equation.|NaOH + HCl → NaCl + H₂O @2
+b|Calculate the number of moles of acid used.|0.10 × 20.0 ÷ 1000 @1|= 0.0020 mol @1
+c|Calculate the concentration of the sodium hydroxide in mol/dm³.|Mole ratio is 1 : 1, so NaOH = 0.0020 mol @1|0.0020 × 1000 ÷ 25.0 @1|= 0.080 mol/dm³ @1
+d|Calculate its concentration in g/dm³. [NaOH = 40]|0.080 × 40 = 3.2 g/dm³ @2
+e|Name a suitable indicator.|Phenolphthalein or methyl orange @1
+=Bonding|This question is about chemical bonds.
+a|Distinguish between ionic and covalent bonds.|Ionic: electrons are transferred from a metal to a non-metal @2|Covalent: electrons are shared between atoms @2
+b|State three differences between ionic and simple covalent compounds.|Ionic compounds have high melting points and covalent ones have low @1|Ionic compounds conduct when molten or in solution and covalent ones usually do not @1|Ionic compounds usually dissolve in water and covalent ones usually dissolve in organic solvents @1
+c|Explain why water has a higher boiling point than hydrogen sulphide.|Water molecules are joined by hydrogen bonds @1|These are stronger than the forces between H₂S molecules, so more energy is needed @1
+=Organic Chemistry|Ethene and ethanol are important organic compounds.
+a|Write the structural formula of ethene and name its functional group.|CH₂=CH₂ @1|Carbon-carbon double bond @1
+b|Describe a test to tell ethene from ethane.|Add bromine water to each gas @1|Ethene turns it from brown to colourless @1|Ethane gives no change in the dark @1
+c|State how ethanol is made by fermentation and write the equation.|Yeast is added to sugar solution, kept warm and without air @2|C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ @2
+d|Give two uses of ethanol.|As a solvent @1|As a fuel, or to make hand sanitiser @1
+=Rates & Equilibrium|Ammonia is made by the reaction N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ/mol.
+a|State Le Chatelier’s principle.|If a system in equilibrium is disturbed by a change in conditions @1|the equilibrium shifts to oppose the change @1
+b|Explain the effect of increasing the pressure.|The equilibrium moves to the side with fewer gas moles @1|There are 4 moles on the left and 2 on the right, so more ammonia forms @2
+c|Explain the effect of raising the temperature.|The forward reaction is exothermic @1|so the equilibrium moves to the left and less ammonia forms @1
+d|State the catalyst and its effect on the yield.|Finely divided iron @1|It speeds up both reactions equally, so the yield does not change @1
+#biology
+=Cells|This question is about plant and animal cells.
+a|State four differences between a plant cell and an animal cell.|A plant cell has a cellulose cell wall and an animal cell does not @1|A plant cell has chloroplasts and an animal cell does not @1|A plant cell has a large central vacuole and an animal cell has small ones or none @1|A plant cell stores starch and an animal cell stores glycogen @1
+b|State the function of the nucleus, mitochondrion and ribosome.|Nucleus: controls the activities of the cell @1|Mitochondrion: releases energy in respiration @1|Ribosome: makes proteins @1
+c|Explain what happens to a red blood cell placed in distilled water.|Water enters the cell by osmosis @1|because the water potential outside is higher than inside @1|The cell swells and bursts (haemolysis) @1
+=Human Biology|This question is about the human blood system.
+a|State four functions of blood.|It carries oxygen @1|It carries digested food @1|It carries waste such as carbon dioxide and urea @1|It fights disease, or helps to control temperature @1
+b|State three differences between arteries and veins.|Arteries carry blood away from the heart and veins carry it to the heart @1|Arteries have thick walls and veins have thin walls @1|Veins have valves along their length and arteries do not @1
+c|Describe the path of blood from the body through the heart and lungs.|Vena cava to right atrium to right ventricle @1|Pulmonary artery to the lungs, where it takes in oxygen @1|Pulmonary vein to left atrium to left ventricle to aorta @1
+=Genetics|In humans, sickle cell is controlled by the alleles A and S.
+a|Define the terms genotype and phenotype.|Genotype: the genes an organism has for a trait @1|Phenotype: the physical features that can be seen @1
+b|A man and a woman are both AS. Draw a genetic diagram to show their possible children.|Gametes A and S from each parent @1|Children: AA, AS, AS and SS @2
+c|What is the chance of a child with sickle cell disease?|1/4 or 25% @1
+d|Explain why couples are advised to know their genotypes before marriage.|Two carriers can have a child with SS @1|Knowing this helps them to decide and plan with medical advice @1
+=Ecology|In a pond, tiny plants are eaten by small fish, and the small fish are eaten by a heron.
+a|Write the food chain.|tiny plants → small fish → heron @2
+b|Name the producer and the secondary consumer.|Producer: tiny plants @1|Secondary consumer: heron @1
+c|Explain why there are fewer herons than small fish.|Only about 10% of energy passes to the next level @1|The rest is lost as heat, in movement and in waste @1
+d|State three effects of throwing waste into the pond.|Germs increase and spread disease @1|Oxygen in the water falls and fish die @1|The water smells and is unsafe to use @1
+#emaths
+=Calculus|A curve has the equation y = x³ − 3x² − 9x + 5.
+a|Find dy/dx.|3x² − 6x − 9 @2
+b|Find the coordinates of the turning points.|3x² − 6x − 9 = 0, so x² − 2x − 3 = 0 @1|(x − 3)(x + 1) = 0, so x = 3 or x = −1 @2|When x = 3, y = −22 @1|When x = −1, y = 10 @1
+c|Show which is a maximum and which is a minimum.|d²y/dx² = 6x − 6 @1|At x = 3 it is 12, so (3, −22) is a minimum @1|At x = −1 it is −12, so (−1, 10) is a maximum @1
+=Coordinate Geometry|A circle has the equation x² + y² − 6x + 4y − 12 = 0.
+a|Find its centre and radius.|(x − 3)² + (y + 2)² = 12 + 9 + 4 = 25 @2|Centre is (3, −2) @1|Radius is 5 @1
+b|Show that the point (6, 2) lies on the circle.|(6 − 3)² + (2 + 2)² = 9 + 16 = 25 @2
+c|Find the equation of the tangent at (6, 2).|Gradient of the radius = 4/3 @1|Gradient of the tangent = −3/4 @1|y − 2 = −3/4(x − 6), so 3x + 4y = 26 @2
+=Probability|A bag has 5 red balls and 3 blue balls. Two balls are drawn one after the other without replacement.
+a|Find the probability that both are red.|5/8 × 4/7 @2|= 5/14 @1
+b|Find the probability that they are of different colours.|(5/8 × 3/7) + (3/8 × 5/7) @2|= 30/56 = 15/28 @1
+c|A fair die is thrown 4 times. Find the probability of getting exactly two sixes.|4C2 × (1/6)² × (5/6)² @2|= 6 × 25/1296 = 25/216 @2
+=Mechanics|A particle of mass 5 kg moves from rest under a constant force of 20 N.
+a|Find its acceleration.|a = F ÷ m = 20 ÷ 5 = 4 m/s² @2
+b|Find its velocity and displacement after 6 seconds.|v = 0 + 4 × 6 = 24 m/s @2|s = ½ × 4 × 36 = 72 m @2
+c|Find the work done by the force in this time.|20 × 72 = 1,440 J @2
+d|Check your answer with kinetic energy.|½ × 5 × 24² = 1,440 J, which is the same @2
+#accounting
+=Final Accounts|These balances are from the books of Ama Mensah at 31 December: Sales GH₵90,000; Purchases GH₵52,000; Opening stock GH₵8,000; Closing stock GH₵10,000; Rent GH₵6,000; Wages GH₵12,000; Electricity GH₵2,000. Rent of GH₵1,000 is paid in advance, and wages of GH₵500 are owing.
+a|Calculate the cost of sales.|8,000 + 52,000 − 10,000 @2|= GH₵50,000 @1
+b|Calculate the gross profit.|90,000 − 50,000 = GH₵40,000 @2
+c|Calculate the net profit.|Rent = 6,000 − 1,000 = 5,000 @1|Wages = 12,000 + 500 = 12,500 @1|Total expenses = 5,000 + 12,500 + 2,000 = 19,500 @1|Net profit = 40,000 − 19,500 = GH₵20,500 @2
+d|State where the rent in advance and wages owing appear in the statement of financial position.|Rent in advance: current assets @1|Wages owing: current liabilities @1
+=Books of Account|The cash book of a trader shows a bank balance of GH₵4,500 (debit). Cheques of GH₵900 have not been presented, a deposit of GH₵600 is not yet credited, and bank charges of GH₵50 are not in the cash book.
+a|Adjust the cash book balance.|4,500 − 50 = GH₵4,450 @2
+b|Prepare the bank reconciliation statement.|Balance as per adjusted cash book: 4,450 @1|Add unpresented cheques: 900 @2|Less uncredited deposit: 600 @2|Balance as per bank statement: GH₵4,750 @1
+c|Give two reasons for preparing this statement.|To find errors in the cash book or bank statement @1|To find or prevent fraud @1
+=Partnership Accounts|Esi and Kojo are partners sharing profits in the ratio 3 : 2. Capitals are Esi GH₵30,000 and Kojo GH₵20,000. Interest on capital is 10%. Kojo gets a salary of GH₵4,000. Net profit is GH₵29,000.
+a|Prepare the appropriation account.|Net profit: 29,000 @1|Interest on capital: Esi 3,000 and Kojo 2,000 @2|Salary to Kojo: 4,000 @1|Remaining profit: 29,000 − 9,000 = 20,000 @2|Esi 12,000 and Kojo 8,000 @2
+b|Find the total amount credited to Kojo.|2,000 + 4,000 + 8,000 = GH₵14,000 @2
+c|State two things that a partnership deed contains.|The profit sharing ratio @1|The capital of each partner, or rules on salaries and interest @1
+=Basics|This question is about accounting concepts.
+a|Explain the business entity concept, with an example.|The business is separate from its owner @1|For example, money the owner takes is recorded as drawings @1
+b|Explain the accruals concept, with an example.|Income and expenses are recorded in the period they belong to @1|For example, unpaid wages are added to this year’s wages @1
+c|State three users of accounting information and why each needs it.|Owners: to know the profit @1|Banks: to know if a loan can be repaid @1|Government: to work out tax @1
+#costing
+=Marginal Costing|A firm makes one product. Selling price is GH₵40 per unit, variable cost is GH₵25 per unit and fixed costs are GH₵60,000 a year.
+a|Calculate the contribution per unit.|40 − 25 = GH₵15 @2
+b|Calculate the break-even point in units and in sales value.|60,000 ÷ 15 = 4,000 units @2|4,000 × 40 = GH₵160,000 @1
+c|Calculate the profit if 6,000 units are sold.|6,000 × 15 = 90,000 @1|90,000 − 60,000 = GH₵30,000 @1
+d|Calculate the number of units needed for a profit of GH₵45,000.|(60,000 + 45,000) ÷ 15 @1|= 7,000 units @1
+=Materials & Labour|A shop uses between 200 and 400 kg of a material each week. Delivery takes 2 to 4 weeks. The re-order quantity is 1,500 kg.
+a|Calculate the re-order level.|Maximum usage × maximum lead time @1|400 × 4 = 1,600 kg @1
+b|Calculate the minimum stock level.|Re-order level − (average usage × average lead time) @1|1,600 − (300 × 3) = 700 kg @2
+c|Calculate the maximum stock level.|Re-order level + re-order quantity − (minimum usage × minimum lead time) @1|1,600 + 1,500 − (200 × 2) = 2,700 kg @2
+d|State two dangers of holding too much stock.|Money is tied up @1|Stock may spoil, be stolen or go out of date @1
+=Cost Terms|Costs for a month were: direct materials GH₵20,000; direct labour GH₵15,000; direct expenses GH₵3,000; factory overheads GH₵12,000; office costs GH₵8,000; selling costs GH₵6,000.
+a|Calculate the prime cost.|20,000 + 15,000 + 3,000 = GH₵38,000 @2
+b|Calculate the production cost.|38,000 + 12,000 = GH₵50,000 @2
+c|Calculate the total cost.|50,000 + 8,000 + 6,000 = GH₵64,000 @2
+d|Find the selling price if profit is 25% of total cost.|25% of 64,000 = 16,000 @1|64,000 + 16,000 = GH₵80,000 @1
+=Standard Costing|The standard for one unit is 4 kg of material at GH₵5 per kg. In a month 1,000 units were made with 4,200 kg costing GH₵19,950.
+a|Calculate the actual price per kg.|19,950 ÷ 4,200 = GH₵4.75 @2
+b|Calculate the material price variance.|(5 − 4.75) × 4,200 @1|= GH₵1,050 favourable @2
+c|Calculate the material usage variance.|Standard quantity = 4,000 kg @1|(4,000 − 4,200) × 5 = GH₵1,000 adverse @2
+d|Give one possible reason for the usage variance.|Poor quality material, careless work or theft @1
