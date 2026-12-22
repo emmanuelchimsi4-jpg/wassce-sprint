@@ -1,0 +1,292 @@
+#english
+Concord|Physics ______ taught by Mr Mensah.|is|are|were|have been|Names of subjects that end in s, such as Physics, are singular.
+Concord|The pair of shoes ______ under the bed.|is|are|were|have been|The subject is “pair”, which is singular.
+Concord|Rice and stew, which I love, ______ served every Friday.|is|are|were|have been|Rice and stew is one dish here, so the verb is singular.
+Concord|Many a student ______ failed because of poor time management.|has|have|are|were|“Many a” is followed by a singular noun and a singular verb.
+Concord|All the furniture in the hall ______ new.|is|are|were|have been|“Furniture” has no plural form and takes a singular verb.
+Concord|It is I who ______ to blame.|am|is|are|be|“Who” refers to “I”, so the verb must agree with “I”.
+Concord|The headmaster, not the teachers, ______ responsible for the decision.|is|are|were|have been|The subject is “headmaster”. “Not the teachers” does not change it.
+Concord|More than one candidate ______ caught cheating last year.|was|were|are|have been|“More than one” is followed by a singular noun and verb.
+Tenses|Scarcely had we sat down when the lights ______.|went off|go off|had gone off|have gone off|“Scarcely had … when” is followed by the simple past.
+Tenses|I would rather you ______ now.|left|leave|will leave|leaving|“Would rather” followed by another person takes the past form.
+Tenses|She has been ______ on the phone for an hour.|speaking|spoke|spoken|speak|“Has been” shows an action still going on, so it takes the -ing form.
+Tenses|The clothes were ______ out to dry this morning.|hung|hanged|hang|hanging|Clothes are hung. “Hanged” is used only for a person put to death.
+Tenses|The hen has ______ five eggs this week.|laid|lain|lay|lied|Lay, laid, laid: to put down or to produce eggs.
+Tenses|Unless you ______ hard, you will not pass.|work|will work|worked|working|After “unless”, use the simple present for the future.
+Tenses|He was made ______ the whole compound.|to sweep|sweep|sweeping|swept|In the passive, “made” is followed by “to”.
+Tenses|My father let me ______ his car.|drive|to drive|driving|drove|“Let” is followed by the verb without “to”.
+Tenses|Having ______ the letter, she burst into tears.|read|reading|reads|to read|“Having” is followed by the past participle. The past participle of read is read.
+Tenses|I am used to ______ up early.|waking|wake|woke|woken|“Be used to” is followed by the -ing form.
+Tenses|You had better ______ a doctor.|see|to see|seeing|saw|“Had better” is followed by the verb without “to”.
+Prepositions|He was found guilty ______ theft.|of|for|with|on|We say “guilty of” an offence.
+Prepositions|The workers are capable ______ finishing the job.|of|to|for|in|“Capable of” is followed by the -ing form.
+Prepositions|The hall was filled ______ parents.|with|of|by|from|We say “filled with” but “full of”.
+Prepositions|She has a flair ______ writing.|for|in|at|on|A flair for something is a natural talent for it.
+Prepositions|The match was called ______ because of the rain.|off|out|up|on|To call off is to cancel.
+Prepositions|I cannot put up ______ this noise.|with|to|on|for|To put up with something is to bear it.
+Prepositions|The boy was run ______ by a speeding car.|over|out|up|off|To run over someone is to hit and drive over them.
+Prepositions|We ran ______ of fuel on the way to Kumasi.|out|off|away|over|To run out of something is to have none left.
+Prepositions|The council will look ______ the cause of the fire.|into|after|for|upon|To look into something is to investigate it.
+Prepositions|This medicine is good ______ coughs.|for|at|with|to|Good for something means it helps it.
+Question Tags|Close the door, ______?|will you|do you|are you|did you|A command takes “will you?”.
+Question Tags|Nobody called, ______?|did they|didn’t they|did he not|do they|“Nobody” is negative, so the tag is positive, and we use “they”.
+Question Tags|You ought to rest, ______?|oughtn’t you|don’t you|ought you|isn’t it|The tag repeats the helping verb “ought”.
+Question Tags|She has never been to Tamale, ______?|has she|hasn’t she|did she|is she|“Never” makes the statement negative, so the tag is positive.
+Question Tags|The boys had eaten before noon, ______?|hadn’t they|didn’t they|had they|haven’t they|The helping verb is “had”, so the tag is “hadn’t they”.
+Question Tags|This is your bag, ______?|isn’t it|isn’t this|is it|aren’t you|“This” becomes “it” in the tag.
+Question Tags|He could hardly walk, ______?|could he|couldn’t he|can he|did he|“Hardly” is negative in meaning, so the tag is positive.
+Reported Speech|“I saw him yesterday,” Efua said. In reported speech: Efua said that she had seen him ______.|the day before|yesterday|the next day|today|“Yesterday” changes to “the day before” or “the previous day”.
+Reported Speech|“We are leaving now,” they said. In reported speech: They said that they were leaving ______.|then|now|soon|there|“Now” changes to “then”.
+Reported Speech|“Can you help me?” the old man asked Yaw. In reported speech: The old man asked Yaw ______.|if he could help him|if he can help me|could he help him|that he could help me|Use “if”, change “can” to “could”, and use normal word order.
+Reported Speech|“The earth moves round the sun,” the teacher said. In reported speech: The teacher said that the earth ______ round the sun.|moves|had moved|will move|would move|A fact that is always true can stay in the present tense.
+Reported Speech|“I must go,” said Kwame. In reported speech: Kwame said that he ______ go.|had to|must have|has to|will|“Must” usually changes to “had to”.
+Reported Speech|“Please lend me your pen,” she said to me. In reported speech: She ______ her my pen.|asked me to lend|told me lending|said me to lend|asked me lend|A polite command becomes “asked” + person + “to”.
+Reported Speech|“This is my house,” he said. In reported speech: He said that ______ was his house.|that|this|these|here|“This” changes to “that” when speech is reported.
+Opposites|Choose the word most nearly OPPOSITE in meaning to BARREN.|fertile|dry|empty|poor|Barren land produces nothing. Fertile land produces plenty.
+Opposites|Choose the word most nearly OPPOSITE in meaning to COWARDLY.|brave|fearful|weak|foolish|A cowardly person lacks courage. A brave person has it.
+Opposites|Choose the word most nearly OPPOSITE in meaning to GUILTY.|innocent|ashamed|wicked|sorry|Innocent means not having done wrong.
+Opposites|Choose the word most nearly OPPOSITE in meaning to PROHIBIT.|permit|prevent|punish|protect|To prohibit is to forbid. To permit is to allow.
+Opposites|Choose the word most nearly OPPOSITE in meaning to SUPERIOR.|inferior|higher|senior|equal|Superior means better or higher. Inferior means worse or lower.
+Opposites|Choose the word most nearly OPPOSITE in meaning to VAGUE.|precise|unclear|dull|empty|Vague means not clear. Precise means exact and clear.
+Opposites|Choose the word most nearly OPPOSITE in meaning to HASTY.|unhurried|quick|careless|rough|Hasty means done too quickly.
+Opposites|Choose the word most nearly OPPOSITE in meaning to ENCOURAGE.|discourage|support|advise|deny|To discourage is to take away someone’s confidence or hope.
+Opposites|Choose the word most nearly OPPOSITE in meaning to SERENE.|disturbed|peaceful|clean|silent|Serene means calm. Disturbed means not calm.
+Opposites|Choose the word most nearly OPPOSITE in meaning to MAJORITY.|minority|quantity|crowd|maximum|The minority is the smaller part of a group.
+Same Meaning|Choose the word nearest in meaning to CONSPICUOUS.|noticeable|hidden|doubtful|careful|Something conspicuous is easy to see.
+Same Meaning|Choose the word nearest in meaning to FRAGILE.|delicate|strong|heavy|cheap|A fragile thing breaks easily.
+Same Meaning|Choose the word nearest in meaning to ELOQUENT.|fluent|silent|shy|loud|An eloquent speaker uses words well and easily.
+Same Meaning|Choose the word nearest in meaning to INEVITABLE.|unavoidable|unlikely|unusual|unpleasant|Something inevitable is certain to happen.
+Same Meaning|Choose the word nearest in meaning to METICULOUS.|careful|careless|speedy|proud|A meticulous person pays attention to every detail.
+Same Meaning|Choose the word nearest in meaning to TERMINATE.|end|start|extend|repair|To terminate something is to bring it to an end.
+Same Meaning|Choose the word nearest in meaning to CONSENT.|agree|refuse|complain|command|To consent is to give permission or agree.
+Same Meaning|Choose the word nearest in meaning to DESTITUTE.|poor|wealthy|lonely|sick|A destitute person has no money or home.
+Same Meaning|Choose the word nearest in meaning to AMIABLE.|friendly|rude|gifted|nervous|An amiable person is pleasant and friendly.
+Same Meaning|Choose the word nearest in meaning to CEASE.|stop|continue|seize|begin|To cease is to stop. Do not confuse it with seize, which is to grab.
+Same Meaning|Choose the word nearest in meaning to ROBUST.|sturdy|feeble|narrow|slow|Robust means strong and healthy.
+Idioms|“He was all ears when I told the story.” This means that he ______.|listened eagerly|had big ears|was not interested|talked a lot|To be all ears is to listen with great interest.
+Idioms|“The old car cost him an arm and a leg.” This means that it ______.|was very expensive|injured him|was very cheap|was stolen|An arm and a leg stands for a very large amount of money.
+Idioms|“Her promotion is still in the balance.” This means that it is ______.|uncertain|certain|cancelled|unfair|In the balance means not yet decided.
+Idioms|“He threw in the towel after the second round.” This means that he ______.|gave up|won easily|had a bath|cheated|In boxing, throwing in the towel is a sign of surrender.
+Idioms|“We were at sixes and sevens after the move.” This means that we were ______.|in confusion|very happy|counting money|in two teams|At sixes and sevens means in disorder.
+Idioms|“The chairman turned a blind eye to the offence.” This means that he ______.|pretended not to see it|could not see well|punished it|reported it|To turn a blind eye is to ignore something wrong on purpose.
+Idioms|“She has a heart of gold.” This means that she is ______.|very kind|very rich|very ill|very proud|A heart of gold is a kind and generous nature.
+Idioms|“The strike brought the factory to its knees.” This means that the factory was ______.|badly weakened|made stronger|built again|used for prayers|To bring something to its knees is to make it very weak.
+Idioms|“He got cold feet before the interview.” This means that he became ______.|too nervous to go on|ill with fever|tired of walking|very confident|To get cold feet is to lose courage just before doing something.
+Idioms|“They live from hand to mouth.” This means that they ______.|have only enough to survive|eat with their hands|eat too much|save a lot of money|Everything they earn is spent at once on basic needs.
+Spelling|Choose the correctly spelt word.|conscience|concience|consience|conscence|Conscience is spelt con + science.
+Spelling|Choose the correctly spelt word.|government|goverment|governement|govenment|Remember govern + ment.
+Spelling|Choose the correctly spelt word.|successful|succesful|successfull|sucessful|Successful has double c and double s, but one l at the end.
+Spelling|Choose the correctly spelt word.|possession|posession|possesion|posesion|Possession has two pairs of double s.
+Spelling|Choose the correctly spelt word.|parallel|paralell|parralel|paralel|The double l comes in the middle, not at the end.
+Spelling|Choose the correctly spelt word.|rhythm|rythm|rhythem|rythem|Rhythm begins with rh and has no a, e, i, o or u.
+Spelling|Choose the correctly spelt word.|vacuum|vaccum|vacum|vaccuum|Vacuum has one c and double u.
+Spelling|Choose the correctly spelt word.|omitted|ommitted|omited|ommited|Omit has one m. The t is doubled before -ed.
+Oral English|In which word is the letter W silent?|wrist|water|winter|swim|We do not pronounce the w in “wr” at the start of a word.
+Oral English|In which word is the letter L silent?|calm|cold|film|milk|The l is not pronounced in calm, palm and half.
+Oral English|Which word has the same vowel sound as the word BIRD?|learn|bear|beard|board|“Bird” and “learn” both have the long /ɜː/ sound.
+Oral English|Which word has the same vowel sound as the word COAT?|though|caught|cot|bought|“Coat” and “though” both have the /əʊ/ sound.
+Oral English|Which word begins with the /dʒ/ sound, as in JUDGE?|gentle|gather|yellow|garden|The g in “gentle” is soft and sounds like j.
+Oral English|Which word ends with the /z/ sound?|dogs|cats|books|cups|After the voiced sound /g/, the plural -s is pronounced /z/.
+Oral English|Which word is stressed on the FIRST syllable?|yesterday|tomorrow|together|remember|We say YES-ter-day. The others are stressed on the second syllable.
+Oral English|Which word contains the /ŋ/ sound, as in SING?|bank|band|sign|stand|The n before k in “bank” is pronounced /ŋ/.
+Oral English|In “KOFI bought the book, not Ama”, stressing KOFI answers which question?|Who bought the book?|What did Kofi buy?|What did Kofi do with the book?|When did Kofi buy the book?|Emphatic stress falls on the word that gives the information asked for.
+Literary Terms|“Life is a journey.” This is an example of ______.|metaphor|simile|irony|onomatopoeia|One thing is said to be another, without “as” or “like”.
+Literary Terms|“The bees buzzed and the drums boomed.” The words “buzzed” and “boomed” are examples of ______.|onomatopoeia|hyperbole|metaphor|paradox|The words sound like the noises they name.
+Literary Terms|“Peter picked a peck of pickled peppers.” The repeated P sound is an example of ______.|alliteration|assonance|simile|irony|Alliteration repeats the same first consonant sound.
+Literary Terms|“An open secret” is an example of ______.|oxymoron|simile|hyperbole|personification|An oxymoron puts two opposite words side by side.
+Literary Terms|“O Death, where are you hiding?” Speaking directly to Death is an example of ______.|apostrophe|euphemism|simile|litotes|Apostrophe addresses an absent person or a thing as if it could answer.
+Literary Terms|“He passed away” instead of “he died” is an example of ______.|euphemism|irony|hyperbole|alliteration|A euphemism is a softer way of saying something unpleasant.
+Literary Terms|A long speech by one character alone on stage, speaking his or her thoughts, is ______.|a soliloquy|a dialogue|a prologue|a chorus|In a soliloquy the character speaks to himself or herself.
+Literary Terms|A play that ends sadly, often with the death of the main character, is ______.|a tragedy|a comedy|a farce|a fable|A tragedy shows the downfall of the main character.
+Essay Writing|Where does the writer’s address go in a formal letter?|At the top right|At the bottom left|Under the signature|In the first paragraph|The writer’s address and the date come at the top right.
+Essay Writing|Which is NOT allowed in a formal letter?|Slang and short forms|A heading|A signature|The date|A formal letter uses complete and polite English.
+Essay Writing|Which ending suits an informal letter to a friend?|Yours sincerely, with your first name|Yours faithfully, with your full name|Your obedient servant|Signed, the Secretary|An informal letter ends in a friendly way, usually with the first name only.
+Essay Writing|In a debate, the main aim of the speaker is to ______.|persuade the audience|tell a funny story|describe a place|report an accident|The speaker argues for or against the motion with strong points.
+Essay Writing|A good paragraph is built around ______.|one main idea|many unrelated ideas|a list of names|a single word|The topic sentence gives the main idea and the other sentences support it.
+Comprehension|Read: “Abena’s stall was the first to open and the last to close. Even on rainy days she sat under her torn umbrella, calling out to every passer-by.” What do these sentences show about Abena?|She is hardworking|She is lazy|She is wealthy|She is quarrelsome|She works long hours, even in bad weather.
+Comprehension|Read: “The river had shrunk to a thin line of mud, and the cattle stood around it with their heads down.” The writer is describing ______.|a drought|a flood|a market|a festival|The dried-up river and the weak cattle show that there has been no rain.
+Comprehension|Read: “Kojo slammed the door, threw his bag on the floor and refused to greet anyone.” How was Kojo feeling?|Angry|Shy|Grateful|Bored|Slamming the door and refusing to greet are signs of anger.
+Comprehension|In “Because of the heavy rain, the match was cancelled”, the phrase “Because of the heavy rain” tells us ______.|why the match was cancelled|when the match was played|who cancelled the match|where the match was held|It is an adverbial phrase of reason.
+Comprehension|In “What he said surprised everyone”, the words “What he said” are ______.|a noun clause, subject of “surprised”|an adjectival clause describing “everyone”|an adverbial clause of time|a prepositional phrase|The clause does the work of a noun and is the subject of the verb.
+Comprehension|Read: “The committee turned down the request.” Which word can replace “turned down”?|rejected|accepted|lowered|delayed|To turn down a request is to reject it.
+Summary|What should you do first when answering a summary question?|Read the passage and the question carefully|Copy the first paragraph|Count the lines in the passage|Give your own opinion|You must know what is asked before you look for the points.
+Summary|Copying whole sentences from the passage in a summary answer will ______.|lose you marks|earn extra marks|make it shorter|show good spelling|Examiners want the points in your own words.
+Summary|Which is the best summary of “Kofi sells yams, plantain, cassava and cocoyam”?|Kofi sells foodstuffs|Kofi sells yams|Kofi is a farmer|Kofi likes cassava|One general word replaces the list.
+#techdraw
+Instruments & Lines|A long thin line with zigzags in it shows ______.|a break in the object|a hidden edge|a centre line|a cutting plane|A break line shows that part of a long object has been left out.
+Instruments & Lines|Which pencil is best for thick, dark outlines?|HB|4H|6H|3H|HB is softer, so it gives a darker line than the H pencils.
+Instruments & Lines|Which line shows where an object has been cut for a sectional view?|Cutting plane line|Dimension line|Projection line|Leader line|It is a chain line with thick ends and arrows that show the viewing direction.
+Instruments & Lines|Which angle can be drawn using the two set squares together?|75°|50°|70°|40°|45° + 30° = 75°.
+Instruments & Lines|Dividers are used to ______.|transfer measurements|draw circles|draw straight lines|measure angles|Dividers have two sharp points for stepping off and carrying distances.
+Geometry|Each interior angle of a regular pentagon is ______.|108°|120°|90°|135°|(5 − 2) × 180° ÷ 5 = 108°.
+Geometry|An angle greater than 90° but less than 180° is ______.|obtuse|acute|reflex|right|Obtuse angles lie between 90° and 180°.
+Geometry|The centre of the circle that touches all three sides of a triangle is found by bisecting its ______.|angles|sides|heights|base only|Angle bisectors meet at the centre of the inscribed circle.
+Geometry|The centre of the circle that passes through all three corners of a triangle is found by bisecting its ______.|sides|angles|heights|area|Perpendicular bisectors of the sides meet at the centre of the circumscribed circle.
+Geometry|A tangent meets the radius at the point of contact at ______.|90°|45°|60°|180°|A tangent is always perpendicular to the radius there.
+Geometry|Two triangles with the same angles but different sizes are ______.|similar|congruent|equal|concentric|Similar figures have the same shape but not the same size.
+Views|Which three views are normally drawn in orthographic projection?|Front, plan and end views|Front, back and isometric views|Plan, oblique and exploded views|Section, sketch and perspective views|These three views usually describe an object fully.
+Views|A drawing in which receding lines meet at vanishing points is ______.|a perspective drawing|an isometric drawing|an oblique drawing|an orthographic drawing|Perspective shows objects as the eye sees them, smaller as they go farther away.
+Views|In cabinet oblique drawing, the depth is drawn at ______.|half its true length|its full length|twice its length|a quarter of its length|This makes the drawing look more natural.
+Views|What does a circle look like in an isometric drawing?|An ellipse|A circle|A square|A parabola|The circle is seen at an angle, so it appears as an ellipse.
+Views|The development of a square pyramid is made of a square and ______.|four triangles|four rectangles|two circles|three triangles|Each side of the base has one triangular face.
+Vector Geometry|A force that balances the resultant is called the ______.|equilibrant|component|moment|scalar|It is equal to the resultant but acts in the opposite direction.
+Vector Geometry|Two forces of 3 N and 4 N act at right angles. Their resultant is ______.|5 N|7 N|1 N|12 N|√(3² + 4²) = 5.
+Vector Geometry|Which is a vector quantity?|Force|Mass|Time|Length|A vector has both size and direction.
+Building Drawing|Which drawing shows the position of a building on its plot of land?|Site plan|Floor plan|Roof section|Door schedule|The site plan shows boundaries, roads and the building.
+Building Drawing|The part of a roof that hangs beyond the wall is the ______.|eaves|ridge|lintel|sill|Eaves throw rainwater away from the wall.
+Building Drawing|The highest horizontal line of a pitched roof is the ______.|ridge|eaves|gutter|gable|The two slopes of the roof meet at the ridge.
+Mechanical Drawing|A wedge-shaped or rectangular piece that locks a pulley to a shaft is a ______.|key|rivet|stud|pin gauge|The key fits into slots called keyways.
+Mechanical Drawing|Which is a permanent fastening?|Rivet|Bolt and nut|Screw|Split pin|A rivet must be destroyed to separate the parts.
+Computer-Aided Drawing|Which CAD command makes an identical shape in another place?|Copy|Erase|Trim|Zoom|Copy repeats the shape and leaves the original.
+Computer-Aided Drawing|Which CAD command cuts off part of a line where it crosses another?|Trim|Extend|Mirror|Scale|Trim removes the extra length of a line at a cutting edge.
+#foods
+Nutrients|A lack of vitamin C causes ______.|scurvy|rickets|goitre|beriberi|Signs of scurvy include bleeding gums and slow healing of wounds.
+Nutrients|Iodine is added to salt to help prevent ______.|goitre|anaemia|scurvy|kwashiorkor|Goitre is a swelling of the thyroid gland in the neck.
+Nutrients|Which is the best source of iron?|Liver|Oranges|Sugar|Margarine|Liver has iron in a form that the body takes in easily.
+Nutrients|Which vitamin helps the body to absorb iron?|Vitamin C|Vitamin D|Vitamin K|Vitamin E|Eating fruit with a meal helps the body to use iron from plant foods.
+Cooking & Preservation|Which method cooks food in water at boiling point?|Boiling|Poaching|Grilling|Roasting|Water boils at 100 °C. Poaching uses water just below that point.
+Cooking & Preservation|Cooking food under or over direct, glowing heat is ______.|grilling|steaming|braising|poaching|Grilling, or broiling, suits tender foods such as fish and chops.
+Cooking & Preservation|Which raising agent gives off carbon dioxide when it is wet and heated?|Baking powder|Cornflour|Salt|Gelatine|It contains an acid and an alkali that react when wet.
+Cooking & Preservation|Smoking preserves fish partly because it ______.|dries the fish|adds water|adds sugar|cools the fish|Heat removes water, and the smoke also slows down germs.
+Food Commodities|Which part of the egg contains most of the fat?|Yolk|White|Shell|Air space|The yolk has the fat, iron and fat-soluble vitamins.
+Food Commodities|Gari is made from ______.|cassava|maize|yam|millet|Cassava is grated, fermented, pressed and roasted to make gari.
+Food Commodities|Which flour is best for making bread?|Strong wheat flour|Cassava flour|Rice flour|Cornflour|Strong wheat flour has much gluten, which holds the gas and lets bread rise.
+Food Commodities|Tough cuts of meat are best cooked by ______.|slow, moist cooking|quick frying|grilling|toasting|Long, moist cooking softens the tough tissue.
+Kitchen & Equipment|Which is a labour-saving kitchen device?|Electric blender|Wooden ladle|Clay bowl|Kitchen towel|It does the grinding or mixing with little effort.
+Kitchen & Equipment|How should an electrical appliance be cleaned?|Switch it off and unplug it first|Wash it while it is running|Put all of it in water|Clean it with wet hands|Water and electricity together can cause electric shock.
+Kitchen & Equipment|Which material is best for saucepan handles?|Wood or plastic|Copper|Aluminium|Iron|Wood and plastic do not let heat pass easily, so the handle stays cool.
+Meals & Hygiene|A lunch taken from home to school or work is a ______ meal.|packed|buffet|formal|set|A packed meal should be balanced, easy to carry and easy to eat.
+Meals & Hygiene|Which person needs extra iron and folic acid?|A pregnant woman|An old man|A toddler boy|An office clerk|They help to make blood and support the growing baby.
+Meals & Hygiene|A service where guests help themselves from a table is ______.|buffet|silver service|room service|tray service|Guests walk to the table and choose what they want.
+Beverages & Special Dishes|Which is a local Ghanaian drink made from dried hibiscus (roselle) flowers?|Sobolo|Pito|Asaana|Palm wine|Sobolo is made by boiling the dried red flower parts, often with ginger.
+Beverages & Special Dishes|Pito is brewed mainly from ______.|guinea corn|cassava|rice|cocoa|Pito is brewed from malted guinea corn (sorghum) or millet.
+Beverages & Special Dishes|Which food is suitable for a person recovering from illness?|Light soup with soft fish|Deep-fried pork|Very spicy fried yam|Rich fruit cake|Food for the sick should be light, nourishing and easy to digest.
+Food Business|Buying food in large amounts at a lower price is ______ buying.|bulk|impulse|credit|retail|Bulk buying saves money if the food can be stored well.
+Food Business|A record that lists ingredients, amounts and method so that a dish is always the same is a ______.|standard recipe|menu card|stock card|receipt|It keeps quality, portions and cost the same each time.
+#geography
+Physical Geography|Which type of rock is formed from layers of deposited material?|Sedimentary|Igneous|Metamorphic|Volcanic|Sand, mud and shells settle in layers and are pressed into rock.
+Physical Geography|What causes the seasons?|Revolution of the tilted earth round the sun|Rotation of the earth on its axis|Movement of the moon|Ocean currents|The tilt of the earth makes different places face the sun more at different times of the year.
+Physical Geography|A steep-sided valley cut by a young river is ______.|V-shaped|U-shaped|flat-bottomed|circular|Young rivers cut downwards quickly. U-shaped valleys are made by glaciers.
+Physical Geography|A ridge of sand that joins an island to the mainland is a ______.|tombolo|cliff|delta|lagoon|It is formed when waves deposit sand between the island and the shore.
+Physical Geography|A crescent-shaped sand dune is called a ______.|barchan|moraine|doline|levee|The horns of a barchan point in the direction the wind blows.
+Physical Geography|Which layer of the atmosphere has most of our weather?|Troposphere|Stratosphere|Mesosphere|Thermosphere|It is the lowest layer and holds most of the water vapour.
+Maps & Weather|On a 1 : 50,000 map, 2 cm stands for ______ on the ground.|1 km|2 km|5 km|10 km|2 × 50,000 cm = 100,000 cm = 1 km.
+Maps & Weather|Which instrument measures wind speed?|Anemometer|Wind vane|Barometer|Rain gauge|A wind vane shows only the direction.
+Maps & Weather|Lines on a map joining places with equal rainfall are ______.|isohyets|isotherms|isobars|contours|Isotherms are for temperature and isobars are for pressure.
+Maps & Weather|A bearing of 180° points to the ______.|south|north|east|west|Bearings are measured clockwise from north.
+Ghana & Africa|Which country lies to the north of Ghana?|Burkina Faso|Togo|Côte d’Ivoire|Nigeria|Burkina Faso is north, Togo is east and Côte d’Ivoire is west.
+Ghana & Africa|Which town in Ghana is known for bauxite mining?|Awaso|Obuasi|Akwatia|Tarkwa|Awaso is in the Western North Region. Obuasi and Tarkwa are known for gold.
+Ghana & Africa|Which dam in Ghana was the first to produce hydroelectric power on the Volta?|Akosombo|Bui|Kpong|Weija|Akosombo was completed in 1965.
+Ghana & Africa|Which is the largest hot desert in the world?|Sahara|Kalahari|Namib|Arabian|The Sahara covers much of North Africa.
+Ghana & Africa|Which is the largest lake in Africa by area?|Lake Victoria|Lake Chad|Lake Volta|Lake Tanganyika|It is shared by Uganda, Kenya and Tanzania.
+Statistical Geography|Which graph is best for showing change in temperature over the months?|Line graph|Pie chart|Dot map|Flow chart|A line graph shows change that goes on over time.
+Statistical Geography|A map that uses shades of colour to show density is a ______ map.|choropleth|dot|flow-line|topographical|Darker shading usually shows a higher density.
+Statistical Geography|The difference between the highest and lowest monthly temperatures is the temperature ______.|range|mean|median|mode|Range = highest value − lowest value.
+Surveying & GIS|In a chain survey, a measurement taken at right angles to the main line is ______.|an offset|a bearing|a contour|a scale|Offsets fix the position of features beside the survey line.
+Surveying & GIS|What does GPS stand for?|Global Positioning System|General Plan of Survey|Geographic Picture Service|Ground Position Scale|GPS uses satellites to find an exact position.
+Surveying & GIS|Which poles are used to mark points in a survey?|Ranging poles|Measuring tapes|Electric poles|Rain gauges|They are painted in bright bands so that they can be seen from far away.
+Human & Economic Geography|Population density is found by dividing the population by the ______.|land area|number of houses|birth rate|number of towns|Density is the number of people per square kilometre.
+Human & Economic Geography|Movement of people from villages to towns is ______ migration.|rural-urban|urban-rural|international|seasonal|People often move to look for jobs and services.
+Human & Economic Geography|Fishing, farming and mining are ______ activities.|primary|secondary|tertiary|quaternary|Primary activities take materials directly from nature.
+#irs
+Qur’an & Hadith|Which is the shortest surah of the Qur’an?|Al-Kawthar|Al-Ikhlas|An-Nas|Al-Fatihah|Al-Kawthar has only three verses.
+Qur’an & Hadith|Which was the first word revealed to the Prophet (S.A.W.)?|Iqra (read)|Salam (peace)|Hamd (praise)|Sabr (patience)|It is found at the start of Surah Al-Alaq.
+Qur’an & Hadith|The text of a Hadith, apart from its chain of narrators, is the ______.|matn|isnad|surah|juz’|Isnad is the chain and matn is the message.
+Qur’an & Hadith|The Qur’an is divided into how many equal parts (juz’)?|30|114|60|7|This helps Muslims to complete it in a month.
+Worship|How many rak’ahs are obligatory in Fajr prayer?|Two|Three|Four|One|Fajr has 2, Zuhr 4, Asr 4, Maghrib 3 and Isha 4.
+Worship|The washing done before prayer is called ______.|wudu|tawaf|zakah|sa’y|Wudu is needed before Salah.
+Worship|Zakat al-Fitr is given ______.|at the end of Ramadan|on the day of Arafat|every Friday|at the start of Hajj|It is given before the Eid al-Fitr prayer.
+Worship|The walk between Safa and Marwah during Hajj is called ______.|sa’y|tawaf|ihram|wudu|It recalls Hajar’s search for water for her son.
+Worship|The festival that comes at the time of Hajj is ______.|Eid al-Adha|Eid al-Fitr|Mawlid|Ashura|Muslims sacrifice an animal in memory of Prophet Ibrahim.
+Worship|The Friday congregational prayer is called ______.|Jumu’ah|Tahajjud|Tarawih|Witr|It is prayed in place of Zuhr and has a sermon.
+History of Islam|Who was the second Caliph of Islam?|Umar|Ali|Uthman|Abu Bakr|The order is Abu Bakr, Umar, Uthman, then Ali.
+History of Islam|In which year C.E. did the Hijrah take place?|622|610|632|570|The Islamic calendar is counted from this event.
+History of Islam|Which uncle cared for the Prophet (S.A.W.) after his grandfather died?|Abu Talib|Abu Lahab|Hamza|Abbas|Abu Talib raised him and protected him from the Quraysh.
+History of Islam|Who was the mother of the Prophet (S.A.W.)?|Aminah|Khadijah|Halimah|Fatimah|Halimah was his foster mother.
+Moral Lessons|Which quality does Islam teach a trader to show?|Honesty in weights and measures|Hiding faults in goods|Raising prices in hard times|Swearing false oaths|The Qur’an warns people who cheat in measure.
+Moral Lessons|What does taqwa mean?|Being mindful of Allah|Being wealthy|Travelling|Speaking loudly|Taqwa leads a Muslim to obey Allah and avoid sin.
+Moral Lessons|Which of these is forbidden to Muslims?|Drinking alcohol|Drinking milk|Eating fish|Eating dates|The Qur’an forbids intoxicants.
+Moral Lessons|In Islam, a trust given to someone to keep is called ______.|amanah|ghibah|riba|nifaq|A Muslim must keep and return what is entrusted to him or her.
+Family & Law|What must both the man and the woman give for a Muslim marriage to be valid?|Their consent|A large party|A house|A job|Marriage is a contract, so both sides must agree.
+Family & Law|What is allowed in Islamic law is described as ______.|halal|haram|makruh|riba|Haram means forbidden.
+Family & Law|The agreement of Muslim scholars on a point of law is ______.|ijma|qiyas|hadith|tafsir|Qiyas is reasoning by comparison with a known ruling.
+Islamic Civilisation|Which West African ruler made a famous pilgrimage to Mecca in 1324?|Mansa Musa|Sundiata Keita|Osei Tutu|Sunni Ali|Mansa Musa of Mali gave away much gold on the way.
+Islamic Civilisation|Which town in Mali became a great centre of Islamic learning?|Timbuktu|Kumasi|Benin City|Accra|Scholars and students gathered around its Sankore mosque.
+Islamic Civilisation|Which historic mosque is found in northern Ghana?|Larabanga Mosque|Al-Aqsa Mosque|Blue Mosque|Al-Azhar Mosque|It is one of the oldest mosques in West Africa.
+#agric
+Soil & Crops|Which nutrient mainly helps leaves to grow and turn green?|Nitrogen|Potassium|Calcium|Phosphorus|Yellow leaves often show a lack of nitrogen.
+Soil & Crops|Which soil lets water pass through fastest?|Sandy soil|Clay soil|Loam|Silt|Sandy soil has large spaces between its particles.
+Soil & Crops|Which crop adds nitrogen to the soil?|Cowpea|Maize|Cassava|Yam|Bacteria in the root nodules of legumes fix nitrogen.
+Soil & Crops|Which of these is an organic manure?|Compost|Urea|Ammonium sulphate|Lime|Compost is made from rotten plant and animal material.
+Soil & Crops|Growing the same crop on the same land every year is called ______.|monocropping|mixed farming|crop rotation|fallowing|It can use up nutrients and let pests build up.
+Animals|What is a mature male pig kept for breeding called?|Boar|Sow|Ram|Bull|A sow is a female pig and a ram is a male sheep.
+Animals|What is the average gestation period of a cow?|About 9 months|About 5 months|About 4 months|About 1 month|It is about 283 days.
+Animals|Foot and mouth disease affects mainly ______.|cattle|fowls|rabbits|fish|It affects animals with split hooves, such as cattle, sheep, goats and pigs.
+Animals|Which feed is mainly a source of protein for poultry?|Fish meal|Maize|Cassava peels|Palm oil|Maize and cassava give mainly energy.
+Animals|Which internal parasite lives in the gut of livestock?|Tapeworm|Tick|Louse|Mite|Ticks, lice and mites live on the outside of the body.
+Farm Business|Which is a variable cost on a farm?|Fertiliser|Rent on land|Farm buildings|Loan interest|The amount of fertiliser bought changes with the size of the crop.
+Farm Business|A farm’s profit is found by ______.|subtracting costs from income|adding costs to income|multiplying costs by income|dividing costs by land|Profit = total income − total cost.
+Farm Business|Storing grain in a silo helps the farmer to ______.|sell later at a better price|use more land|plant faster|get rain|Prices often rise some months after harvest.
+Farm Basics|Which factor of production includes the soil, rivers and forests?|Land|Labour|Capital|Entrepreneurship|Land covers all natural resources used in farming.
+Farm Basics|Farming that combines crops and animals on one farm is ______.|mixed farming|mixed cropping|monocropping|pastoral farming|The animals give manure and the crops give feed.
+Farm Machinery|Which implement breaks large lumps of soil after ploughing?|Harrow|Planter|Sprayer|Trailer|Harrowing gives a fine, level seedbed.
+Farm Machinery|Which method sends drops of water straight to the roots of plants?|Drip irrigation|Flood irrigation|Overhead sprinkler|Furrow irrigation|Drip irrigation wastes very little water.
+Forestry & Fisheries|Planting trees where a forest has been cut down is ______.|reforestation|deforestation|felling|thinning|It restores the forest cover.
+Forestry & Fisheries|Which tree is grown widely in Ghana for poles and timber?|Teak|Cocoa|Orange|Moringa|Teak is planted for electricity poles and furniture.
+Forestry & Fisheries|Using nets with very small holes is bad because it ______.|catches young fish|is too heavy|costs too little|lets big fish escape|Young fish are caught before they can breed.
+Crop Protection|Chemicals used to kill weeds are called ______.|herbicides|insecticides|fungicides|fertilisers|Insecticides kill insects and fungicides kill fungi.
+Crop Protection|Which is a cultural method of pest control?|Crop rotation|Spraying insecticide|Releasing ladybirds|Using traps with poison|Changing the crop breaks the life cycle of the pest.
+Crop Protection|Swollen shoot disease of cocoa is spread by ______.|mealybugs|bees|earthworms|snails|The mealybug carries the virus from tree to tree.
+Ornamental Plants|Cutting plants to give them a good shape is ______.|pruning|mulching|manuring|staking|Pruning also removes dead and diseased branches.
+Ornamental Plants|Which plant is commonly grown as an ornamental flower?|Hibiscus|Maize|Cassava|Millet|Hibiscus is grown for its bright flowers and as a hedge.
+#busmgt
+Management|Which function of management involves leading and motivating workers?|Directing|Planning|Controlling|Organising|Directing guides workers through leadership, motivation and communication.
+Management|A leader who involves workers in making decisions is ______.|democratic|autocratic|laissez-faire|bureaucratic|A democratic leader asks for ideas before deciding.
+Management|Who is known for the fourteen principles of management?|Henri Fayol|F. W. Taylor|Abraham Maslow|Elton Mayo|Fayol listed ideas such as unity of command and division of work.
+Management|Breaking a job into small tasks done by different workers is ______.|division of labour|delegation|centralisation|job rotation|Each worker becomes faster and more skilled at one task.
+Ownership|What is the meaning of limited liability?|Owners can lose only what they invested|Owners pay all debts from their own property|The business can borrow only once|The business has only a few owners|Shareholders’ personal property is safe if the company fails.
+Ownership|A company’s share of profit paid to shareholders is called ______.|dividend|interest|salary|rent|Interest is paid to lenders, but dividend is paid to owners.
+Business & Society|Which is an example of unethical business behaviour?|Selling expired goods|Paying taxes on time|Giving receipts|Training workers|It harms customers and breaks the law.
+Business & Society|Which of these is part of a firm’s external environment?|Government laws|Its workers|Its managers|Its machines|External factors come from outside the firm and cannot be controlled by it.
+Legal Environment|Which must be present for a simple contract to be valid?|Offer and acceptance|A lawyer|A government stamp|A bank loan|There must also be consideration, capacity and an intention to be bound.
+Legal Environment|A person who acts for another in dealings with third parties is ______.|an agent|a principal|a debtor|a witness|The person the agent acts for is the principal.
+Finance|Where are shares of listed companies bought and sold in Ghana?|Ghana Stock Exchange|Bank of Ghana|Ghana Revenue Authority|Registrar of Births|The Ghana Stock Exchange is in Accra.
+Finance|Which bank issues Ghana’s currency?|Bank of Ghana|GCB Bank|Agricultural Development Bank|Any rural bank|The central bank issues the cedi and supervises other banks.
+Government & the Economy|Selling a state-owned company to private owners is ______.|privatisation|nationalisation|taxation|devaluation|Nationalisation is the opposite: the state takes over a private firm.
+Government & the Economy|Which body collects taxes in Ghana?|Ghana Revenue Authority|Bank of Ghana|Ghana Stock Exchange|Ghana Standards Authority|The GRA collects income tax, VAT and customs duties.
+International Trade|Goods bought from other countries are ______.|imports|exports|re-exports|home goods|Exports are goods sold to other countries.
+International Trade|A tax placed on imported goods is a ______.|tariff|quota|subsidy|dividend|A quota limits the quantity of goods and is not a tax.
+International Trade|The headquarters of the African Continental Free Trade Area (AfCFTA) is in ______.|Accra|Abuja|Nairobi|Addis Ababa|The AfCFTA Secretariat is in Accra, Ghana.
+People & Marketing|A test of a new product in a small area before full launch is ______.|test marketing|branding|segmentation|merchandising|It shows how customers react before much money is spent.
+People & Marketing|A list of the duties of a job is a job ______.|description|specification|rotation|enlargement|A job specification lists the qualities needed in the worker.
+#history
+African History & Pre-history|Which kingdom lay to the south of Ancient Egypt along the Nile?|Nubia|Mali|Carthage|Benin|Nubia, also called Kush, traded and fought with Egypt.
+African History & Pre-history|Which is a primary source of history?|A letter written at the time|A modern textbook|An encyclopaedia|A history film|A primary source comes from the time being studied.
+African History & Pre-history|The use of iron tools helped early people to ______.|clear forests and farm more land|write books|sail to Europe|stop trading|Iron axes and hoes were stronger than stone tools.
+Early States|Which state was the great southern rival of Asante on the coast?|The Fante states|Songhai|Kanem-Bornu|Mossi|The Fante controlled much of the coastal trade with Europeans.
+Early States|Which adviser, a priest, is linked with the Golden Stool?|Okomfo Anokye|Tetteh Quarshie|Askia Muhammad|Sundiata Keita|Tradition says he brought the stool down for Osei Tutu.
+Peopling of Ghana|Which state is regarded as one of the Mole-Dagbani states?|Mamprugu|Denkyira|Akwamu|Anlo|Others include Dagbon and Nanumba.
+Peopling of Ghana|The Ga people live mainly around ______.|Accra|Kumasi|Tamale|Wa|The Ga live on the Accra plains along the coast.
+Contact with Europe|The trade that linked Europe, Africa and the Americas is called the ______ trade.|triangular|Trans-Saharan|silent|legitimate|Goods, enslaved Africans and raw materials moved along its three sides.
+Contact with Europe|Which castle was the seat of British administration on the Gold Coast before Accra?|Cape Coast Castle|Elmina Castle|Fort St Anthony|Christiansborg Castle|The capital was moved from Cape Coast to Accra in 1877.
+Contact with Europe|Which country sold its Gold Coast forts to Britain in 1872?|The Netherlands|Portugal|Sweden|France|The Dutch transfer included Elmina, which Asante claimed.
+Colonial Ghana|Which crop became the main export of the Gold Coast in the early 1900s?|Cocoa|Cotton|Rubber|Groundnut|By 1911 the Gold Coast was the world’s leading cocoa producer.
+Colonial Ghana|Soldiers from the Gold Coast fought in which country during the Second World War?|Burma|Brazil|Canada|Japan|Many served in the Burma campaign against Japanese forces.
+Road to Independence|Which party did Kwame Nkrumah form in June 1949?|Convention People’s Party|National Liberation Movement|Progress Party|United Party|He left the UGCC and formed the CPP.
+Road to Independence|Which territory joined the Gold Coast after a vote in 1956?|British Togoland|Côte d’Ivoire|Upper Volta|Dahomey|The people voted in a United Nations plebiscite.
+Road to Independence|Ghana became a republic on ______.|1 July 1960|6 March 1957|24 February 1966|7 January 1993|Nkrumah became the first President.
+Post-Independence Ghana|Who was Prime Minister in the Second Republic?|K. A. Busia|Hilla Limann|J. A. Ankrah|F. W. K. Akuffo|His Progress Party won the 1969 election.
+Ghana in the World|In which year was ECOWAS formed?|1975|1957|1963|1983|It was formed by the Treaty of Lagos.
+#living
+Home & Family|What does motivation do in home management?|Encourages members to work towards goals|Increases the rent|Reduces family size|Replaces planning|Motivated members help to carry out the family plan willingly.
+Home & Family|Which of these is a community resource?|Public library|Family car|Personal skill|Mother’s salary|Community resources are shared by everyone in the area.
+Housing & Safety|Which should be used on an electrical fire after switching off the power?|Dry powder extinguisher|Bucket of water|Wet towel|Petrol|Water conducts electricity and can cause shock.
+Housing & Safety|What is the best way to deal with kitchen waste?|Put it in a covered bin and empty it daily|Leave it in an open basket|Throw it in the gutter|Keep it under the bed|Covering waste keeps away flies, rats and bad smells.
+Child & Consumer|Which vaccine is given to babies at birth to protect against tuberculosis?|BCG|Measles vaccine|Tetanus toxoid|Yellow fever vaccine|BCG is given soon after birth in Ghana.
+Child & Consumer|A young child who cries when the mother leaves is showing ______.|separation anxiety|jealousy|greed|stealing|This is a normal stage in a baby’s growth.
+Child & Consumer|What should a consumer always ask for after paying?|A receipt|A loan|A gift|A catalogue|A receipt is proof of purchase if there is a complaint.
+Family Relationships|A family made up of parents and their children only is ______.|nuclear|extended|single-parent|polygamous|An extended family includes grandparents, uncles, aunts and cousins.
+Family Relationships|When the last child leaves home, the family enters the ______ stage.|contracting|beginning|expanding|courtship|The family becomes smaller as children leave.
+Clothing the Family|Which stitch is used to hold fabric pieces together for a short time?|Tacking|Backstitch|Hemming|Buttonhole stitch|Tacking stitches are long and are removed later.
+Clothing the Family|Which fibre is man-made?|Nylon|Wool|Silk|Linen|Wool and silk come from animals and linen comes from the flax plant.
+Entrepreneurship|Which quality helps an entrepreneur to keep customers?|Honesty|Laziness|Lateness|Rudeness|Customers return to a seller they can trust.
