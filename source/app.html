@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WASSCE Sprint</title>
+<meta name="claude:search" content="Practice app for the WASSCE objective papers in Core Mathematics, English Language and Integrated Science. Students shade answers on a pink answer sheet, see worked solutions, sit timed mock exams, play 90-second sprints and track weak topics. A quiz app, exam prep app or past-questions trainer.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#b3124f">
+<style>
+:root{color-scheme:light dark;--field:light-dark(#f9d5df,#3a1424);--paper:light-dark(#fff,#1c0d14);--ink:light-dark(#23141b,#fbeaf0);--soft:light-dark(#6b4a57,#d3a9b8);--red:light-dark(#b3124f,#ff7ba8);--onred:light-dark(#fff,#2a0815);--line:light-dark(#e7a9bb,#6e3249);--lead:light-dark(#3b3b44,#e9e4e6);--onlead:light-dark(#fff,#1c0d14);--ok:light-dark(#0a6b4b,#6fdcb0);--okbg:light-dark(#dcf5ea,#0f3327);--no:light-dark(#a3220f,#ffab98);--nobg:light-dark(#fde5de,#43180f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:var(--paper);color:var(--ink);font:17px/1.5 "Trebuchet MS","Noto Sans",Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol{margin:0}
+h1{font-size:30px;line-height:1.05;letter-spacing:-.02em}h2{font-size:22px;line-height:1.2}
+button,a.b{font:inherit;color:inherit;cursor:pointer;min-height:48px;border-radius:10px;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:720px;margin:auto;padding:22px 16px}
+.field{background:var(--field)}
+.pri{background:var(--red);color:var(--onred);border:0;font-weight:700;padding:12px 20px}
+.sec{background:none;border:2px solid var(--line);font-weight:700;padding:10px 18px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sp{justify-content:space-between}.soft{color:var(--soft);font-size:15px}
+.col{display:grid;gap:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* home */
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--red);border-radius:12px;overflow:hidden}
+.tabs button{border:0;border-radius:0;background:var(--paper);font-weight:700;padding:8px 4px;font-size:16px}
+.tabs button[aria-pressed=true]{background:var(--red);color:var(--onred)}
+.sheet{background:var(--paper);border:2px solid var(--red);border-radius:6px;padding:10px 14px;display:grid;gap:4px 18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.sheet div{display:grid;grid-template-columns:1.6em repeat(4,minmax(0,1fr));gap:6px;align-items:center;font-size:13px;line-height:1.3;color:var(--red);font-weight:700}
+.sheet i{height:11px;border:2px solid var(--line);border-radius:8px}
+.sheet i.on{background:var(--lead);border-color:var(--lead)}
+.modes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.modes button{text-align:left;padding:16px;border:2px solid var(--line);background:none;display:grid;gap:4px;align-content:start}
+.modes button.pri{border-color:var(--red);background:var(--red)}
+.modes b{font-size:19px}.modes span{font-size:15px}
+.topic{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0;align-items:center}
+.bar{grid-column:1/-1;height:8px;border-radius:4px;background:var(--field);overflow:hidden}.bar u{display:block;height:100%;background:var(--red)}
+/* quiz */
+.top{position:sticky;top:0;background:var(--field);z-index:2}.top .wrap{padding-block:10px}
+.q{font:600 21px/1.45 Georgia,"Noto Serif",serif}
+.opt{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 4px;font-size:18px;min-height:58px}
+.opt:last-child{border-bottom:1px solid var(--line)}
+.opt em{font-style:normal;font-weight:700;font-size:16px;text-align:center;border:2px solid var(--red);color:var(--red);border-radius:15px;height:30px;line-height:26px}
+.opt.sel em{background:var(--lead);border-color:var(--lead);color:var(--onlead)}
+.opt.good{background:var(--okbg)}.opt.bad{background:var(--nobg)}
+.opt small{font-weight:700}.good small{color:var(--ok)}.bad small{color:var(--no)}
+.work{background:var(--field);border-radius:10px;padding:16px;display:grid;gap:8px}.work ol{padding-left:22px}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}
+.nums button{border:2px solid var(--line);background:none;font-weight:700}
+.nums .on{background:var(--lead);color:var(--onlead);border-color:var(--lead)}.nums .cur{outline:3px solid var(--red)}
+.big{font-size:64px;font-weight:700;line-height:1;letter-spacing:-.03em}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:700;min-height:32px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+{
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const P=a=>a[R(0,a.length-1)];
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const frac=(n,d)=>{const g=gcd(n,d);n/=g;d/=g;if(d<0){n=-n;d=-d}return d===1?neg(n):neg(n)+'/'+d};
+const neg=n=>n<0?'−'+Math.abs(n):String(n);
+const sgn=(n,v='')=>(n<0?' − ':' + ')+Math.abs(n)+v;
+const co=(n,v)=>(n===1?'':n===-1?'−':neg(n))+v;
+const money=n=>'GH₵'+(Number.isInteger(n)?n.toLocaleString('en-GB'):n.toFixed(2));
+const SUB='₀₁₂₃₄₅₆₇₈₉',SUP='⁰¹²³⁴⁵⁶⁷⁸⁹';
+const sub=n=>String(n).replace(/\d/g,d=>SUB[d]);
+const sup=s=>String(s).replace(/\d/g,d=>SUP[d]).replace('−','⁻').replace('-','⁻');
+const NAMES=['Ama','Kofi','Yaw','Esi','Abena','Kwame','Fati','Ibrahim','Adjoa','Mumuni'];
+
+// Every question starts from its answer, so the working and the answer always agree.
+const GEN={
+ 'Circle Theorems':()=>{const k=R(0,2),x=R(25,75);if(k===0)return{q:`O is the centre of a circle through P, Q and R. If angle POQ = ${2*x}°, find angle PRQ, where R is on the major arc.`,a:x+'°',w:[4*x>180?180-2*x===x?x+9:180-2*x:4*x,180-x,2*x,90-x===x?x+7:90-x].map(v=>v+'°'),e:['The angle at the centre is twice the angle at the circumference.',`Angle PRQ = ${2*x}° ÷ 2 = ${x}°.`],tip:'Both angles must stand on the same arc.'};
+  if(k===1)return{q:`AB is a diameter of a circle and C is a point on the circle. If angle BAC = ${x}°, find angle ABC.`,a:90-x+'°',w:[x,180-x,90,90+x,100-x].map(v=>v+'°'),e:['The angle in a semicircle is 90°, so angle ACB = 90°.',`Angle ABC = 180° − 90° − ${x}° = ${90-x}°.`],tip:'Look for a diameter: it gives you a right angle.'};
+  const y=R(61,89);return{q:`PQRS is a cyclic quadrilateral. If angle P = ${y}°, find angle R.`,a:180-y+'°',w:[y,360-y,90,190-y,170-y].map(v=>v+'°'),e:['Opposite angles of a cyclic quadrilateral add up to 180°.',`Angle R = 180° − ${y}° = ${180-y}°.`],tip:'All four corners must be on the circle.'}},
+ 'Indices':()=>{const b=P([2,3,5]),m=P([2,3]),x=R(1,3),c=P([-2,-1,1,2]),k=m*x+c;if(k<2||k>(b===2?9:5))return GEN['Indices']();
+  return{q:`Solve for x if ${b}^(${m}x${sgn(c)}) = ${b**k}.`,a:`x = ${x}`,w:[`x = ${x+1}`,`x = ${x+2}`,`x = ${k}`,`x = ${x+3}`],
+  e:[`Write ${b**k} as a power of ${b}: ${b**k} = ${b}${sup(k)}.`,`The bases are the same, so the powers are equal: ${m}x${sgn(c)} = ${k}.`,`${m}x = ${m*x}, so x = ${x}.`],tip:`Put x = ${x} back into the question to check.`}},
+ 'Number Bases':()=>{if(R(0,1)){const b=P([2,5,8]),n=b===2?R(9,31):R(b*b+1,b*b*3),s=n.toString(b),d=[...s];
+   return{q:`Convert ${s}${sub(b)} to base ten.`,a:String(n),w:[n+1,n-1,n+b,n-b,n+2].map(String),
+   e:[`From the right, the place values are ${d.map((_,i)=>b**i).join(', ')}.`,d.map((x,i)=>`${x}×${b**(d.length-1-i)}`).join(' + ')+` = ${n}.`],tip:'Always start counting place values from the right.'}}
+  const b=P([2,5]),n=b===2?R(9,31):R(26,99),s=n.toString(b);let r=[],t=n;while(t){r.push(`${t} ÷ ${b} = ${Math.floor(t/b)} remainder ${t%b}`);t=Math.floor(t/b)}
+  return{q:`Convert ${n} from base ten to base ${b===2?'two':'five'}.`,a:s+sub(b),w:[n+1,n-1,n+2,n+b].map(v=>v.toString(b)+sub(b)).concat([...s].reverse().join('').replace(/^0+/,'')+sub(b)),
+  e:[...r,`Read the remainders from the bottom up: ${s}${sub(b)}.`],tip:'A common mistake is reading the remainders from the top down.'}},
+ 'Surds':()=>{const k=P([2,3,5]),a=R(2,6),b=R(2,6),c=R(1,Math.min(4,a+b-1)),t=a+b-c;if(a===b)return GEN['Surds']();const f=n=>(n===1?'':n)+'√'+k;
+  return{q:`Simplify √${a*a*k} + √${b*b*k} − √${c*c*k}.`,a:f(t),w:[f(t+1),f(t+2),f(a+b+c),f(Math.max(1,t-1)),f(t+3)],
+  e:[`√${a*a*k} = ${f(a)}, √${b*b*k} = ${f(b)} and √${c*c*k} = ${f(c)}.`,`Add and subtract the numbers in front: ${a} + ${b} − ${c} = ${t}.`,`Answer: ${f(t)}.`],tip:'You can only add surds that have the same number under the root.'}},
+ 'Percentages & Profit':()=>{const c=R(4,40)*20,p=P([5,10,15,20,25]),n=P(NAMES),prof=c*p/100;if(R(0,1))return{q:`${n} buys goods for ${money(c)} and sells them at a profit of ${p}%. What is the selling price?`,a:money(c+prof),w:[money(c-prof),money(prof),money(c+p),money(c+2*prof)],
+   e:[`Profit = ${p}% of ${money(c)} = ${money(prof)}.`,`Selling price = ${money(c)} + ${money(prof)} = ${money(c+prof)}.`],tip:'Profit per cent is worked out on the cost price.'};
+  return{q:`${n} bought an item for ${money(c)} and sold it for ${money(c+prof)}. Find the percentage profit.`,a:p+'%',w:[p+5,p+10,p+15,p*2+2,p+3].map(x=>x+'%'),e:[`Profit = ${money(c+prof)} − ${money(c)} = ${money(prof)}.`,`Percentage profit = (${prof} ÷ ${c}) × 100 = ${p}%.`],tip:'Divide by the cost price, not the selling price.'}},
+ 'Discount':()=>{const c=R(4,40)*20,p=P([5,10,15,20,25]),d=c*p/100;return{q:`A shop gives a ${p}% discount on a phone marked ${money(c)}. How much does the customer pay?`,a:money(c-d),w:[money(c+d),money(d),money(c-p),money(c-2*d)],
+  e:[`Discount = ${p}% of ${money(c)} = ${money(d)}.`,`Customer pays ${money(c)} − ${money(d)} = ${money(c-d)}.`],tip:'Check whether the question wants the discount or the amount paid.'}},
+ 'Simple Interest':()=>{const p=R(2,20)*100,r=R(2,12),t=R(2,5),i=p*r*t/100;return{q:`Find the simple interest on ${money(p)} for ${t} years at ${r}% per annum.`,a:money(i),w:[money(p+i),money(p*r/100),money(i+p/100),money(i*2)],
+  e:['I = (P × R × T) ÷ 100.',`I = (${p} × ${r} × ${t}) ÷ 100 = ${money(i)}.`],tip:`${money(p+i)} would be the total amount, not the interest.`}},
+ 'Linear Equations':()=>{const x=R(-6,9)||4,a=R(4,9),c=R(1,a-2),b=R(-9,9)||3,d=(a-c)*x+b;return{q:`Solve ${a}x${sgn(b)} = ${co(c,'x')}${d<0?sgn(d):d===0?'':sgn(d)}.`,a:`x = ${neg(x)}`,w:[-x,x+1,x-1,x+2,x-2].map(v=>`x = ${neg(v)}`),
+  e:[`Bring the x terms together: ${a}x − ${co(c,'x')} = ${co(a-c,'x')}.`,`Move ${neg(b)} across and change its sign: ${co(a-c,'x')} = ${neg(d-b)}.`,`Divide by ${a-c}: x = ${neg(x)}.`],tip:'When a term crosses the equals sign, its sign changes.'}},
+ 'Simultaneous Equations':()=>{const x=R(1,8),y=R(1,8),a=R(2,4);if(x===y)return GEN['Simultaneous Equations']();return{q:`Solve ${a}x + y = ${a*x+y} and x − y = ${neg(x-y)}.`,a:`x = ${x}, y = ${y}`,w:[`x = ${y}, y = ${x}`,`x = ${x+1}, y = ${y+1}`,`x = ${x+1}, y = ${y}`,`x = ${x}, y = ${y+1}`],
+  e:[`Add the two equations so y disappears: ${a+1}x = ${a*x+x}.`,`x = ${a*x+x} ÷ ${a+1} = ${x}.`,`Put x = ${x} into x − y = ${neg(x-y)}: y = ${y}.`],tip:'Check your answer in both equations.'}},
+ 'Quadratic Equations':()=>{const r=R(-7,7)||2,s=R(-7,7)||-3;if(r===s||r===-s)return GEN['Quadratic Equations']();const[lo,hi]=r<s?[r,s]:[s,r],b=-(r+s),c=r*s,br=n=>`(x${sgn(-n)})`;
+  return{q:`Solve x²${b===1?' + x':b===-1?' − x':sgn(b,'x')}${sgn(c)} = 0.`,a:`x = ${neg(lo)} or x = ${neg(hi)}`,w:[`x = ${neg(-hi)} or x = ${neg(-lo)}`,`x = ${neg(lo)} or x = ${neg(-hi)}`,`x = ${neg(lo-1)} or x = ${neg(hi)}`,`x = ${neg(lo)} or x = ${neg(hi+1)}`],
+  e:[`Find two numbers that multiply to ${neg(c)} and add to ${neg(b)}: ${neg(-lo)} and ${neg(-hi)}.`,`Factorise: ${br(lo)}${br(hi)} = 0.`,`So x = ${neg(lo)} or x = ${neg(hi)}.`],tip:'The signs in the brackets are the opposite of the signs in the answers.'}},
+ 'Inequalities':()=>{const a=R(2,7),x=R(-4,8),b=R(1,12),flip=R(0,1);return flip?{q:`Solve ${b} − ${a}x < ${neg(b-a*x)}.`,a:`x > ${neg(x)}`,w:[`x < ${neg(x)}`,`x > ${neg(x===0?1:-x)}`,`x < ${neg(x===0?-1:-x)}`,`x > ${neg(x+1)}`],
+   e:[`Take ${b} from both sides: −${a}x < ${neg(-a*x)}.`,`Divide by −${a} and turn the sign round: x > ${neg(x)}.`],tip:'Turn the sign round only when you multiply or divide by a negative number.'}
+  :{q:`Solve ${a}x + ${b} < ${neg(a*x+b)}.`,a:`x < ${neg(x)}`,w:[`x > ${neg(x)}`,`x < ${neg(x+1)}`,`x < ${neg(x-1)}`,`x > ${neg(x+1)}`],e:[`Take ${b} from both sides: ${a}x < ${neg(a*x)}.`,`Divide by ${a}: x < ${neg(x)}.`],tip:'Dividing by a positive number does not change the sign.'}},
+ 'Ratio & Sharing':()=>{let a=R(1,5),b=R(2,7);if(a===b)b++;const g=gcd(a,b);a/=g;b/=g;const u=R(3,20)*5,t=(a+b)*u,[m,n]=[NAMES[R(0,4)],NAMES[R(5,9)]];return{q:`${m} and ${n} share ${money(t)} in the ratio ${a} : ${b}. How much does ${n} get?`,a:money(b*u),w:[money(a*u),money(u),money(b*u+u),money(t),money(b*u+5),money(b*u+10)],
+  e:[`Total parts = ${a} + ${b} = ${a+b}.`,`One part = ${money(t)} ÷ ${a+b} = ${money(u)}.`,`${n} gets ${b} × ${money(u)} = ${money(b*u)}.`],tip:'Make sure you give the share of the right person.'}},
+ 'Variation':()=>{const k=R(2,9),x=R(2,6);let z=R(2,9);if(z===x)z++;if(R(0,1))return{q:`y varies directly as x. If y = ${k*x} when x = ${x}, find y when x = ${z}.`,a:String(k*z),w:[k*z+k,k*x+z,Math.abs(k*z-k),k+z,k*z+1].map(String),e:[`y = kx, so ${k*x} = ${x}k and k = ${k}.`,`When x = ${z}, y = ${k} × ${z} = ${k*z}.`],tip:'Find k first, then use it.'};
+  const y1=k*z;return{q:`y varies inversely as x. If y = ${y1} when x = ${x}, find y when x = ${z}.`,a:String(k*x),w:[k*x+1,k*x+k,y1*z,k*x+2,k+x].map(String),e:[`y = k/x, so k = ${y1} × ${x} = ${y1*x}.`,`When x = ${z}, y = ${y1*x} ÷ ${z} = ${k*x}.`],tip:'Inverse variation: as x goes up, y comes down.'}},
+ 'Coordinate Geometry':()=>{const m=P([-3,-2,-1,1,2,3,4]),x1=R(-3,4),dx=R(1,4),y1=R(-4,5),x2=x1+dx,y2=y1+m*dx;return{q:`Find the gradient of the line joining (${neg(x1)}, ${neg(y1)}) and (${neg(x2)}, ${neg(y2)}).`,a:neg(m),w:[neg(-m),frac(1,m),neg(m+1),neg(m-1),neg(m+2)],
+  e:['Gradient = change in y ÷ change in x.',`Change in y = ${neg(y2-y1)} and change in x = ${dx}.`,`Gradient = ${neg(y2-y1)} ÷ ${dx} = ${neg(m)}.`],tip:'Subtract in the same order on the top and the bottom.'}},
+ 'Pythagoras':()=>{const[a,b,c]=P([[3,4,5],[5,12,13],[8,15,17],[7,24,25]]),k=c<14?R(1,3):1;const A=a*k,B=b*k,C=c*k;return R(0,1)?{q:`A right-angled triangle has shorter sides ${A} cm and ${B} cm. Find the longest side.`,a:C+' cm',w:[A+B,C+1,C+2,B+1,C+k,C+3].map(v=>v+' cm').filter(v=>v!==C+' cm'),e:[`c² = ${A}² + ${B}² = ${A*A} + ${B*B} = ${C*C}.`,`c = √${C*C} = ${C} cm.`],tip:'The longest side is opposite the right angle.'}
+  :{q:`A ladder ${C} m long leans against a wall. Its foot is ${A} m from the wall. How high up the wall does it reach?`,a:B+' m',w:[C-A,C+A,B+1,B-1,B+2,B+3].map(v=>v+' m'),e:[`The ladder is the longest side: h² = ${C}² − ${A}².`,`h² = ${C*C} − ${A*A} = ${B*B}, so h = ${B} m.`],tip:'Subtract when you already have the longest side.'}},
+ 'Circles':()=>{const r=P([7,14,21,28]),d=R(0,1);return R(0,1)?{q:`Find the area of a circle of ${d?'diameter '+2*r:'radius '+r} cm. [Take π = 22/7]`,a:`${22/7*r*r|0} cm²`.replace(/^\d+/,Math.round(22*r*r/7)),w:[Math.round(44*r/7),Math.round(88*r*r/7),Math.round(11*r*r/7),r*r].map(v=>v+' cm²'),e:[...(d?[`Radius = ${2*r} ÷ 2 = ${r} cm.`]:[]),`Area = πr² = 22/7 × ${r} × ${r} = ${Math.round(22*r*r/7)} cm².`],tip:'Use the radius, not the diameter.'}
+  :{q:`Find the circumference of a circle of ${d?'diameter '+2*r:'radius '+r} cm. [Take π = 22/7]`,a:`${Math.round(44*r/7)} cm`,w:[Math.round(22*r/7),Math.round(88*r/7),Math.round(22*r*r/7),4*r].map(v=>v+' cm'),e:[...(d?[`Radius = ${2*r} ÷ 2 = ${r} cm.`]:[]),`Circumference = 2πr = 2 × 22/7 × ${r} = ${Math.round(44*r/7)} cm.`],tip:'Area is in cm². Circumference is in cm.'}},
+ 'Volume':()=>{const r=P([7,14]),h=R(2,10),v=22*r*r*h/7;return{q:`Find the volume of a cylinder of radius ${r} cm and height ${h} cm. [Take π = 22/7]`,a:`${v} cm³`,w:[44*r*h/7,v/2,v*2,r*r*h].map(x=>x+' cm³'),e:['Volume = πr²h.',`= 22/7 × ${r} × ${r} × ${h} = ${v} cm³.`],tip:'2πrh is the curved surface area, not the volume.'}},
+ 'Polygons':()=>{if(R(0,1)){const n=P([5,6,8,9,10,12]),s=(n-2)*180;return{q:`Find the sum of the interior angles of a polygon with ${n} sides.`,a:s+'°',w:[n*180,(n-1)*180,360,(n-3)*180].map(v=>v+'°'),e:['Sum = (n − 2) × 180°.',`= (${n} − 2) × 180° = ${n-2} × 180° = ${s}°.`],tip:'Exterior angles always add up to 360°.'}}
+  const n=P([5,6,8,9,10,12,15,18]),x=360/n;return{q:`Each exterior angle of a regular polygon is ${x}°. How many sides does it have?`,a:String(n),w:[n+1,n-1,n+2,n*2].map(String),e:[`Number of sides = 360° ÷ ${x}° = ${n}.`],tip:'This works only for regular polygons.'}},
+ 'Bearings':()=>{let b=R(2,35)*10;if(b===180)b=170;const f=v=>String((v+360)%360).padStart(3,'0')+'°',a=b<180?b+180:b-180;return{q:`The bearing of town B from town A is ${f(b)}. Find the bearing of A from B.`,a:f(a),w:[f(360-b),f(b+90),f(a+10),f(Math.abs(180-b)===a?a+20:Math.abs(180-b))],e:[`Back bearing: ${b<180?'add':'subtract'} 180° because ${b}° is ${b<180?'less':'more'} than 180°.`,`${b}° ${b<180?'+':'−'} 180° = ${a}°, written ${f(a)}.`],tip:'Bearings always have three digits.'}},
+ 'Averages (Mean)':()=>{const n=5,v=Array.from({length:n-1},()=>R(2,15)),m=R(6,12),x=m*n-v.reduce((a,b)=>a+b);if(x<1||x>25)return GEN['Averages (Mean)']();return{q:`The mean of ${v.join(', ')} and x is ${m}. Find x.`,a:String(x),w:[x+1,x+2,m,Math.abs(x-m)||x+3,x+5].map(String),e:[`Total = ${m} × ${n} = ${m*n}.`,`Sum of the known numbers = ${m*n-x}.`,`x = ${m*n} − ${m*n-x} = ${x}.`],tip:'Total = mean × how many numbers.'}},
+ 'Probability':()=>{const r=R(2,8),b=R(2,8);if(r===b)return GEN['Probability']();const t=r+b;if(R(0,1))return{q:`A box has ${r} red pens and ${b} blue pens. One is picked at random. Find the probability that it is red.`,a:frac(r,t),w:[frac(b,t),frac(r,b),frac(1,r),frac(1,t),frac(r+1,t)],e:[`Total = ${r} + ${b} = ${t}.`,`P(red) = ${r}/${t}${frac(r,t)===`${r}/${t}`?'':' = '+frac(r,t)}.`],tip:'Divide by the total, not by the other colour.'};
+  return{q:`The probability that ${P(NAMES)} passes a test is ${frac(r,t)}. What is the probability of not passing?`,a:frac(b,t),w:[frac(r,t),frac(t,b),frac(1,t),frac(b+1,t+1),frac(b,t+1)],e:[`The two probabilities add up to 1.`,`1 − ${frac(r,t)} = ${frac(b,t)}.`],tip:'No probability can be more than 1.'}},
+ 'Sequences':()=>{const a=R(-3,9),d=R(2,8),n=R(8,20),v=a+(n-1)*d;return{q:`Find the ${n}th term of the sequence ${[0,1,2,3].map(i=>neg(a+i*d)).join(', ')}, …`,a:neg(v),w:[a+n*d,v-d,n*d,v+1].map(neg),e:[`First term a = ${neg(a)} and common difference d = ${d}.`,`Uₙ = a + (n − 1)d = ${neg(a)} + ${n-1} × ${d} = ${neg(v)}.`],tip:'Multiply d by n − 1, not by n.'}},
+ 'Sets':()=>{const both=R(2,8),x=both+R(3,12),y=both+R(3,12),none=R(0,5),t=x+y-both+none;return{q:`In a class of ${t} students, ${x} offer Biology, ${y} offer Economics and ${none===0?'every student offers at least one of them':none+(none===1?' offers':' offer')+' neither'}. How many offer both subjects?`,a:String(both),w:[both+1,both+2,Math.abs(x-y)||both+4,both+3,x+y-both].map(String),e:[`At least one subject: ${t} − ${none} = ${t-none}.`,`Both = ${x} + ${y} − ${t-none} = ${both}.`],tip:'Students who offer both are counted twice when you add.'}},
+ 'Standard Form':()=>{const m=R(11,99),e=R(3,6),small=R(0,1);if(m%10===0)return GEN['Standard Form']();const c=(m/10).toFixed(1);if(small){const s='0.'+'0'.repeat(e-1)+m;return{q:`Write ${s} in standard form.`,a:`${c} × 10${sup('-'+e)}`,w:[`${c} × 10${sup(e)}`,`${m} × 10${sup('-'+e)}`,`${c} × 10${sup('-'+(e+1))}`,`${c} × 10${sup('-'+(e-1))}`],e:[`Move the point ${e} places to the right to get ${c}.`,`The number is less than 1, so the power is negative: ${c} × 10${sup('-'+e)}.`],tip:'The first number must be from 1 up to, but not including, 10.'}}
+  const n=m*10**(e-1);return{q:`Write ${n.toLocaleString('en-GB')} in standard form.`,a:`${c} × 10${sup(e)}`,w:[`${m} × 10${sup(e)}`,`${c} × 10${sup(e-1)}`,`${c} × 10${sup(e+1)}`,`${c} × 10${sup('-'+e)}`],e:[`Move the point ${e} places to the left to get ${c}.`,`So the answer is ${c} × 10${sup(e)}.`],tip:'The first number must be from 1 up to, but not including, 10.'}},
+ 'Logarithms':()=>{const b=P([2,3,5,10]),k=R(2,b===2?6:b===3?4:3);return{q:`Evaluate log${sub(b)} ${(b**k).toLocaleString('en-GB')}.`,a:String(k),w:[k+1,k-1,k+2,b*k,b**k/b].map(String),e:[`Ask: ${b} to what power gives ${b**k}?`,`${b}${sup(k)} = ${b**k}, so the answer is ${k}.`],tip:'A logarithm is a power.'}},
+ 'Speed & Distance':()=>{const s=R(8,18)*5,t=P([2,3,4,5]),d=s*t;return R(0,1)?{q:`A trotro covers ${d} km in ${t} hours. Find its average speed.`,a:s+' km/h',w:[s+5,s-5,s+10,d-t].map(v=>v+' km/h'),e:['Speed = distance ÷ time.',`= ${d} ÷ ${t} = ${s} km/h.`],tip:'Check that the time is in hours.'}:{q:`A car travels at ${s} km/h for ${t} hours 30 minutes. How far does it go?`,a:(s*(t+.5))+' km',w:[s*t,s*(t+1),s*t+30,s*(t+.5)+s].map(v=>v+' km'),e:[`${t} hours 30 minutes = ${t}.5 hours.`,`Distance = ${s} × ${t}.5 = ${s*(t+.5)} km.`],tip:'30 minutes is 0.5 of an hour, not 0.3.'}}
+};
+// [topic, question, right answer, wrong, wrong, wrong, why]
+const ENGLISH=[
+['Concord','Neither the headmaster nor the teachers ______ present at the assembly.','were','was','is','has been','With “neither … nor”, the verb agrees with the nearer noun: teachers.'],
+['Opposites','Choose the word most nearly OPPOSITE in meaning to CANDID.','evasive','frank','brief','nervous','Candid means open and honest. Evasive means avoiding a direct answer.'],
+['Idioms','“After three attempts, Kojo decided to call it a day.” This means that he decided to ______.','stop working','work until midnight','celebrate','ask for help','To call it a day is to stop what you are doing.'],
+['Prepositions','The prefect was accused ______ leaking the timetable.','of','for','with','about','Accused of, charged with, blamed for.'],
+['Oral English','Which part of the word PHOTOGRAPHY is stressed?','the second syllable','the first syllable','the third syllable','the last syllable','We say pho-TOG-ra-phy. But PHO-to-graph is stressed on the first syllable.'],
+['Concord','Each of the girls ______ given a textbook.','was','were','have been','are','“Each” is singular, so it takes a singular verb: was.'],
+['Concord','The committee members, as well as the chairman, ______ invited.','were','was','has been','is','“As well as” does not change the subject. The subject is “members”, which is plural.'],
+['Concord','One of my brothers ______ in Tamale.','lives','live','are living','have lived','The subject is “one”, not “brothers”, so the verb is singular.'],
+['Concord','The news on the radio ______ very sad.','is','are','were','have been','“News” ends in s but it is singular.'],
+['Concord','Either Kofi or his friends ______ to blame.','are','is','was','has','With “either … or”, the verb agrees with the nearer noun: friends.'],
+['Concord','Ten miles ______ a long distance to walk every day.','is','are','were','have been','A distance taken as one amount is singular.'],
+['Tenses','By the time we arrived, the bus ______.','had left','has left','leaves','was leaving','The bus left before another past action, so we use the past perfect: had left.'],
+['Tenses','If I ______ rich, I would build a school.','were','am','will be','have been','For something imagined about the present, we use “If I were …, I would …”.'],
+['Tenses','She ______ in this town since 2015.','has lived','lives','lived','is living','“Since” with a starting point that continues till now takes the present perfect.'],
+['Tenses','If he had studied, he ______ the examination.','would have passed','will pass','would pass','had passed','“If + had studied” goes with “would have passed”.'],
+['Tenses','I look forward to ______ from you.','hearing','hear','heard','be hearing','In “look forward to”, “to” is a preposition, so it is followed by the -ing form.'],
+['Prepositions','She is good ______ Mathematics.','at','in','on','with','We say “good at” a subject or skill.'],
+['Prepositions','He was charged ______ stealing a goat.','with','of','for','about','Charged with, accused of, blamed for.'],
+['Prepositions','The old man died ______ malaria.','of','by','with','for','We say “die of” a disease.'],
+['Prepositions','They congratulated her ______ her success.','on','for','at','with','We say “congratulate someone on something”.'],
+['Prepositions','I prefer kenkey ______ rice.','to','than','over than','from','“Prefer” is followed by “to”, not “than”.'],
+['Question Tags','You have finished your homework, ______?','haven’t you','have you','didn’t you','don’t you','A positive statement takes a negative tag with the same helping verb: haven’t you?'],
+['Question Tags','She never eats meat, ______?','does she','doesn’t she','is she','did she','“Never” makes the statement negative, so the tag is positive.'],
+['Question Tags','Let us go home, ______?','shall we','will you','don’t we','can we','“Let us” as a suggestion takes “shall we?”.'],
+['Reported Speech','“I am tired,” said Ama. In reported speech: Ama said that she ______ tired.','was','is','has been','will be','After “said”, the present “am” changes to the past “was”.'],
+['Reported Speech','“Where do you live?” he asked me. In reported speech: He asked me ______.','where I lived','where do I live','where did I live','where you live','A reported question uses normal word order, with no “do” or “did”.'],
+['Opposites','Choose the word most nearly OPPOSITE in meaning to GENEROUS.','stingy','kind','wealthy','honest','A generous person gives freely. A stingy person does not like to give.'],
+['Opposites','Choose the word most nearly OPPOSITE in meaning to ANCIENT.','modern','old','huge','weak','Ancient means very old. Modern means of the present time.'],
+['Opposites','Choose the word most nearly OPPOSITE in meaning to TRANSPARENT.','opaque','clear','thin','bright','You can see through something transparent. You cannot see through something opaque.'],
+['Opposites','Choose the word most nearly OPPOSITE in meaning to VOLUNTARY.','compulsory','willing','free','careful','Voluntary means by choice. Compulsory means you must do it.'],
+['Opposites','Choose the word most nearly OPPOSITE in meaning to EXPAND.','contract','grow','explain','break','To expand is to get bigger. To contract is to get smaller.'],
+['Same Meaning','Choose the word nearest in meaning to DILIGENT.','hardworking','lazy','clever','polite','A diligent student works hard and carefully.'],
+['Same Meaning','Choose the word nearest in meaning to RELUCTANT.','unwilling','eager','angry','late','To be reluctant is to not want to do something.'],
+['Same Meaning','Choose the word nearest in meaning to ABANDON.','desert','keep','repair','borrow','To abandon or desert something is to leave it completely.'],
+['Same Meaning','Choose the word nearest in meaning to FAMOUS.','renowned','unknown','proud','rich','Renowned means known by many people.'],
+['Idioms','“The minister let the cat out of the bag.” This means that he ______.','revealed a secret','set an animal free','told a lie','lost his property','To let the cat out of the bag is to reveal a secret, usually by mistake.'],
+['Idioms','“Esi and her sister are not on good terms; they had to bury the hatchet.” To bury the hatchet is to ______.','make peace','start a fight','hide a weapon','go to court','To bury the hatchet is to end a quarrel.'],
+['Idioms','“The task was a piece of cake.” This means that it was ______.','very easy','very sweet','very long','shared by many','A piece of cake is something very easy to do.'],
+['Idioms','“He kicked the bucket last year.” This means that he ______.','died','got angry','lost his job','stopped farming','This is an informal way of saying that someone died.'],
+['Idioms','“She turned a deaf ear to the advice.” This means that she ______.','ignored it','did not hear well','accepted it','repeated it','To turn a deaf ear is to refuse to listen.'],
+['Spelling','Choose the correctly spelt word.','accommodation','accomodation','acommodation','accommodacion','Accommodation has double c and double m.'],
+['Spelling','Choose the correctly spelt word.','necessary','neccessary','necesary','neccesary','Necessary has one c and two s’s.'],
+['Spelling','Choose the correctly spelt word.','embarrass','embarass','embarras','emberrass','Embarrass has double r and double s.'],
+['Oral English','Which word has the same vowel sound as the word SHEEP?','key','ship','bed','day','“Sheep” and “key” both have the long /iː/ sound. “Ship” has the short /ɪ/.'],
+['Oral English','Which word has the same vowel sound as the word BOOT?','rude','book','foot','blood','“Boot” and “rude” both have the long /uː/ sound.'],
+['Oral English','In which word is the letter B silent?','lamb','number','cable','rubber','We do not pronounce the b at the end of “lamb”.'],
+['Oral English','Which word is stressed on the SECOND syllable?','begin','table','teacher','happy','We say be-GIN. The others are stressed on the first syllable.'],
+['Oral English','Which word rhymes with THROUGH?','blue','though','cough','rough','“Through” ends with the /uː/ sound, like “blue”.'],
+['Literary Terms','“The wind whispered through the trees.” This is an example of ______.','personification','simile','irony','rhyme','The wind is given a human action, whispering.'],
+['Literary Terms','“She is as brave as a lion.” This is an example of ______.','simile','metaphor','personification','hyperbole','A simile compares using “as” or “like”.'],
+['Literary Terms','“I have told you a million times!” This is an example of ______.','hyperbole','simile','irony','personification','Hyperbole is exaggeration used for effect.']];
+const SCIENCE=[
+['Nutrition','Which gas do green plants give out during photosynthesis?','Oxygen','Carbon dioxide','Nitrogen','Methane','Light splits water, and oxygen is released through the leaves.'],
+['Atoms & Elements','Element X has atomic number 11 and element Y has atomic number 17. What type of bond forms between them?','Ionic bond','Covalent bond','Metallic bond','Hydrogen bond','X (2,8,1) gives one electron to Y (2,8,7), so an ionic bond forms.'],
+['Cells','Which part of the cell controls its activities?','Nucleus','Cell wall','Vacuole','Cytoplasm','The nucleus holds the genetic material and controls the cell.'],
+['Cells','Which of these is found in plant cells but NOT in animal cells?','Cell wall','Nucleus','Cytoplasm','Cell membrane','Plant cells have a cellulose cell wall. Animal cells do not.'],
+['Cells','In which part of the cell does aerobic respiration mainly take place?','Mitochondrion','Chloroplast','Vacuole','Cell wall','Mitochondria release most of the energy from food.'],
+['Transport','Which blood vessel carries blood from the lungs to the heart?','Pulmonary vein','Pulmonary artery','Aorta','Vena cava','The pulmonary vein carries oxygen-rich blood back to the heart.'],
+['Transport','Which blood cells help the body to fight disease?','White blood cells','Red blood cells','Platelets','Plasma cells only','White blood cells destroy germs. Red cells carry oxygen, and platelets help clotting.'],
+['Transport','Which plant tissue carries water from the roots to the leaves?','Xylem','Phloem','Epidermis','Cortex','Xylem carries water and minerals. Phloem carries manufactured food.'],
+['Transport','The movement of water molecules through a semi-permeable membrane from a dilute solution to a concentrated solution is ______.','osmosis','diffusion','evaporation','filtration','Osmosis is the special movement of water across a semi-permeable membrane.'],
+['Nutrition','Which food nutrient is mainly for body growth and repair?','Protein','Carbohydrate','Fat','Water','Proteins, such as beans, fish and eggs, build and repair the body.'],
+['Nutrition','A lack of vitamin C causes ______.','scurvy','rickets','night blindness','goitre','Scurvy causes bleeding gums. Lack of vitamin D causes rickets.'],
+['Nutrition','A lack of iodine in the diet causes ______.','goitre','anaemia','scurvy','kwashiorkor','The thyroid gland in the neck needs iodine.'],
+['Nutrition','What colour does iodine solution turn when starch is present?','Blue-black','Brick red','Purple','Milky white','This is the food test for starch.'],
+['Nutrition','Where does the digestion of protein begin in humans?','Stomach','Mouth','Large intestine','Gullet','Pepsin starts to digest protein in the acid of the stomach.'],
+['Health & Disease','Malaria is spread to humans by the bite of ______.','a female Anopheles mosquito','a male Anopheles mosquito','a housefly','a tsetse fly','The female Anopheles mosquito needs blood and passes on the Plasmodium parasite.'],
+['Health & Disease','Which disease is spread by drinking contaminated water?','Cholera','Malaria','Sickle cell disease','Tetanus','Cholera bacteria pass from faeces into water and food.'],
+['Genetics','Two parents both have the genotype AS. What is the chance that a child has the genotype SS?','1 in 4','1 in 2','3 in 4','None','AS × AS gives AA, AS, AS and SS, so 1 out of 4 is SS.'],
+['Genetics','What are the sex chromosomes of a human male?','XY','XX','YY','XO','Males have XY and females have XX.'],
+['Ecology','In the food chain grass → grasshopper → frog → snake, the grasshopper is ______.','a primary consumer','a producer','a secondary consumer','a decomposer','It feeds directly on the producer, grass.'],
+['Ecology','Which organisms break down dead plants and animals?','Decomposers','Producers','Herbivores','Predators','Bacteria and fungi return nutrients to the soil.'],
+['Agriculture','Which plant nutrient is most needed for healthy green leaves?','Nitrogen','Calcium','Iron only','Copper','Nitrogen is needed for leaf growth. Without enough, leaves turn yellow.'],
+['Agriculture','Which crop adds nitrogen to the soil?','Cowpea','Maize','Cassava','Yam','Cowpea is a legume. Bacteria in its root nodules fix nitrogen.'],
+['Agriculture','Which soil holds the most water?','Clay','Sand','Loam','Gravel','Clay has very small particles and tiny pore spaces that hold water.'],
+['Matter','The change of a solid directly into a gas is called ______.','sublimation','evaporation','condensation','melting','Iodine and solid carbon dioxide do this.'],
+['Matter','Which of these is a chemical change?','Rusting of iron','Melting of ice','Dissolving salt in water','Breaking a glass','Rusting forms a new substance that cannot be easily changed back.'],
+['Matter','Which method separates salt from sea water so that the salt is collected?','Evaporation','Filtration','Decanting','Sieving','The water evaporates and the salt is left behind.'],
+['Atoms & Elements','An atom has 11 protons and 12 neutrons. What is its mass number?','23','11','12','1','Mass number = protons + neutrons = 11 + 12 = 23.'],
+['Atoms & Elements','Which particle has a negative charge?','Electron','Proton','Neutron','Nucleus','Electrons are negative, protons are positive and neutrons have no charge.'],
+['Atoms & Elements','What is the chemical symbol for sodium?','Na','S','So','N','Na comes from natrium, the Latin name.'],
+['Atoms & Elements','Atoms of the same element with different numbers of neutrons are called ______.','isotopes','ions','molecules','compounds','Isotopes have the same number of protons but different mass numbers.'],
+['Acids & Bases','An acid reacts with a base to give ______.','salt and water','salt and hydrogen','water only','oxygen and salt','This reaction is called neutralisation.'],
+['Acids & Bases','Which of these solutions has a pH greater than 7?','Soap solution','Lime juice','Vinegar','Dilute hydrochloric acid','Soap solution is alkaline.'],
+['Gases','Which gas turns lime water milky?','Carbon dioxide','Oxygen','Hydrogen','Nitrogen','This is the test for carbon dioxide.'],
+['Gases','Which gas makes up most of the air?','Nitrogen','Oxygen','Carbon dioxide','Argon','Air is about 78% nitrogen and 21% oxygen.'],
+['Gases','Which gas relights a glowing splint?','Oxygen','Hydrogen','Carbon dioxide','Nitrogen','Oxygen supports burning. Hydrogen burns with a “pop” sound.'],
+['Forces & Motion','What is the SI unit of force?','Newton','Joule','Watt','Pascal','Joule is for energy, watt is for power and pascal is for pressure.'],
+['Forces & Motion','Which of these is a vector quantity?','Velocity','Speed','Mass','Temperature','A vector has both size and direction.'],
+['Forces & Motion','Which force opposes motion between two surfaces in contact?','Friction','Gravity','Magnetism','Upthrust','Friction acts against sliding.'],
+['Energy','Which energy change takes place in a torch battery when the torch is on?','Chemical to electrical','Electrical to chemical','Heat to light','Light to electrical','The battery stores chemical energy and supplies electrical energy.'],
+['Energy','Heat from the sun reaches the earth by ______.','radiation','conduction','convection','evaporation','Radiation does not need any material, so it can pass through empty space.'],
+['Energy','Which of these is a renewable source of energy?','Solar energy','Crude oil','Coal','Natural gas','The sun’s energy will not be used up by us.'],
+['Light & Sound','The bending of light as it passes from air into water is called ______.','refraction','reflection','diffraction','dispersion','Light changes speed when it enters another material, so it bends.'],
+['Light & Sound','Through which of these can sound NOT travel?','Vacuum','Water','Steel','Air','Sound needs particles to travel.'],
+['Electricity','Which instrument measures electric current?','Ammeter','Voltmeter','Thermometer','Barometer','An ammeter is connected in series. A voltmeter measures voltage.'],
+['Electricity','What protects an appliance when too much current flows?','Fuse','Switch','Bulb','Plug','The fuse wire melts and breaks the circuit.']];
+const SCI_GEN={
+ 'Electricity':()=>{const r=R(2,12),i=R(1,6),v=r*i,k=R(0,2);if(r===i)return SCI_GEN['Electricity']();return k===0?{q:`A current of ${i} A flows through a ${r} Ω resistor. Calculate the voltage across it.`,a:v+' V',w:[r+i,v+r,v+i,Math.abs(r-i)].map(x=>x+' V'),e:[`V = I × R = ${i} × ${r} = ${v} V.`],tip:'Always write the unit.'}
+  :k===1?{q:`A voltage of ${v} V is applied across a ${r} Ω resistor. Calculate the current.`,a:i+' A',w:[v*r,i+1,v-r||i+3,i+2].map(x=>x+' A'),e:[`I = V ÷ R = ${v} ÷ ${r} = ${i} A.`],tip:'Always write the unit.'}
+  :{q:`Two resistors of ${r} Ω and ${i} Ω are connected in series. Find the total resistance.`,a:r+i+' Ω',w:[r*i===r+i?r+i+2:r*i,Math.abs(r-i),r+i+1,r+i+3].map(x=>x+' Ω'),e:[`In series, add them: ${r} + ${i} = ${r+i} Ω.`],tip:'Only resistors in series are simply added.'}},
+ 'Forces & Motion':()=>{const m=R(2,20),a=R(2,9),k=R(0,2);if(k===0)return{q:`A force acts on a ${m} kg object and gives it an acceleration of ${a} m/s². Find the force.`,a:m*a+' N',w:[m+a===m*a?m*a+3:m+a,m*a+m,m*a+a,m*a-1].map(x=>x+' N'),e:[`F = m × a = ${m} × ${a} = ${m*a} N.`],tip:'Mass must be in kilograms.'};
+  if(k===1)return{q:`Find the weight of a body of mass ${m} kg. [g = 10 m/s²]`,a:m*10+' N',w:[`${m} N`,`${m*100} N`,`${m+10===m*10?m+11:m+10} N`,`${m*10+10} N`],e:[`Weight = m × g = ${m} × 10 = ${m*10} N.`],tip:'Weight is a force, so its unit is the newton.'};
+  const v=a*10,t=R(2,6),A=v/10;return{q:`A car starts from rest and reaches ${A*t} m/s in ${t} seconds. Find its acceleration.`,a:A+' m/s²',w:[A*t*t,A+1,A+2,A*t+t].map(x=>x+' m/s²'),e:[`a = change in velocity ÷ time = ${A*t} ÷ ${t} = ${A} m/s².`],tip:'“From rest” means the starting velocity is 0.'}},
+ 'Work, Energy & Power':()=>{const f=R(2,20)*5,d=R(2,12),t=P([2,5,10]),k=R(0,1);return k?{q:`A force of ${f} N moves a box ${d} m in the direction of the force. Calculate the work done.`,a:f*d+' J',w:[f+d,f*d+f,f*d*2,f*d+d].map(x=>x+' J'),e:[`Work = force × distance = ${f} × ${d} = ${f*d} J.`],tip:'The unit of work is the joule.'}
+  :{q:`A machine does ${f*t} J of work in ${t} seconds. Calculate its power.`,a:f+' W',w:[f*t*t,f+t,f*t-t===f?f+3:f*t-t,f+5].map(x=>x+' W'),e:[`Power = work ÷ time = ${f*t} ÷ ${t} = ${f} W.`],tip:'The unit of power is the watt.'}},
+ 'Density & Pressure':()=>{const v=R(2,20),d=R(2,12),k=R(0,1);return k?{q:`A stone has a mass of ${v*d} g and a volume of ${v} cm³. Find its density.`,a:d+' g/cm³',w:[v*d*v,d+1,d+2,v*d-v===d?d+4:v*d-v].map(x=>x+' g/cm³'),e:[`Density = mass ÷ volume = ${v*d} ÷ ${v} = ${d} g/cm³.`],tip:'If the density is more than 1 g/cm³, the stone sinks in water.'}
+  :{q:`A force of ${v*d} N acts on an area of ${v} m². Calculate the pressure.`,a:d+' Pa',w:[v*d*v,d+1,d+3,v*d+v].map(x=>x+' Pa'),e:[`Pressure = force ÷ area = ${v*d} ÷ ${v} = ${d} Pa.`],tip:'1 Pa is the same as 1 N/m².'}}
+};
+/* ---------- app ---------- */
+const SUBJ={maths:'Core Maths',english:'English',science:'Science'};
+const MOCK={maths:[40,60],english:[40,30],science:[40,45]}; // questions, minutes
+const KEY='wassce-sprint-2',L='ABCD';
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\^\(([^)]+)\)/g,'<sup>$1</sup>');
+const day=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+let S={subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null};
+try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const BANK={maths:[],english:ENGLISH,science:SCIENCE},GENS={maths:GEN,english:{},science:SCI_GEN};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const topics=s=>[...new Set([...Object.keys(GENS[s]),...BANK[s].map(x=>x[0])])].sort();
+const rec=(s,t)=>S.hist[s+'|'+t]||[0,0];
+
+function build(s,t,raw){
+  const wrong=shuffle([...new Set(raw.w)].filter(x=>x!==raw.a)).slice(0,3),o=shuffle([raw.a,...wrong]);
+  return{s,t,q:raw.q,o,c:o.indexOf(raw.a),e:raw.e,tip:raw.tip||''};
+}
+function oneFrom(s,t,used){
+  const gen=GENS[s][t],bank=BANK[s].filter(x=>x[0]===t&&!used.has(x[1]+x[2]));
+  if(gen&&(!bank.length||Math.random()<.45))for(let i=0;i<30;i++){const raw=gen();if(!used.has(raw.q)){used.add(raw.q);return build(s,t,raw)}}
+  if(!bank.length)return null;
+  const last=x=>S.seen.lastIndexOf(x[1]+x[2]);
+  const x=shuffle(bank).sort((a,b)=>last(a)-last(b))[0],id=x[1]+x[2];
+  used.add(id);S.seen.push(id);S.seen=S.seen.slice(-300);
+  return build(s,t,{q:x[1],a:x[2],w:x.slice(3,6),e:[x[6]]});
+}
+function makeSet(s,n,topic,smart){
+  const used=new Set,out=[],list=topics(s);let guard=0,last='';
+  while(out.length<n&&guard++<n*20){
+    let t=topic;
+    if(!t){ // topics the student gets wrong come up more often
+      const w=list.map(x=>{const[a,b]=rec(s,x);return x===last?.05:smart?1+(a<3?1:3*(1-b/a)):1});
+      let r=Math.random()*w.reduce((a,b)=>a+b);t=list[w.findIndex(x=>(r-=x)<0)]||list[0];
+    }
+    const q=oneFrom(s,t,used);if(q){out.push(q);last=t}
+  }
+  return out;
+}
+const streak=()=>{let n=0;const d=new Date;if(!S.days[day(d)])d.setDate(d.getDate()-1);while(S.days[day(d)]){n++;d.setDate(d.getDate()-1)}return n};
+function mark(q,ok){
+  const k=q.s+'|'+q.t,h=S.hist[k]||[0,0];S.hist[k]=[h[0]+1,h[1]+(ok?1:0)];
+  const d=S.days[day()]||[0,0];S.days[day()]=[d[0]+1,d[1]+(ok?1:0)];
+  S.miss=S.miss.filter(x=>x.q!==q.q);if(!ok)S.miss=[q,...S.miss].slice(0,100);
+}
+const grade=p=>[[80,'A1'],[70,'B2'],[65,'B3'],[60,'C4'],[55,'C5'],[50,'C6'],[45,'D7'],[40,'E8']].find(g=>p>=g[0])?.[1]||'F9';
+
+/* ---------- screens ---------- */
+let view='home',tick=0,ask=false;
+const go=v=>{view=v;ask=false;render();scrollTo(0,0)};
+function start(mode,topic){
+  const s=S.subj;let qs,mins=0;
+  if(mode==='mock'){qs=makeSet(s,MOCK[s][0]);mins=MOCK[s][1]}
+  else if(mode==='sprint'){qs=makeSet(s,45);mins=1.5}
+  else if(mode==='fix')qs=shuffle(S.miss.filter(q=>q.s===s)).slice(0,10);
+  else qs=makeSet(s,10,topic,true);
+  S.sess={mode,s,topic:topic||'',qs,ans:qs.map(()=>null),i:0,end:mins?Date.now()+mins*6e4:0,mins};
+  save();go('quiz');
+}
+function finish(){
+  const x=S.sess;if(!x)return;clearInterval(tick);
+  const done=x.mode==='sprint'?x.ans.filter(a=>a!==null).length:x.qs.length;
+  x.qs=x.qs.slice(0,done);x.ans=x.ans.slice(0,done);
+  if(x.mode==='mock'||x.mode==='sprint')x.qs.forEach((q,i)=>{if(x.ans[i]!==null)mark(q,x.ans[i]===q.c)});
+  const ok=x.qs.filter((q,i)=>x.ans[i]===q.c).length;
+  if(x.mode==='mock')S.mocks=[{s:x.s,ok,n:done,d:day()},...S.mocks].slice(0,20);
+  x.record=x.mode==='sprint'&&ok>(S.best[x.s]||0);if(x.record)S.best[x.s]=ok;
+  S.last=x;S.sess=null;save();go('result');
+}
+const work=q=>`<ol>${q.e.map(e=>`<li>${esc(e)}</li>`).join('')}</ol>${q.tip?`<p class="soft"><b>Remember:</b> ${esc(q.tip)}</p>`:''}`;
+
+const V={
+home(){
+  const s=S.subj,d=S.days[day()]||[0,0],n=S.miss.filter(q=>q.s===s).length,k=streak(),x=S.sess;
+  const weak=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]>=3&&t[2]/t[1]<.7).sort((a,b)=>a[2]/a[1]-b[2]/b[1]).slice(0,3);
+  const cells=Array.from({length:20},(_,i)=>`<div>${i+1}${[0,1,2,3].map(j=>`<i class="${i<d[0]&&j===(i*7+3)%4?'on':''}"></i>`).join('')}</div>`).join('');
+  return`<div class="field"><div class="wrap col">
+    <div class="row sp"><h1>WASSCE Sprint</h1><button class="sec" data-go="progress">Progress</button></div>
+    <p>${d[0]>=20?`You have finished today’s sheet. ${d[0]} questions done.`:`Shade today’s sheet: ${d[0]} of 20 questions done.`}${k>1?` ${k} days in a row.`:''}</p>
+    <div class="sheet" role="img" aria-label="${Math.min(20,d[0])} of 20 questions done today">${cells}</div>
+  </div></div>
+  <div class="wrap col">
+    ${x?`<div class="work"><b>You did not finish your ${x.mode==='mock'?'mock exam':'practice'} in ${SUBJ[x.s]}.</b><div class="row"><button class="pri" data-go="quiz">Continue</button><button class="sec" data-act="drop">Remove it</button></div></div>`:''}
+    <div class="tabs">${Object.entries(SUBJ).map(([id,t])=>`<button data-subj="${id}" aria-pressed="${id===s}">${t}</button>`).join('')}</div>
+    <div class="modes">
+      <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
+      <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
+      <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
+      <button data-start="fix" ${n?'':'disabled style="opacity:.55"'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
+    </div>
+    ${weak.length?`<h2 style="margin-top:14px">Work on these</h2><div>${weak.map(topicRow).join('')}</div>`:''}
+    <h2 style="margin-top:14px">Choose a topic</h2>
+    <div>${topics(s).map(t=>topicRow([t,...rec(s,t)])).join('')}</div>
+    <p class="soft">Practice questions written for WASSCE students. Not an official WAEC app.</p>
+  </div>`},
+quiz(){
+  const x=S.sess;if(!x)return V.home();
+  const q=x.qs[x.i],a=x.ans[x.i],show=(x.mode==='practice'||x.mode==='fix')&&a!==null,left=x.ans.filter(v=>v===null).length;
+  return`<div class="top"><div class="wrap row sp">
+    <span><b>${SUBJ[x.s]}</b><br><span class="soft">${x.mode==='sprint'?`${x.ans.filter((v,i)=>v===x.qs[i].c).length} correct`:`Question ${x.i+1} of ${x.qs.length}`}</span></span>
+    ${x.end?'<b id="clock" style="font-size:24px;font-variant-numeric:tabular-nums"></b>':''}
+    <button class="sec" data-act="leave">Leave</button></div></div>
+  <div class="wrap col">
+    ${x.mode==='mock'?'':`<span class="soft">${esc(q.t)}</span>`}
+    <p class="q">${esc(q.q)}</p>
+    <div>${q.o.map((o,i)=>{const good=show&&i===q.c,bad=show&&i===a&&i!==q.c;return`<button class="opt ${i===a?'sel':''} ${good?'good':''} ${bad?'bad':''}" data-pick="${i}" ${show?'disabled':''}><em>${L[i]}</em><span>${esc(o)}${good?' <small>Correct answer</small>':bad?' <small>Your answer</small>':''}</span></button>`}).join('')}</div>
+    ${show?`<div class="work" role="status"><b>${a===q.c?'Correct!':'Not this time.'}</b>${work(q)}</div>`:''}
+    ${show?`<button class="pri" data-act="next">${x.i+1===x.qs.length?'See my score':'Next question'}</button>`:''}
+    ${x.mode==='mock'?`<div class="row sp"><button class="sec" data-act="prev" ${x.i?'':'disabled style="opacity:.4"'}>Back</button>${x.i+1<x.qs.length?'<button class="pri" data-act="next">Next</button>':''}</div>
+      <h2 style="margin-top:12px">Answer sheet</h2>
+      <div class="nums">${x.qs.map((_,i)=>`<button data-jump="${i}" class="${x.ans[i]!==null?'on':''} ${i===x.i?'cur':''}" aria-label="Question ${i+1}${x.ans[i]!==null?', answered':''}">${i+1}</button>`).join('')}</div>
+      ${ask?`<div class="work"><b>${left?`${left} question${left>1?'s are':' is'} not answered.`:'All questions are answered.'} Hand in your paper?</b><div class="row"><button class="pri" data-act="submit">Hand in</button><button class="sec" data-act="keep">Keep working</button></div></div>`:'<button class="sec" data-act="ask">Hand in my paper</button>'}`:''}
+  </div>`},
+result(){
+  const x=S.last;if(!x)return V.home();
+  const n=x.qs.length,ok=x.qs.filter((q,i)=>x.ans[i]===q.c).length,p=n?Math.round(ok/n*100):0,by={};
+  x.qs.forEach((q,i)=>{const b=by[q.t]=by[q.t]||[0,0];b[0]++;if(x.ans[i]===q.c)b[1]++});
+  const wrong=x.qs.map((q,i)=>[q,x.ans[i]]).filter(([q,a])=>a!==q.c);
+  const msg=`I got ${ok} out of ${n} in ${SUBJ[x.s]} on WASSCE Sprint. Can you beat me? https://emmanuelchimsi4-jpg.github.io/wassce-sprint/`;
+  return`<div class="field"><div class="wrap col">
+    <span>${SUBJ[x.s]}${x.topic?', '+esc(x.topic):''}</span>
+    <div class="big">${ok} / ${n}</div>
+    <h2>${x.mode==='mock'?`${p}%. That is about grade ${grade(p)}.`:x.mode==='sprint'?(x.record?'Your best sprint so far!':`Your best is ${S.best[x.s]||0}.`):p>=80?'Very good work.':p>=50?'Good. Read the working below and try again.':'Read the working below, then try again.'}</h2>
+    ${x.mode==='mock'?'<p class="soft">This is only an estimate. WAEC sets the real grade limits.</p>':''}
+    <div class="row"><button class="pri" data-again="${x.mode}">Go again</button><button class="sec" data-go="home">Home</button><a class="b sec" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msg)}">Challenge a friend on WhatsApp</a></div>
+  </div></div>
+  <div class="wrap col">
+    ${x.mode==='mock'?`<h2>By topic</h2><div>${Object.entries(by).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).map(([t,b])=>topicRow([t,...b],1)).join('')}</div>`:''}
+    <h2>${wrong.length?'Questions to look at again':'You got every question right.'}</h2>
+    <div>${wrong.map(([q,a])=>`<details><summary>${esc(q.q)}</summary><div class="col" style="padding-top:10px"><p>Correct answer: <b>${esc(q.o[q.c])}</b><br><span class="soft">${a===null?'You left it blank.':'You chose '+esc(q.o[a])+'.'}</span></p>${work(q)}</div></details>`).join('')}</div>
+  </div>`},
+progress(){
+  const all=Object.values(S.days).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]],[0,0]);
+  return`<div class="field"><div class="wrap col"><div class="row sp"><h1>My progress</h1><button class="sec" data-go="home">Home</button></div>
+    <div class="row" style="gap:28px"><span><b class="big" style="font-size:44px">${all[0]}</b><br>questions done</span><span><b class="big" style="font-size:44px">${all[0]?Math.round(all[1]/all[0]*100):0}%</b><br>correct</span><span><b class="big" style="font-size:44px">${streak()}</b><br>${streak()===1?'day':'days'} in a row</span></div></div></div>
+  <div class="wrap col">
+    ${S.mocks.length?`<h2>Mock exams</h2><div>${S.mocks.slice(0,8).map(m=>topicRow([`${SUBJ[m.s]}, ${m.d}`,m.n,m.ok],1)).join('')}</div>`:''}
+    ${Object.keys(SUBJ).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]).sort((a,b)=>a[2]/a[1]-b[2]/b[1]);return`<h2>${SUBJ[s]}</h2>${t.length?`<div>${t.map(r=>topicRow(r,1)).join('')}</div>`:'<p class="soft">Answer some questions to see your topics here.</p>'}`}).join('')}
+    <p class="soft">Your progress is saved on this phone only.</p>
+    ${ask?'<div class="work"><b>Delete all your progress on this phone?</b><div class="row"><button class="pri" data-act="wipe">Delete</button><button class="sec" data-act="keep">Keep it</button></div></div>':'<button class="sec" data-act="ask">Start afresh</button>'}
+  </div>`}
+};
+function topicRow([t,n,ok],plain){
+  const p=n?Math.round(ok/n*100):0,inner=`<span>${esc(t)}</span><span class="soft">${n?`${ok} of ${n}`:'New'}</span>${n?`<span class="bar"><u style="width:${p}%"></u></span>`:''}`;
+  return plain?`<div class="topic">${inner}</div>`:`<button class="topic" data-topic="${esc(t)}">${inner}</button>`;
+}
+function render(){
+  clearInterval(tick);app.innerHTML=V[view]();
+  const x=S.sess,c=document.getElementById('clock');
+  if(view==='quiz'&&x?.end){const f=()=>{const s=Math.max(0,Math.ceil((x.end-Date.now())/1000));if(c)c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};tick=setInterval(f,500);f()}
+}
+const ACT={
+  next(){const x=S.sess;if(x.i+1<x.qs.length){x.i++;save();render();scrollTo(0,0)}else finish()},
+  prev(){S.sess.i=Math.max(0,S.sess.i-1);save();render();scrollTo(0,0)},
+  leave(){if(S.sess.mode==='sprint')S.sess=null;save();go('home')},
+  drop(){S.sess=null;save();render()},
+  ask(){ask=true;render()},keep(){ask=false;render()},submit:finish,
+  wipe(){S={subj:S.subj,hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null};save();go('home')}
+};
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+  if(d.go){if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.subj){S.subj=d.subj;save();render();app.querySelector(`[data-subj=${d.subj}]`)?.focus()}
+  else if(d.start)start(d.start);
+  else if(d.again){S.subj=S.last.s;const m=d.again;m==='fix'&&!S.miss.some(q=>q.s===S.subj)?go('home'):start(m,S.last.topic)}
+  else if(d.topic)start('practice',topics(S.subj).find(t=>t===d.topic));
+  else if(d.jump){S.sess.i=+d.jump;save();render();scrollTo(0,0)}
+  else if(d.act)ACT[d.act]();
+  else if(d.pick){const x=S.sess,q=x.qs[x.i];x.ans[x.i]=+d.pick;
+    if(x.mode==='sprint'){x.i+1<x.qs.length?(x.i++,save(),render()):finish();return}
+    if(x.mode!=='mock')mark(q,+d.pick===q.c);
+    save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
+});
+if(S.sess?.mode==='sprint')S.sess=null; // a sprint cannot be paused
+if(S.sess?.end&&S.sess.end<Date.now())finish();else render();
+if('serviceWorker'in navigator&&/github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>

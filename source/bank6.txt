@@ -1,0 +1,367 @@
+#maths
+Modular Arithmetic|Find 17 (mod 5).|2|3|5|12|17 = 3 × 5 + 2, so the remainder is 2.
+Modular Arithmetic|Evaluate 7 + 8 in modulo 9.|6|15|7|1|7 + 8 = 15 and 15 − 9 = 6.
+Modular Arithmetic|If today is Tuesday, what day will it be in 30 days?|Thursday|Wednesday|Friday|Tuesday|30 = 4 × 7 + 2, so count 2 days after Tuesday.
+Modular Arithmetic|Find the value of 5 × 4 in modulo 6.|2|20|3|5|5 × 4 = 20 and 20 = 3 × 6 + 2.
+Logical Reasoning|All teachers are hardworking. Mr Mensah is a teacher. Which conclusion is valid?|Mr Mensah is hardworking|All hardworking people are teachers|Mr Mensah is not hardworking|Only teachers are hardworking|He belongs to the set of teachers, which is inside the set of hardworking people.
+Logical Reasoning|What is the negation of “It is raining”?|It is not raining|It is sunny|It was raining|It may rain|The negation says only that the statement is false.
+Logical Reasoning|P: x is even. Q: x is divisible by 2. Which is true?|P and Q are equivalent|P is true only when Q is false|Q does not follow from P|P and Q cannot both be true|Every even number is divisible by 2, and every number divisible by 2 is even.
+Matrices|A matrix has 2 rows and 3 columns. What is its order?|2 × 3|3 × 2|6|5|Order is always rows × columns.
+Matrices|Find the determinant of the matrix with rows (4, 3) and (2, 5).|14|26|20|6|4 × 5 − 3 × 2 = 20 − 6 = 14.
+Matrices|If A has rows (1, 2) and (3, 4), what is 2A?|Rows (2, 4) and (6, 8)|Rows (1, 4) and (9, 16)|Rows (3, 4) and (5, 6)|Rows (2, 2) and (6, 4)|Multiply every element by 2.
+Algebraic Expressions|Factorise x² − 9.|(x − 3)(x + 3)|(x − 3)²|(x + 3)²|(x − 9)(x + 1)|This is a difference of two squares: a² − b² = (a − b)(a + b).
+Algebraic Expressions|Expand (x + 4)(x − 2).|x² + 2x − 8|x² − 2x − 8|x² + 2x + 8|x² + 6x − 8|x² − 2x + 4x − 8 = x² + 2x − 8.
+Algebraic Expressions|Make r the subject of A = πr².|r = √(A/π)|r = A/π|r = √A/π|r = A²/π|Divide by π, then take the square root.
+Algebraic Expressions|Factorise completely 6ab − 9b.|3b(2a − 3)|3(2ab − 3b)|b(6a − 9)|3b(2a + 3)|The highest common factor of 6ab and 9b is 3b.
+Functions & Graphs|If f(x) = 3x − 2, find f(4).|10|14|12|2|3 × 4 − 2 = 10.
+Functions & Graphs|What is the shape of the graph of y = x² − 4x + 3?|A parabola opening upwards|A straight line|A parabola opening downwards|A circle|The coefficient of x² is positive, so it opens upwards.
+Functions & Graphs|Where does the graph of y = 2x + 6 cut the x-axis?|(−3, 0)|(3, 0)|(0, 6)|(6, 0)|On the x-axis y = 0, so 2x = −6 and x = −3.
+Construction & Loci|What is the locus of points that are always 5 cm from a fixed point?|A circle of radius 5 cm|A straight line|A square of side 5 cm|A pair of parallel lines|All points at a fixed distance from a centre form a circle.
+Construction & Loci|What is the locus of points equidistant from two fixed points A and B?|The perpendicular bisector of AB|The line AB|A circle with diameter AB|The midpoint of AB only|Every point on the perpendicular bisector is the same distance from A and from B.
+Construction & Loci|An angle of 30° is constructed by bisecting an angle of ______.|60°|45°|90°|120°|Half of 60° is 30°.
+Trigonometry|In a right-angled triangle, the side opposite angle θ is 3 cm and the hypotenuse is 5 cm. Find sin θ.|3/5|4/5|3/4|5/3|sin = opposite ÷ hypotenuse.
+Trigonometry|If tan θ = 3/4 and θ is acute, find cos θ.|4/5|3/5|4/3|5/4|The hypotenuse is √(3² + 4²) = 5, so cos θ = 4/5.
+Trigonometry|From a point 20 m from the foot of a tree, the angle of elevation of the top is 45°. How high is the tree?|20 m|10 m|40 m|45 m|tan 45° = 1, so height = 20 × 1 = 20 m.
+Vectors & Transformation|If a = (2, 5) and b = (1, −3), find a + b.|(3, 2)|(3, 8)|(1, 8)|(2, −15)|Add the x parts and add the y parts.
+Vectors & Transformation|Find the image of the point (3, 4) after a reflection in the x-axis.|(3, −4)|(−3, 4)|(−3, −4)|(4, 3)|A reflection in the x-axis changes the sign of y.
+Vectors & Transformation|The point (2, 1) is moved by the translation vector (4, −3). Find its image.|(6, −2)|(6, 4)|(−2, 4)|(8, −3)|Add the vector: 2 + 4 = 6 and 1 − 3 = −2.
+Vectors & Transformation|Find the length of the vector (6, 8).|10|14|48|100|√(6² + 8²) = √100 = 10.
+#english
+Essay Writing|Which ending is correct for a formal letter that begins “Dear Sir”?|Yours faithfully|Yours sincerely|Your loving friend|Best wishes|“Yours sincerely” is used when you name the person, as in “Dear Mr Owusu”.
+Essay Writing|How many addresses does a formal letter have?|Two|One|Three|None|The writer’s address and the address of the person receiving it.
+Essay Writing|Which feature must an article for publication have?|A title and the writer’s name|A salutation and an address|A vote of thanks|Yours faithfully|An article is written for readers of a newspaper or magazine, so it has no salutation.
+Essay Writing|A speech or debate should begin with ______.|a greeting to the chairman and audience|the writer’s address|the date and reference number|a summary of the vote|This is called the vocative, for example “Mr Chairman, Panel of Judges …”.
+Comprehension|“Adwoa counted the coins again, although she knew the total would not change.” This suggests that Adwoa was ______.|worried about money|very rich|bad at counting|happy with the amount|She already knew the total, so counting again shows worry.
+Comprehension|“The boy, who had been hungry all day, ate quickly.” The clause “who had been hungry all day” is ______.|an adjectival clause|an adverbial clause|a noun clause|a main clause|It describes the noun “boy”.
+Comprehension|When a question says “Give a word that can replace this one in the passage”, your answer must ______.|fit the same meaning and tense|be the longest word you know|be the opposite|come from the next line|Put your word into the sentence to check that it still makes sense.
+Summary|In a summary answer, you should ______.|write only the points asked for, in your own words|copy whole sentences from the passage|add your own examples|write as much as possible|Copying from the passage and adding extra points lose marks.
+Summary|Which of these should be left out of a summary?|Examples and repeated ideas|The main points|The number of points asked for|Complete sentences|A summary keeps the main ideas only.
+Summary|If the question says “In three sentences, one for each …”, you must write ______.|exactly three sentences|one long paragraph of any length|three words|six short sentences|Each sentence should carry one point.
+#science
+Measurement|What is the SI unit of mass?|Kilogram|Gram|Newton|Litre|The newton is the unit of force, including weight.
+Measurement|Which instrument gives the most accurate diameter of a thin wire?|Micrometer screw gauge|Metre rule|Tape measure|Vernier calipers|It reads to 0.01 mm.
+Measurement|How is the volume of an irregular stone found?|By the water it displaces|By measuring its length|With a beam balance|With a thermometer|The rise in the water level equals the volume of the stone.
+Rocks & Earth Movements|Limestone is an example of ______ rock.|a sedimentary|an igneous|a metamorphic|a volcanic|It forms from layers of shells and other remains.
+Rocks & Earth Movements|A sudden shaking of the earth’s crust is called ______.|an earthquake|a volcano|a landslide|a tide|It happens when rocks slip along a fault.
+Rocks & Earth Movements|The breaking down of rock into small pieces to form soil is called ______.|weathering|fossilisation|condensation|sedimentation|Heat, water, wind and living things all cause it.
+Metals & Alloys|Brass is an alloy of copper and ______.|zinc|tin|iron|lead|Copper and tin make bronze.
+Metals & Alloys|Which property allows metals to be beaten into sheets?|Malleability|Brittleness|Transparency|Volatility|Ductility is the property that lets them be drawn into wires.
+Metals & Alloys|Steel is made mainly from iron and a small amount of ______.|carbon|copper|sulphur|calcium|Carbon makes iron harder and stronger.
+Metals & Alloys|Which ore is the main source of aluminium in Ghana?|Bauxite|Haematite|Manganese ore|Limestone|Bauxite is mined at Awaso.
+Organic Compounds|Which element is found in all organic compounds?|Carbon|Nitrogen|Sulphur|Chlorine|Most of them contain hydrogen as well.
+Organic Compounds|Which is the simplest alkane?|Methane|Ethane|Propane|Butane|Its formula is CH₄.
+Organic Compounds|The different parts of crude oil are separated by ______.|fractional distillation|filtration|evaporation to dryness|chromatography|Each fraction boils at a different temperature.
+Skeletal System|Which of these is a function of the human skeleton?|Protecting soft organs|Digesting food|Pumping blood|Producing urine|The skull protects the brain and the ribs protect the heart and lungs.
+Skeletal System|What type of joint is the human knee?|Hinge|Ball and socket|Pivot|Fixed|It moves mainly in one direction, like a door.
+Skeletal System|What tissue joins a muscle to a bone?|Tendon|Ligament|Cartilage|Nerve|A ligament joins a bone to another bone.
+Excretion|Which organ removes urea from the blood?|Kidney|Lung|Heart|Stomach|The kidneys filter the blood to form urine.
+Excretion|Which waste product is removed through the lungs?|Carbon dioxide|Urea|Bile|Sweat|It is made during respiration.
+Excretion|Sweating helps the body mainly to ______.|cool down|digest food|store fat|make vitamins|Heat is lost as the sweat evaporates.
+Nervous System|Which part of the brain controls thinking and memory?|Cerebrum|Cerebellum|Medulla oblongata|Spinal cord|The cerebellum controls balance and the medulla controls breathing.
+Nervous System|Pulling your hand quickly from a hot object is ______.|a reflex action|a voluntary action|a learned skill|a habit|It is fast and happens without thinking.
+Nervous System|Which hormone is produced when a person is frightened?|Adrenaline|Insulin|Oestrogen|Thyroxine|It makes the heart beat faster.
+Atmosphere & Climate|In which layer of the atmosphere does most weather take place?|Troposphere|Stratosphere|Mesosphere|Thermosphere|It is the layer closest to the earth.
+Atmosphere & Climate|A sea breeze blows ______.|from the sea to the land during the day|from the land to the sea during the day|from the sea to the land at night|only in the rainy season|Land heats up faster than the sea, so warm air rises over it and cool sea air moves in.
+Atmosphere & Climate|Which bacteria in root nodules change nitrogen gas into a form plants can use?|Rhizobium|Salmonella|Vibrio|Plasmodium|This is part of the nitrogen cycle.
+Electronics|What does a capacitor do?|Stores electric charge|Gives out light|Measures current|Changes chemical energy to light|It can release the charge when it is needed.
+Electronics|What does LED stand for?|Light Emitting Diode|Low Energy Device|Light Electric Display|Long Emission Diode|It gives light when current passes in the forward direction.
+Electronics|A transistor can be used as ______.|a switch or an amplifier|a source of heat only|a battery|a fuse|A small current at the base controls a larger current.
+Nuclear Energy|Which of these is given out by radioactive substances?|Gamma rays|Sound waves|Ultraviolet light only|Water waves|Alpha and beta particles are also given out.
+Nuclear Energy|Which use of radioactivity is found in hospitals?|Treating cancer|Measuring body temperature|Checking blood pressure|Testing eyesight|Controlled radiation can kill cancer cells.
+Nuclear Energy|What is a safe way to handle a radioactive source?|With tongs and shielding|With bare hands|Near food|Kept in a pocket|Distance and lead shielding reduce exposure.
+Safety in the Community|What should you use to put out a small electrical fire?|A carbon dioxide extinguisher|Water|Kerosene|A wet towel|Water conducts electricity and can cause a shock. Switch off the power first if you can.
+Safety in the Community|Which sign means that a substance is corrosive?|A liquid eating into a hand and a surface|A flame|A skull and crossbones|An exploding bomb|The skull and crossbones means poisonous or toxic.
+Safety in the Community|What should you do first when someone is being shocked by an electric wire?|Switch off the power|Pull the person with your bare hands|Pour water on the person|Give the person a drink|Touching the person can pass the current to you. Then call for medical help.
+#social
+Education & Social Change|Education that takes place in school with a fixed timetable and certificates is ______.|formal education|informal education|incidental learning|apprenticeship only|Informal education happens at home and in the community.
+Education & Social Change|Which change in Ghana is most directly a result of girls’ education?|More women in professional jobs|A longer dry season|More rural roads|Lower voting age|Education gives women the skills and qualifications for such jobs.
+Education & Social Change|A practice that education has helped to reduce is ______.|early marriage|farming|trading|festivals|Educated families better understand its harmful effects.
+Leadership & Followership|Which is a quality of a good leader?|Honesty|Favouritism|Selfishness|Dishonesty|People trust and follow an honest leader.
+Leadership & Followership|Which is a duty of a good follower?|Obeying lawful instructions|Spreading false news|Refusing all work|Praising every mistake|A good follower also gives respectful advice.
+Leadership & Followership|Holding leaders responsible for how they use public money is called ______.|accountability|loyalty|patronage|diplomacy|Audits and elections help to achieve it.
+Youth & National Development|Which is the best way for young people to help national development?|Learning useful skills|Avoiding community work|Leaving school early|Damaging public property|Skills help them to find or create work.
+Youth & National Development|Which of these is a major problem facing the youth in Ghana?|Unemployment|Too many job offers|Lack of festivals|Shortage of schools of any kind|Many leave school without finding work.
+Youth & National Development|Under which scheme do graduates of tertiary institutions serve the nation for a period?|National Service|Boy Scouts|Free SHS|School feeding|It gives them work experience while they serve.
+Science & Technology|Technology is best described as ______.|using knowledge to solve practical problems|the study of the past|buying foreign goods|the same as electricity|Tools, machines and methods are all examples.
+Science & Technology|Which is an example of indigenous technology in Ghana?|Kente weaving|Computer programming|Oil drilling rigs|Mobile phone networks|It was developed locally and passed down over generations.
+Science & Technology|Which is a harmful effect of misusing technology?|Internet fraud|Faster communication|Better health care|Easier banking|It harms people and the image of the country.
+Resources & Development|Which of these is a non-renewable resource?|Gold|Forest|Fish|Sunlight|Once it is mined it cannot be replaced.
+Resources & Development|Development that meets our needs without harming future generations is ______.|sustainable|temporary|rapid|foreign|It protects resources for later use.
+Resources & Development|A communal labour day in a town is an example of ______.|community participation|taxation|foreign aid|migration|People work together to improve their own area.
+#emaths
+Logical Reasoning|The contrapositive of “If p then q” is ______.|If not q then not p|If q then p|If not p then not q|p and not q|It always has the same truth value as the original statement.
+Logical Reasoning|If p is true and q is false, what is the truth value of “p and q”?|False|True|Both true and false|Not known|“And” is true only when both parts are true.
+Logical Reasoning|If p is true and q is false, which statement is false?|If p then q|p or q|Not q|If q then p|An implication is false only when the first part is true and the second is false.
+Coordinate Geometry|Find the centre of the circle (x − 2)² + (y + 3)² = 25.|(2, −3)|(−2, 3)|(2, 3)|(5, 5)|Compare with (x − a)² + (y − b)² = r².
+Coordinate Geometry|What is the radius of the circle x² + y² = 49?|7|49|14|24.5|r² = 49, so r = 7.
+Coordinate Geometry|A line has gradient 2. What is the gradient of a line perpendicular to it?|−1/2|2|−2|1/2|The product of the gradients of perpendicular lines is −1.
+Statistics|Find the variance of 2, 4 and 6.|8/3|4|2|8|The mean is 4. The squared differences are 4, 0 and 4, so the variance is 8 ÷ 3.
+Statistics|The standard deviation is the square root of the ______.|variance|mean|median|range|Variance is the mean of the squared differences from the mean.
+Statistics|A rank correlation coefficient of −1 shows ______.|perfect opposite ranking|no relationship|perfect agreement|an error in the data|+1 shows perfect agreement and 0 shows no relationship.
+Probability|A fair coin is tossed 3 times. What is the probability of getting exactly 2 heads?|3/8|1/8|1/2|2/3|There are 3 ways (HHT, HTH, THH) out of 8.
+Probability|If P(A) = 0.4 and P(B) = 0.5, and A and B are independent, find P(A and B).|0.2|0.9|0.1|0.45|For independent events, multiply: 0.4 × 0.5 = 0.2.
+Probability|A die is thrown once. What is the probability of a number greater than 4?|1/3|1/2|1/6|2/3|The outcomes are 5 and 6, so 2/6 = 1/3.
+Mechanics|A body starts from rest and accelerates at 4 m/s² for 5 s. How far does it go?|50 m|20 m|100 m|80 m|s = ½at² = ½ × 4 × 25 = 50 m.
+Mechanics|Two perpendicular forces of 5 N and 12 N act at a point. Find the resultant.|13 N|17 N|7 N|60 N|√(5² + 12²) = √169 = 13 N.
+Mechanics|A 2 kg body changes its velocity from 3 m/s to 8 m/s. Find the impulse.|10 N s|16 N s|6 N s|22 N s|Impulse = change in momentum = 2 × (8 − 3) = 10 N s.
+#physics
+Gravitational Field|The gravitational force between two masses is inversely proportional to ______.|the square of the distance between them|the distance between them|the product of the masses|the sum of the masses|This is Newton’s law of universal gravitation.
+Gravitational Field|A satellite that stays above the same point on the earth has a period of ______.|24 hours|12 hours|1 hour|365 days|It turns at the same rate as the earth.
+Gravitational Field|The smallest speed needed to leave the earth’s gravitational field is the ______ velocity.|escape|terminal|orbital|angular|It is about 11 km/s at the earth’s surface.
+Electronics|Adding a small amount of impurity to a pure semiconductor is called ______.|doping|rectifying|amplifying|soldering|It increases the conductivity.
+Electronics|What are the majority carriers in a p-type semiconductor?|Holes|Electrons|Protons|Ions|In an n-type semiconductor they are electrons.
+Electronics|What is the output of an AND gate when its inputs are 1 and 0?|0|1|2|It keeps changing|An AND gate gives 1 only when both inputs are 1.
+Electronics|Which device changes a.c. to d.c.?|Rectifier|Transformer|Amplifier|Capacitor|Diodes are used because they conduct in one direction.
+Practical Physics|Which error is reduced by looking straight at a scale?|Parallax error|Zero error|Random counting error|Heating error|Looking from the side gives a wrong reading.
+Practical Physics|Why are several readings taken and averaged?|To reduce random errors|To remove zero error|To save time|To increase the value|Random errors may be too high or too low, so the mean is closer to the true value.
+Practical Physics|On a graph of voltage against current for a resistor, the slope gives the ______.|resistance|power|charge|energy|R = V/I.
+#chemistry
+Separation Techniques|Which method separates two miscible liquids with different boiling points?|Fractional distillation|Filtration|Decantation|Using a separating funnel|Ethanol and water are separated this way.
+Separation Techniques|Which apparatus separates two immiscible liquids?|Separating funnel|Condenser|Burette|Evaporating dish|Oil and water form two layers that can be run off separately.
+Separation Techniques|A pure solid has ______.|a sharp melting point|a melting range|no melting point|a low density|Impurities lower the melting point and spread it over a range.
+States of Matter|At constant pressure, the volume of a gas is directly proportional to its ______.|absolute temperature|pressure|density|molar mass|This is Charles’s law.
+States of Matter|Which gas diffuses fastest?|Hydrogen|Oxygen|Carbon dioxide|Chlorine|By Graham’s law, the gas with the lowest molar mass diffuses fastest.
+States of Matter|A gas has a volume of 4 dm³ at 2 atm. What is its volume at 1 atm at the same temperature?|8 dm³|2 dm³|4 dm³|6 dm³|P₁V₁ = P₂V₂, so 2 × 4 = 1 × V and V = 8 dm³.
+Energy Changes|In an endothermic reaction, the temperature of the surroundings ______.|falls|rises|stays the same|doubles|The reaction takes heat in.
+Energy Changes|Hess’s law states that the total enthalpy change of a reaction ______.|does not depend on the route taken|depends on the catalyst|is always negative|is zero|It depends only on the starting and final states.
+Energy Changes|The heat released when one mole of a substance burns completely in oxygen is the enthalpy of ______.|combustion|formation|neutralisation|solution|It is always exothermic.
+Industry & Environment|Which gas is a main cause of acid rain?|Sulphur dioxide|Oxygen|Nitrogen|Argon|It dissolves in rain water to form an acid.
+Industry & Environment|Too much fertiliser washed into a lake can cause ______.|eutrophication|desalination|galvanisation|sublimation|Algae grow quickly, then die and use up the oxygen in the water.
+Industry & Environment|What is the main raw material for making cement?|Limestone|Bauxite|Gold ore|Coal|It is heated with clay in a kiln.
+Practical Chemistry|What colour does sodium give in a flame test?|Golden yellow|Lilac|Brick red|Green|Potassium gives lilac and calcium gives brick red.
+Practical Chemistry|Which piece of apparatus delivers a fixed volume of solution in a titration?|Pipette|Beaker|Conical flask|Measuring cylinder|The burette delivers a volume that can change.
+Practical Chemistry|Which ion gives a blue precipitate that dissolves in excess ammonia to form a deep blue solution?|Cu²⁺|Fe²⁺|Fe³⁺|Ca²⁺|Fe²⁺ gives a green precipitate and Fe³⁺ gives a reddish-brown one.
+#biology
+Microorganisms & Health|Which organism causes malaria?|Plasmodium|Vibrio|Trypanosoma|Salmonella|The female Anopheles mosquito carries it.
+Microorganisms & Health|An animal that carries a disease organism from one host to another is a ______.|vector|parasite|saprophyte|predator|The tsetse fly is the vector of sleeping sickness.
+Microorganisms & Health|Which substance made by some fungi kills bacteria?|Antibiotic|Antigen|Antibody|Enzyme|Penicillin is an example.
+Microorganisms & Health|Immunity gained by a baby from its mother’s milk is ______.|natural passive|natural active|artificial active|artificial passive|The baby receives ready-made antibodies.
+Biology & Industry|Which organism is used in baking and brewing?|Yeast|Rhizobium|Amoeba|Spirogyra|It ferments sugar to give carbon dioxide and alcohol.
+Biology & Industry|Which substance is added to water at a treatment plant to kill germs?|Chlorine|Alum|Sand|Salt|Alum makes small particles stick together and settle.
+Biology & Industry|Fuel gas made by bacteria from animal waste is called ______.|biogas|natural gas|oxygen|steam|It is mainly methane.
+Biology & Industry|Changing the genes of an organism to give it a useful trait is ______.|genetic engineering|natural selection|binary fission|grafting|Bacteria that make human insulin are an example.
+#accounting
+Control Accounts|A sales ledger control account shows the total amount owed by ______.|credit customers|suppliers|the bank|employees|The purchases ledger control account is for suppliers.
+Control Accounts|On which side of the sales ledger control account are credit sales entered?|Debit|Credit|Both sides|Neither side|Credit sales increase what customers owe.
+Control Accounts|What is the main use of control accounts?|Checking the accuracy of the ledgers|Paying wages|Fixing prices|Calculating VAT|The balance should equal the total of the individual balances.
+Incomplete Records|Under single entry, profit can be found by comparing ______.|opening and closing capital|cash and bank balances only|sales and purchases days|assets and stock only|Add drawings and take away new capital brought in.
+Incomplete Records|A list of assets and liabilities used to find capital is a ______.|statement of affairs|trial balance|cash budget|bank statement|Capital = assets − liabilities.
+Incomplete Records|Opening capital is GH₵5,000, closing capital is GH₵7,000 and drawings are GH₵1,000. Find the profit.|GH₵3,000|GH₵2,000|GH₵1,000|GH₵13,000|7,000 + 1,000 − 5,000 = 3,000.
+Manufacturing Accounts|Prime cost is made up of direct materials, direct labour and ______.|direct expenses|factory rent|office salaries|selling costs|Factory rent is an overhead.
+Manufacturing Accounts|Partly finished goods are called ______.|work in progress|finished goods|raw materials|stores|They are adjusted for at the start and end of the year.
+Manufacturing Accounts|The manufacturing account is prepared to find the ______.|cost of goods produced|net profit|total sales|amount of capital|The figure is taken to the trading account.
+Partnership Accounts|Which account shows how partners share profit?|Appropriation account|Trading account|Manufacturing account|Cash account|It shows interest on capital, salaries and shares of profit.
+Partnership Accounts|The value of a business above the value of its net assets is ______.|goodwill|depreciation|drawings|reserve|It comes from a good name, location or customers.
+Partnership Accounts|A and B share a profit of GH₵9,000 in the ratio 2 : 1. How much does B get?|GH₵3,000|GH₵6,000|GH₵4,500|GH₵9,000|One part = 9,000 ÷ 3 = 3,000.
+Company Accounts|Shareholders who receive a fixed rate of dividend first hold ______ shares.|preference|ordinary|deferred|bonus|Ordinary shareholders are paid after them.
+Company Accounts|A long-term loan to a company with fixed interest is a ______.|debenture|dividend|share premium|reserve|Debenture holders are creditors of the company.
+Company Accounts|The amount received above the face value of a share is ______.|share premium|a discount|a dividend|a loan|It is kept in a separate account.
+Departmental & Branch Accounts|Departmental accounts help a business to ______.|compare the results of each department|avoid paying tax|remove all expenses|hide losses|Weak departments can then be improved.
+Departmental & Branch Accounts|Rent is best shared between departments according to ______.|floor area|number of customers|sales staff names|profit|The department that uses more space pays more.
+Departmental & Branch Accounts|Goods sent by a head office to its branch at cost plus a percentage are said to be sent at ______.|a loaded price|market loss|net book value|a cash discount|The added profit is adjusted for in the head office books.
+Public Sector Accounting|The main government account into which most public revenue is paid is the ______.|Consolidated Fund|Petty Cash Fund|Suspense Fund|Pension Fund|Money leaves it only with the approval of Parliament.
+Public Sector Accounting|Who audits public accounts in Ghana?|The Auditor-General|The Speaker|The Chief Justice|The Governor of the Bank of Ghana|The report is sent to Parliament.
+Public Sector Accounting|Government spending on building new schools is ______ expenditure.|capital|recurrent|personal|petty|Salaries of teachers are recurrent expenditure.
+Value Added Tax|VAT charged by a business on its sales is called ______.|output tax|input tax|income tax|import duty|Input tax is the VAT it paid on its purchases.
+Value Added Tax|Output tax is GH₵800 and input tax is GH₵500. How much is due to the tax authority?|GH₵300|GH₵1,300|GH₵800|GH₵500|VAT payable = output tax − input tax.
+Value Added Tax|Which body collects VAT in Ghana?|Ghana Revenue Authority|Bank of Ghana|SSNIT|Electoral Commission|It collects income tax and customs duty as well.
+#costing
+Overheads|Charging a whole overhead to the one cost centre that caused it is called ______.|allocation|apportionment|absorption|reconciliation|Apportionment shares a cost among several centres.
+Overheads|Which basis is best for sharing canteen costs?|Number of employees|Floor area|Machine value|Output price|The more workers a department has, the more it uses the canteen.
+Overheads|If overhead absorbed is more than actual overhead, there is ______.|over-absorption|under-absorption|a break-even|idle time|The difference is added back to profit.
+Activity Based Costing|In activity-based costing, the factor that causes the cost of an activity is a ______.|cost driver|cost unit|budget|variance|The number of machine set-ups is an example.
+Activity Based Costing|Activity-based costing is mainly used to share ______ more accurately.|overheads|direct materials|direct wages|sales|It links each overhead to the activities that cause it.
+Activity Based Costing|A group of costs caused by the same activity is a cost ______.|pool|centre of profit|variance|ledger|Its total is divided by the number of cost drivers.
+Marginal Costing|Under marginal costing, fixed costs are treated as ______.|period costs|product costs|direct costs|prime costs|They are charged in full against the period’s contribution.
+Marginal Costing|Sales are GH₵10,000 and variable costs are GH₵6,000. Find the contribution to sales ratio.|40%|60%|25%|4%|Contribution = 4,000 and 4,000 ÷ 10,000 = 40%.
+Marginal Costing|The difference between actual sales and break-even sales is the ______.|margin of safety|contribution|prime cost|variance|It shows how far sales can fall before a loss.
+Budgeting|A budget that changes with the level of activity is ______.|flexible|fixed|cash|master|It gives a fair comparison with actual results.
+Budgeting|Which budget brings all the other budgets together?|Master budget|Cash budget|Sales budget|Labour budget|It includes the budgeted final accounts.
+Budgeting|Which budget is normally prepared first?|Sales budget|Cash budget|Master budget|Materials purchases budget|Production depends on how much can be sold.
+Standard Costing|The difference between standard cost and actual cost is a ______.|variance|budget|margin|reserve|It can be favourable or adverse.
+Standard Costing|Material price variance = (standard price − actual price) × ______.|actual quantity|standard hours|budgeted sales|standard profit|A positive answer is favourable.
+Standard Costing|When actual cost is more than standard cost, the variance is ______.|adverse|favourable|zero|fixed|It reduces profit.
+Cost Book-keeping|Keeping cost accounts and financial accounts in one set of books is the ______ system.|integrated|interlocking|single entry|imprest|The interlocking system keeps two separate sets.
+Cost Book-keeping|Cost and financial profits are compared by preparing a ______.|reconciliation statement|cash book|bin card|payroll|Some items appear in only one set of books.
+Cost Book-keeping|Which item appears in financial accounts but not in cost accounts?|Dividend received|Direct wages|Direct materials|Factory overhead|It is not part of the cost of production.
+#busmgt
+Business & Society|A company that builds a clinic for its community is showing ______.|social responsibility|price control|vertical integration|bureaucracy|It gives something back to society.
+Business & Society|Which group is a stakeholder in a business?|Its customers|Only its owners|Only its managers|Nobody outside it|Employees, suppliers and the community are stakeholders too.
+Business & Society|Rules about what is right and wrong in business are called business ______.|ethics|profits|assets|targets|Honest advertising is an example.
+Legal Environment|Which is needed for a valid contract?|Offer and acceptance|A witness from government|Payment in dollars|A newspaper advert|Consideration, capacity and intention are also needed.
+Legal Environment|A person who acts for another in dealing with third parties is ______.|an agent|a principal|a debtor|a tenant|The person who gives the authority is the principal.
+Legal Environment|Under hire purchase, ownership passes to the buyer ______.|after the last instalment|on the first day|before signing|after one week|Until then the goods belong to the seller.
+Finance|Which is a short-term source of finance?|Bank overdraft|Ordinary shares|Debentures|Mortgage loan|It is meant to be repaid within a short time.
+Finance|Where are shares of public companies bought and sold in Ghana?|Ghana Stock Exchange|Bank of Ghana|Kejetia Market|Ghana Revenue Authority|Brokers trade on behalf of investors.
+Finance|Profit kept in the business and not paid as dividend is ______.|retained profit|working capital|trade credit|gross income|It is a cheap source of finance.
+Government & the Economy|The sale of a state-owned company to private owners is ______.|privatisation|nationalisation|devaluation|taxation|Nationalisation is the opposite.
+Government & the Economy|Money the government gives producers to keep prices low is a ______.|subsidy|tariff|dividend|fine|Fertiliser subsidies are an example.
+Government & the Economy|Why does government tax harmful goods such as tobacco heavily?|To discourage their use|To increase their use|To lower their price|To avoid revenue|The higher price reduces demand.
+International Trade|Goods sold to another country are ______.|exports|imports|re-imports|quotas|Cocoa is one of Ghana’s main exports.
+International Trade|A complete ban on trade with a country is ______.|an embargo|a quota|a tariff|a subsidy|A quota limits quantity but does not stop trade.
+International Trade|Selling goods abroad at below their cost or home price is called ______.|dumping|hedging|bartering|smuggling|It can harm local industries.
+Information Technology|A system that gives managers the information they need for decisions is ______.|a management information system|a filing cabinet|an operating table|a cash register only|It is shortened to MIS.
+Information Technology|Buying and selling on the internet is called ______.|e-commerce|e-learning|barter|telemarketing only|Mobile money has made it easier in Ghana.
+Information Technology|Which protects business data from being lost?|Regular backup|Sharing passwords|Deleting files|Switching off antivirus software|A copy can be restored if the original is damaged.
+Entrepreneurship|A document that describes a business idea, its market and its finances is a ______.|business plan|payslip|receipt|memo|Banks often ask for one before giving a loan.
+Entrepreneurship|Which quality is most linked with entrepreneurs?|Willingness to take risks|Fear of change|Avoiding responsibility|Dependence on others|They act on opportunities even when the result is not certain.
+Entrepreneurship|What is a common problem of small businesses in Ghana?|Lack of capital|Too many shareholders|Excess machinery|Too much government control of prices|Many cannot get loans because they have no collateral.
+#economics
+Consumer Behaviour|As more of a good is consumed, the extra satisfaction from each unit falls. This is the law of ______.|diminishing marginal utility|supply|comparative advantage|increasing returns|The first cup of water gives more satisfaction than the fifth.
+Consumer Behaviour|Total utility is at its maximum when marginal utility is ______.|zero|highest|negative|equal to price|After that point, more units reduce total utility.
+Consumer Behaviour|A consumer of one good is in equilibrium when marginal utility equals ______.|price|income|total utility|cost of production|If marginal utility is higher than price, the consumer buys more.
+Business Organisations|Which business has a separate legal existence from its owners?|Limited liability company|Sole proprietorship|Ordinary partnership|Family farm|It can own property, sue and be sued in its own name.
+Business Organisations|The joining of two or more firms into one is a ______.|merger|cartel|franchise|dividend|A cartel is an agreement between separate firms.
+Business Organisations|A business owned by the state to provide services is a ______.|public corporation|public limited company|partnership|cooperative|It is set up by law and run by a board.
+Population & Labour|Malthus argued that population grows faster than ______.|food supply|industry|government|trade|He said population grows geometrically and food arithmetically.
+Population & Labour|The population that gives the highest output per head is the ______ population.|optimum|maximum|declining|dependent|It is neither too large nor too small for the resources.
+Population & Labour|Unemployment of people changing jobs is ______.|frictional|structural|cyclical|seasonal|It is usually short.
+Population & Labour|Bargaining between a trade union and employers over wages is called ______.|collective bargaining|arbitration only|price control|privatisation|If they do not agree, a third party may help.
+Agriculture & Industry|Which is a major problem of agriculture in West Africa?|Dependence on rainfall|Too many tractors|Excess credit|Too much storage space|Irrigation would reduce this problem.
+Agriculture & Industry|An industry placed close to its raw materials usually does so to reduce ______.|transport costs|taxes|demand|quality|This matters most when the raw materials are heavy.
+Agriculture & Industry|Industries that use agricultural products as raw materials are ______ industries.|agro-based|extractive|heavy|service|Cocoa processing is an example.
+National Income|The total value of goods and services produced within a country in a year is its ______.|gross domestic product|national debt|budget|balance of trade|It is shortened to GDP.
+National Income|GNP is GDP plus ______.|net income from abroad|depreciation|indirect taxes|transfer payments|It includes what citizens earn abroad, less what foreigners earn here.
+National Income|National income divided by population gives ______.|income per head|the cost of living|the inflation rate|disposable income|It is also called per capita income.
+National Income|Which is NOT counted in national income?|A gift of money to a friend|A teacher’s salary|Goods made in a factory|Rent from a house|A gift is a transfer payment. Nothing is produced.
+Economic Development|Economic growth means an increase in a country’s ______.|output of goods and services|population|number of towns|foreign debt|Development also includes better health, education and living standards.
+Economic Development|A group of countries that remove tariffs among themselves but keep their own tariffs for others is a ______.|free trade area|customs union|common market|political union|A customs union has one common external tariff.
+Economic Development|Which is a common feature of a developing country?|High dependence on primary products|Very high income per head|Low birth rate|Large export of machinery|Prices of primary products often change sharply.
+#government
+Political Parties & Groups|What is the main aim of a political party?|To win power and form a government|To sell goods|To judge court cases|To run schools|A pressure group only tries to influence the government.
+Political Parties & Groups|A country where only one party is allowed by law has a ______ system.|one-party|two-party|multi-party|coalition|Ghana became a one-party state in 1964.
+Political Parties & Groups|A written statement of what a party will do if elected is a ______.|manifesto|constitution|white paper|decree|Voters use it to compare parties.
+Political Parties & Groups|The views held by most people on a public issue are called ______.|public opinion|propaganda|censorship|legislation|It can be measured with opinion polls.
+Public Administration|Which feature of the civil service means that workers stay when the government changes?|Permanence|Anonymity|Neutrality|Impartiality|It gives continuity to administration.
+Public Administration|Civil servants must not openly support a political party. This is ______.|political neutrality|expertise|permanence|sovereignty|They must serve any government equally.
+Public Administration|Transferring power from central government to local bodies is ______.|decentralisation|centralisation|federalism only|nationalisation|District Assemblies are part of this in Ghana.
+Citizenship|Becoming a citizen by applying and meeting set conditions is called ______.|naturalisation|birthright|deportation|asylum|Citizenship can also come by birth, descent or marriage.
+Citizenship|Which is a duty of a citizen?|Obeying the law|Freedom of movement|The right to life|Freedom of association|The other three are rights.
+Citizenship|Which order of the court brings a detained person before a judge?|Habeas corpus|Injunction|Subpoena|Mandamus|It protects people against unlawful detention.
+Pre-Colonial & Colonial Rule|In the traditional Akan system, who nominates a new chief?|The queen mother|The Speaker|The District Commissioner|The linguist alone|The kingmakers then approve the candidate.
+Pre-Colonial & Colonial Rule|The French colonial policy of making Africans into French citizens was ______.|assimilation|indirect rule|apartheid|association with chiefs only|It was later largely replaced by association.
+Pre-Colonial & Colonial Rule|Why did the British use indirect rule?|They had few officials and little money|The chiefs asked to be removed|The law of France required it|There were no traditional rulers|Using existing chiefs was cheaper and easier.
+#geography
+Statistical Geography|Which diagram is best for showing parts of a whole?|Pie chart|Line graph|Contour map|Wind rose|Each sector shows a share of 360°.
+Statistical Geography|A map that uses dots to show the spread of population is a ______ map.|dot|choropleth|flow line|topological|Each dot stands for a fixed number of people.
+Statistical Geography|In a pie chart, what angle stands for 25%?|90°|25°|45°|100°|25% of 360° is 90°.
+Surveying & GIS|Which instrument measures horizontal angles in a simple survey?|Prismatic compass|Barometer|Hygrometer|Ranging pole|It gives the bearing of a line.
+Surveying & GIS|What does GIS stand for?|Geographic Information System|Global Internet Service|General Index of Soils|Geological Institute of Survey|It stores, analyses and displays data linked to places.
+Surveying & GIS|Collecting information about the earth from satellites or aircraft is ______.|remote sensing|chain survey|levelling|fieldwork|No direct contact with the land is needed.
+Human & Economic Geography|A settlement where houses are built along a road or river is ______.|linear|nucleated|dispersed|planned only|It is also called ribbon settlement.
+Human & Economic Geography|Which factor most encourages dense population?|Fertile soil and water|Steep mountains|Desert climate|Thick swamp|People settle where they can grow food and find water.
+Human & Economic Geography|Keeping animals while moving in search of pasture is ______.|nomadic herding|market gardening|plantation farming|ranching|The Fulani are well known for it.
+Human & Economic Geography|Growing one crop on a large estate mainly for export is ______ agriculture.|plantation|subsistence|mixed|shifting|Rubber, oil palm and tea are often grown this way.
+Human & Economic Geography|Which transport is cheapest for carrying heavy goods over long distances between continents?|Sea|Air|Road|Pipeline|It is slow but carries very large loads.
+#history
+African History & Pre-history|Information about the past passed on by word of mouth is ______.|oral tradition|archaeology|numismatics|a primary document|Linguists, drummers and elders often keep it.
+African History & Pre-history|What was the great river of Ancient Egypt?|Nile|Niger|Congo|Zambezi|Its floods left fertile soil for farming.
+African History & Pre-history|The Egyptian system of picture writing is called ______.|hieroglyphics|Arabic|Latin|Adinkra|It was carved on stone and written on papyrus.
+African History & Pre-history|Which period came first?|Stone Age|Iron Age|Bronze Age|Industrial Age|People used stone tools before they learned to work metal.
+Peopling of Ghana|Tradition says that the Ewe came to their present home from ______.|Notsie|Bono Manso|Kumbi Saleh|Timbuktu|They are said to have escaped from the rule of King Agokoli.
+Peopling of Ghana|Which early Akan state grew rich from the gold trade with the north?|Bono|Dagbon|Nanumba|Ada|Its capital was Bono Manso.
+Peopling of Ghana|The ancestor linked with the founding of the Mole-Dagbani states is ______.|Tohazie, the Red Hunter|Osei Tutu|Agokoli|Okomfo Anokye|His descendants founded the Dagbon, Mamprugu and Nanun states.
+Colonial Ghana|Who is remembered for bringing cocoa pods from Fernando Po in 1879?|Tetteh Quarshie|Paa Grant|John Mensah Sarbah|Kwegyir Aggrey|He planted them at Akwapim Mampong.
+Colonial Ghana|The cocoa hold-up of 1937–38 was a protest against ______.|low prices agreed by European firms|the building of Achimota School|the Bond of 1844|a new flag|Farmers refused to sell their cocoa.
+Colonial Ghana|Which Gold Coast man helped to found Achimota School and spoke for girls’ education?|Dr James Emman Kwegyir Aggrey|Tetteh Quarshie|Jacob Eliot Casely Hayford|Kofi Abrefa Busia|He worked with Guggisberg and A. G. Fraser.
+Post-Independence Ghana|Which body ruled Ghana after the coup of 24 February 1966?|National Liberation Council|Provisional National Defence Council|Supreme Military Council|National Redemption Council|The NLC handed over to Busia’s government in 1969.
+Post-Independence Ghana|Who led the National Redemption Council that took power in January 1972?|I. K. Acheampong|J. A. Ankrah|F. W. K. Akuffo|Hilla Limann|He began “Operation Feed Yourself”.
+Post-Independence Ghana|Who was President in the Third Republic?|Hilla Limann|K. A. Busia|Edward Akufo-Addo|J. A. Kufuor|He governed from 1979 to 1981.
+Ghana in the World|Which organisation did Ghana help to found in Addis Ababa in 1963?|Organisation of African Unity|ECOWAS|United Nations|Commonwealth|It became the African Union in 2002.
+Ghana in the World|Which Ghanaian served as Secretary-General of the United Nations?|Kofi Annan|Kwame Nkrumah|Alex Quaison-Sackey|K. A. Busia|He served from 1997 to 2006.
+Ghana in the World|Nkrumah organised the first Conference of Independent African States in 1958 in ______.|Accra|Lagos|Cairo|Nairobi|It encouraged unity and freedom across Africa.
+#literature
+Unseen Prose & Poetry|“The old lorry coughed, spat and died at the foot of the hill.” Which device is used?|Personification|Simile|Euphemism|Allusion|The lorry is given human actions.
+Unseen Prose & Poetry|“Evening came like a tired trader folding her cloth.” The mood of this line is ______.|calm|angry|frightening|comic|The slow, gentle picture suggests rest at the end of the day.
+Unseen Prose & Poetry|“He smiled at the empty purse as if it had told a good joke.” What does this suggest about him?|He hides his worry with humour|He is very rich|He has never owned a purse|He is a comedian|The purse is empty, yet he smiles, so the humour covers a problem.
+Unseen Prose & Poetry|In “The drums, the drums, the drums called”, the repetition mainly ______.|creates emphasis and rhythm|shows a spelling error|gives a definition|slows the story to a stop|Repeated words can copy the beat of the drums.
+#crs
+Epistles|According to James, faith without ______ is dead.|works|prayer|fasting|knowledge|True faith is shown by what a person does (James 2).
+Epistles|James warns Christians to control the ______.|tongue|hand|eye|foot|He says it is small but can cause great harm (James 3).
+Epistles|James condemns giving special respect to ______.|the rich|the old|children|teachers|Favouritism is against love for one’s neighbour (James 2).
+Epistles|In 1 Peter, slaves are told to obey ______.|both kind and harsh masters|only kind masters|no one|only Christian masters|Suffering patiently for doing right pleases God (1 Peter 2).
+Epistles|In 1 Peter, elders should look after God’s people as ______.|shepherds|kings|soldiers|judges|They should be examples and not rule harshly (1 Peter 5).
+#irs
+Moral Lessons|Islam teaches that kindness and respect should be shown first to ______.|parents|strangers only|the rich|rulers only|The Qur’an joins kindness to parents with the worship of Allah.
+Moral Lessons|Speaking ill of someone behind their back is called ______.|ghibah|sadaqah|sabr|shura|It is strongly condemned in the Qur’an.
+Moral Lessons|What does sabr mean?|Patience|Charity|Fasting|Pilgrimage|Muslims are told to seek help through patience and prayer.
+Moral Lessons|Voluntary charity in Islam is called ______.|sadaqah|zakah|riba|mahr|Zakah is obligatory.
+Family & Law|What are the two main sources of Shari’ah?|The Qur’an and the Sunnah|Ijma and customs|Qiyas and poetry|The Torah and the Injil|Ijma (consensus) and qiyas (analogy) come after them.
+Family & Law|The gift a husband gives to his wife at marriage is ______.|mahr|zakah|riba|fidyah|It belongs to the wife.
+Family & Law|The waiting period of a woman after divorce or the death of her husband is ______.|iddah|talaq|nikah|khul|During this time she may not marry another man.
+Family & Law|Which of these is forbidden in Islamic business?|Riba (interest)|Honest profit|Written agreements|Partnership|The Qur’an allows trade but forbids riba.
+Islamic Civilisation|Which Muslim scholar is known as a father of algebra?|Al-Khwarizmi|Ibn Battuta|Ibn Khaldun|Al-Bukhari|The word algebra comes from the title of his book.
+Islamic Civilisation|Ibn Sina (Avicenna) is famous for his work in ______.|medicine|carpet weaving|sailing|poetry only|His Canon of Medicine was used for centuries.
+Islamic Civilisation|The House of Wisdom, a great centre of learning, was in ______.|Baghdad|Mecca|Accra|Madrid|Scholars there translated and studied many works.
+#agric
+Farm Basics|Growing food mainly to feed one’s own family is ______ farming.|subsistence|commercial|plantation|mechanised|Commercial farmers produce mainly for sale.
+Farm Basics|Which land tenure system often breaks farms into small pieces?|Inheritance|Outright purchase|Government ownership|Long lease|The land is shared among several children.
+Farm Basics|Which is a way government helps farmers?|Subsidised fertiliser|Higher taxes on seeds|Closing feeder roads|Banning cooperatives|It lowers the cost of production.
+Farm Machinery|Which implement is used to turn and loosen the soil first?|Plough|Harrow|Planter|Sprayer|The harrow breaks the clods afterwards.
+Farm Machinery|What should be done to hand tools before they are stored?|Clean, dry and oil them|Leave them in the rain|Bury them|Soak them in salt water|This prevents rust.
+Farm Machinery|Supplying water to crops by artificial means is ______.|irrigation|drainage|leaching|mulching|Drainage removes extra water.
+Farm Machinery|Which part of a tractor drives other machines?|Power take-off shaft|Steering wheel|Exhaust|Radiator|It is shortened to PTO.
+Forestry & Fisheries|Growing trees and crops together on the same land is ______.|agroforestry|deforestation|monocropping|fallowing|The taungya system is an example.
+Forestry & Fisheries|Which fish is most commonly farmed in ponds in Ghana?|Tilapia|Tuna|Shark|Herring|Catfish is farmed as well.
+Forestry & Fisheries|What does applying manure to a fish pond do?|Helps tiny food plants to grow|Kills all the fish|Removes oxygen for good|Makes the water salty|The fish then feed on the plankton. Too much manure can harm them.
+Crop Protection|Which insect bores into cocoa pods and stems by sucking and is called “akate”?|Capsid|Weevil|Locust|Aphid|Capsids are major pests of cocoa in Ghana.
+Crop Protection|Using a natural enemy to control a pest is ______ control.|biological|chemical|cultural|mechanical|Using cats against rats is a simple example.
+Crop Protection|What should a farmer wear when spraying chemicals?|Gloves, mask and boots|Sandals and shorts|Ordinary clothes only|A wet shirt|Chemicals can enter through the skin, mouth and nose.
+Ornamental Plants|Plants grown mainly for beauty are called ______ plants.|ornamental|medicinal|fodder|cash|Examples are hibiscus, rose and crotons.
+Ornamental Plants|Cutting a lawn regularly is called ______.|mowing|pricking out|staking|budding|It keeps the grass short and neat.
+Ornamental Plants|Which is a benefit of planting hedges round a house?|Privacy and wind protection|More dust|Soil erosion|Higher noise|They also make the compound beautiful.
+#ict
+Computer Basics|Which computer is the most powerful?|Supercomputer|Laptop|Smartphone|Minicomputer|It is used for tasks such as weather forecasting.
+Software|Which software is best for making slides for a talk?|Presentation software|Spreadsheet|Database|Compiler|PowerPoint is an example.
+Internet & Networks|Which HTML tag makes a link to another page?|<a>|<p>|<img>|<h1>|The address goes in its href attribute.
+Internet & Networks|Using someone’s written work as your own is ______.|plagiarism|hacking|spamming|encryption|Always name your sources.
+Programming|Which symbol in a flowchart shows the start or the end?|Oval|Diamond|Rectangle|Arrow|The rectangle shows a process and the diamond shows a decision.
+Programming|What is 13 in binary?|1101|1011|1110|1001|8 + 4 + 0 + 1 = 13.
+#living
+Family Relationships|The first stage of the family life cycle is the ______ stage.|beginning|expanding|contracting|ageing|It starts when the couple marry and lasts until the first child.
+Family Relationships|Which is the best way to settle a family quarrel?|Listening to each other calmly|Shouting|Refusing to speak for weeks|Leaving home at once|Open communication helps people to understand each other. If anyone is in danger, they should get help first.
+Family Relationships|Which is a need of older people in the home?|Company and good care|Heavy work|Being left alone all day|Less food than everyone else|Visits and support keep them healthy and happy.
+Clothing the Family|Which fibre comes from a plant?|Cotton|Wool|Silk|Nylon|Wool and silk come from animals, and nylon is man-made.
+Clothing the Family|What should you check before washing a new garment?|The care label|The price tag|The colour of the shop bag|The size of the buttons|It tells you the right water temperature and whether to iron it.
+Clothing the Family|Which fabric is most comfortable in hot weather?|Cotton|Wool|Nylon|Leather|It absorbs sweat and lets air through.
+Entrepreneurship|Which is a small home-based business?|Making and selling soap|Running an airline|Operating a gold mine|Owning a bank|It needs little money to start.
+Entrepreneurship|A sachet of drink costs GH₵2 to make and sells for GH₵3. What is the profit on 50 sachets?|GH₵50|GH₵100|GH₵150|GH₵25|Profit on one is GH₵1, so 50 × 1 = GH₵50.
+Entrepreneurship|Why should a small business keep records?|To know if it is making a profit|To increase its rent|To avoid customers|To make work slower|Records also help when applying for a loan.
+#foods
+Food Commodities|Which test shows that an egg is fresh?|It sinks in water|It floats in water|It is brown|It is large|Air collects inside an old egg, so it floats.
+Food Commodities|Beans and groundnuts belong to the food group called ______.|legumes|cereals|tubers|fats|They are a good source of plant protein.
+Food Commodities|Which is a sign of fresh fish?|Bright eyes and red gills|Sunken eyes|A strong bad smell|Soft flesh that keeps a dent|The flesh should be firm and the scales tight.
+Food Commodities|Which part of the wheat grain contains most of the fibre?|Bran|Germ|Endosperm|Gluten|White flour has less fibre because the bran is removed.
+Kitchen & Equipment|In a well-planned kitchen, the work triangle joins the sink, the cooker and the ______.|refrigerator|dining table|window|door|A short triangle saves time and energy.
+Kitchen & Equipment|What should you do first if you smell gas in the kitchen?|Turn off the gas and open the windows|Light a match to find the leak|Switch on the light|Start cooking quickly|A flame or a spark from a switch can cause an explosion. Leave and call for help if the smell remains.
+Kitchen & Equipment|Why should knives be kept sharp?|They need less force and slip less|They look bright|They cook faster|They become heavier|A blunt knife can slip and cut the user.
+Beverages & Special Dishes|Tea and coffee are called stimulants because they contain ______.|caffeine|starch|protein|gluten|It makes a person feel more alert.
+Beverages & Special Dishes|How should leftover food be reheated?|Until it is steaming hot all through|Until it is just warm|Several times a day|Slowly in the sun|Thorough heating kills germs. Reheat it only once.
+Beverages & Special Dishes|Which is a convenience food?|Tinned sardines|Raw yam|Fresh maize|Live chicken|It needs little or no preparation.
+Food Business|A caterer’s selling price must cover food cost, labour, overheads and ______.|profit|donations|leftovers|gifts|Without it the business cannot grow.
+Food Business|Ingredients for 20 plates cost GH₵300. What is the food cost for one plate?|GH₵15|GH₵20|GH₵6|GH₵30|300 ÷ 20 = 15.
+Food Business|Which document must a food vendor in Ghana hold to show that they are fit to handle food?|A health certificate|A driving licence|A passport|A birth certificate|Food handlers are screened so that they do not spread disease.
+#gka
+Art Appreciation|What is the usual first step in appreciating a work of art?|Describing what you see|Giving its price|Judging it|Copying it|Description comes before analysis, interpretation and judgement.
+Art Appreciation|Asking what a work of art means is part of ______.|interpretation|description|framing|pricing|You use the clues in the work to explain its message.
+Art Appreciation|Where are works of art collected, kept and shown to the public?|Museum|Foundry|Kiln|Loom|The National Museum in Accra is an example.
+Art & Entrepreneurship|A collection of an artist’s best work is a ______.|portfolio|palette|sketch|catalogue raisonné only|It is shown to clients, schools and employers.
+Art & Entrepreneurship|A public show of works of art is ______.|an exhibition|an auction only|a workshop|a studio|It helps artists to sell and to be known.
+Art & Entrepreneurship|Which career uses art to design logos, posters and packages?|Graphic design|Surveying|Accounting|Nursing|Graphic designers work for businesses, printers and the media.
+#techdraw
+Vector Geometry|A force is shown on a drawing by an arrow. The length of the arrow shows the ______.|size of the force|colour of the force|name of the force|time taken|The arrowhead shows the direction.
+Vector Geometry|The single force that has the same effect as several forces is the ______.|resultant|equilibrant|moment|component|The equilibrant is equal and opposite to it.
+Vector Geometry|If the force polygon closes, the forces are ______.|in equilibrium|parallel|all equal|increasing|There is no resultant force.
+Building Drawing|Which drawing shows the arrangement of rooms in a house?|Floor plan|Front elevation|Roof detail|Site photograph|It is a horizontal cut seen from above.
+Building Drawing|Which part of a building carries its load to the ground?|Foundation|Ceiling|Window|Gutter|It spreads the weight over the soil.
+Building Drawing|The horizontal member over a door or window opening is the ______.|lintel|sill|rafter|purlin|It carries the wall above the opening.
+Mechanical Drawing|The distance between two neighbouring threads on a screw is the ______.|pitch|depth|root|crest|For a single-start thread it equals the distance moved in one turn.
+Mechanical Drawing|In M10, the number 10 is the ______.|outside diameter in mm|length in mm|number of threads|weight in grams|M means an ISO metric thread.
+Mechanical Drawing|Which part is used to prevent a nut from working loose?|Lock washer|Bolt head|Rivet snap|Bearing|A spring washer is a common type.
+Computer-Aided Drawing|What does CAD stand for?|Computer-Aided Design|Central Art Department|Copy and Draw|Computer Access Device|It is used to make and change drawings quickly.
+Computer-Aided Drawing|Which is an advantage of CAD over drawing by hand?|Changes are quick to make|It needs no training|It uses no electricity|It works without a computer|A drawing can be edited, copied and printed at any scale.
+Computer-Aided Drawing|Which device prints large technical drawings?|Plotter|Scanner|Webcam|Projector|It can draw long, accurate lines on large sheets.
+#costing
+Marginal Costing|The level of sales at which a business makes neither a profit nor a loss is the ______.|break-even point|margin of safety|re-order level|budget limit|At this point total contribution equals total fixed cost.
+#science
+Nutrition|The process by which green plants use sunlight to make food from carbon dioxide and water is ______.|photosynthesis|respiration|transpiration|germination|Chlorophyll traps the light. Glucose is made and oxygen is given out.

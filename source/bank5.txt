@@ -1,0 +1,102 @@
+#science
+Cells|Which instrument is used to see cells clearly?|Microscope|Telescope|Periscope|Stethoscope|Most cells are too small to see with the eye alone.
+Cells|Which of these organisms is made up of only one cell?|Amoeba|Earthworm|Mosquito|Moss|Amoeba carries out all life processes in a single cell.
+Transport|Which part of the blood carries oxygen?|Red blood cells|Platelets|Plasma|White blood cells|Haemoglobin in the red cells joins with oxygen in the lungs.
+Transport|Which chamber of the heart pumps blood to the whole body?|Left ventricle|Right ventricle|Left atrium|Right atrium|It has the thickest wall because it pumps blood the farthest.
+Nutrition|What colour does Benedict’s solution turn when heated with plenty of glucose?|Brick red|Blue-black|Purple|Colourless|This is the test for reducing sugars.
+Nutrition|Which mineral is needed to make haemoglobin?|Iron|Iodine|Sodium|Fluorine|Liver, beans and dark green leaves supply iron.
+Nutrition|Plants take in carbon dioxide for photosynthesis mainly through the ______.|stomata|root hairs|bark|petals|Stomata are tiny pores, mostly on the lower side of leaves.
+Respiration|Which gas do we breathe out more of than we breathe in?|Carbon dioxide|Oxygen|Nitrogen|Argon|It is a waste product of respiration.
+Respiration|What happens to the diaphragm when we breathe in?|It contracts and flattens|It relaxes and rises|It stops moving|It becomes thinner and rises|This makes the chest larger, so air enters the lungs.
+Respiration|Yeast respiring without oxygen produces alcohol and ______.|carbon dioxide|oxygen|hydrogen|nitrogen|This is fermentation, used in baking and brewing.
+Respiration|What builds up in the muscles during very hard exercise without enough oxygen?|Lactic acid|Ethanol|Glucose|Starch|It can cause tiredness in the muscles.
+Health & Disease|Which of these protects a child against measles?|Vaccination|Antibiotics|Vitamin tablets|Deworming|A vaccine prepares the body to fight the disease.
+Health & Disease|HIV mainly attacks the body’s ______.|immune system|digestive system|skeleton|excretory system|It destroys the white blood cells that fight infection.
+Health & Disease|Which of these is a non-communicable disease?|Diabetes|Cholera|Tuberculosis|Measles|It cannot be passed from one person to another.
+Reproduction|What is the male part of a flower called?|Stamen|Pistil|Sepal|Petal|The stamen is made up of the anther and the filament.
+Reproduction|The male sex cell in humans is the ______.|sperm|ovum|zygote|embryo|A sperm and an ovum join to form a zygote.
+Genetics|Where are genes found?|On chromosomes|In the cell wall|In the vacuole|In the blood plasma|Chromosomes are in the nucleus and carry the genes.
+Ecology|Which of these is a cause of water pollution?|Dumping waste in rivers|Planting trees|Filtering water|Building latrines away from streams|Waste adds germs and poisons to the water.
+Ecology|Which process puts water vapour into the air from the sea?|Evaporation|Condensation|Precipitation|Infiltration|Heat from the sun changes liquid water to vapour.
+Agriculture|Which of these is a root tuber?|Cassava|Yam|Onion|Ginger|Yam is a stem tuber, onion is a bulb and ginger is a rhizome.
+Agriculture|Unwanted plants growing among crops are called ______.|weeds|pests|legumes|cuttings|They compete with crops for water, light and nutrients.
+Agriculture|Which farm animal is kept mainly for eggs?|Layer|Broiler|Cockerel|Turkey poult|Broilers are kept for meat.
+Matter|A change from gas to liquid is called ______.|condensation|evaporation|melting|freezing|Water drops on a cold bottle are formed this way.
+Matter|Which method separates the colours in ink?|Chromatography|Filtration|Decanting|Magnetic separation|The colours travel different distances on the paper.
+Matter|Sugar dissolved in water forms a solution. The sugar is the ______.|solute|solvent|residue|filtrate|The solvent is the liquid that dissolves it.
+Atoms & Elements|What charge does the nucleus of an atom have?|Positive|Negative|No charge|It changes all the time|It contains positive protons and neutral neutrons.
+Atoms & Elements|What is the chemical formula of common salt?|NaCl|NaOH|KCl|Na₂CO₃|Its chemical name is sodium chloride.
+Atoms & Elements|How many atoms are in one molecule of CO₂?|3|2|1|4|There is one carbon atom and two oxygen atoms.
+Acids & Bases|Which of these can neutralise acid in the stomach?|Milk of magnesia|Vinegar|Orange juice|Lemon juice|It contains magnesium hydroxide, a weak base.
+Gases|About what percentage of the air is oxygen?|21%|78%|50%|1%|Nitrogen makes up about 78%.
+Forces & Motion|Speed is calculated as distance divided by ______.|time|mass|force|area|Its SI unit is the metre per second.
+Forces & Motion|Why do cutting tools have sharp edges?|To increase pressure|To reduce force to zero|To increase area|To reduce weight|A small area gives a larger pressure for the same force.
+Forces & Motion|Which of these is used to reduce friction in a machine?|Oil|Sand|Rubber|Water with grit|Oil forms a thin layer between the moving parts.
+Energy|Which energy change takes place in an electric iron?|Electrical to heat|Heat to electrical|Chemical to heat|Light to heat|Current passing through the element makes it hot.
+Energy|What does the Akosombo Dam use to produce electricity?|Falling water|Steam from coal|Wind|Nuclear fuel|Moving water turns the turbines, which drive the generators.
+Light & Sound|An object that does not let light pass through it is ______.|opaque|transparent|translucent|luminous|It forms a dark shadow.
+Light & Sound|What happens during an eclipse of the sun?|The moon comes between the earth and the sun|The earth comes between the sun and the moon|The sun stops shining|Clouds cover the sun|The moon’s shadow falls on part of the earth.
+Electricity|Which material is often used as the filament of a filament bulb?|Tungsten|Copper|Lead|Iron|It has a very high melting point.
+Electricity|A circuit with a gap in it, so that no current flows, is ______ circuit.|an open|a closed|a short|a parallel|A switch opens and closes the circuit.
+#living
+Home & Family|What is the first step in the management process?|Planning|Organising|Implementing|Evaluating|You must decide on goals before you act.
+Home & Family|Something a family wants to achieve is called a ______.|goal|resource|standard|decision|Goals can be short-term or long-term.
+Home & Family|Choosing one course of action from several is ______.|decision making|budgeting|delegating|evaluating|A good decision compares the possible results first.
+Home & Family|Income received in goods or services and not in cash is ______ income.|real|money|gross|net|Food from the family’s own farm is an example.
+Home & Family|Money kept for future use is called ______.|savings|debt|expenditure|credit|It helps a family to meet emergencies.
+Home & Family|Which of these is a fixed expense for a family?|Monthly rent|Clothing|Entertainment|Gifts|A fixed expense is the same amount each time.
+Housing & Safety|Which is most important when choosing a house for health?|Good ventilation|A bright gate|A large signboard|Expensive curtains|Fresh air reduces damp and the spread of disease.
+Housing & Safety|Where should medicines be kept in the home?|In a locked cupboard out of children’s reach|On the kitchen table|Beside the child’s bed|On the floor|Children may mistake medicines for sweets.
+Housing & Safety|What should you do first for a small burn from a hot pot?|Cool it under running water|Put butter on it|Burst the blister|Cover it with sand|Cool it for about 20 minutes. A large or deep burn needs medical help at once.
+Housing & Safety|A chemical used to kill germs on floors and toilets is ______.|a disinfectant|a perfume|a polish|a starch|Always follow the directions on the label.
+Child & Consumer|What is the first thick yellowish breast milk called?|Colostrum|Formula|Cream|Whey|It protects the baby against infection.
+Child & Consumer|What helps a child’s physical growth most?|A balanced diet|Many toys|Late nights|Long punishments|Sleep, play and health care are also needed.
+Child & Consumer|A written promise by a maker to repair or replace a faulty product is ______.|a guarantee|an invoice|a cheque|an advertisement|Keep it with the receipt.
+Child & Consumer|Buying things without planning because they look attractive is ______ buying.|impulse|bulk|seasonal|comparative|A shopping list helps to avoid it.
+#foods
+Nutrients|Which nutrient builds and repairs body tissues?|Protein|Carbohydrate|Fat|Water|Fish, beans, eggs and meat supply protein.
+Nutrients|A lack of vitamin D in children causes ______.|rickets|scurvy|beriberi|pellagra|The bones become soft and the legs may bend.
+Nutrients|A lack of vitamin B1 (thiamine) causes ______.|beriberi|rickets|goitre|night blindness|Whole grains and beans supply this vitamin.
+Nutrients|Eating beans with rice gives a better mix of ______.|amino acids|vitamins A and D|fats|sugars|Each food supplies amino acids that the other is short of.
+Meals & Hygiene|A meal that contains all the nutrients in the right amounts is ______.|balanced|heavy|light|festive|It should suit the age, work and health of the person.
+Meals & Hygiene|A vegetarian who eats no animal food at all is a ______.|vegan|lacto-vegetarian|lacto-ovo-vegetarian|pescatarian|A lacto-vegetarian takes milk but not meat or eggs.
+Meals & Hygiene|What should a food handler do first before cooking?|Wash the hands with soap|Taste the food|Put on perfume|Light the stove|Clean hands stop germs from reaching the food.
+Meals & Hygiene|A list of dishes to be served at a meal is a ______.|menu|recipe|course|buffet|A recipe gives the ingredients and the method.
+Meals & Hygiene|Which chopping board practice is safest?|One for raw meat and another for vegetables|One board for everything|Wiping with a dry cloth only|Cutting meat first, then salad|Separate boards stop germs from raw meat reaching other foods.
+Meals & Hygiene|A small dish served first to stimulate the appetite is ______.|a starter|a dessert|a main course|a beverage|It is also called an appetiser.
+Cooking & Preservation|Cooking food slowly in a little liquid in a covered pan is ______.|stewing|roasting|grilling|deep frying|The liquid is served with the food.
+Cooking & Preservation|What happens to starch when it is heated with water?|It gelatinises|It evaporates|It turns to fat|It coagulates|The grains swell and burst, and the mixture thickens.
+Cooking & Preservation|What happens to egg white when it is heated?|It coagulates|It caramelises|It melts|It ferments|The protein sets and changes from clear to white.
+Cooking & Preservation|Blanching vegetables before freezing helps to ______.|stop enzyme action|add vitamins|make them sour|remove all water|It keeps their colour, flavour and texture.
+Cooking & Preservation|Jam keeps for a long time mainly because of its high ______ content.|sugar|water|fat|protein|The sugar ties up the water that germs need.
+#gka
+Elements & Principles|Which of these is an element of design?|Line|Balance|Rhythm|Unity|Balance, rhythm and unity are principles.
+Elements & Principles|Mixing red and yellow paint gives ______.|orange|green|violet|brown|Orange is a secondary colour.
+Elements & Principles|The part of a design that attracts the eye first shows ______.|dominance|repetition|harmony|texture|It is also called emphasis or the centre of interest.
+Elements & Principles|A design with two matching halves has ______ balance.|formal|informal|radial only|no|It is also called symmetrical balance.
+Elements & Principles|The use of light and dark areas to show form in a drawing is ______.|shading|lettering|tracing|mounting|It makes flat shapes look solid.
+Ghanaian Art|Which Ghanaian town is known for Adinkra cloth printing?|Ntonso|Sirigu|Ahwiaa|Krobo Odumase|Ntonso is in the Ashanti Region.
+Ghanaian Art|The Krobo people are well known for making ______.|glass beads|smocks|canoes|kente|Many are made from crushed recycled glass.
+Ghanaian Art|The Akua’ba doll is linked with ______.|fertility|war|harvest|death|Women hoping for a child traditionally carried it.
+Ghanaian Art|What does gold in kente traditionally stand for?|Wealth and royalty|Mourning|Growth|Peace only|Green is linked with growth and black with maturity.
+Ghanaian Art|A linguist staff (okyeame poma) is carried by ______.|a chief’s spokesperson|a hunter|a drummer|a market queen|Its carved top often shows a proverb.
+Materials & Art History|Decorating a surface with small coloured pieces of stone or glass is ______.|mosaic|fresco|collage|batik|The pieces are set in cement or plaster.
+Materials & Art History|Painting on wet plaster is called ______.|fresco|mosaic|gouache|pastel|The colour becomes part of the wall as it dries.
+Materials & Art History|The earliest known paintings were mostly made on ______.|cave walls|canvas|paper|glass|Early people painted animals and hunting scenes.
+Materials & Art History|Firing clay objects in a kiln makes them ______.|hard|soft|soluble|elastic|Heat changes clay permanently into a hard ceramic.
+Materials & Art History|The great pyramids are works of ancient ______.|Egypt|Greece|Rome|Nigeria|They were built as tombs for the pharaohs.
+#techdraw
+Instruments & Lines|Which instrument is used to measure angles?|Protractor|Dividers|T-square|Compasses|It is marked in degrees.
+Instruments & Lines|Which instrument is used to draw smooth curves that are not arcs of circles?|French curve|Set square|Scale rule|Dividers|It is moved along the points until the curve is complete.
+Instruments & Lines|Which set of drawing paper sizes runs from larger to smaller?|A2, A3, A4|A4, A3, A2|A3, A2, A4|A4, A2, A3|Each size is half the area of the one before it.
+Instruments & Lines|On a drawing with scale 2 : 1, a 30 mm length is drawn as ______.|60 mm|15 mm|30 mm|32 mm|2 : 1 is an enlargement, so 30 × 2 = 60 mm.
+Geometry|Dividing an angle into two equal parts is called ______.|bisecting|trisecting|projecting|developing|It can be done with compasses.
+Geometry|The interior angle of a regular hexagon is ______.|120°|60°|108°|135°|(6 − 2) × 180° ÷ 6 = 120°.
+Geometry|A triangle with all three sides equal is ______.|equilateral|isosceles|scalene|right-angled|Each of its angles is 60°.
+Geometry|Two circles with the same centre are ______.|concentric|eccentric|tangential|congruent|They can have different radii.
+Geometry|The locus of a point that moves so that the sum of its distances from two fixed points is constant is ______.|an ellipse|a circle|a parabola|a cycloid|The two fixed points are the foci.
+Geometry|A straight line joining two points on a circle is a ______.|chord|tangent|radius|sector|The diameter is the longest one.
+Views|How many faces of a cube are normally seen in an isometric drawing?|3|1|2|6|They are the top and two sides.
+Views|Which drawing shows the parts of an object separated but in line for assembly?|Exploded view|Sectional view|Plan|Sketch|It shows how the parts fit together.
+Views|What is the development of the curved surface of a cylinder?|A rectangle|A circle|A triangle|A sector|Its length equals the circumference of the base.
+Views|The development of the curved surface of a cone is a ______.|sector|rectangle|square|full circle|Its radius equals the slant height of the cone.

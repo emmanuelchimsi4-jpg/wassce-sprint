@@ -1,0 +1,195 @@
+#english
+Concord|Bread and butter ______ my favourite breakfast.|is|are|were|have been|Two things taken as one item use a singular verb.
+Concord|Every boy and every girl ______ a uniform.|has|have|are having|were having|“Every” makes the subject singular, even with “and”.
+Concord|The number of absentees ______ increasing.|is|are|were|have been|“The number of” is singular. “A number of” is plural.
+Concord|A number of students ______ absent yesterday.|were|was|is|has been|“A number of” means many, so it takes a plural verb.
+Concord|Mathematics ______ my best subject.|is|are|were|have been|Names of school subjects that end in -ics are singular.
+Concord|My scissors ______ missing.|are|is|was|has been|Scissors, trousers and spectacles take a plural verb.
+Concord|Nobody in the two classes ______ the answer.|knows|know|are knowing|have known|“Nobody” is singular.
+Concord|The teacher, together with her pupils, ______ arrived.|has|have|are|were|“Together with” does not change the subject, which is “teacher”.
+Tenses|When I got home, my mother ______ supper.|was cooking|is cooking|cooks|has cooked|A past action was in progress when another one happened.
+Tenses|By next June, I ______ school.|will have completed|have completed|had completed|completed|The future perfect shows an action finished before a future time.
+Tenses|I wish I ______ the answer now.|knew|know|have known|will know|After “I wish” about the present, use the past form.
+Tenses|He ______ his bicycle yesterday.|sold|has sold|sells|had been selling|A finished time such as “yesterday” takes the simple past.
+Tenses|It is time we ______ home.|went|go|gone|have gone|“It is time” + subject is followed by the past form.
+Tenses|The thief ran away as soon as he ______ the police.|saw|sees|has seen|seen|Both actions are in the past, so both verbs are in the past.
+Tenses|She has ______ all the water.|drunk|drank|drinked|drink|Drink, drank, drunk: “has” takes the past participle.
+Tenses|The bell has ______.|rung|rang|ringed|ring|Ring, rang, rung: “has” takes the past participle.
+Prepositions|The baby was named ______ his grandfather.|after|by|with|from|To be named after someone is to be given that person’s name.
+Prepositions|She insisted ______ paying the bill.|on|in|for|to|We say “insist on” doing something.
+Prepositions|He is married ______ a nurse.|to|with|by|for|We say “married to”, never “married with”.
+Prepositions|They have lived here ______ ten years.|for|since|from|by|Use “for” with a length of time and “since” with a starting point.
+Prepositions|The two brothers shared the money ______ themselves.|between|among|within|across|Use “between” for two and “among” for more than two.
+Prepositions|I am not afraid ______ the dark.|of|from|for|with|We say “afraid of”.
+Prepositions|The chief abstained ______ voting.|from|of|in|at|We say “abstain from” something.
+Prepositions|We must comply ______ the rules.|with|to|by|on|We say “comply with” but “obey” without a preposition.
+Question Tags|Kwesi can swim, ______?|can’t he|can he|doesn’t he|isn’t he|A positive statement takes a negative tag with the same helping verb.
+Question Tags|They didn’t come, ______?|did they|didn’t they|do they|have they|A negative statement takes a positive tag.
+Question Tags|I am late, ______?|aren’t I|am I|isn’t it|don’t I|The usual tag for “I am” is “aren’t I?”.
+Question Tags|He hardly speaks, ______?|does he|doesn’t he|is he|did he|“Hardly” is negative in meaning, so the tag is positive.
+Reported Speech|“I will come tomorrow,” he said. In reported speech: He said that he would come ______.|the next day|tomorrow|today|the previous day|“Tomorrow” changes to “the next day” or “the following day”.
+Reported Speech|“Sit down,” the teacher told us. In reported speech: The teacher told us ______.|to sit down|sit down|sitting down|that sit down|A command is reported with “to” and the verb.
+Reported Speech|“Are you ready?” she asked. In reported speech: She asked ______.|if I was ready|if was I ready|that I am ready|am I ready|A yes or no question is reported with “if” or “whether”.
+Opposites|Choose the word most nearly OPPOSITE in meaning to HUMBLE.|arrogant|modest|poor|simple|A humble person does not boast. An arrogant person does.
+Opposites|Choose the word most nearly OPPOSITE in meaning to SCARCE.|abundant|rare|costly|small|Scarce means hard to find. Abundant means plentiful.
+Opposites|Choose the word most nearly OPPOSITE in meaning to TEMPORARY.|permanent|short|recent|weak|Temporary means for a short time only.
+Opposites|Choose the word most nearly OPPOSITE in meaning to HOSTILE.|friendly|cruel|noisy|foreign|Hostile means unfriendly.
+Opposites|Choose the word most nearly OPPOSITE in meaning to CONCEAL.|reveal|hide|repair|protect|To conceal is to hide. To reveal is to show.
+Opposites|Choose the word most nearly OPPOSITE in meaning to OPTIMISTIC.|pessimistic|hopeful|realistic|energetic|An optimist expects good things. A pessimist expects bad things.
+Same Meaning|Choose the word nearest in meaning to ENORMOUS.|huge|tiny|heavy|ugly|Enormous means very large.
+Same Meaning|Choose the word nearest in meaning to COMMENCE.|begin|end|delay|praise|To commence is to start.
+Same Meaning|Choose the word nearest in meaning to OBSTINATE.|stubborn|obedient|clever|gentle|An obstinate person refuses to change their mind.
+Same Meaning|Choose the word nearest in meaning to VACANT.|empty|full|dirty|locked|A vacant seat has nobody in it.
+Same Meaning|Choose the word nearest in meaning to BRIEF.|short|long|clear|final|A brief speech does not last long.
+Same Meaning|Choose the word nearest in meaning to HAZARDOUS.|dangerous|safe|careless|distant|A hazard is a danger.
+Idioms|“The boys were caught red-handed.” This means that they were caught ______.|while doing wrong|with injured hands|after a long chase|by mistake|To be caught red-handed is to be caught in the act.
+Idioms|“He is under the weather today.” This means that he is ______.|slightly ill|very wet|very happy|travelling|It means not feeling well.
+Idioms|“We see eye to eye on this matter.” This means that we ______.|agree|quarrel|look at each other|are confused|To see eye to eye is to have the same opinion.
+Idioms|“Do not beat about the bush.” This means that you should ______.|go straight to the point|stop hunting|keep the secret safe|cut down the trees|To beat about the bush is to avoid the main point.
+Idioms|“The plan fell through.” This means that it ______.|failed|succeeded|was hidden|was improved|To fall through is to fail to happen.
+Idioms|“She is the apple of her father’s eye.” This means that he ______.|loves her dearly|buys her fruit|watches her closely|is angry with her|The apple of your eye is the person you love most.
+Idioms|“It rains cats and dogs in June.” This means that it rains ______.|heavily|lightly|at night|rarely|This idiom describes very heavy rain.
+Spelling|Choose the correctly spelt word.|occurrence|occurence|ocurrence|occurrance|Occurrence has double c and double r, and ends in -ence.
+Spelling|Choose the correctly spelt word.|separate|seperate|separete|seperete|Remember: there is “a rat” in separate.
+Spelling|Choose the correctly spelt word.|privilege|priviledge|previlege|privelege|There is no d in privilege.
+Spelling|Choose the correctly spelt word.|maintenance|maintainance|maintenence|maintainence|The verb is maintain, but the noun is maintenance.
+Spelling|Choose the correctly spelt word.|receive|recieve|receeve|receve|After c, the e comes before the i.
+Oral English|In which word is the letter K silent?|knife|kettle|basket|donkey|K is silent before n at the start of a word.
+Oral English|Which word has the same first sound as the word CHEMIST?|king|chair|shoe|cheap|The “ch” in chemist is pronounced /k/.
+Oral English|Which word ends with the /t/ sound?|washed|played|wanted|called|After a voiceless sound such as “sh”, -ed is pronounced /t/. “Wanted” ends in /ɪd/.
+Oral English|Which word is stressed on the FIRST syllable?|window|receive|become|machine|We say WIN-dow. The others are stressed on the second syllable.
+Oral English|Which word rhymes with BEAR?|hair|hear|beer|fear|“Bear” and “hair” end with the /eə/ sound.
+Oral English|When RECORD is used as a verb, the stress is on the ______ syllable.|second|first|third|last but two|We say re-CORD (verb) but REC-ord (noun).
+Literary Terms|“All hands on deck!” Using “hands” to mean sailors is an example of ______.|synecdoche|simile|irony|litotes|In synecdoche, a part stands for the whole.
+Literary Terms|“He is not a bad singer,” meaning he is good, is an example of ______.|litotes|hyperbole|metaphor|pun|Litotes says something good by denying the opposite.
+#science
+Cells|What is the green pigment in plant cells called?|Chlorophyll|Haemoglobin|Melanin|Carotene|Chlorophyll traps light energy for photosynthesis.
+Cells|Which of these cells has no nucleus when mature?|Human red blood cell|White blood cell|Nerve cell|Cheek cell|Losing the nucleus gives more room for haemoglobin.
+Cells|Cells that do the same work are grouped together to form ______.|a tissue|an organ|a system|an organism|Cells form tissues, tissues form organs and organs form systems.
+Transport|How many chambers does the human heart have?|4|2|3|5|There are two atria and two ventricles.
+Transport|The loss of water vapour from the leaves of a plant is called ______.|transpiration|translocation|respiration|guttation|It helps to pull water up from the roots.
+Nutrition|Which vitamin does the skin make in sunlight?|Vitamin D|Vitamin A|Vitamin B|Vitamin C|Vitamin D helps the body to use calcium for bones.
+Nutrition|Which enzyme in saliva acts on starch?|Amylase|Pepsin|Lipase|Trypsin|Salivary amylase (ptyalin) changes starch to maltose.
+Nutrition|Bile is produced by the ______.|liver|pancreas|stomach|gall bladder|The gall bladder only stores it. Bile breaks fat into small drops.
+Nutrition|How many incisors does an adult human normally have?|8|4|12|16|There are four in each jaw, used for cutting food.
+Health & Disease|Which of these diseases can be inherited?|Sickle cell disease|Cholera|Tuberculosis|Malaria|It is passed from parents to children through genes.
+Health & Disease|Which of these diseases is caused by a virus?|Measles|Cholera|Tuberculosis|Typhoid fever|The other three are caused by bacteria.
+Health & Disease|Bilharzia is linked with contact with ______.|infested fresh water|dirty needles|undercooked pork|dusty air|The parasite lives in water snails and enters through the skin.
+Reproduction|Where does fertilisation normally take place in a woman?|Fallopian tube|Uterus|Vagina|Ovary|The fertilised egg then moves to the uterus.
+Reproduction|About how long does human pregnancy last?|40 weeks|20 weeks|30 weeks|52 weeks|This is counted from the first day of the last menstrual period.
+Reproduction|Which part of a flower develops into the fruit?|Ovary|Stigma|Petal|Anther|The ovules inside it become the seeds.
+Ecology|Where do the plants in a food chain get their energy from?|The sun|The soil|Water|Animals|Producers use sunlight to make food.
+Ecology|Which gas is the main cause of global warming from human activity?|Carbon dioxide|Oxygen|Nitrogen|Argon|Burning fuel and cutting forests increase it.
+Ecology|The place where an organism lives is its ______.|habitat|niche|community|population|The niche is the role it plays there.
+Agriculture|Which of these is an organic fertiliser?|Poultry manure|Urea|NPK 15-15-15|Sulphate of ammonia|Organic fertilisers come from plants and animals.
+Agriculture|Which livestock is kept in a pigsty?|Pigs|Goats|Rabbits|Fowls|Rabbits are kept in hutches and fowls in coops.
+Agriculture|Which practice allows land to regain its fertility naturally?|Bush fallowing|Continuous cropping|Overgrazing|Bush burning|The land rests while plants put organic matter back.
+Matter|At what temperature does pure water boil at sea level?|100 °C|0 °C|37 °C|212 °C|It is 212 on the Fahrenheit scale, not the Celsius scale.
+Matter|In which state of matter are the particles farthest apart?|Gas|Liquid|Solid|All are the same|This is why gases are easily compressed.
+Matter|Which of these is a mixture?|Air|Water|Oxygen|Carbon dioxide|Air contains several gases that are not chemically joined.
+Matter|Which method separates a mixture of iron filings and sand?|Using a magnet|Evaporation|Distillation|Chromatography|Iron is magnetic and sand is not.
+Atoms & Elements|What is the chemical formula of water?|H₂O|HO₂|H₂O₂|HO|Two hydrogen atoms join with one oxygen atom.
+Atoms & Elements|An atom that has lost an electron becomes ______.|a positive ion|a negative ion|an isotope|a molecule|It now has more protons than electrons.
+Atoms & Elements|What is the chemical symbol for iron?|Fe|Ir|I|Fr|Fe comes from ferrum, the Latin name.
+Atoms & Elements|Which of these elements is a non-metal?|Sulphur|Copper|Magnesium|Zinc|Sulphur is a yellow solid that does not conduct electricity.
+Acids & Bases|What colour does blue litmus paper turn in an acid?|Red|Green|Blue|Yellow|Acids turn blue litmus red. Bases turn red litmus blue.
+Acids & Bases|Which acid is found in the human stomach?|Hydrochloric acid|Sulphuric acid|Nitric acid|Citric acid|It kills germs and helps pepsin to work.
+Acids & Bases|Water that does not lather easily with soap is called ______ water.|hard|soft|heavy|distilled|It contains dissolved calcium or magnesium salts.
+Gases|Which gas burns with a “pop” sound?|Hydrogen|Oxygen|Nitrogen|Carbon dioxide|This is the test for hydrogen.
+Gases|What two things are needed for iron to rust?|Oxygen and water|Oil and air|Salt and heat|Nitrogen and water|Painting or oiling keeps them away from the iron.
+Forces & Motion|Which instrument measures the weight of an object?|Spring balance|Beam balance|Metre rule|Stopwatch|A beam balance measures mass.
+Forces & Motion|An object floats in water when its density is ______ that of water.|less than|greater than|double|ten times|The upthrust is then enough to balance the weight.
+Forces & Motion|A bottle opener is an example of a ______ class lever.|second|first|third|fourth|The load is between the fulcrum and the effort.
+Energy|What type of energy does a stretched catapult have?|Potential energy|Kinetic energy|Sound energy|Light energy|It changes to kinetic energy when released.
+Energy|Heat travels along a metal spoon by ______.|conduction|convection|radiation|evaporation|Conduction passes heat from particle to particle in solids.
+Light & Sound|How many colours are there in the rainbow?|7|5|6|8|They are red, orange, yellow, green, blue, indigo and violet.
+Light & Sound|Which type of lens is used as a magnifying glass?|Convex|Concave|Plane|Cylindrical|A convex lens brings light rays together.
+Light & Sound|A repeated sound heard after reflection from a surface is ______.|an echo|a noise|a tone|a pitch|Bats use echoes to find their way.
+Electricity|Which of these is a good conductor of electricity?|Copper|Rubber|Plastic|Dry wood|Copper has free electrons that carry current.
+Electricity|What is the colour of the earth wire in a three-pin plug?|Green and yellow|Brown|Blue|Red and black|Brown is live and blue is neutral.
+Electricity|Two like poles of magnets brought together will ______.|repel|attract|lose their magnetism|have no effect|Like poles repel and unlike poles attract.
+#biology
+Cells|Which structure controls what enters and leaves a cell?|Cell membrane|Cell wall|Nucleus|Cytoplasm|The membrane is selectively permeable. The cell wall lets most things through.
+Cells|In which organelle does photosynthesis take place?|Chloroplast|Mitochondrion|Ribosome|Golgi body|It contains chlorophyll.
+Cells|How many chromosomes are in a normal human body cell?|46|23|44|48|They form 23 pairs. Gametes have 23 chromosomes.
+Classification|Which of these is a vertebrate?|Frog|Cockroach|Snail|Earthworm|Vertebrates have a backbone.
+Classification|Which plant is a monocotyledon?|Maize|Mango|Groundnut|Pepper|Maize has one seed leaf, parallel veins and fibrous roots.
+Classification|To which class do bats belong?|Mammalia|Aves|Reptilia|Amphibia|Bats have fur and feed their young on milk.
+Human Biology|Which blood vessels have valves along their length?|Veins|Arteries|Capillaries|Arterioles|Valves stop blood at low pressure from flowing backwards.
+Human Biology|Where does gas exchange take place in the lungs?|Alveoli|Trachea|Bronchi|Larynx|Alveoli have thin moist walls and a rich blood supply.
+Human Biology|Which part of the eye controls the amount of light that enters?|Iris|Retina|Cornea|Lens|It changes the size of the pupil.
+Human Biology|Which type of joint is found at the shoulder?|Ball and socket|Hinge|Pivot|Gliding|It allows movement in many directions. The elbow is a hinge joint.
+Human Biology|Which hormone prepares the body for “fight or flight”?|Adrenaline|Insulin|Oestrogen|Thyroxine|It comes from the adrenal glands.
+Plants|Through which tissue is manufactured food carried in plants?|Phloem|Xylem|Cambium|Cortex|This movement is called translocation.
+Plants|Which conditions are needed for most seeds to germinate?|Water, oxygen and warmth|Light, soil and water|Soil, light and salt|Carbon dioxide and light|Most seeds do not need soil or light to germinate.
+Plants|Which mineral is needed to make chlorophyll?|Magnesium|Calcium|Sodium|Iodine|Leaves turn yellow when it is lacking.
+Genetics|A man with normal vision and a carrier woman have a son. What is the chance that he is colour-blind?|1/2|0|1/4|1|The son gets his X chromosome from his mother, who has one affected X.
+Genetics|Who is known as the father of genetics?|Gregor Mendel|Charles Darwin|Robert Hooke|Louis Pasteur|He studied inheritance in pea plants.
+Genetics|A sudden change in the genes of an organism is called ______.|a mutation|a variation|a selection|an adaptation|Some mutations are harmful and some are useful.
+Ecology|About what fraction of energy passes from one trophic level to the next?|10%|50%|90%|100%|Most of it is lost as heat, in movement and in waste.
+Ecology|All the members of one species in a habitat form ______.|a population|a community|an ecosystem|a biome|A community contains populations of different species.
+Ecology|Which instrument is used to sample plants in a field?|Quadrat|Pooter|Hygrometer|Secchi disc|A pooter collects small insects.
+Evolution|The theory of natural selection is linked with ______.|Charles Darwin|Gregor Mendel|Isaac Newton|Carl Linnaeus|Organisms best suited to their environment survive and reproduce.
+Evolution|Structures with the same origin but different functions are ______.|homologous|analogous|vestigial|identical|The human arm and the bat’s wing are examples.
+#chemistry
+Atomic Structure|Isotopes of an element differ in their number of ______.|neutrons|protons|electrons|shells|They have the same atomic number.
+Atomic Structure|Who discovered the electron?|J. J. Thomson|Ernest Rutherford|James Chadwick|John Dalton|Rutherford discovered the nucleus and Chadwick discovered the neutron.
+Atomic Structure|An atom has mass number 27 and atomic number 13. How many neutrons does it have?|14|13|27|40|Neutrons = 27 − 13 = 14.
+Periodic Table|Which of these elements is the most electronegative?|Fluorine|Oxygen|Chlorine|Sodium|Electronegativity increases across a period and up a group.
+Periodic Table|Which of these is a transition metal?|Copper|Calcium|Sodium|Aluminium|Many transition metals form coloured compounds.
+Periodic Table|First ionisation energy generally ______ down a group.|decreases|increases|stays the same|doubles|The outer electron is farther from the nucleus.
+Bonding|Water has an unusually high boiling point because of ______.|hydrogen bonding|ionic bonding|metallic bonding|its low mass|Hydrogen bonds between the molecules need extra energy to break.
+Bonding|Which of these substances conducts electricity when molten?|Sodium chloride|Sugar|Candle wax|Sulphur|When it melts, its ions are free to move.
+Bonding|Which form of carbon conducts electricity?|Graphite|Diamond|Methane|Carbon dioxide|Graphite has free electrons between its layers.
+Acids & Salts|What is the conjugate base of HCl?|Cl⁻|H⁺|H₂Cl⁺|OH⁻|A conjugate base is what is left after an acid gives away a proton.
+Acids & Salts|Which indicator is pink in a strongly basic solution and colourless in acid?|Phenolphthalein|Methyl orange|Litmus|Bromothymol blue|Methyl orange is red in acid and yellow in base.
+Acids & Salts|Which of these salts is insoluble in water?|Silver chloride|Sodium chloride|Potassium nitrate|Ammonium sulphate|It forms the white precipitate in the test for chloride ions.
+Redox & Electrolysis|What is the oxidation number of sulphur in H₂SO₄?|+6|+2|+4|−2|2(+1) + S + 4(−2) = 0, so S = +6.
+Redox & Electrolysis|In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which substance is oxidised?|Zn|Cu²⁺|Zn²⁺|Cu|Zinc loses two electrons.
+Redox & Electrolysis|Coating iron with zinc to stop rusting is called ______.|galvanising|alloying|annealing|smelting|Zinc protects the iron even when it is scratched.
+Rates & Equilibrium|Which change makes a reaction between a solid and an acid go faster?|Grinding the solid to powder|Cooling the acid|Adding water to the acid|Using larger lumps|A larger surface area gives more collisions.
+Rates & Equilibrium|For an exothermic reaction at equilibrium, raising the temperature ______.|lowers the yield of product|raises the yield of product|has no effect|stops the reaction|By Le Chatelier’s principle, it shifts to the side that absorbs heat.
+Rates & Equilibrium|In an exothermic reaction, heat is ______.|given out|taken in|not involved|destroyed|ΔH is negative.
+Organic Chemistry|What is the name of C₂H₅OH?|Ethanol|Methanol|Ethane|Ethanoic acid|It has two carbon atoms and an –OH group.
+Organic Chemistry|Which functional group is found in alkanoic acids?|–COOH|–OH|–CHO|–NH₂|This is the carboxyl group.
+Organic Chemistry|Compounds with the same molecular formula but different structures are ______.|isomers|isotopes|polymers|allotropes|Butane and 2-methylpropane are examples.
+Organic Chemistry|Many ethene molecules join together to form ______.|poly(ethene)|ethanol|ethane|benzene|This is addition polymerisation.
+Organic Chemistry|Making soap by heating fat or oil with an alkali is called ______.|saponification|fermentation|cracking|hydrogenation|The other product is glycerol.
+#physics
+Mechanics|What is the SI unit of power?|Watt|Joule|Newton|Pascal|1 watt is 1 joule per second.
+Mechanics|A body moving in a circle at constant speed has an acceleration directed ______.|towards the centre|away from the centre|along the tangent|upwards|This is centripetal acceleration.
+Mechanics|In a perfectly elastic collision, what is conserved?|Momentum and kinetic energy|Momentum only|Kinetic energy only|Neither|In an inelastic collision only momentum is conserved.
+Mechanics|At what angle of projection is the range greatest on level ground?|45°|30°|60°|90°|The range depends on sin 2θ, which is greatest when θ = 45°.
+Mechanics|The moment of a force is force multiplied by ______.|perpendicular distance from the pivot|time|velocity|mass|Its unit is the newton metre.
+Mechanics|The tendency of a body to stay at rest or keep moving is ______.|inertia|friction|momentum|impulse|Newton’s first law is also called the law of inertia.
+Matter & Heat|The heat needed to change 1 kg of a solid to liquid with no temperature change is its specific latent heat of ______.|fusion|vaporisation|expansion|combustion|Vaporisation is the change from liquid to gas.
+Matter & Heat|Which surface is the best absorber of radiant heat?|Dull black|Shiny white|Shiny silver|Polished copper|Dull black surfaces are also the best emitters.
+Matter & Heat|A small insect can stand on water because of ______.|surface tension|viscosity|capillarity|diffusion|The water surface behaves like a stretched skin.
+Matter & Heat|What is the lowest possible temperature called?|Absolute zero|Ice point|Triple point|Steam point|It is 0 K, about −273 °C.
+Waves & Optics|Which of these is a longitudinal wave?|Sound|Light|X-ray|Wave on a string|The particles vibrate along the direction of travel.
+Waves & Optics|The loudness of a sound depends mainly on its ______.|amplitude|frequency|wavelength|speed|Pitch depends on frequency.
+Waves & Optics|Which electromagnetic wave has the shortest wavelength?|Gamma rays|Radio waves|Infrared|Visible light|Gamma rays also have the highest frequency and energy.
+Waves & Optics|The spreading of waves round the edge of an obstacle is ______.|diffraction|refraction|reflection|polarisation|It is greatest when the gap is about the size of the wavelength.
+Waves & Optics|The apparent change in frequency when a source of sound moves is the ______ effect.|Doppler|photoelectric|Hall|Compton|A siren sounds higher as it comes towards you.
+Electricity & Magnetism|Two 6 Ω resistors are connected in parallel. What is the total resistance?|3 Ω|12 Ω|6 Ω|36 Ω|1/R = 1/6 + 1/6 = 2/6, so R = 3 Ω.
+Electricity & Magnetism|What does a diode do?|Lets current flow in one direction|Stores charge|Increases voltage|Measures current|It is used in rectifiers to change a.c. to d.c.
+Electricity & Magnetism|The direction of an induced current always opposes the change that causes it. This is ______ law.|Lenz’s|Ohm’s|Coulomb’s|Boyle’s|It follows from the conservation of energy.
+Electricity & Magnetism|Electrical energy used at home is charged in ______.|kilowatt-hours|volts|amperes|ohms|1 kWh is the energy used by 1 kW in 1 hour.
+Modern Physics|Which particle has no charge?|Neutron|Proton|Electron|Alpha particle|The alpha particle has a charge of +2.
+Modern Physics|The splitting of a heavy nucleus into lighter ones is nuclear ______.|fission|fusion|decay|diffusion|Fusion joins light nuclei and happens in the sun.
+Modern Physics|When a nucleus emits a beta (β⁻) particle, its atomic number ______.|goes up by 1|goes down by 1|goes down by 2|stays the same|A neutron changes to a proton and an electron.
+Modern Physics|The energy of a photon is directly proportional to its ______.|frequency|wavelength|amplitude|speed|E = hf, where h is Planck’s constant.
+#emaths
+Algebra & Functions|If log₂ x = 5, find x.|32|10|25|7|x = 2⁵ = 32.
+Algebra & Functions|The roots of x² − 5x + 3 = 0 are α and β. Find α + β.|5|−5|3|−3|Sum of roots = −b/a = 5. The product is c/a = 3.
+Algebra & Functions|For what value of the discriminant does a quadratic equation have equal roots?|0|1|−1|Any positive number|Equal roots need b² − 4ac = 0.
+Algebra & Functions|Rationalise 1/√3.|√3/3|√3|3/√3|1/3|Multiply the top and the bottom by √3.
+Algebra & Functions|How many terms are in the expansion of (x + y)⁶?|7|6|12|5|The expansion of (x + y)ⁿ has n + 1 terms.
+Trigonometry|What is the value of tan 45°?|1|0|√3|1/2|In a right-angled triangle with a 45° angle, the two shorter sides are equal.
+Trigonometry|sin 2θ is equal to ______.|2 sin θ cos θ|2 sin θ|sin²θ|cos²θ − sin²θ|cos²θ − sin²θ is cos 2θ.
+Trigonometry|In which quadrant are sin θ and cos θ both negative?|Third|First|Second|Fourth|Only tan θ is positive in the third quadrant.
+Calculus|At a maximum point of a curve, dy/dx is equal to ______.|0|1|−1|y|The tangent is horizontal, so the gradient is zero.
+Calculus|The derivative of a constant is ______.|0|1|the constant|x|A constant does not change, so its rate of change is zero.
+Calculus|If s is displacement, then ds/dt is ______.|velocity|acceleration|distance|force|Differentiate again to get the acceleration.
+Vectors|Two vectors are perpendicular when their dot product is ______.|0|1|−1|equal to their sum|cos 90° = 0, so the dot product is 0.
+Vectors|A vector whose magnitude is 1 is called a ______ vector.|unit|zero|position|free|Divide a vector by its magnitude to get one.

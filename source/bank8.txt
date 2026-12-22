@@ -1,0 +1,67 @@
+#english
+Concord|The quality of the mangoes ______ poor this year.|is|are|were|have been|The subject is “quality”, not “mangoes”.
+Concord|Neither of the two answers ______ correct.|is|are|were|have been|“Neither” alone is singular.
+Concord|The police ______ looking for the missing boy.|are|is|was|has been|“Police” always takes a plural verb.
+Concord|My friend and classmate, Kojo, ______ coming today.|is|are|were|have been|One person is described in two ways, so the verb is singular.
+Concord|Fifty cedis ______ enough for the journey.|is|are|were|have been|A sum of money taken as one amount is singular.
+Concord|There ______ many reasons for the delay.|are|is|was|has been|The real subject is “reasons”, which is plural.
+Tenses|She ______ to school every day last term.|walked|walks|has walked|is walking|“Last term” is a finished time, so use the simple past.
+Tenses|Water ______ at 100 °C at sea level.|boils|is boiling|boiled|has boiled|A general truth takes the simple present.
+Tenses|If it rains tomorrow, we ______ the match.|will postpone|would postpone|postponed|had postponed|A likely future condition takes “if + present” and “will”.
+Tenses|I have not seen him since he ______ the town.|left|leaves|has left|will leave|After “since”, the finished action is in the simple past.
+Tenses|He talks as if he ______ the owner of the house.|were|is|will be|has been|After “as if”, use “were” for something that is not true.
+Tenses|The letter ______ by the secretary yesterday.|was typed|typed|is typed|has typed|The letter received the action, so use the passive past.
+Tenses|The old man ______ on the mat when we entered.|was lying|was laying|lied|laid|Lie, lay, lain means to rest flat. “Lay” needs an object.
+Prepositions|The meeting has been put ______ till next week.|off|out|on|up|To put off is to postpone.
+Prepositions|She takes ______ her mother in character.|after|over|off|up|To take after someone is to be like them.
+Prepositions|He was absent ______ school for three days.|from|in|at|of|We say “absent from”.
+Prepositions|My house is different ______ yours.|from|of|with|by|We say “different from”.
+Prepositions|The thieves broke ______ the shop at night.|into|in|up|off|To break into a place is to enter it by force.
+Prepositions|We could not do ______ water.|without|with|over|off|To do without something is to manage when you do not have it.
+Prepositions|The teacher was pleased ______ our work.|with|for|on|from|We say “pleased with” a person or thing.
+Prepositions|He apologised ______ coming late.|for|of|on|about to|We apologise to a person for something.
+Question Tags|You would rather stay, ______?|wouldn’t you|won’t you|hadn’t you|don’t you|“You’d rather” means “you would rather”.
+Question Tags|Everybody has arrived, ______?|haven’t they|hasn’t he|have they|didn’t they|After “everybody” the tag uses “they”.
+Question Tags|There is some rice left, ______?|isn’t there|is there|isn’t it|hasn’t it|“There” is repeated in the tag.
+Question Tags|He used to live here, ______?|didn’t he|usedn’t it|wasn’t he|did he|“Used to” takes “did” in the tag.
+Reported Speech|“I have finished my work,” she said. In reported speech: She said that she ______ her work.|had finished|has finished|finishes|will finish|The present perfect changes to the past perfect.
+Reported Speech|“Do not touch the wire,” he warned us. In reported speech: He warned us ______ the wire.|not to touch|to not touching|do not touch|that not touch|A negative command is reported with “not to” and the verb.
+Reported Speech|“What is your name?” the man asked me. In reported speech: The man asked me ______.|what my name was|what was my name|what is my name|what your name was|A reported question uses statement word order.
+Opposites|Choose the word most nearly OPPOSITE in meaning to CRUDE.|refined|raw|cheap|rough|Crude means rough or not processed.
+Opposites|Choose the word most nearly OPPOSITE in meaning to DILIGENT.|lazy|careful|busy|honest|A diligent person works hard.
+Opposites|Choose the word most nearly OPPOSITE in meaning to VICTORY.|defeat|battle|triumph|effort|To suffer defeat is to lose.
+Opposites|Choose the word most nearly OPPOSITE in meaning to RIGID.|flexible|stiff|strict|broken|Rigid means unable to bend.
+Opposites|Choose the word most nearly OPPOSITE in meaning to PRAISE.|criticise|admire|reward|thank|To criticise is to point out faults.
+Opposites|Choose the word most nearly OPPOSITE in meaning to SHALLOW.|deep|narrow|wide|empty|Shallow water does not go far down.
+Opposites|Choose the word most nearly OPPOSITE in meaning to EXTRAVAGANT.|thrifty|wealthy|careless|generous|A thrifty person spends money carefully.
+Same Meaning|Choose the word nearest in meaning to PRUDENT.|wise|proud|foolish|rude|A prudent person thinks carefully before acting.
+Same Meaning|Choose the word nearest in meaning to ANNUAL.|yearly|monthly|weekly|daily|An annual event happens once a year.
+Same Meaning|Choose the word nearest in meaning to TRANQUIL.|calm|noisy|crowded|dark|A tranquil place is quiet and peaceful.
+Same Meaning|Choose the word nearest in meaning to ASSIST.|help|prevent|insult|follow|To assist someone is to help them.
+Same Meaning|Choose the word nearest in meaning to CONCEITED.|vain|modest|kind|worried|A conceited person is too proud of themselves.
+Same Meaning|Choose the word nearest in meaning to ADEQUATE.|sufficient|scarce|extra|useless|Adequate means enough for the purpose.
+Same Meaning|Choose the word nearest in meaning to PERILOUS.|dangerous|pleasant|lengthy|secret|Peril means danger.
+Idioms|“He has a finger in every pie.” This means that he ______.|is involved in many things|likes to cook|steals food|is very greedy|It is used of someone who takes part in many activities.
+Idioms|“She spilled the beans.” This means that she ______.|revealed a secret|wasted food|cooked badly|cleaned the kitchen|To spill the beans is to tell what should have been kept secret.
+Idioms|“The debate ended in a stalemate.” This means that ______.|neither side won|everyone was angry|the hall was closed|the visitors won|A stalemate is a position in which nobody can win.
+Idioms|“He burnt his fingers in that business.” This means that he ______.|suffered a loss|had an accident|became rich|worked very hard|To burn one’s fingers is to suffer because of a risky action.
+Idioms|“They are at loggerheads.” This means that they are ______.|quarrelling|cutting wood|working together|travelling|To be at loggerheads is to disagree strongly.
+Idioms|“You must pull up your socks.” This means that you must ______.|improve your effort|dress neatly|run faster|stay at home|It is said to someone whose work is not good enough.
+Idioms|“The new teacher is a wet blanket.” This means that the teacher ______.|spoils other people’s fun|is always sick|is very kind|sweats a lot|A wet blanket discourages others from enjoying themselves.
+Spelling|Choose the correctly spelt word.|beginning|begining|beggining|beginnig|The n is doubled before -ing.
+Spelling|Choose the correctly spelt word.|environment|enviroment|environmant|envirnment|There is an n before -ment.
+Spelling|Choose the correctly spelt word.|committee|comittee|commitee|committe|Committee has double m, double t and double e.
+Spelling|Choose the correctly spelt word.|definitely|definately|definitly|defenitely|The word “finite” is inside definitely.
+Spelling|Choose the correctly spelt word.|pronunciation|pronounciation|pronunsiation|pronouncation|The verb is pronounce, but the noun has “nun”.
+Oral English|Which word has the same vowel sound as the word CUT?|blood|put|coat|caught|“Cut” and “blood” both have the short /ʌ/ sound.
+Oral English|In which word is the letter H silent?|honest|house|happy|behind|We say “onest”. That is why we write “an honest man”.
+Oral English|In which word is the letter T silent?|listen|winter|butter|hotel|The t in “listen” is not pronounced.
+Oral English|Which word ends with the /ɪd/ sound?|decided|laughed|opened|passed|After t or d, -ed is pronounced /ɪd/.
+Oral English|Which word has the /ʃ/ sound, as in SHIP?|machine|chair|chemist|check|The “ch” in machine is pronounced “sh”.
+Oral English|Which word is stressed on the THIRD syllable?|education|beautiful|remember|holiday|We say e-du-CA-tion. The stress falls just before -tion.
+Oral English|Which word begins with the same sound as the word THINK?|thumb|this|those|tank|“Think” and “thumb” begin with the voiceless /θ/ sound.
+Comprehension|“Although he was exhausted, Yaw kept on digging.” The word “exhausted” means ______.|very tired|very angry|very hungry|very happy|“Although” shows that something should have stopped him: his tiredness.
+Comprehension|“The market was a sea of faces.” This means that the market ______.|was very crowded|was near the sea|had been flooded|was empty|The metaphor compares the crowd to the sea because it was so large.
+Comprehension|“He reluctantly handed over the key.” How did he feel about giving it?|Unwilling|Excited|Proud|Careless|Reluctantly means without wanting to.
+Comprehension|In “The girl whom we met yesterday is a nurse”, “whom we met yesterday” describes ______.|the girl|yesterday|a nurse|we|It is an adjectival clause that tells us which girl.
+Summary|A good summary should be written ______.|in clear, complete sentences|in one-word notes|in capital letters|as a story with dialogue|Marks are lost for incomplete sentences.

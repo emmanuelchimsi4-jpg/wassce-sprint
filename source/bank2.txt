@@ -1,0 +1,181 @@
+#accounting
+Basics|The accounting equation is ______.|Assets = Capital + Liabilities|Capital = Assets + Liabilities|Liabilities = Assets + Capital|Assets = Capital − Liabilities|What the business owns equals what it owes to the owner and to others.
+Basics|The rule of double entry is that every debit has a corresponding ______.|credit|debit|balance|invoice|This is why the two sides of the trial balance should agree.
+Basics|Which concept treats the business as separate from its owner?|Business entity|Going concern|Matching|Prudence|The owner’s private spending is not a business expense.
+Basics|Which of these is a current asset?|Inventory (stock)|Land|Motor vehicle|Bank loan for 10 years|Current assets are expected to turn into cash within a year.
+Books of Account|Goods bought on credit are first recorded in the ______.|purchases day book|sales day book|cash book|returns inwards book|Cash purchases go into the cash book.
+Books of Account|The purpose of a trial balance is to ______.|check the arithmetic of the ledger|show the profit|list the customers|show the cash at bank only|It does not find every kind of error.
+Books of Account|A discount recorded on the debit side of the cash book is a discount ______.|allowed|received|earned|collected|Discount allowed is an expense given to customers who pay early.
+Books of Account|Selling an old vehicle and recording it in the sales account is an error of ______.|principle|omission|commission|original entry|A capital item has been treated as revenue.
+Books of Account|A petty cash book kept with a fixed float that is refilled uses the ______ system.|imprest|double entry|single entry|accrual|The cashier refunds what was spent to restore the float.
+Final Accounts|Money the owner takes from the business for private use is called ______.|drawings|expenses|wages|dividend|Drawings reduce capital.
+Final Accounts|Rent paid in advance is shown in the statement of financial position as ______.|a current asset|a current liability|a non-current asset|capital|A prepayment is a benefit still to be received.
+Final Accounts|A non-profit club prepares ______ in place of an income statement (profit and loss account).|an income and expenditure account|a manufacturing account|an appropriation account|a trading account only|A surplus is like a profit, and a deficit is like a loss.
+Final Accounts|If there is no partnership agreement, profits are shared ______.|equally|according to capital|according to age|by the oldest partner|This is the rule in partnership law when partners have not agreed.
+#costing
+Cost Terms|Direct material + direct labour + direct expenses = ______.|prime cost|factory overhead|total cost|sales value|Production overheads are added to prime cost to get production cost.
+Cost Terms|A cost that stays the same in total when output changes is a ______ cost.|fixed|variable|direct|marginal|Factory rent is an example.
+Cost Terms|A cost that changes in total in direct proportion to output is a ______ cost.|variable|fixed|sunk|period|Direct material is an example.
+Cost Terms|The wages of a factory cleaner are ______.|indirect labour|direct labour|direct expense|prime cost|The cleaner does not work on the product itself.
+Materials & Labour|Under FIFO, materials issued first are those that were ______.|received first|received last|the cheapest|the most expensive|FIFO means First In, First Out.
+Materials & Labour|Which document asks the storekeeper to release materials?|Stores requisition|Purchase order|Delivery note|Invoice|The purchase order goes to a supplier.
+Materials & Labour|Paying workers according to the number of units produced is ______.|piece rate|time rate|salary|bonus|It rewards output, but quality needs checking.
+Materials & Labour|The rate at which workers leave and are replaced is called labour ______.|turnover|efficiency|idle time|overtime|High turnover raises recruitment and training costs.
+Methods|Which costing method suits a printer who makes different orders for each customer?|Job costing|Process costing|Service costing|Unit costing|Each order is a separate job with its own cost.
+Methods|Which costing method suits an oil refinery?|Process costing|Job costing|Contract costing|Batch costing|Production is continuous and passes through stages.
+Methods|Sharing a common overhead among cost centres on a fair basis is called ______.|apportionment|absorption|depreciation|reconciliation|Rent may be shared according to floor area.
+#busmgt
+Management|Which function of management comes first?|Planning|Controlling|Directing|Organising|Goals must be set before work is organised.
+Management|Comparing results with the plan and correcting mistakes is called ______.|controlling|staffing|planning|motivating|Controlling makes sure the goals are reached.
+Management|The number of workers who report directly to one manager is the ______.|span of control|chain of command|unity of command|division of labour|A wide span means many subordinates.
+Management|The principle that a worker should take orders from only one boss is ______.|unity of command|unity of direction|scalar chain|centralisation|It is one of Henri Fayol’s principles.
+Management|Passing authority to a subordinate to do a task is called ______.|delegation|promotion|coordination|demotion|The manager still remains accountable.
+Ownership|Which business has only one owner?|Sole proprietorship|Partnership|Public limited company|Cooperative|The owner takes all the profit and bears all the risk.
+Ownership|Which is a main disadvantage of a sole proprietorship?|Unlimited liability|Slow decision making|Sharing of profit|Too many owners|The owner’s personal property can be used to pay business debts.
+Ownership|The owners of a limited liability company are called ______.|shareholders|debtors|partners|debenture holders|Debenture holders are lenders, not owners.
+Ownership|Which company can sell its shares to the general public?|Public limited company|Private limited company|Partnership|Sole proprietorship|Its shares can be listed on the stock exchange.
+People & Marketing|In Maslow’s hierarchy, which needs are at the bottom?|Physiological needs|Safety needs|Esteem needs|Self-actualisation needs|Food, water and shelter come first.
+People & Marketing|Filling a vacancy with someone already in the business is ______.|internal recruitment|external recruitment|retrenchment|induction|It is cheaper and can motivate workers.
+People & Marketing|The four Ps of marketing are product, price, place and ______.|promotion|profit|people|production|Promotion includes advertising and sales promotion.
+People & Marketing|Which of these is a legally binding agreement?|Contract|Proposal|Advertisement|Memo|It needs offer, acceptance, consideration and the intention to be bound.
+People & Marketing|In insurance, the regular payment made by the insured is the ______.|premium|claim|indemnity|policy|The policy is the document that contains the contract.
+#economics
+Basic Concepts|The next best alternative given up when a choice is made is the ______.|opportunity cost|money cost|sunk cost|fixed cost|Because of scarcity, every choice has an opportunity cost.
+Basic Concepts|The basic economic problem is ______.|scarcity|inflation|taxation|poverty|Wants are unlimited but resources are limited.
+Basic Concepts|The reward for land as a factor of production is ______.|rent|wages|interest|profit|Labour earns wages, capital earns interest and the entrepreneur earns profit.
+Basic Concepts|An economy in which the state owns the main resources and decides what to produce is ______.|a command economy|a free market economy|a mixed economy|a subsistence economy|Ghana has a mixed economy.
+Demand & Supply|Other things being equal, when the price of a good falls, the quantity demanded ______.|rises|falls|stays the same|becomes zero|This is the law of demand.
+Demand & Supply|Tea and coffee are examples of ______ goods.|substitute|complementary|inferior|free|One can be used in place of the other.
+Demand & Supply|A price set by government below the equilibrium price is likely to cause ______.|a shortage|a surplus|higher supply|lower demand|At a low price, buyers want more than sellers offer.
+Demand & Supply|Demand is price elastic when its elasticity is ______.|greater than 1|less than 1|equal to 0|equal to 1|Quantity changes by a bigger percentage than price.
+Production & Markets|A market with only one seller is called ______.|a monopoly|an oligopoly|perfect competition|a duopoly|A duopoly has two sellers and an oligopoly has a few.
+Production & Markets|Output per worker is called the ______ product of labour.|average|marginal|total|fixed|Marginal product is the extra output from one more worker.
+Money & Trade|A continuous rise in the general price level is called ______.|inflation|deflation|devaluation|recession|Inflation reduces what money can buy.
+Money & Trade|Which bank issues currency in Ghana?|Bank of Ghana|GCB Bank|Ecobank|Agricultural Development Bank|It is the central bank.
+Money & Trade|Which of these is a direct tax?|Income tax|Value added tax|Import duty|Excise duty|Direct taxes are paid by the person on whom they are placed.
+Money & Trade|A tax that takes a higher percentage as income rises is ______.|progressive|regressive|proportional|indirect|It helps to reduce income inequality.
+Money & Trade|A country’s record of all its transactions with the rest of the world is its ______.|balance of payments|national budget|price index|gross domestic product|The balance of trade, for goods only, is one part of it.
+#government
+Concepts|The lawful right to give orders and be obeyed is ______.|authority|influence|force|charisma|Authority is power that people accept as rightful.
+Concepts|The idea that everyone, including leaders, is under the law is ______.|the rule of law|sovereignty|separation of powers|delegated legislation|It is linked with A. V. Dicey.
+Concepts|The theory of separation of powers is linked with ______.|Montesquieu|Karl Marx|Plato|Machiavelli|He argued that power should be divided among three arms.
+Concepts|Rule by a small group of people is called ______.|oligarchy|democracy|monarchy|anarchy|Oligos is Greek for few.
+Systems|In a federal system, power is ______.|shared between central and regional governments|held by the central government alone|held by the army|given to the courts only|Nigeria and the USA are federal states. Ghana is unitary.
+Systems|In a parliamentary system, the head of government is usually the ______.|Prime Minister|President|Speaker|Chief Justice|The head of state is a different person.
+Systems|A constitution contained in one document is described as ______.|written|unwritten|flexible|unitary|The British constitution is often given as an unwritten example.
+Systems|The right to vote in public elections is called ______.|franchise|referendum|plebiscite|manifesto|Universal adult suffrage gives it to all adults.
+Ghana’s Politics|Who founded the Convention People’s Party (CPP) in 1949?|Kwame Nkrumah|J. B. Danquah|K. A. Busia|Edward Akufo-Addo|Nkrumah broke away from the UGCC.
+Ghana’s Politics|The system of indirect rule was used by the ______.|British|French|Portuguese|Belgians|They ruled through traditional chiefs.
+Ghana’s Politics|Ghana’s Fourth Republic began in ______.|1993|1957|1969|1979|The Constitution was approved in 1992 and took effect on 7 January 1993.
+Ghana’s Politics|Who presides over sittings of Ghana’s Parliament?|The Speaker|The President|The Chief Justice|The Majority Leader|The Speaker keeps order and is not a Member of Parliament.
+World Bodies|Which of these is a permanent member of the UN Security Council?|China|Germany|Nigeria|Japan|The five are China, France, Russia, the United Kingdom and the USA.
+World Bodies|The headquarters of ECOWAS is in ______.|Abuja|Accra|Lagos|Dakar|The Commission is based in Abuja, Nigeria.
+#geography
+Physical Geography|Which rock is formed when molten magma cools?|Igneous|Sedimentary|Metamorphic|Limestone|Granite and basalt are examples.
+Physical Geography|Which layer is at the centre of the earth?|Core|Mantle|Crust|Moho|The crust is the thin outer layer.
+Physical Geography|A feature formed in the lower course of a river is ______.|a delta|a waterfall|a gorge|a V-shaped valley|The river drops its load where it meets the sea or a lake.
+Physical Geography|Rainfall caused when moist air is forced to rise over a mountain is ______.|relief rainfall|convectional rainfall|frontal rainfall|cyclonic rainfall|The dry side is called the rain shadow.
+Physical Geography|The breaking down of rocks in place is called ______.|weathering|erosion|deposition|transportation|Erosion moves the material away.
+Maps & Weather|Lines on a map joining places of equal height are ______.|contours|isobars|isotherms|isohyets|Isobars are for pressure and isohyets are for rainfall.
+Maps & Weather|Which instrument measures relative humidity?|Hygrometer|Barometer|Anemometer|Rain gauge|An anemometer measures wind speed.
+Maps & Weather|The line of longitude at 0° that passes through Tema is the ______.|Greenwich Meridian|Equator|Tropic of Cancer|International Date Line|It is also called the Prime Meridian.
+Ghana & Africa|Which is the largest artificial lake in Ghana?|Lake Volta|Lake Bosomtwe|Weija Lake|Lake Chad|It was formed by the Akosombo Dam. Bosomtwe is natural.
+Ghana & Africa|The dry, dusty wind that blows from the Sahara over West Africa is the ______.|Harmattan|South-West Monsoon|Mistral|Sea breeze|It blows roughly from November to March.
+Ghana & Africa|Which town in Ghana is known for manganese mining?|Nsuta|Obuasi|Akwatia|Awaso|Obuasi has gold, Akwatia diamonds and Awaso bauxite.
+Ghana & Africa|Which is the longest river in Africa?|Nile|Congo|Niger|Volta|It flows north into the Mediterranean Sea.
+#history
+Early States|The Trans-Saharan trade was mainly an exchange of gold and ______.|salt|cocoa|diamonds|rubber|Salt came from the desert and gold came from the forest lands.
+Early States|Which animal made the Trans-Saharan trade easier?|Camel|Horse|Donkey|Ox|It can travel for days without water.
+Early States|Mansa Musa was a ruler of ______.|Mali|Songhai|Ancient Ghana|Benin|He is famous for his pilgrimage to Mecca in 1324.
+Early States|Who is regarded as the founder of the Asante Empire?|Osei Tutu I|Prempeh I|Opoku Ware II|Yaa Asantewaa|He was helped by the priest Okomfo Anokye.
+Contact with Europe|Which Europeans were the first to reach the Gold Coast, in 1471?|Portuguese|British|Dutch|Danes|They built Elmina Castle in 1482.
+Contact with Europe|Which treaty was signed between the British and Fante chiefs in 1844?|The Bond of 1844|Treaty of Fomena|Treaty of Versailles|Berlin Act|It gave the British judicial power in the area.
+Contact with Europe|Yaa Asantewaa led the war against the British in ______.|1900|1874|1844|1957|The war followed the demand for the Golden Stool.
+Contact with Europe|The European powers agreed on rules for dividing Africa at the ______.|Berlin Conference|Manchester Congress|Bandung Conference|Yalta Conference|It was held in 1884 and 1885.
+Road to Independence|The United Gold Coast Convention (UGCC) was formed in ______.|1947|1937|1951|1957|It was launched at Saltpond on 4 August 1947.
+Road to Independence|What event of 28 February 1948 led to riots in Accra?|The shooting of ex-servicemen|The arrest of Prempeh I|The Positive Action strike|The 1951 election|Three ex-servicemen were killed near Christiansborg.
+Road to Independence|Which governor is remembered for Achimota School and Takoradi Harbour?|Gordon Guggisberg|Charles Arden-Clarke|Alan Burns|George Maclean|He governed the Gold Coast from 1919 to 1927.
+Road to Independence|Nkrumah’s government was overthrown on ______.|24 February 1966|1 July 1960|13 January 1972|31 December 1981|The coup happened while he was travelling to Asia.
+#literature
+Figures of Speech|“The classroom was a furnace.” This is an example of ______.|metaphor|simile|personification|irony|It says one thing is another, without “like” or “as”.
+Figures of Speech|“Peter packed the pretty pots.” The repeated sound is called ______.|alliteration|assonance|onomatopoeia|rhyme|Alliteration repeats consonant sounds at the start of words.
+Figures of Speech|Words such as “buzz” and “hiss” are examples of ______.|onomatopoeia|oxymoron|paradox|pun|The word sounds like what it describes.
+Figures of Speech|“Bitter sweet” is an example of ______.|oxymoron|litotes|hyperbole|euphemism|Two opposite words are placed side by side.
+Figures of Speech|“He passed away” used for “he died” is ______.|euphemism|sarcasm|hyperbole|metonymy|A euphemism is a gentle way of saying something unpleasant.
+Drama|A speech by a character alone on stage, sharing private thoughts, is a ______.|soliloquy|dialogue|prologue|chorus|An aside is a short remark that other characters do not hear.
+Drama|A play that ends in the downfall of the main character is a ______.|tragedy|comedy|farce|pantomime|The hero often falls through a personal weakness.
+Drama|When the audience knows something a character does not, it is called ______.|dramatic irony|catharsis|climax|flashback|It creates suspense or humour.
+Drama|The point of highest tension in a story or play is the ______.|climax|exposition|resolution|prologue|After it the conflict begins to be settled.
+Poetry & Prose|A poem of fourteen lines is a ______.|sonnet|ballad|ode|limerick|The Shakespearean form has three quatrains and a couplet.
+Poetry & Prose|A poem that mourns a dead person is ______.|an elegy|an epic|a lyric|a ballad|An epic is a long poem about a hero.
+Poetry & Prose|A story told by a character using “I” has ______ narration.|first person|second person|third person|omniscient|An omniscient narrator knows the thoughts of every character.
+Poetry & Prose|The main character in a story is the ______.|protagonist|antagonist|narrator|foil|The antagonist opposes the main character.
+#crs
+Old Testament|On which day did God rest, according to Genesis?|The seventh day|The sixth day|The first day|The third day|God finished his work and rested on the seventh day.
+Old Testament|Who was asked by God to sacrifice his son Isaac?|Abraham|Jacob|Moses|Noah|God provided a ram in place of Isaac (Genesis 22).
+Old Testament|Where did Moses receive the Ten Commandments?|Mount Sinai|Mount Carmel|Mount Zion|Mount Nebo|It is also called Horeb.
+Old Testament|Who was the first king of Israel?|Saul|David|Solomon|Samuel|Samuel the prophet anointed him.
+Old Testament|What did Solomon ask God for?|Wisdom|Wealth|Long life|Victory in war|He asked for an understanding heart to govern the people (1 Kings 3).
+Old Testament|Who challenged the prophets of Baal on Mount Carmel?|Elijah|Elisha|Amos|Hosea|Fire came down and burnt his sacrifice (1 Kings 18).
+New Testament|Who baptised Jesus?|John the Baptist|Peter|Andrew|James|The baptism took place in the River Jordan.
+New Testament|In which town was Jesus born?|Bethlehem|Nazareth|Jerusalem|Capernaum|He grew up in Nazareth.
+New Testament|What was the first miracle of Jesus in John’s Gospel?|Turning water into wine|Feeding five thousand|Raising Lazarus|Walking on water|It took place at a wedding in Cana (John 2).
+New Testament|On the road to which city was Saul converted?|Damascus|Antioch|Rome|Ephesus|A light from heaven shone around him (Acts 9).
+New Testament|Who was the first Christian martyr?|Stephen|Paul|Barnabas|Philip|He was stoned to death (Acts 7).
+New Testament|On which day did the Holy Spirit come upon the disciples?|Pentecost|Passover|The Sabbath|Good Friday|The event is described in Acts 2.
+#irs
+Qur’an & Hadith|How many surahs are in the Holy Qur’an?|114|99|120|110|The first is Al-Fatihah and the last is An-Nas.
+Qur’an & Hadith|Which is the longest surah of the Qur’an?|Al-Baqarah|Al-Fatihah|Al-Kawthar|Yasin|Al-Kawthar is the shortest.
+Qur’an & Hadith|Where did the Prophet Muhammad (S.A.W.) receive the first revelation?|The Cave of Hira|Medina|Mount Arafat|The Cave of Thawr|The first words revealed were from Surah Al-Alaq.
+Qur’an & Hadith|The sayings, actions and approvals of the Prophet (S.A.W.) are recorded in the ______.|Hadith|Torah|Injil|Zabur|The Hadith is second to the Qur’an as a source of Islamic law.
+Worship|Which is the first pillar of Islam?|Shahadah|Salah|Zakah|Hajj|It is the declaration of faith.
+Worship|How many daily prayers are obligatory for a Muslim?|Five|Three|Four|Seven|They are Fajr, Zuhr, Asr, Maghrib and Isha.
+Worship|How many rak’ahs are obligatory in Maghrib prayer?|Three|Two|Four|Five|Fajr has two, and Zuhr, Asr and Isha have four each.
+Worship|In which month do Muslims observe the obligatory fast?|Ramadan|Shawwal|Muharram|Rajab|Eid-ul-Fitr follows on the first day of Shawwal.
+Worship|What is the usual rate of Zakah on money that has reached nisab for a year?|2.5%|5%|10%|20%|This is one-fortieth of the wealth.
+History of Islam|The migration of the Prophet (S.A.W.) from Mecca to Medina is called the ______.|Hijrah|Hajj|Umrah|Isra|It took place in 622 C.E. and begins the Islamic calendar.
+History of Islam|Who was the first Caliph after the Prophet (S.A.W.)?|Abu Bakr|Umar|Uthman|Ali|The four rightly guided Caliphs came in the order Abu Bakr, Umar, Uthman and Ali.
+History of Islam|Who was the first wife of the Prophet (S.A.W.)?|Khadijah|A’ishah|Hafsah|Fatimah|Fatimah was his daughter.
+#living
+Home & Family|Using what you have to get what you want in the family is called ______.|home management|housekeeping only|consumption|recreation|It involves planning, organising, implementing and evaluating.
+Home & Family|Which of these is a human resource?|Skill|Money|Land|A cooker|Human resources come from people: skills, energy, knowledge and time.
+Home & Family|What is the last step of the management process?|Evaluating|Planning|Organising|Implementing|Evaluating shows what to improve next time.
+Home & Family|A plan for spending the family income is a ______.|budget|receipt|loan|voucher|It helps the family live within its income.
+Home & Family|A strong influence on the choices a family makes is its ______.|values|neighbours’ pets|house number|postal address|Values are what the family believes is important.
+Child & Consumer|Exclusive breastfeeding is recommended for the first ______ of life.|six months|two months|twelve months|three weeks|This is the advice of the World Health Organization.
+Child & Consumer|A consumer who buys expired food should first ______.|return it to the seller with the receipt|eat it quickly|give it to a neighbour|repackage it|The receipt is proof that you bought it.
+Child & Consumer|Which body in Ghana checks the safety of food and drugs?|Food and Drugs Authority|Electoral Commission|Bank of Ghana|Ghana Highway Authority|Look for the FDA registration number on packaged food.
+Child & Consumer|Buying goods and paying a little at a time, while using them, is ______.|hire purchase|barter|cash purchase|auction|The total paid is usually higher than the cash price.
+#foods
+Nutrients|Which nutrient is the main source of energy in most Ghanaian diets?|Carbohydrate|Vitamins|Mineral salts|Protein|It comes from foods such as cassava, yam, rice and maize.
+Nutrients|Which vitamin is needed for good night vision?|Vitamin A|Vitamin C|Vitamin D|Vitamin K|Palm oil, carrots and liver supply it.
+Nutrients|A lack of iron in the diet leads to ______.|anaemia|goitre|rickets|beriberi|Iron is needed to make haemoglobin.
+Nutrients|Which disease is caused by a severe lack of protein in young children?|Kwashiorkor|Scurvy|Pellagra|Goitre|Signs include a swollen belly and thin, light-coloured hair.
+Cooking & Preservation|Cooking food in hot fat is called ______.|frying|steaming|poaching|baking|Steaming uses the steam from boiling water.
+Cooking & Preservation|Which cooking method saves the most vitamin C in vegetables?|Steaming|Long boiling|Deep frying|Stewing for hours|Vitamin C dissolves in water and is destroyed by long heating.
+Cooking & Preservation|What makes bread dough rise?|Yeast|Salt|Sugar only|Margarine|Yeast ferments sugar and gives off carbon dioxide.
+Cooking & Preservation|Freezing preserves food because it ______.|stops germs from growing|kills all germs|removes all water|adds acid|Germs can grow again when the food thaws.
+Cooking & Preservation|Koobi and momoni are fish preserved mainly with ______.|salt|sugar|vinegar|ice|Salt draws out water so that germs cannot grow well.
+#gka
+Elements & Principles|Which of these are the primary colours in painting?|Red, yellow and blue|Red, green and orange|Blue, green and violet|Black, white and grey|They cannot be made by mixing other paints.
+Elements & Principles|Mixing blue and yellow paint gives ______.|green|orange|violet|brown|Green is a secondary colour.
+Elements & Principles|A colour mixed with white is called a ______.|tint|shade|tone|hue|A colour mixed with black is a shade.
+Elements & Principles|Which of these is a principle of design?|Balance|Line|Texture|Shape|Line, texture and shape are elements of design.
+Elements & Principles|Which of these is a warm colour?|Orange|Blue|Green|Violet-blue|Warm colours remind us of fire and the sun.
+Ghanaian Art|Kente weaving is strongly linked with ______.|Bonwire|Akwapim Mampong|Vume|Sirigu|Bonwire is in Ashanti. Agotime and Agbozume are also known for kente.
+Ghanaian Art|The Adinkra symbol “Gye Nyame” stands for the ______.|supremacy of God|return to the past|strength of unity|need for war|It means “except God”. Sankofa is about returning to the past.
+Ghanaian Art|Adinkra designs are traditionally printed with stamps cut from ______.|calabash|iron|glass|clay|The black dye is made from tree bark.
+Materials & Art History|Making a sculpture by cutting away material is called ______.|carving|modelling|casting|assemblage|Modelling builds the form up with soft material such as clay.
+Materials & Art History|A picture made by pasting paper, cloth and other materials on a surface is a ______.|collage|fresco|batik|print|Collage comes from the French word for gluing.
+Materials & Art History|In batik, the parts that should not take dye are covered with ______.|wax|oil|glue only|salt|Tie-dye uses thread or rope to resist the dye.
+#techdraw
+Instruments & Lines|Which instrument is used to draw horizontal lines on a drawing board?|T-square|Protractor|Compass|French curve|The set square rests on it to draw vertical lines.
+Instruments & Lines|Which instrument is used to draw arcs and circles?|Compasses|Dividers|Set square|Scale rule|Dividers transfer measurements.
+Instruments & Lines|Hidden edges on a drawing are shown with ______.|short dashes|thick continuous lines|zigzag lines|wavy lines|Centre lines are thin chains of long and short dashes.
+Instruments & Lines|Which pencil grade is the hardest?|4H|HB|2B|B|H means hard and B means black, which is softer.
+Geometry|A line that touches a circle at one point only is a ______.|tangent|chord|radius|sector|It meets the radius at 90°.
+Geometry|The curve traced by a point on a circle that rolls along a straight line is ______.|a cycloid|an ellipse|a parabola|a helix|A helix is the shape of a screw thread.
+Geometry|The path of a point moving under given conditions is called a ______.|locus|vertex|focus|chord|A circle is the locus of points at a fixed distance from a centre.
+Views|In isometric drawing, the receding lines are drawn at ______ to the horizontal.|30°|45°|60°|90°|Oblique drawing often uses 45°.
+Views|In orthographic projection, the view from above is called the ______.|plan|front elevation|end elevation|section|The front elevation is the view from the front.
+Views|In first-angle projection, the plan is placed ______ the front elevation.|below|above|to the left of|on top of and covering|In third-angle projection the plan is above.

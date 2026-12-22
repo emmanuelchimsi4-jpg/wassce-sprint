@@ -1,0 +1,274 @@
+#maths
+Number Bases|Converting between bases; adding, subtracting and multiplying in bases
+Modular Arithmetic|Remainders; addition and multiplication tables; timetables and calendars
+Standard Form|Fractions, decimals and approximations; significant figures; large and small numbers
+Indices|Laws of indices; zero, negative and fractional powers; equations with indices
+Logarithms|Logs and powers; laws of logarithms; calculations
+Sequences|Linear (A.P.) and exponential (G.P.) sequences
+Sets|Union, intersection and complement; Venn diagrams with two and three sets
+Logical Reasoning|Simple statements; true and false; implications
+Surds|Simplifying; adding and multiplying; rationalising
+Matrices|Order; addition and multiplication; determinant of a 2 × 2 matrix
+Ratio & Sharing|Ratio, proportion and rates; partnership; scales
+Percentages & Profit|Percentage change; profit and loss; commission; tax and utility bills
+Discount|Cash discount; hire purchase
+Simple Interest|Simple and compound interest; depreciation; shares and dividends
+Variation|Direct, inverse, joint and partial variation
+Algebraic Expressions|Expansion; factorisation; change of subject; algebraic fractions
+Linear Equations|Equations in one variable; word problems
+Simultaneous Equations|Elimination, substitution and graph methods
+Quadratic Equations|Factorisation; completing the square; formula; graphs
+Inequalities|Linear inequalities; number line; regions on a graph
+Functions & Graphs|Linear and quadratic graphs; reading values; gradient of a curve
+Polygons|Angles on lines and in triangles; interior and exterior angles
+Circle Theorems|Angles in a circle; cyclic quadrilaterals; tangents and chords
+Construction & Loci|Bisecting; angles of 30°, 45°, 60°, 90°; loci
+Pythagoras|Right-angled triangles; Pythagoras’ theorem
+Circles|Perimeter and area; arcs, sectors and segments
+Volume|Prisms, cylinders, cones, pyramids and spheres; longitude and latitude
+Coordinate Geometry|Distance, midpoint and gradient; equation of a line
+Trigonometry|Sine, cosine and tangent; elevation and depression; trig graphs
+Bearings|Three-figure bearings; distance and direction
+Speed & Distance|Speed, distance and time; travel graphs
+Averages (Mean)|Mean, median and mode; frequency tables; histograms; quartiles; standard deviation
+Probability|Single and combined events; “and” and “or” rules
+Vectors & Transformation|Vectors in a plane; reflection, rotation, translation and enlargement
+#english
+Concord|Subject and verb agreement
+Tenses|Tense forms; conditionals; irregular verbs
+Prepositions|Prepositions after verbs, nouns and adjectives; phrasal verbs
+Question Tags|Positive and negative tags; special tags
+Reported Speech|Statements, questions and commands
+Opposites|Antonyms
+Same Meaning|Synonyms
+Idioms|Common idioms and figurative expressions
+Spelling|Commonly misspelt words
+Oral English|Vowels, consonants, rhyme, stress and intonation
+Literary Terms|Figures of speech; prose, drama and poetry
+Essay Writing|Letters, speeches, articles, reports, stories, debates
+Comprehension|Reading passages; meaning, grammar and figures of speech in context
+Summary|Finding main points and writing them in your own words
+#science
+Measurement|Science and scientists; units; instruments; density
+Rocks & Earth Movements|Types of rock; weathering; soil and its conservation; earthquakes and volcanoes
+Cells|Plant and animal cells; specialised cells; levels of organisation
+Matter|States of matter; mixtures, separation, solutions
+Atoms & Elements|Atomic structure; periodic table; bonding; formulae and equations
+Acids & Bases|Acids, bases and salts; pH; indicators; hard and soft water
+Metals & Alloys|Properties and uses; rusting and its prevention
+Organic Compounds|Alkanes, alkenes, alkanols; soap; petroleum
+Gases|Composition of air; tests for gases; rusting
+Transport|Heart, blood and circulation; movement of substances in plants; diffusion and osmosis
+Nutrition|Food nutrients and tests; digestion; teeth; photosynthesis
+Respiration|Breathing; aerobic and anaerobic respiration
+Skeletal System|Bones, joints and muscles
+Excretion|Skin, kidneys, lungs and liver
+Nervous System|Brain, nerves, hormones and sense organs
+Reproduction|Human and plant reproduction; growth and development
+Genetics|Variation, inheritance and evolution; sickle cell; blood groups; sex determination
+Health & Disease|Infections, causes, spread and prevention; immunity
+Ecology|Food chains; cycles of matter; pollution; climate change
+Agriculture|Crop and animal production; fertilisers; life cycles of pests and parasites
+Forces & Motion|Forces, pressure, density, levers and machines; motion
+Energy|Forms and change of energy; heat transfer; renewable energy
+Light & Sound|Reflection, refraction, lenses; sound and echoes
+Electricity|Circuits, Ohm’s law, household wiring; power generation; magnetism
+Work, Energy & Power|Work done; power; efficiency
+Density & Pressure|Density, floating and sinking; pressure
+Electronics|Diodes, transistors, capacitors and simple circuits
+Atmosphere & Climate|Air movement; nitrogen and water cycles; climate change
+Nuclear Energy|Radioactivity; uses and safety
+Safety in the Community|Hazard symbols; fire and electrical safety; first aid
+#social
+Adolescence|Self-identity; adolescent reproductive health; chastity; peer pressure
+Culture & Socialisation|Our culture and national identity; socialisation
+Marriage & Family|Marriage; family duties; responsible parenting
+Environment|Physical environment; environmental challenges; land and water use
+Education & Social Change|How education changes individuals and society
+Our Nation|Independence and self-reliance; constitution and democracy; rights and duties
+Conflict & Peace|Peace building; conflict resolution
+Leadership & Followership|Qualities and duties of leaders and followers
+Ghana & the World|UN, AU, ECOWAS and the Commonwealth; international cooperation
+Youth & National Development|Role of young people; youth unemployment
+Science & Technology|How science and technology help development
+Resources & Development|Human and natural resources; community and sustainable development
+Economy & Work|World of work; entrepreneurship; productivity; tourism
+Population|Population growth; census; migration
+#emaths
+Algebra & Functions|Sets; surds; binary operations; functions; polynomials; rational functions; binomial theorem; indices and logs
+Logical Reasoning|Statements; truth tables; valid arguments
+Coordinate Geometry|Straight line; circle; parabola
+Sequences & Series|A.P. and G.P.; sums; recurrence
+Matrices|Operations; determinant; inverse; linear transformation
+Trigonometry|Ratios of any angle; radians; identities; equations; compound angles
+Calculus|Limits; differentiation; turning points; integration; area and volume
+Permutations & Combinations|Arrangements and selections
+Statistics|Data; mean, variance and standard deviation; rank correlation
+Probability|Laws of probability; binomial distribution
+Vectors|Addition; unit vectors; dot product; projection
+Mechanics|Statics; moments; friction; motion; impulse and momentum; projectiles
+#physics
+Mechanics|Quantities and units; motion; projectiles; simple harmonic motion; Newton’s laws; circular motion; work, energy and power; machines; equilibrium; fluids
+Matter & Heat|Elasticity; surface tension; temperature; heat capacity; latent heat; gas laws; heat transfer
+Waves & Optics|Wave properties; sound; reflection; refraction; lenses; optical instruments; spectrum; fibre optics
+Gravitational Field|Law of gravitation; satellites and rockets; escape velocity
+Electricity & Magnetism|Electric fields; capacitors; circuits; electrolysis; magnetic force; induction; a.c.
+Electronics|Semiconductors; diodes; transistors; amplifiers; logic gates
+Modern Physics|Models of the atom; energy levels; photoelectric effect; X-rays; radioactivity; fission and fusion; lasers
+Practical Physics|Measurement; graphs; errors and precautions
+#chemistry
+Atomic Structure|Particles; isotopes; electron configuration; mass spectrometer; radioactivity
+Separation Techniques|Filtration, distillation, chromatography; tests of purity
+Periodic Table|Periodic trends; groups; transition metals
+Bonding|Ionic, covalent, metallic; hydrogen bonds; shapes of molecules
+Moles & Solutions|Formulae; equations; mole; concentration
+States of Matter|Kinetic theory; gas laws; diffusion
+Energy Changes|Enthalpy; bond energy; Hess’s law
+Acids & Salts|pH; titration; buffers; salts; solubility product
+Rates & Equilibrium|Collision theory; catalysts; Le Chatelier’s principle; equilibrium constant
+Redox & Electrolysis|Oxidation numbers; cells; electrolysis; corrosion
+Organic Chemistry|Hydrocarbons; alkanols; alkanoic acids; esters; benzene; polymers; biochemistry
+Industry & Environment|Chemical industry; pollution; biotechnology; cement
+Practical Chemistry|Volumetric analysis; tests for ions and gases
+#biology
+Cells|Cell structure; movement in and out of cells; cell division; levels of organisation
+Classification|Kingdoms; naming; Amoeba to mammals; insect orders; biological keys
+Human Biology|Skeleton; nutrition; transport; respiration; excretion; nerves and hormones; reproduction
+Plants|Plant structure; photosynthesis; mineral nutrition; transport; reproduction; growth
+Microorganisms & Health|Bacteria, viruses, fungi; vectors; disease control
+Ecology|Ecosystems; food webs; energy flow; cycles; populations; conservation
+Genetics|Mendel’s laws; chromosomes; DNA, RNA and protein synthesis; sex linkage
+Evolution|Variation; natural selection; evidence; adaptation
+Biology & Industry|Water, food and fishing industries; biotechnology; biofuels
+#accounting
+Basics|Nature and users of accounting; accounting equation; concepts and conventions
+Books of Account|Source documents; journals; ledger; cash book; trial balance; errors; bank reconciliation
+Final Accounts|Sole trader; accruals and prepayments; depreciation; provisions; non-profit organisations
+Control Accounts|Sales and purchases ledger control accounts
+Incomplete Records|Single entry; finding missing figures
+Manufacturing Accounts|Prime cost; factory cost; transfer price
+Partnership Accounts|Sharing profits; admission; goodwill; dissolution
+Company Accounts|Shares; debentures; final accounts; ratios; IT in accounting
+Departmental & Branch Accounts|Departmental results; branch records
+Public Sector Accounting|Government revenue and expenditure; funds
+Value Added Tax|VAT accounts and calculation
+Calculations|Capital, cost of sales, gross profit and depreciation
+#costing
+Cost Terms|Nature and purpose of cost accounting; cost classification; cost behaviour
+Materials & Labour|Purchasing; store records; stock levels; valuation; time keeping; wages; payroll; labour turnover
+Overheads|Allocation, apportionment and absorption
+Activity Based Costing|Cost pools; cost drivers; product cost
+Methods|Job, batch, contract, process and service costing
+Marginal Costing|Contribution; break-even; decision making
+Budgeting|Cash, sales and production budgets; budgetary control
+Standard Costing|Material and labour variances
+Cost Book-keeping|Integrated and separate accounts; reconciliation
+Calculations|Break-even point, prime cost and absorption rate
+#busmgt
+Management|Nature and process; planning; organising; directing; controlling
+Ownership|Forms of business organisation; setting up a business
+Business & Society|Social responsibility; ethics; environment of business
+Legal Environment|Contract; agency; sale of goods; hire purchase
+Finance|Sources of finance; financial institutions; stock exchange; insurance
+Government & the Economy|Role of government; taxation; privatisation
+International Trade|Trade; balance of payments; economic integration; globalisation
+People & Marketing|Human resources; marketing; production; purchasing and supply
+Information Technology|Management information systems; communication
+Entrepreneurship|Small businesses; business plan
+#economics
+Basic Concepts|Scarcity and choice; economic systems; factors of production; tools of analysis
+Demand & Supply|Demand; supply; elasticity; price determination; price control
+Consumer Behaviour|Utility; equilibrium of the consumer
+Production & Markets|Production; costs and revenue; market structures
+Business Organisations|Types of firms; public enterprises; privatisation; distributive trade
+Population & Labour|Population theories; labour market; trade unions; unemployment
+Agriculture & Industry|Role in development; problems; industrial location; natural resources
+National Income|GDP; measurement; uses and problems
+Money & Trade|Money; inflation; banks; public finance; international trade; balance of payments
+Economic Development|Growth and development; planning; economic integration; ECOWAS
+Calculations|Elasticity and average cost
+#government
+Concepts|Meaning and scope; power, authority, legitimacy, sovereignty; rule of law
+Systems|Constitutions; organs of government; federal and unitary; presidential and parliamentary; elections
+Political Parties & Groups|Parties; pressure groups; public opinion; mass media
+Public Administration|Civil service; public corporations; local government
+Citizenship|Rights, duties and how citizenship is gained
+Pre-Colonial & Colonial Rule|Traditional systems; British and French colonial policy
+Ghana’s Politics|Nationalism; constitutions from 1916 to 1992; republics; military rule
+World Bodies|Foreign policy; UN, AU, ECOWAS, Commonwealth
+#geography
+Maps & Weather|Map reading; scale; contours; weather instruments; time and longitude
+Statistical Geography|Graphs, charts and statistical maps
+Surveying & GIS|Chain and compass surveying; GIS and remote sensing; field work
+Physical Geography|Earth structure; rocks; landforms; rivers; climate; vegetation; soils; hazards
+Human & Economic Geography|Population; settlement; agriculture; mining; industry; transport; trade
+Ghana & Africa|Location, relief, climate, population and economy of Ghana; Africa
+#history
+African History & Pre-history|Sources of history; Egypt; Nubia; Axum; Stone Age and Iron Age
+Early States|Western Sudan empires; forest and coastal states; Christianity and Islam
+Peopling of Ghana|Origins, migrations and societies up to 1500
+Contact with Europe|European arrival; slave trade; colonial rule up to 1900
+Colonial Ghana|Social and economic change from 1900; cocoa; education; world wars
+Road to Independence|Nationalism, 1948 to 1957; the First Republic
+Post-Independence Ghana|Governments and coups up to 1991
+Ghana in the World|Commonwealth, UN, OAU and ECOWAS
+#literature
+Figures of Speech|Metaphor, irony, symbolism and other devices
+Drama|Dramatic terms; African and non-African drama; Shakespeare
+Poetry & Prose|Forms of poetry; narrative technique; character, theme and setting
+Unseen Prose & Poetry|Reading and answering on passages you have not seen
+Set Books|African and non-African prose, drama and poetry chosen by WAEC. The list changes, so check with your teacher
+#crs
+Old Testament|Creation; leadership; Saul, David and Solomon; Elijah; reforms; Ezra and Nehemiah; Amos; Hosea; Isaiah
+New Testament|Birth, ministry, miracles, trials and resurrection of Jesus; early Church; Paul’s journeys
+Epistles|James and 1 Peter: faith and works; good citizenship; Christian living
+#irs
+History of Islam|Arabia before Islam; life of the Prophet (S.A.W.); the rightly guided Caliphs; Islam in West Africa
+Qur’an & Hadith|Revelation and preservation; selected surahs; collection of Hadith; selected Hadith
+Worship|Tawhid; articles of faith; five pillars
+Moral Lessons|Teachings on honesty, parents, neighbours and good character
+Family & Law|Sources of Shari’ah; marriage; divorce; inheritance
+Islamic Civilisation|Learning, science and Muslim scholars
+#agric
+Farm Basics|Importance and problems of agriculture; land tenure; government and NGOs
+Soil & Crops|Soil formation and types; fertilisers; propagation; crop production; crop improvement
+Crop Protection|Pests, diseases and weeds; safe use of chemicals
+Ornamental Plants|Types; lawns and hedges; maintenance
+Farm Machinery|Tools; tractor; farm power; irrigation and drainage; farm surveying
+Forestry & Fisheries|Forest management; agroforestry; fish farming; bee keeping
+Animals|Breeds; anatomy; reproduction; feeding; health; management systems
+Farm Business|Farm records; credit; marketing; insurance; extension
+#ict
+Computer Basics|History; hardware; storage; data and information; number systems
+Software|Operating systems; word processing; spreadsheets; databases; presentations; publishing
+Internet & Networks|Networks; internet; e-mail; web design; security; ethics
+Programming|Algorithms; flowcharts; programming; system development
+#living
+Home & Family|Management process; goals, values, standards; resources; decision making; budgeting
+Housing & Safety|Choosing a home; furnishing; cleaning; safety and first aid
+Clothing the Family|Fibres and fabrics; choosing, caring for and storing clothes
+Child & Consumer|Pregnancy; child care and development; consumer education
+Family Relationships|Family life cycle; marriage; adolescence; ageing; family crises
+Entrepreneurship|Small home-based businesses
+#foods
+Nutrients|Functions, sources and deficiency of nutrients; digestion
+Food Commodities|Cereals, roots, legumes, vegetables, fruits, meat, fish, eggs, milk, fats
+Kitchen & Equipment|Kitchen planning; tools; fuels; safety
+Meals & Hygiene|Meal planning; special diets; table setting; food hygiene
+Cooking & Preservation|Cooking methods; flour mixtures; preservation; storage; packaging
+Beverages & Special Dishes|Drinks; convenience foods; leftovers; festive dishes; entertaining
+Food Business|Consumer education; catering; recipe development; costing
+#gka
+Elements & Principles|Elements and principles of design; colour; drawing; lettering; printmaking
+Ghanaian Art|Symbols; festivals; crafts and centres; museums and heritage
+Materials & Art History|Prehistoric, ancient, Greek, Renaissance and modern art; African art; sculpture; painting; tools and materials
+Art Appreciation|Describing, analysing and judging works of art; museums and galleries
+Art & Entrepreneurship|Portfolio; exhibition; careers; professional ethics
+#techdraw
+Instruments & Lines|Drawing materials; types of line; symbols and conventions; lettering; dimensioning; scales
+Geometry|Angles; triangles; polygons; circles; tangents; loci; conic sections
+Vector Geometry|Forces as vectors; resultant and equilibrium
+Views|Isometric and oblique; orthographic projection; sections; developments; intersections
+Building Drawing|Plans, elevations and details of simple buildings
+Mechanical Drawing|Screw threads, fasteners and assembly drawings
+Computer-Aided Drawing|Basic CAD tools

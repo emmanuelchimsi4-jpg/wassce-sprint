@@ -1,0 +1,343 @@
+/* ---------- app ---------- */
+const MOCK={maths:[50,90],english:[80,60],science:[50,60]}; // questions, minutes
+const KEY='wassce-sprint-2',L='ABCD';
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\^\(([^)]+)\)/g,'<sup>$1</sup>');
+const day=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{}};
+try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const BANK={...EBANK,english:[...ENGLISH,...EBANK.english],science:[...SCIENCE,...EBANK.science]},GENS={maths:GEN,science:SCI_GEN,...EGEN};
+for(const s in SUBJ){GENS[s]=GENS[s]||{};if(!MOCK[s])MOCK[s]=[20,20]}
+if(!SUBJ[S.subj])S.subj='maths';
+const WRITTEN=Object.values(BANK).reduce((a,b)=>a+b.length,0);
+const YEARS=Object.values(PAPERS).reduce((a,p)=>a+(p[1]?p[1].split(' ').length:0),0);
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const topics=s=>[...new Set([...Object.keys(GENS[s]),...BANK[s].map(x=>x[0])])].sort();
+const rec=(s,t)=>S.hist[s+'|'+t]||[0,0];
+
+function build(s,t,raw){
+  const wrong=shuffle([...new Set(raw.w)].filter(x=>x!==raw.a)).slice(0,3),o=shuffle([raw.a,...wrong]);
+  return{s,t,q:raw.q,o,c:o.indexOf(raw.a),e:raw.e,tip:raw.tip||''};
+}
+const fromBank=(s,x)=>build(s,x[0],{q:x[1],a:x[2],w:x.slice(3,6),e:[x[6]]});
+function oneFrom(s,t,used){
+  const gen=GENS[s][t],bank=BANK[s].filter(x=>x[0]===t&&!used.has(x[1]+x[2]));
+  if(gen&&(!bank.length||Math.random()<.45))for(let i=0;i<30;i++){const raw=gen();if(!used.has(raw.q)){used.add(raw.q);return build(s,t,raw)}}
+  if(!bank.length)return null;
+  const last=x=>S.seen.lastIndexOf(x[1]+x[2]);
+  const x=shuffle(bank).sort((a,b)=>last(a)-last(b))[0],id=x[1]+x[2];
+  used.add(id);S.seen.push(id);S.seen=S.seen.slice(-500);
+  return fromBank(s,x);
+}
+function makeSet(s,n,topic,smart){
+  const used=new Set,out=[],list=topics(s);let guard=0,last='';
+  while(out.length<n&&guard++<n*20){
+    let t=topic;
+    if(!t){ // topics the student gets wrong come up more often
+      const w=list.map(x=>{const[a,b]=rec(s,x);return x===last?.05:smart?1+(a<3?1:3*(1-b/a)):1});
+      let r=Math.random()*w.reduce((a,b)=>a+b);t=list[w.findIndex(x=>(r-=x)<0)]||list[0];
+    }
+    const q=oneFrom(s,t,used);if(q){out.push(q);last=t}
+  }
+  return out;
+}
+const streak=()=>{let n=0;const d=new Date;if(!S.days[day(d)])d.setDate(d.getDate()-1);while(S.days[day(d)]){n++;d.setDate(d.getDate()-1)}return n};
+const qid=q=>q.q+q.o[q.c];
+function mark(q,ok){
+  const k=q.s+'|'+q.t,h=S.hist[k]||[0,0];S.hist[k]=[h[0]+1,h[1]+(ok?1:0)];
+  const d=S.days[day()]||[0,0];S.days[day()]=[d[0]+1,d[1]+(ok?1:0)];
+  S.miss=S.miss.filter(x=>qid(x)!==qid(q));if(!ok)S.miss=[q,...S.miss].slice(0,100);
+}
+const grade=p=>[[80,'A1'],[70,'B2'],[65,'B3'],[60,'C4'],[55,'C5'],[50,'C6'],[45,'D7'],[40,'E8']].find(g=>p>=g[0])?.[1]||'F9';
+
+/* ---------- moving between screens ---------- */
+let view='home',tick=0,ask=false;
+// The phone's Back button closes the assistant, then returns to the home screen, before it leaves the app.
+let backing=false;
+const inside=()=>{try{return !!history.state?.inside}catch{return false}};
+const go=v=>{view=v;ask=false;
+  try{if(v!=='home'&&!inside())history.pushState({inside:1},'');else if(v==='home'&&inside()&&!backing){backing=true;history.back()}}catch{}
+  render();scrollTo(0,0)};
+addEventListener('popstate',()=>{
+  if(backing){backing=false;if(view!=='home'&&!inside())history.pushState({inside:1},'');return}
+  if(H.el.open){H.el.close();if(view!=='home')history.pushState({inside:1},'');return}
+  if(view!=='home'){if(S.sess?.mode==='sprint')S.sess=null;save();view='home';ask=false;render();scrollTo(0,0)}
+});
+function start(mode,topic){
+  const s=S.subj;let qs,mins=0;
+  if(mode==='mock'){qs=makeSet(s,MOCK[s][0]);mins=MOCK[s][1]}
+  else if(mode==='sprint'){qs=makeSet(s,45);mins=1.5}
+  else if(mode==='fix')qs=shuffle(S.miss.filter(q=>q.s===s)).slice(0,10);
+  else qs=makeSet(s,10,topic,true);
+  S.sess={mode,s,topic:topic||'',qs,ans:qs.map(()=>null),i:0,end:mins?Date.now()+mins*6e4:0,mins};
+  save();go('quiz');
+}
+function finish(){
+  const x=S.sess;if(!x)return;clearInterval(tick);
+  const done=x.mode==='sprint'?x.ans.filter(a=>a!==null).length:x.qs.length;
+  x.qs=x.qs.slice(0,done);x.ans=x.ans.slice(0,done);
+  if(x.mode==='mock'||x.mode==='sprint')x.qs.forEach((q,i)=>{if(x.ans[i]!==null)mark(q,x.ans[i]===q.c)});
+  const ok=x.qs.filter((q,i)=>x.ans[i]===q.c).length;
+  if(x.mode==='mock')S.mocks=[{s:x.s,ok,n:done,d:day()},...S.mocks].slice(0,20);
+  x.record=x.mode==='sprint'&&ok>(S.best[x.s]||0);if(x.record)S.best[x.s]=ok;
+  S.last=x;S.sess=null;save();go('result');
+}
+
+/* ---------- pieces ---------- */
+const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD'};
+const ICON={home:'<path d="M3 11l9-7 9 7v9H3z M10 20v-6h4v6"/>',papers:'<path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/>',help:'<path d="M4 5h16v11h-9l-5 4v-4H4z M8.500 10.500h.01 M12 10.500h.01 M15.500 10.500h.01"/>',progress:'<path d="M4 20V11 M10 20V5 M16 20v-7 M21 20H3"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
+const brand='<div class="brand"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>WASSCE Sprint</div>';
+const chip=id=>{const t=topics(id).map(t=>rec(id,t)),n=t.reduce((a,b)=>a+b[0],0),ok=t.reduce((a,b)=>a+b[1],0);
+  return`<button class="sub" data-subj="${id}"><span class="mono" aria-hidden="true">${MONO[id]}</span><span>${SUBJ[id]}<br><small>${n?`${Math.round(ok/n*100)}% correct`:`${Object.keys(OUTLINE[id]).length} topics`}</small></span></button>`};
+const nav=on=>`<nav class="nav" aria-label="Main"><div>${[['home','Home'],['papers','Past papers'],['help','Assistant'],['progress','Progress']].map(([k,t])=>`<button ${k==='help'?'data-help="open"':`data-go="${k}"`} ${k===on?'aria-current="page"':''}>${svg(k)}${t}</button>`).join('')}</div></nav>`;
+const wa=(t,label)=>`<a class="b sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(t)}">${label}</a>`;
+const report=q=>wa(`I think there is a mistake in WASSCE Sprint.\n\n${SUBJ[q.s]}, ${q.t}\n${q.q.replace(/_{3,}/g,'____')}\n${q.o.map((o,i)=>L[i]+'. '+o).join('\n')}\nAnswer in the app: ${L[q.c]}. ${q.o[q.c]}\n\nWhat is wrong: `,'Report a mistake');
+const askBtn=(where,t='Ask the assistant')=>`<button class="sec ask" data-help="${where}">${svg('help')}${t}</button>`;
+const work=q=>`${q.e.length>1?`<ol>${q.e.map(e=>`<li>${esc(e)}</li>`).join('')}</ol>`:`<p>${esc(q.e[0])}</p>`}${q.tip?`<p class="soft"><b>Remember:</b> ${esc(q.tip)}</p>`:''}`;
+function topicRow([t,n,ok],plain,sub){
+  const p=n?Math.round(ok/n*100):0,inner=`<span>${esc(t)}${sub?`<small>${esc(sub)}</small>`:''}</span><span class="soft">${n?`${ok} of ${n}`:plain&&sub?'Reading only':'New'}</span>${n?`<span class="bar"><u style="width:${p}%"></u></span>`:''}`;
+  return plain?`<div class="topic">${inner}</div>`:`<button class="topic" data-topic="${esc(t)}">${inner}</button>`;
+}
+
+/* ---------- teacher check ---------- */
+let chkS='',chkOpen='';
+const ck=(s,x)=>{let h=5381;for(const c of x.slice(1).join('|'))h=(h*33^c.codePointAt(0))>>>0;return s+h.toString(36)}; // changes when the question is corrected
+const chkCount=s=>{const v=BANK[s].map(x=>S.chk[ck(s,x)]);return`${v.filter(x=>x!==undefined).length} of ${v.length} checked, ${v.filter(x=>x===0).length} to fix`};
+const chkList=(s,b)=>b.map(x=>{const k=ck(s,x),v=S.chk[k];return`<div class="col" style="border-top:1px solid var(--line);padding:16px 0" data-k="${k}"><p><b>${esc(x[1])}</b></p><ul style="padding-left:20px"><li><b>${esc(x[2])}</b> <span class="soft">(answer)</span></li>${x.slice(3,6).map(o=>`<li>${esc(o)}</li>`).join('')}</ul><p class="soft">${esc(x[6])}</p><div class="row"><button class="${v===1?'pri':'sec'}" data-v="1" aria-pressed="${v===1}">Correct</button><button class="${v===0?'pri':'sec'}" data-v="0" aria-pressed="${v===0}">Needs fixing</button></div></div>`}).join('');
+const chkSend=s=>{const bad=BANK[s].filter(x=>S.chk[ck(s,x)]===0),t=`WASSCE Sprint teacher check: ${SUBJ[s]}\n${chkCount(s)}\n${bad.slice(0,25).map((x,i)=>`\n${i+1}. ${x[1].slice(0,110).replace(/_{3,}/g,'____')}\n   App answer: ${x[2]}\n   Should be: `).join('')}${bad.length>25?`\n\nand ${bad.length-25} more`:''}\n\nChecked by (name, school): `;
+  return`<p>${chkCount(s)}. The message lists the questions to fix. Add the right answers, your name and your school before you send it.</p><div class="row">${wa(t,'Send on WhatsApp')}</div>`};
+function checkView(){
+  const s=chkS;
+  if(!s)return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>For teachers</h1><button class="sec" data-go="home">Home</button></div><p class="soft">Check the questions and answers in your subject.</p></div></header>
+  <div class="wrap col has-nav"><p>Choose your subject. Mark each question, then send your result on WhatsApp. Your marks are saved on this phone, so you can stop and come back.</p>
+    <div class="subs">${Object.keys(SUBJ).map(id=>`<button class="sub" data-check="${id}"><span class="mono" aria-hidden="true">${MONO[id]}</span><span>${SUBJ[id]}<br><small>${BANK[id].filter(x=>S.chk[ck(id,x)]!==undefined).length} of ${BANK[id].length} checked</small></span></button>`).join('')}</div></div>${nav('')}`;
+  const by={};BANK[s].forEach(x=>(by[x[0]]=by[x[0]]||[]).push(x));
+  return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Check ${SUBJ[s]}</h1><button class="sec" data-check="">Subjects</button></div><p class="soft" id="chkn">${chkCount(s)}</p></div></header>
+  <div class="wrap narrow col has-nav"><p class="soft">Open a topic, then tap “Correct” or “Needs fixing” for each question.</p>
+    <div>${Object.entries(by).map(([t,b])=>`<details data-group="${esc(t)}" ${chkOpen===t?'open':''}><summary>${esc(t)} <span class="soft">${b.filter(x=>S.chk[ck(s,x)]!==undefined).length} of ${b.length}</span></summary>${chkOpen===t?chkList(s,b):''}</details>`).join('')}</div>
+    ${Object.keys(GENS[s]).length?`<h2 class="gap">Calculations the app makes itself</h2><p class="soft">The numbers change each time. These are examples of the method.</p><div>${Object.keys(GENS[s]).map(t=>{const q=build(s,t,GENS[s][t]());return`<div style="border-top:1px solid var(--line);padding:14px 0" class="col"><p><span class="soft">${esc(t)}</span><br><b>${esc(q.q)}</b></p><p>Answer: <b>${esc(q.o[q.c])}</b></p>${work(q)}</div>`}).join('')}</div>`:''}
+    <h2 class="gap">Send your result</h2><div class="work" id="chksend">${chkSend(s)}</div></div>${nav('')}`;
+}
+
+/* ---------- screens ---------- */
+const V={
+check:checkView,
+home(){
+  const d=S.days[day()]||[0,0],k=streak(),x=S.sess;
+  const cells=Array.from({length:20},(_,i)=>`<div>${i+1}${[0,1,2,3].map(j=>`<i class="${i<d[0]&&j===(i*7+3)%4?'on':''}"></i>`).join('')}</div>`).join('');
+  return`<header class="hero home"><div class="wrap">
+    <div class="col">${brand}<h1>Prepare for the WASSCE, one sheet a day.</h1>
+      <p>Practice, mock exams and worked answers for every SHS course in Ghana. It works without data.</p>
+      <div class="row">${x?`<button class="pri" data-go="quiz">Continue ${SUBJ[x.s]}</button><button class="sec" data-act="drop">Remove it</button>`:`<button class="pri" data-start="practice">Practise ${SUBJ[S.subj]}</button><button class="sec" data-help="open">Ask the assistant</button>`}</div></div>
+    <div class="sheet" role="img" aria-label="${Math.min(20,d[0])} of 20 questions done today"><p><span>Today’s sheet</span><span>${d[0]>=20?`Done: ${d[0]}`:`${d[0]} of 20`}${k>1?`, day ${k}`:''}</span></p>${cells}</div>
+  </div></header>
+  <div class="facts"><div class="wrap"><span><b>${Object.keys(SUBJ).length}</b>subjects</span><span><b>${WRITTEN.toLocaleString('en-GB')}+</b>questions</span><span><b>${YEARS}</b>WAEC papers linked</span></div></div>
+  <div class="wrap col has-nav">
+    ${x?`<p class="soft">You did not finish your ${x.mode==='mock'?'mock exam':'practice'} in ${SUBJ[x.s]}.</p>`:''}
+    <div><h2>Core subjects</h2><p class="soft">Every student takes these four.</p></div>
+    <div class="subs core">${CORE.map(chip).join('')}</div>
+    <div class="gap"><h2>Courses and electives</h2><p class="soft">Tap your course to see its electives.</p></div>
+    <div class="courses">${Object.entries(PROG).map(([id,[n,e,soon]])=>{const on=id===S.prog;return`<div class="course"><button data-prog="${id}" aria-expanded="${on}"><span>${n}<small>${e.length} electives</small></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg></button>${on?`<div><div class="subs">${e.map(chip).join('')}</div><p class="soft">Coming later: ${soon}.</p></div>`:''}</div>`}).join('')}</div>
+    <p class="soft gap">Practice questions written for WASSCE students. Not an official WAEC app. <button class="sec" data-go="about" style="margin-left:6px">About this app</button></p>
+  </div>${nav('home')}`},
+subject(){
+  const s=S.subj,has=topics(s),n=S.miss.filter(q=>q.s===s).length;
+  const weak=has.map(t=>[t,...rec(s,t)]).filter(t=>t[1]>=3&&t[2]/t[1]<.7).sort((a,b)=>a[2]/a[1]-b[2]/b[1]).slice(0,3);
+  return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>${SUBJ[s]}</h1><button class="sec" data-go="home">Home</button></div><p class="soft">${CORE.includes(s)?'Core subject':'Elective'}, ${Object.keys(OUTLINE[s]).length} topics</p></div></header>
+  <div class="wrap col has-nav">
+    <div class="modes">
+      <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
+      <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
+      <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
+      <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
+    </div>
+    ${weak.length?`<h2 class="gap">Work on these</h2><div>${weak.map(t=>topicRow(t)).join('')}</div>`:''}
+    <div class="gap"><h2>Topics</h2><p class="soft">Follows the WASSCE syllabus. Tap a topic to practise it.</p></div>
+    <div>${Object.entries(OUTLINE[s]).map(([t,sub])=>topicRow([t,...rec(s,t)],!has.includes(t),sub)).join('')}</div>
+    ${papers(s)}
+  </div>${nav('')}`},
+papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><p class="soft">Real WASSCE papers by year, on WAEC’s own free site.</p></div></header>
+  <div class="wrap col has-nav"><p>Choose a subject, then a year.</p><div class="subs">${Object.keys(SUBJ).filter(s=>PAPERS[s]).map(s=>{const y=PAPERS[s][1].split(' ').map(v=>v.slice(0,4));return`<button class="sub" data-papers="${s}"><span class="mono" aria-hidden="true">${MONO[s]}</span><span>${SUBJ[s]}<br><small>${y.length} papers, ${y.at(-1)} to ${y[0]}</small></span></button>`}).join('')}</div>
+  <p class="soft">Integrated Science, Social Studies, Cost Accounting and Business Management are not on that site. <a class="b sec" target="_blank" rel="noopener" href="${GHREPORT}">WAEC Ghana examiners’ reports</a></p></div>${nav('papers')}`},
+about(){return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>About WASSCE Sprint</h1><button class="sec" data-go="home">Home</button></div><p class="soft">A revision app for senior high school students in Ghana.</p></div></header>
+  <div class="wrap narrow has-nav kv">
+    <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses.</p>
+    <p><b>Who can use it.</b> Any student with a phone and a browser. There is no sign-up, and after the first visit it works without data.</p>
+    <p><b>How it teaches.</b> Every question has a worked answer. The study assistant gives hints, explains answers and finds similar questions. Topics a student gets wrong come up more often.</p>
+    <p><b>Privacy.</b> Progress stays on the student’s own phone. The app does not collect names, numbers or results.</p>
+    <p><b>Questions.</b> They were prepared for this app with the help of AI tools and are not WAEC past questions. Teachers have not checked them all yet, so tell your teacher if an answer looks wrong. Past papers open on WAEC’s own website.</p>
+    <p><b>Found a mistake?</b> Tap “Report a mistake” under the answer and send the message to the person who shared the app with you.</p>
+    <p><b>Are you a teacher?</b> You can check every question and answer in your subject and send back the ones that need fixing.<br><button class="pri" data-go="check" style="margin-top:10px">Check the answers</button></p>
+    <p class="soft">WASSCE Sprint is independent. It is not run or approved by WAEC or the Ghana Education Service.</p>
+  </div>${nav('')}`},
+quiz(){
+  const x=S.sess;if(!x)return V.home();
+  const q=x.qs[x.i],a=x.ans[x.i],learn=x.mode==='practice'||x.mode==='fix',show=learn&&a!==null,left=x.ans.filter(v=>v===null).length;
+  return`<div class="top"><div class="wrap narrow row sp">
+    <span><b>${SUBJ[x.s]}</b><br><span class="soft">${x.mode==='sprint'?`${x.ans.filter((v,i)=>v===x.qs[i].c).length} correct`:`Question ${x.i+1} of ${x.qs.length}`}</span></span>
+    ${x.end?'<b id="clock" style="font-size:24px;font-variant-numeric:tabular-nums"></b>':''}
+    <button class="sec" data-act="leave">Leave</button>
+    <span class="bar w" style="flex-basis:100%"><u style="width:${(x.i+(a!==null?1:0))/x.qs.length*100}%"></u></span></div></div>
+  <div class="wrap narrow col">
+    ${x.mode==='mock'?'':`<span class="soft">${esc(q.t)}</span>`}
+    <p class="q">${esc(q.q)}</p>
+    <div class="opts">${q.o.map((o,i)=>{const good=show&&i===q.c,bad=show&&i===a&&i!==q.c;return`<button class="opt ${i===a?'sel':''} ${good?'good':''} ${bad?'bad':''}" data-pick="${i}" ${show?'disabled':''}><em>${L[i]}</em><span>${esc(o)}${good?'<small>Correct answer</small>':bad?'<small>Your answer</small>':''}</span></button>`}).join('')}</div>
+    ${show?`<div class="work" role="status"><b>${a===q.c?'Correct!':'Not this time.'}</b>${work(q)}</div>`:''}
+    <div class="row">${show?`<button class="pri" data-act="next">${x.i+1===x.qs.length?'See my score':'Next question'}</button>`:''}${learn?askBtn('quiz',show?'Explain more':'Help me with this'):''}${show?report(q):''}</div>
+    ${x.mode==='mock'?`<div class="row sp"><button class="sec" data-act="prev" ${x.i?'':'disabled style="opacity:.4"'}>Back</button>${x.i+1<x.qs.length?'<button class="pri" data-act="next">Next</button>':''}</div>
+      <h2 class="gap">Answer sheet</h2>
+      <div class="nums">${x.qs.map((_,i)=>`<button data-jump="${i}" class="${x.ans[i]!==null?'on':''} ${i===x.i?'cur':''}" aria-label="Question ${i+1}${x.ans[i]!==null?', answered':''}">${i+1}</button>`).join('')}</div>
+      ${ask?`<div class="work"><b>${left?`${left} question${left>1?'s are':' is'} not answered.`:'All questions are answered.'} Hand in your paper?</b><div class="row"><button class="pri" data-act="submit">Hand in</button><button class="sec" data-act="keep">Keep working</button></div></div>`:'<button class="sec" data-act="ask">Hand in my paper</button>'}`:''}
+  </div>`},
+result(){
+  const x=S.last;if(!x)return V.home();
+  const n=x.qs.length,ok=x.qs.filter((q,i)=>x.ans[i]===q.c).length,p=n?Math.round(ok/n*100):0,by={};
+  x.qs.forEach((q,i)=>{const b=by[q.t]=by[q.t]||[0,0];b[0]++;if(x.ans[i]===q.c)b[1]++});
+  const wrong=x.qs.map((q,i)=>[q,x.ans[i],i]).filter(([q,a])=>a!==q.c);
+  const msg=`I got ${ok} out of ${n} in ${SUBJ[x.s]} on WASSCE Sprint. Can you beat me? https://emmanuelchimsi4-jpg.github.io/wassce-sprint/`;
+  return`<header class="hero"><div class="wrap narrow col">
+    <span>${SUBJ[x.s]}${x.topic?', '+esc(x.topic):''}</span>
+    <div class="big">${ok} / ${n}</div>
+    <h2>${x.mode==='mock'?`${p}%. That is about grade ${grade(p)}.`:x.mode==='sprint'?(x.record?'Your best sprint so far!':`Your best is ${S.best[x.s]||0}.`):p>=80?'Very good work.':p>=50?'Good. Read the working below and try again.':'Read the working below, then try again.'}</h2>
+    ${x.mode==='mock'?'<p class="soft">This is only an estimate. WAEC sets the real grade limits.</p>':''}
+    <div class="row"><button class="pri" data-again="${x.mode}">Go again</button><button class="sec" data-go="subject">${SUBJ[x.s]}</button><button class="sec" data-go="home">Home</button><a class="b sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msg)}">Challenge a friend on WhatsApp</a></div>
+  </div></header>
+  <div class="wrap narrow col">
+    ${x.mode==='mock'?`<h2>By topic</h2><div>${Object.entries(by).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).map(([t,b])=>topicRow([t,...b],1)).join('')}</div>`:''}
+    <h2>${wrong.length?'Questions to look at again':'You got every question right.'}</h2>
+    <div>${wrong.map(([q,a,i])=>`<details><summary>${esc(q.q)}</summary><div class="col" style="padding-top:12px"><p>Correct answer: <b>${esc(q.o[q.c])}</b><br><span class="soft">${a===null?'You left it blank.':'You chose '+esc(q.o[a])+'.'}</span></p><div class="work">${work(q)}</div><div class="row">${askBtn(i,'Explain more')}${report(q)}</div></div></details>`).join('')}</div>
+  </div>`},
+progress(){
+  const all=Object.values(S.days).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]],[0,0]),k=streak();
+  return`<header class="hero"><div class="wrap col"><h1>My progress</h1>
+    <div class="row" style="gap:32px">${[[all[0],'questions done'],[(all[0]?Math.round(all[1]/all[0]*100):0)+'%','correct'],[k,k===1?'day in a row':'days in a row']].map(([n,t])=>`<span><b class="big" style="font-size:44px">${n}</b><br>${t}</span>`).join('')}</div></div></header>
+  <div class="wrap narrow col has-nav">
+    ${S.mocks.length?`<h2>Mock exams</h2><div>${S.mocks.slice(0,8).map(m=>topicRow([`${SUBJ[m.s]}, ${m.d}`,m.n,m.ok],1)).join('')}</div>`:''}
+    ${Object.keys(SUBJ).filter(s=>CORE.includes(s)||Object.keys(S.hist).some(k=>k.startsWith(s+'|'))).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]).sort((a,b)=>a[2]/a[1]-b[2]/b[1]);return`<h2 class="gap">${SUBJ[s]}</h2>${t.length?`<div>${t.map(r=>topicRow(r,1)).join('')}</div>`:'<p class="soft">Answer some questions to see your topics here.</p>'}`}).join('')}
+    <p class="soft gap">Your progress is saved on this phone only.</p>
+    ${ask?'<div class="work"><b>Delete all your progress on this phone?</b><div class="row"><button class="pri" data-act="wipe">Delete</button><button class="sec" data-act="keep">Keep it</button></div></div>':'<div><button class="sec" data-act="ask">Start afresh</button></div>'}
+  </div>${nav('progress')}`}
+};
+function render(){
+  clearInterval(tick);app.innerHTML=V[view]();
+  const x=S.sess,c=document.getElementById('clock');
+  if(view==='quiz'&&x?.end){const f=()=>{const s=Math.max(0,Math.ceil((x.end-Date.now())/1000));if(c)c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};tick=setInterval(f,500);f()}
+}
+
+/* ---------- study assistant ----------
+   It answers from this app's own questions, so it works without data and never invents an answer.
+   Opened inside Claude, it can also pass a question to Claude. */
+const H={el:document.getElementById('helper'),q:null,done:false,log:[],busy:false};
+let claudeAsk=null;try{self.claude?.use?.('sample').then(x=>{claudeAsk=x;if(H.el.open)drawHelp()}).catch(()=>{})}catch{}
+const FACTS=Object.entries(BANK).flatMap(([s,b])=>b.map(x=>({s,x})));
+const STOP=new Set('the a an of is are was were be to in on at for and or by with from as it its this that these those which what who whom whose when where why how does do did can could will would should has have had not no most more than then i me my you your we they he she his her tell explain mean means meaning define give name find please about called following'.split(' '));
+const words=t=>(t.toLowerCase().normalize('NFKC').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(w=>w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w);
+const DF={};FACTS.forEach(f=>{f.k=new Set(words(f.x[1]+' '+f.x[2]));f.a=new Set(words(f.x[2]));f.w=new Set(words(f.x[6]));for(const w of new Set([...f.k,...f.w]))DF[w]=(DF[w]||0)+1});
+const idf=w=>Math.log(1+FACTS.length/(DF[w]||.5));
+function lookup(text,s){
+  const ws=[...new Set(words(text))];if(!ws.length)return[];
+  const max=ws.reduce((a,w)=>a+idf(w),0);
+  return FACTS.map(f=>{let v=0;for(const w of ws)v+=idf(w)*(f.a.has(w)?1.15:f.k.has(w)?1:f.w.has(w)?.55:0);return{f,v:v/max+(f.s===s?.04:0)}}).filter(r=>r.v>=.5).sort((a,b)=>b.v-a.v).slice(0,3);
+}
+// a sentence with a blank is shown again with the answer in place
+const filled=(t,ans)=>/_{3,}/.test(t)&&(t.match(/_{3,}/g).length===1)?`<p>${esc(t).replace(/_{3,}/,`<b>${esc(ans)}</b>`)}</p>`:'';
+const fact=f=>`${filled(f.x[1],f.x[2])||`<p>${esc(f.x[1])}</p><p><b>${esc(f.x[2])}</b></p>`}<p>${esc(f.x[6])}</p><p class="soft">${SUBJ[f.s]}, ${esc(f.x[0])}</p>`;
+const HELP={
+  hint(q){const out=shuffle(q.o.map((_,i)=>i).filter(i=>i!==q.c)).slice(0,2).sort();
+    return`${q.tip?`<p>${esc(q.tip)}</p>`:`<p>This is about <b>${esc(q.t)}</b>${OUTLINE[q.s]?.[q.t]?`: ${esc(OUTLINE[q.s][q.t].toLowerCase())}`:''}.</p>`}<p>You can rule out two options:</p><ul>${out.map(i=>`<li>${L[i]}. ${esc(q.o[i])}</li>`).join('')}</ul><p>Now choose from the other two.</p>`},
+  answer(q){return`<p>The answer is <b>${L[q.c]}. ${esc(q.o[q.c])}</b></p>${filled(q.q,q.o[q.c])}${work(q)}`},
+  others(q){const found=q.o.map((o,i)=>{if(i===q.c)return'';const k=o.toLowerCase(),f=FACTS.find(f=>f.s===q.s&&f.x[2].toLowerCase()===k&&f.x[1]!==q.q);return f&&k.length>3&&!/^[\d\s−.,/]+$/.test(k)?`<li><b>${esc(o)}</b> is the answer to a different question: “${esc(f.x[1])}” ${esc(f.x[6])}</li>`:''}).filter(Boolean);
+    const rest=q.o.filter((o,i)=>i!==q.c);
+    return`${found.length?`<ul>${found.join('')}</ul>`:`<p>${rest.map(o=>`<b>${esc(o)}</b>`).join(', ')} do not fit this question.</p>`}<p>Only <b>${esc(q.o[q.c])}</b> fits. ${esc(q.e[q.e.length-1])}</p>${q.tip?`<p>${esc(q.tip)}</p>`:''}`},
+  teach(q){const f=shuffle(FACTS.filter(f=>f.s===q.s&&f.x[0]===q.t&&f.x[1]!==q.q)).slice(0,4),sub=OUTLINE[q.s]?.[q.t];
+    return`<p><b>${esc(q.t)}</b>${sub?` covers: ${esc(sub.charAt(0).toLowerCase()+sub.slice(1))}.`:''}</p>${f.length?`<p>Key points to know:</p><ul>${f.map(f=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}.</b> ${esc(f.x[6])}</li>`).join('')}</ul>`:`<p>The method for this question:</p>${work(q)}`}`}
+};
+function openHelp(q,done){
+  if(q?H.q!==q:H.q||!H.log.length){H.q=q;H.log=[{h:q?`<p class="soft">${SUBJ[q.s]}, ${esc(q.t)}</p><p><b>${esc(q.q)}</b></p><p>${done?'What would you like me to explain?':'Would you like a hint, or the full answer?'}</p>`:`<p>Hello. Ask me about anything in your subjects, such as <b>osmosis</b>, <b>break-even point</b> or <b>who founded the CPP</b>.</p><p>I answer from the ${WRITTEN.toLocaleString('en-GB')} questions in this app, so I work without data.</p>`}]}
+  H.done=!!done;drawHelp();if(!H.el.open)H.el.showModal();
+  if(view==='home')try{if(!inside())history.pushState({inside:1},'')}catch{}
+}
+function drawHelp(){
+  const q=H.q,chips=q?[...(H.done?[]:[['hint','Give me a hint'],['answer','Show the answer']]),...(H.done?[['answer','Explain the answer']]:[]),['others','Why not the others?'],['teach','Teach me this topic'],['similar','Try a similar one'],...(claudeAsk?[['claude','Ask Claude']]:[['online','More help online']])]:[['any','Give me a question']];
+  if('speechSynthesis'in self)chips.push(['speak','Read it aloud']);
+  const old=H.el.querySelector('input')?.value||'';
+  H.el.innerHTML=`<div class="dh"><b>Study assistant</b><button class="sec" data-help="close">Close</button></div>
+  <div class="log" aria-live="polite">${H.log.map(m=>`<div class="say ${m.me?'me':''}">${m.h}</div>`).join('')}</div>
+  <div class="df"><div class="chips">${chips.map(([k,t])=>`<button data-do="${k}">${t}</button>`).join('')}</div><form><input id="ask" aria-label="Your question" placeholder="Type a question" autocomplete="off" enterkeyhint="send"><button class="pri">Ask</button></form></div>`;
+  H.el.querySelector('input').value=old;
+  const g=H.el.querySelector('.log'),last=g.lastElementChild;g.scrollTop=H.log.length>1?last.offsetTop-g.offsetTop-14:0;
+}
+const reply=(me,h)=>{if(me)H.log.push({me:1,h:esc(me)});H.log.push({h});H.log=H.log.slice(-24);drawHelp()};
+const ONLINE=t=>`<p>These open outside the app, use data and need your own account. Check important answers with your teacher.</p><p><a target="_blank" rel="noopener" href="https://claude.ai/new?q=${encodeURIComponent(t)}">Ask Claude</a> &nbsp; <a target="_blank" rel="noopener" href="https://chatgpt.com/?q=${encodeURIComponent(t)}">Ask ChatGPT</a></p>`;
+const prompt=(q,extra='')=>q?`I am a senior high school student in Ghana preparing for the WASSCE in ${SUBJ[q.s]}. Explain this question step by step in simple English, and say why the other options are wrong.\n\n${q.q.replace(/_{3,}/g,'____')}\n${q.o.map((o,i)=>L[i]+'. '+o).join('\n')}\n\nThe correct answer is ${L[q.c]}. ${q.o[q.c]}.${extra}`:`I am a senior high school student in Ghana preparing for the WASSCE. Answer in simple English, in under 150 words: ${extra}`;
+async function viaClaude(me,text){
+  if(H.busy)return;H.busy=true;H.log.push({me:1,h:esc(me)});const m={h:'<p>Thinking…</p>'};H.log.push(m);drawHelp();
+  const put=t=>{m.h=`<p style="white-space:pre-wrap">${esc(t.replace(/\*\*|^#+ /gm,''))}</p>`;const el=H.el.querySelector('.log')?.lastElementChild;if(el)el.innerHTML=m.h};
+  try{const r=await claudeAsk(text+'\nUse plain text with no markdown.',{onText:({text})=>put(text)});put(r.text)}
+  catch(e){m.h='<p>Claude could not answer just now. The answers in the app still work.</p>';if(e?.code==='not_granted')claudeAsk=null}
+  H.busy=false;drawHelp();
+}
+function askText(t){
+  t=t.trim().slice(0,300);if(!t)return;
+  const r=lookup(t,H.q?.s||S.subj);
+  if(r.length)reply(t,`${fact(r[0].f)}${r.length>1?`<p class="soft">Also useful:</p><ul>${r.slice(1).map(({f})=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}</b></li>`).join('')}</ul>`:''}`);
+  else if(claudeAsk)viaClaude(t,prompt(null,t));
+  else reply(t,`<p>I do not have an answer to that in the app. Try fewer words, such as the name of the topic.</p>${ONLINE(prompt(null,t))}`);
+}
+H.el.addEventListener('submit',e=>{e.preventDefault();const i=H.el.querySelector('input'),t=i.value;i.value='';askText(t)});
+H.el.addEventListener('close',()=>{self.speechSynthesis?.cancel();if(view==='home'&&inside()&&!backing){backing=true;history.back()}});
+H.el.addEventListener('click',e=>{
+  if(e.target===H.el)return H.el.close();
+  const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset,q=H.q;
+  if(d.help==='close')return H.el.close();
+  if(d.try){const i=+d.try,m=H.log[+d.m];if(m?.q)reply(L[i]+'. '+m.q.o[i],`<p><b>${i===m.q.c?'Correct!':'Not this time.'}</b></p>${HELP.answer(m.q)}`);return}
+  const k=d.do;if(!k)return;
+  if(HELP[k]){reply(b.textContent,HELP[k](q));if(k==='answer')H.done=true;return}
+  if(k==='similar'||k==='any'){const s=q?.s||S.subj,n=oneFrom(s,q?.t||P(topics(s)),new Set(q?[q.q,qid(q)]:[]));if(!n)return reply(b.textContent,'<p>There are no more questions on this topic.</p>');
+    H.log.push({me:1,h:b.textContent});const at=Math.min(H.log.length,23);H.log=H.log.slice(-23);H.log.push({q:n,h:`<p class="soft">${SUBJ[s]}, ${esc(n.t)}</p><p><b>${esc(n.q)}</b></p>${n.o.map((o,i)=>`<button class="opt" data-try="${i}" data-m="${H.log.length}"><em>${L[i]}</em><span>${esc(o)}</span></button>`).join('')}`});return drawHelp()}
+  if(k==='online')return reply(b.textContent,ONLINE(prompt(q)));
+  if(k==='claude')return viaClaude(b.textContent,prompt(q));
+  if(k==='speak'){const t=[...H.el.querySelectorAll('.say:not(.me)')].at(-1)?.innerText||'';speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/_{3,}/g,' blank '));u.lang='en-GB';u.rate=.95;speechSynthesis.speak(u)}
+});
+
+/* ---------- taps ---------- */
+const ACT={
+  next(){const x=S.sess;if(x.i+1<x.qs.length){x.i++;save();render();scrollTo(0,0)}else finish()},
+  prev(){S.sess.i=Math.max(0,S.sess.i-1);save();render();scrollTo(0,0)},
+  leave(){if(S.sess.mode==='sprint')S.sess=null;save();go('home')},
+  drop(){S.sess=null;save();render()},
+  ask(){ask=true;render()},keep(){ask=false;render()},submit:finish,
+  wipe(){S={chk:S.chk,prog:S.prog,subj:S.subj,hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null};save();go('home')}
+};
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+  if(d.v!==undefined){const k=b.closest('[data-k]').dataset.k,v=+d.v;if(S.chk[k]===v)delete S.chk[k];else S.chk[k]=v;save();
+    b.parentNode.querySelectorAll('button').forEach(e=>{const on=S.chk[k]===+e.dataset.v;e.className=on?'pri':'sec';e.setAttribute('aria-pressed',on)});
+    const g=BANK[chkS].filter(x=>x[0]===chkOpen);b.closest('details').querySelector('summary .soft').textContent=`${g.filter(x=>S.chk[ck(chkS,x)]!==undefined).length} of ${g.length}`;
+    document.getElementById('chkn').textContent=chkCount(chkS);document.getElementById('chksend').innerHTML=chkSend(chkS)}
+  else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
+  else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
+  else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.papers){S.subj=d.papers;save();go('subject');document.getElementById('papers')?.scrollIntoView()}
+  else if(d.prog){const y=scrollY;S.prog=S.prog===d.prog?'':d.prog;save();render();scrollTo(0,y);app.querySelector(`[data-prog=${d.prog}]`)?.focus({preventScroll:true})}
+  else if(d.subj){S.subj=d.subj;save();go('subject')}
+  else if(d.start)start(d.start);
+  else if(d.again){S.subj=S.last.s;const m=d.again;m==='fix'&&!S.miss.some(q=>q.s===S.subj)?go('home'):start(m,S.last.topic)}
+  else if(d.topic)start('practice',topics(S.subj).find(t=>t===d.topic));
+  else if(d.jump){S.sess.i=+d.jump;save();render();scrollTo(0,0)}
+  else if(d.act)ACT[d.act]();
+  else if(d.pick){const x=S.sess,q=x.qs[x.i];x.ans[x.i]=+d.pick;
+    if(x.mode==='sprint'){x.i+1<x.qs.length?(x.i++,save(),render()):finish();return}
+    if(x.mode!=='mock')mark(q,+d.pick===q.c);
+    save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
+});
+// a topic's questions are drawn only when the teacher opens it
+app.addEventListener('toggle',e=>{const d=e.target,t=d.dataset?.group;if(!t||!d.open||view!=='check')return;
+  app.querySelectorAll('details[data-group][open]').forEach(o=>{if(o!==d)o.open=false});chkOpen=t;
+  if(!d.querySelector('[data-k]'))d.insertAdjacentHTML('beforeend',chkList(chkS,BANK[chkS].filter(x=>x[0]===t)))},true);
+if(S.sess?.mode==='sprint')S.sess=null; // a sprint cannot be paused
+if(S.sess?.end&&S.sess.end<Date.now())finish();else render();
+if('serviceWorker'in navigator&&/github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
