@@ -51,7 +51,7 @@ button,a.b{font:inherit;color:inherit;cursor:pointer;min-height:48px;border-radi
 .opt.good{background:var(--okbg)}.opt.bad{background:var(--nobg)}
 .opt small{font-weight:700}.good small{color:var(--ok)}.bad small{color:var(--no)}
 .work{background:var(--field);border-radius:10px;padding:16px;display:grid;gap:8px}.work ol{padding-left:22px}
-.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}
+.years{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}a.b{display:inline-grid;place-items:center;text-decoration:none}.years a.b{padding:8px}.topic small{display:block;font-size:14px;color:var(--soft);font-weight:400}.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px}
 .nums button{border:2px solid var(--line);background:none;font-weight:700}
 .nums .on{background:var(--lead);color:var(--onlead);border-color:var(--lead)}.nums .cur{outline:3px solid var(--red)}
 .big{font-size:64px;font-weight:700;line-height:1;letter-spacing:-.03em}
@@ -244,6 +244,328 @@ const SCI_GEN={
  'Density & Pressure':()=>{const v=R(2,20),d=R(2,12),k=R(0,1);return k?{q:`A stone has a mass of ${v*d} g and a volume of ${v} cm³. Find its density.`,a:d+' g/cm³',w:[v*d*v,d+1,d+2,v*d-v===d?d+4:v*d-v].map(x=>x+' g/cm³'),e:[`Density = mass ÷ volume = ${v*d} ÷ ${v} = ${d} g/cm³.`],tip:'If the density is more than 1 g/cm³, the stone sinks in water.'}
   :{q:`A force of ${v*d} N acts on an area of ${v} m². Calculate the pressure.`,a:d+' Pa',w:[v*d*v,d+1,d+3,v*d+v].map(x=>x+' Pa'),e:[`Pressure = force ÷ area = ${v*d} ÷ ${v} = ${d} Pa.`],tip:'1 Pa is the same as 1 N/m².'}}
 };
+const OUTLINE={
+"maths": {
+"Number Bases": "Converting between bases; adding, subtracting and multiplying in bases",
+"Modular Arithmetic": "Remainders; addition and multiplication tables; timetables and calendars",
+"Standard Form": "Fractions, decimals and approximations; significant figures; large and small numbers",
+"Indices": "Laws of indices; zero, negative and fractional powers; equations with indices",
+"Logarithms": "Logs and powers; laws of logarithms; calculations",
+"Sequences": "Linear (A.P.) and exponential (G.P.) sequences",
+"Sets": "Union, intersection and complement; Venn diagrams with two and three sets",
+"Logical Reasoning": "Simple statements; true and false; implications",
+"Surds": "Simplifying; adding and multiplying; rationalising",
+"Matrices": "Order; addition and multiplication; determinant of a 2 × 2 matrix",
+"Ratio & Sharing": "Ratio, proportion and rates; partnership; scales",
+"Percentages & Profit": "Percentage change; profit and loss; commission; tax and utility bills",
+"Discount": "Cash discount; hire purchase",
+"Simple Interest": "Simple and compound interest; depreciation; shares and dividends",
+"Variation": "Direct, inverse, joint and partial variation",
+"Algebraic Expressions": "Expansion; factorisation; change of subject; algebraic fractions",
+"Linear Equations": "Equations in one variable; word problems",
+"Simultaneous Equations": "Elimination, substitution and graph methods",
+"Quadratic Equations": "Factorisation; completing the square; formula; graphs",
+"Inequalities": "Linear inequalities; number line; regions on a graph",
+"Functions & Graphs": "Linear and quadratic graphs; reading values; gradient of a curve",
+"Polygons": "Angles on lines and in triangles; interior and exterior angles",
+"Circle Theorems": "Angles in a circle; cyclic quadrilaterals; tangents and chords",
+"Construction & Loci": "Bisecting; angles of 30°, 45°, 60°, 90°; loci",
+"Pythagoras": "Right-angled triangles; Pythagoras’ theorem",
+"Circles": "Perimeter and area; arcs, sectors and segments",
+"Volume": "Prisms, cylinders, cones, pyramids and spheres; longitude and latitude",
+"Coordinate Geometry": "Distance, midpoint and gradient; equation of a line",
+"Trigonometry": "Sine, cosine and tangent; elevation and depression; trig graphs",
+"Bearings": "Three-figure bearings; distance and direction",
+"Speed & Distance": "Speed, distance and time; travel graphs",
+"Averages (Mean)": "Mean, median and mode; frequency tables; histograms; quartiles; standard deviation",
+"Probability": "Single and combined events; “and” and “or” rules",
+"Vectors & Transformation": "Vectors in a plane; reflection, rotation, translation and enlargement"
+},
+"english": {
+"Concord": "Subject and verb agreement",
+"Tenses": "Tense forms; conditionals; irregular verbs",
+"Prepositions": "Prepositions after verbs, nouns and adjectives; phrasal verbs",
+"Question Tags": "Positive and negative tags; special tags",
+"Reported Speech": "Statements, questions and commands",
+"Opposites": "Antonyms",
+"Same Meaning": "Synonyms",
+"Idioms": "Common idioms and figurative expressions",
+"Spelling": "Commonly misspelt words",
+"Oral English": "Vowels, consonants, rhyme, stress and intonation",
+"Literary Terms": "Figures of speech; prose, drama and poetry",
+"Essay Writing": "Letters, speeches, articles, reports, stories, debates",
+"Comprehension": "Reading passages; meaning, grammar and figures of speech in context",
+"Summary": "Finding main points and writing them in your own words"
+},
+"science": {
+"Cells": "Plant and animal cells; specialised cells; levels of organisation",
+"Matter": "States of matter; mixtures, separation, solutions; rocks and minerals",
+"Atoms & Elements": "Atomic structure; periodic table; bonding; formulae and equations",
+"Acids & Bases": "Acids, bases and salts; pH; indicators; hard and soft water",
+"Metals & Alloys": "Properties and uses; rusting and its prevention",
+"Organic Compounds": "Alkanes, alkenes, alkanols; soap; petroleum",
+"Gases": "Composition of air; tests for gases; rusting",
+"Transport": "Heart, blood and circulation; movement of substances in plants; diffusion and osmosis",
+"Nutrition": "Food nutrients and tests; digestion; teeth; photosynthesis",
+"Respiration": "Breathing; aerobic and anaerobic respiration",
+"Excretion": "Skin, kidneys, lungs and liver",
+"Nervous System": "Brain, nerves, hormones and sense organs",
+"Reproduction": "Human and plant reproduction; growth and development",
+"Genetics": "Heredity; sickle cell; blood groups; sex determination",
+"Health & Disease": "Infections, causes, spread and prevention; immunity",
+"Ecology": "Food chains; cycles of matter; pollution; climate change",
+"Agriculture": "Soils, crops, fertilisers, animal production, farming systems",
+"Forces & Motion": "Forces, pressure, density, levers and machines; motion",
+"Energy": "Forms and change of energy; heat transfer; renewable energy",
+"Light & Sound": "Reflection, refraction, lenses; sound and echoes",
+"Electricity": "Circuits, Ohm’s law, household wiring; magnetism",
+"Work, Energy & Power": "Work done; power; efficiency",
+"Density & Pressure": "Density, floating and sinking; pressure",
+"Electronics": "Diodes, transistors, capacitors and simple circuits",
+"Science & Technology": "Endogenous technology; small industries; satellites and safety"
+},
+"social": {
+"Adolescence": "Self-identity; adolescent reproductive health; chastity; peer pressure",
+"Culture & Socialisation": "Our culture and national identity; socialisation",
+"Marriage & Family": "Marriage; family duties; responsible parenting",
+"Environment": "Physical environment; environmental challenges; land and water use",
+"Education & Social Change": "How education changes individuals and society",
+"Our Nation": "Independence and self-reliance; constitution and democracy; rights and duties",
+"Conflict & Peace": "Peace building; conflict resolution",
+"Leadership & Followership": "Qualities and duties of leaders and followers",
+"Ghana & the World": "UN, AU, ECOWAS and the Commonwealth; international cooperation",
+"Youth & National Development": "Role of young people; youth unemployment",
+"Science & Technology": "How science and technology help development",
+"Resources & Development": "Human and natural resources; community and sustainable development",
+"Economy & Work": "World of work; entrepreneurship; productivity; tourism",
+"Population": "Population growth; census; migration"
+},
+"emaths": {
+"Algebra & Functions": "Sets; surds; binary operations; functions; polynomials; binomial theorem; partial fractions; logs",
+"Logical Reasoning": "Statements; truth tables; valid arguments",
+"Coordinate Geometry": "Straight line; circle; parabola",
+"Sequences & Series": "A.P. and G.P.; sums; recurrence",
+"Matrices": "Operations; determinant; inverse; linear transformation",
+"Trigonometry": "Ratios of any angle; radians; identities; equations; compound angles",
+"Calculus": "Limits; differentiation; turning points; integration; area and volume",
+"Permutations & Combinations": "Arrangements and selections",
+"Statistics": "Data; mean, variance and standard deviation; rank correlation",
+"Probability": "Laws of probability; binomial distribution",
+"Vectors": "Addition; unit vectors; dot product; projection",
+"Mechanics": "Statics; forces in equilibrium; motion; Newton’s laws; momentum"
+},
+"physics": {
+"Mechanics": "Quantities and units; motion; projectiles; Newton’s laws; circular motion; work, energy and power; machines; equilibrium; fluids",
+"Matter & Heat": "Elasticity; surface tension; temperature; heat capacity; latent heat; gas laws; heat transfer",
+"Waves & Optics": "Wave properties; sound; reflection; refraction; lenses; optical instruments; spectrum",
+"Gravitational Field": "Law of gravitation; satellites; escape velocity",
+"Electricity & Magnetism": "Electric fields; capacitors; circuits; electrolysis; magnetic force; induction; a.c.",
+"Electronics": "Semiconductors; diodes; transistors; amplifiers; logic gates",
+"Modern Physics": "Models of the atom; energy levels; photoelectric effect; X-rays; radioactivity; fission and fusion",
+"Practical Physics": "Measurement; graphs; errors and precautions"
+},
+"chemistry": {
+"Atomic Structure": "Particles; isotopes; electron configuration; mass spectrometer; radioactivity",
+"Separation Techniques": "Filtration, distillation, chromatography; tests of purity",
+"Periodic Table": "Periodic trends; groups; transition metals",
+"Bonding": "Ionic, covalent, metallic; hydrogen bonds; shapes of molecules",
+"Moles & Solutions": "Formulae; equations; mole; concentration",
+"States of Matter": "Kinetic theory; gas laws; diffusion",
+"Energy Changes": "Enthalpy; bond energy; Hess’s law",
+"Acids & Salts": "pH; titration; buffers; salts; solubility product",
+"Rates & Equilibrium": "Collision theory; catalysts; Le Chatelier’s principle; equilibrium constant",
+"Redox & Electrolysis": "Oxidation numbers; cells; electrolysis; corrosion",
+"Organic Chemistry": "Hydrocarbons; alkanols; alkanoic acids; esters; benzene; polymers; biochemistry",
+"Industry & Environment": "Chemical industry; pollution; biotechnology; cement",
+"Practical Chemistry": "Volumetric analysis; tests for ions and gases"
+},
+"biology": {
+"Cells": "Cell structure; movement in and out of cells; cell division; levels of organisation",
+"Classification": "Kingdoms; naming; invertebrates and vertebrates",
+"Human Biology": "Skeleton; nutrition; transport; respiration; excretion; nerves and hormones; reproduction",
+"Plants": "Plant structure; photosynthesis; mineral nutrition; transport; reproduction; growth",
+"Microorganisms & Health": "Bacteria, viruses, fungi; vectors; disease control",
+"Ecology": "Ecosystems; food webs; energy flow; cycles; populations; conservation",
+"Genetics": "Mendel’s laws; chromosomes; blood groups; sex linkage; DNA",
+"Evolution": "Variation; natural selection; evidence; adaptation"
+},
+"accounting": {
+"Basics": "Nature and users of accounting; accounting equation; concepts and conventions",
+"Books of Account": "Source documents; journals; ledger; cash book; trial balance; errors; bank reconciliation",
+"Final Accounts": "Sole trader; accruals and prepayments; depreciation; provisions; non-profit organisations",
+"Control Accounts": "Sales and purchases ledger control accounts",
+"Incomplete Records": "Single entry; finding missing figures",
+"Manufacturing Accounts": "Prime cost; factory cost; transfer price",
+"Partnership Accounts": "Sharing profits; admission; goodwill; dissolution",
+"Company Accounts": "Shares; debentures; final accounts; ratios",
+"Departmental & Branch Accounts": "Departmental results; branch records",
+"Public Sector Accounting": "Government revenue and expenditure; funds",
+"Value Added Tax": "VAT accounts and calculation",
+"Calculations": "Capital, cost of sales, gross profit and depreciation"
+},
+"costing": {
+"Cost Terms": "Nature and purpose of cost accounting; cost classification; cost behaviour",
+"Materials & Labour": "Purchasing; store records; stock levels; valuation; wages; incentive schemes",
+"Overheads": "Allocation, apportionment and absorption",
+"Methods": "Job, batch, contract, process and service costing",
+"Marginal Costing": "Contribution; break-even; decision making",
+"Budgeting": "Cash, sales and production budgets; budgetary control",
+"Standard Costing": "Material and labour variances",
+"Cost Book-keeping": "Integrated and separate accounts; reconciliation",
+"Calculations": "Break-even point, prime cost and absorption rate"
+},
+"busmgt": {
+"Management": "Nature and process; planning; organising; directing; controlling",
+"Ownership": "Forms of business organisation; setting up a business",
+"Business & Society": "Social responsibility; ethics; environment of business",
+"Legal Environment": "Contract; agency; sale of goods; hire purchase",
+"Finance": "Sources of finance; financial institutions; stock exchange; insurance",
+"Government & the Economy": "Role of government; taxation; privatisation",
+"International Trade": "Trade; balance of payments; economic integration; globalisation",
+"People & Marketing": "Human resources; marketing; production; purchasing and supply",
+"Information Technology": "Management information systems; communication",
+"Entrepreneurship": "Small businesses; business plan"
+},
+"economics": {
+"Basic Concepts": "Scarcity and choice; economic systems; factors of production; tools of analysis",
+"Demand & Supply": "Demand; supply; elasticity; price determination; price control",
+"Consumer Behaviour": "Utility; equilibrium of the consumer",
+"Production & Markets": "Production; costs and revenue; market structures",
+"Business Organisations": "Types of firms; public enterprises; privatisation",
+"Population & Labour": "Population theories; labour market; trade unions; unemployment",
+"Agriculture & Industry": "Role in development; problems; industrial location",
+"National Income": "GDP; measurement; uses and problems",
+"Money & Trade": "Money; inflation; banks; public finance; international trade; balance of payments",
+"Economic Development": "Growth and development; planning; economic integration; ECOWAS",
+"Calculations": "Elasticity and average cost"
+},
+"government": {
+"Concepts": "Meaning and scope; power, authority, legitimacy, sovereignty; rule of law",
+"Systems": "Constitutions; organs of government; federal and unitary; presidential and parliamentary; elections",
+"Political Parties & Groups": "Parties; pressure groups; public opinion; mass media",
+"Public Administration": "Civil service; public corporations; local government",
+"Citizenship": "Rights, duties and how citizenship is gained",
+"Pre-Colonial & Colonial Rule": "Traditional systems; British and French colonial policy",
+"Ghana’s Politics": "Nationalism; constitutions from 1916 to 1992; republics; military rule",
+"World Bodies": "Foreign policy; UN, AU, ECOWAS, Commonwealth"
+},
+"geography": {
+"Maps & Weather": "Map reading; scale; contours; weather instruments; time and longitude",
+"Statistical Geography": "Graphs, charts and statistical maps",
+"Surveying & GIS": "Chain and compass surveying; GIS and remote sensing",
+"Physical Geography": "Earth structure; rocks; landforms; rivers; climate; vegetation; soils; hazards",
+"Human & Economic Geography": "Population; settlement; agriculture; mining; industry; transport; trade",
+"Ghana & Africa": "Location, relief, climate, population and economy of Ghana; Africa"
+},
+"history": {
+"African History & Pre-history": "Sources of history; Egypt; Nubia; Axum; Stone Age and Iron Age",
+"Early States": "Western Sudan empires; forest and coastal states; Christianity and Islam",
+"Peopling of Ghana": "Origins, migrations and societies up to 1500",
+"Contact with Europe": "European arrival; slave trade; colonial rule up to 1900",
+"Colonial Ghana": "Social and economic change from 1900; cocoa; education; world wars",
+"Road to Independence": "Nationalism, 1948 to 1957; the First Republic",
+"Post-Independence Ghana": "Governments and coups up to 1991",
+"Ghana in the World": "Commonwealth, UN, OAU and ECOWAS"
+},
+"literature": {
+"Figures of Speech": "Metaphor, irony, symbolism and other devices",
+"Drama": "Dramatic terms; African and non-African drama; Shakespeare",
+"Poetry & Prose": "Forms of poetry; narrative technique; character, theme and setting",
+"Unseen Prose & Poetry": "Reading and answering on passages you have not seen",
+"Set Books": "African and non-African prose, drama and poetry chosen by WAEC. The list changes, so check with your teacher"
+},
+"crs": {
+"Old Testament": "Creation; leadership; Saul, David and Solomon; Elijah; reforms; Ezra and Nehemiah; Amos; Hosea; Isaiah",
+"New Testament": "Birth, ministry, miracles, trials and resurrection of Jesus; early Church; Paul’s journeys",
+"Epistles": "James and 1 Peter: faith and works; good citizenship; Christian living"
+},
+"irs": {
+"History of Islam": "Arabia before Islam; life of the Prophet (S.A.W.); the rightly guided Caliphs; Islam in West Africa",
+"Qur’an & Hadith": "Revelation and preservation; selected surahs; collection of Hadith; selected Hadith",
+"Worship": "Tawhid; articles of faith; five pillars",
+"Moral Lessons": "Teachings on honesty, parents, neighbours and good character",
+"Family & Law": "Sources of Shari’ah; marriage; divorce; inheritance",
+"Islamic Civilisation": "Learning, science and Muslim scholars"
+},
+"agric": {
+"Farm Basics": "Importance and problems of agriculture; land tenure; government and NGOs",
+"Soil & Crops": "Soils; fertilisers; propagation; crop production; pests and diseases; weeds",
+"Farm Machinery": "Tools; tractor; farm power; irrigation and drainage",
+"Forestry & Fisheries": "Forest management; fish farming",
+"Animals": "Breeds; anatomy; reproduction; feeding; health; management systems",
+"Farm Business": "Farm records; budgeting; marketing; credit; extension"
+},
+"ict": {
+"Computer Basics": "History; hardware; storage; data and information; number systems",
+"Software": "Operating systems; word processing; spreadsheets; databases; presentations; publishing",
+"Internet & Networks": "Networks; internet; e-mail; web design; security; ethics",
+"Programming": "Algorithms; flowcharts; programming; system development"
+},
+"living": {
+"Home & Family": "Management process; goals, values, standards; resources; decision making; budgeting",
+"Housing & Safety": "Choosing a home; furnishing; cleaning; safety and first aid",
+"Child & Consumer": "Pregnancy; child care and development; consumer education",
+"Family Relationships": "Family life cycle; marriage; adolescence; ageing; family crises",
+"Entrepreneurship": "Small home-based businesses"
+},
+"foods": {
+"Nutrients": "Functions, sources and deficiency of nutrients; digestion",
+"Food Commodities": "Cereals, roots, legumes, vegetables, fruits, meat, fish, eggs, milk, fats",
+"Kitchen & Equipment": "Kitchen planning; tools; fuels; safety",
+"Meals & Hygiene": "Meal planning; special diets; table setting; food hygiene",
+"Cooking & Preservation": "Cooking methods; flour mixtures; preservation; storage; packaging",
+"Food Business": "Catering; recipe development; costing"
+},
+"gka": {
+"Elements & Principles": "Elements and principles of design; colour; drawing; lettering",
+"Ghanaian Art": "Symbols; festivals; crafts and centres; museums and heritage",
+"Materials & Art History": "Prehistoric to modern art; African art; sculpture; painting; tools and materials",
+"Art Appreciation": "Describing, analysing and judging works of art",
+"Art & Entrepreneurship": "Portfolio; exhibition; careers in art"
+},
+"techdraw": {
+"Instruments & Lines": "Drawing materials; types of line; lettering; dimensioning; scales",
+"Geometry": "Angles; triangles; polygons; circles; tangents; loci; conic sections",
+"Views": "Isometric and oblique; orthographic projection; sections; developments; intersections",
+"Building Drawing": "Plans, elevations and details of simple buildings",
+"Mechanical Drawing": "Screw threads, fasteners and assembly drawings",
+"Computer-Aided Drawing": "Basic CAD tools"
+}
+};
+// Past papers stay on WAEC's own free site. [WAEC page for the subject, school-candidate papers by year]
+const WAEC='https://waeconline.org.ng/e-learning/';
+const PAPERS={
+ maths:['Mathematics/mathsmain.html','2023:maths240mc 2022:maths235mc 2021:maths233mc 2020:maths231mc 2019:maths228mc 2018:maths227mc 2017:maths226mc 2016:maths225mc 2015:maths224mc 2014:maths223mc 2013:maths222mc 2012:maths221mc 2011:maths220mc 2010:maths219mc 2009:maths218mc 2008:maths217mc'],
+ english:['English/Englmain.html','2023:Engl240mc 2022:Engl255mc 2021:Engl232Mc 2020:Engl230mc 2019:Engl228mc 2018:Engl227mc 2017:Engl226mc 2016:Engl225mc 2015:Engl224mc 2014:Engl223mc 2013:Engl122mc 2012:Engl121mc 2011:Engl120mc 2010:Engl119mc 2009:Engl218mc 2008:Engl117mc'],
+ physics:['Physics/physmain.html','2023:Phys240mc 2021:Phys231mc 2020:Phys230mc 2019:phys228mc 2018:Phys227mc 2017:Phys226mc 2016:Phys225mc 2015:Phys224mc 2014:Phys223mc 2013:Phys222mc 2012:Phys221mc 2011:Phys220mc 2010:Phys219mc 2009:Phys218mc 2008:Phys217mc'],
+ chemistry:['Chemistry/chemmain.html','2023:chem240mc 2022:chem235mc 2020:chem230mc 2019:chem228mc 2018:chem227mc 2017:chem226mc 2016:chem225mc 2015:chem324mc 2014:chem223mc 2013:chem222mc 2012:chem221mc 2011:chem220mc 2010:chem219mc 2008:chem217mc'],
+ biology:['Biology/Biomain.html','2023:Bio240mc 2022:Bio255mc 2019:bio229mc 2018:Bio227mc 2017:Bio226mc 2016:Bio225mc 2015:Bio224mc 2014:Bio223mc 2013:Bio222mc 2012:Bio221mc 2011:Bio220mc 2010:Bio219mc 2009:Bio218mc 2008:Bio217Mc'],
+ 
+ emaths:['Further/Furthmain.html','2022:furth235mc 2019:furth228mc 2018:furth227mc 2017:furth226mc 2016:furth225mc 2015:furth224mc 2014:furth223mc 2013:furth222mc 2011:furth220mc 2009:furth218mc'],
+ accounting:['Financial/FAmain.html','2023:FA240mc 2022:FA235mc 2017:FA226mc 2016:FA225Mc 2015:FA224Mc 2014:FA223Mc 2013:FA222Mc 2012:FA221Mc 2011:FA220Mc 2010:FA219Mc 2009:FA118Mc 2008:FA217Mc'],
+ economics:['Economics/econsmain.html','2023:econs240mc 2020:econs230mc 2019:econs228mc 2018:econs227mc 2017:econs226mc 2016:econs225mc 2015:econs224mc 2013:econs222mc 2012:econs221mc 2011:econs220mc 2010:econs219mc 2009:econs218mc 2008:econs217mc'],
+ government:['Government/Govtmain.html','2023:Govt240mc 2022:Govt235mc 2021:Govt233mc 2020:Govt230mc 2018:Govt227mc 2017:Govt226mc 2016:Govt225mc 2015:Govt224mc 2014:Govt223mc 2013:Govt222mc 2012:Govt221mc 2011:Govt220mc 2010:Govt219mc 2009:Govt218mc 2008:Govt217mc'],
+ geography:['Geography/Geomain.html','2021:Geo231mc 2020:Geo230mc 2018:Geo227mc 2017:Geo226mc 2016:Geo225mc 2015:Geo224mc 2014:Geo223mc 2013:Geo222mc 2012:Geo221mc 2011:Geo220mc 2010:Geo219mc 2009:Geo218mc 2008:Geo217mc'],
+ history:['History/histmain.html','2022:Hist235mc 2021:hist233mc 2020:Hist230mc 2017:Hist226mc 2016:Hist225mc 2015:Hist224mc 2014:Hist223mc 2012:hist221mc 2010:Hist219mc 2009:Hist218mc 2008:Hist217mc'],
+ literature:['Literature/litEmain.html','2023:litE240mc 2022:litE255mc 2020:litE230mc 2019:litE228mc 2018:litE227mc 2017:litE226mc 2016:litE225mc 2015:litE224mc 2014:litE223mc 2013:litE222mc 2012:litE221mc 2011:litE220mc 2010:litE219mc 2009:litE218mc 2008:litE217mc'],
+ crs:['CRK/CRSmain.html','2021:CRS230mc 2019:CRS228mc 2018:CRS227mc 2017:CRS226mc 2016:CRS225mc 2015:CRS224mc 2014:CRS223mc 2012:CRS221mc 2010:CRS219mc 2009:CRS218mc 2008:CRS217mc'],
+ irs:['Islamic/IRKmain.html','2023:IRK240mc 2020:IRK230mc 2019:IRK228mc 2018:IRK227mc 2017:IRK226mc 2016:IRK225mc 2015:IRK224mc 2014:IRK223mc 2013:IRK222mc 2012:IRK221mc 2011:IRK220mc 2010:IRK219mc 2009:IRK218mc 2008:IRK217mc'],
+ agric:['Agriculture/Agricmain.html','2022:Agric235mc 2021:Agric230mc 2018:Agric227mc 2017:Agric226mc 2016:Agric225mc 2015:Agric224mc 2014:Agric223mc 2013:Agric222mc 2011:Agric220mc 2010:Agric219mc 2009:Agric218mc 2008:Agric217mc'],
+ ict:['Computer/Compmain.html','2023:Comp340mc 2022:Comp235mc 2021:Comp230mc 2019:Comp228mc 2018:Comp227mc 2017:Comp226mc 2016:Comp225mc 2015:Comp224mc 2014:Comp223mc'],
+ living:['Home/Homemain.html','2023:Home240mc 2021:Home233mc 2020:Home230mc 2019:Home228mc 2017:Home226mc 2016:Home225mc 2015:Home224mc 2014:Home223mc 2013:Home222mc 2012:Home221mc 2011:Home220mc 2010:Home219mc 2009:Home218mc'],
+ foods:['Food/foodsmain.html','2023:Foods240mc 2022:Foods235mc 2021:Foods230mc 2020:Food231mc 2019:Foods229mc 2017:Foods226mc 2016:Foods225mc 2015:Foods224mc 2014:foods223Mc 2013:foods222Mc 2011:foods220Mc 2010:foods219Mc 2009:foods218Mc 2008:foods217mc'],
+ gka:['Visual/VArtmain.html','2023:vart240mc 2022:vart235mc 2019:vart228mc 2016:vart225mc 2015:vart224mc 2013:vart222mc 2012:vart221mc 2011:vart220mc 2010:vart219mc 2009:vart118mc 2008:vart117mc'],
+ techdraw:['Technical/TDmain.html','2023:Td240mc 2021:Td233mc 2020:Td230mc 2019:Td228mc 2018:Td227mc 2017:Td226mc 2016:Td225mc 2015:Td224mc 2014:Td223mc 2013:Td222Mc 2012:Td221Mc 2011:Td220Mc 2010:Td219mc 2009:Td218mc 2008:Td217mc']};
+const GHREPORT='https://waecgh.org/chief-examiners-report/';
+const ALIAS={emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
+function papers(s){
+  const[p,y]=PAPERS[s]||[],a=(u,t)=>`<a class="b sec" target="_blank" rel="noopener" href="${u}">${t}</a>`;
+  return`<h2 style="margin-top:14px">Past papers by year</h2>
+    ${y?`<div class="years">${y.split(' ').map(x=>{const[n,f]=x.split(':');return a(WAEC+p.split('/')[0]+'/'+f+'.html',n)}).join('')}</div>
+    <p class="soft">Each year opens on WAEC’s own free site and needs data. Tap the question numbers there to read each question and the examiners’ comments. Most are theory papers from WAEC Nigeria, so some questions differ from Ghana’s.${ALIAS[s]?` WAEC calls this subject ${ALIAS[s]} there.`:''}</p>`
+    :'<p class="soft">WAEC’s free past-paper site has no page for this subject. Use the Ghana examiners’ reports.</p>'}
+    <div class="row">${a(GHREPORT,'WAEC Ghana examiners’ reports')}</div>`;
+}
 const EBANK={
 social:[
 ["Our Nation", "On which date did Ghana gain independence?", "6 March 1957", "1 July 1960", "24 February 1966", "4 August 1947", "Ghana became independent on 6 March 1957 and a republic on 1 July 1960."],
@@ -1202,7 +1524,7 @@ home(){
     <p class="soft">Practice questions written for WASSCE students. Not an official WAEC app.</p>
   </div>`},
 subject(){
-  const s=S.subj,n=S.miss.filter(q=>q.s===s).length;
+  const s=S.subj,has=topics(s),n=S.miss.filter(q=>q.s===s).length;
   const weak=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]>=3&&t[2]/t[1]<.7).sort((a,b)=>a[2]/a[1]-b[2]/b[1]).slice(0,3);
   return`<div class="field"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>${SUBJ[s]}</h1><button class="sec" data-go="home">Home</button></div><p>${CORE.includes(s)?'Core subject':'Elective'}</p></div></div>
   <div class="wrap col">
@@ -1212,9 +1534,10 @@ subject(){
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-start="fix" ${n?'':'disabled style="opacity:.55"'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
     </div>
-    ${weak.length?`<h2 style="margin-top:14px">Work on these</h2><div>${weak.map(topicRow).join('')}</div>`:''}
-    <h2 style="margin-top:14px">Choose a topic</h2>
-    <div>${topics(s).map(t=>topicRow([t,...rec(s,t)])).join('')}</div>
+    ${weak.length?`<h2 style="margin-top:14px">Work on these</h2><div>${weak.map(t=>topicRow(t)).join('')}</div>`:''}
+    ${papers(s)}
+    <div style="margin-top:14px"><h2>Topics</h2><p class="soft">Follows the WASSCE syllabus. Tap a topic to practise it.</p></div>
+    <div>${Object.entries(OUTLINE[s]).map(([t,sub])=>topicRow([t,...rec(s,t)],!has.includes(t),sub)).join('')}</div>
   </div>`},
 quiz(){
   const x=S.sess;if(!x)return V.home();
@@ -1264,8 +1587,8 @@ progress(){
   </div>`}
 };
 const chip=id=>`<button data-subj="${id}">${SUBJ[id]}</button>`;
-function topicRow([t,n,ok],plain){
-  const p=n?Math.round(ok/n*100):0,inner=`<span>${esc(t)}</span><span class="soft">${n?`${ok} of ${n}`:'New'}</span>${n?`<span class="bar"><u style="width:${p}%"></u></span>`:''}`;
+function topicRow([t,n,ok],plain,sub){
+  const p=n?Math.round(ok/n*100):0,inner=`<span>${esc(t)}${sub?`<small>${esc(sub)}</small>`:''}</span><span class="soft">${n?`${ok} of ${n}`:sub===undefined||!plain?'New':'Coming later'}</span>${n?`<span class="bar"><u style="width:${p}%"></u></span>`:''}`;
   return plain?`<div class="topic">${inner}</div>`:`<button class="topic" data-topic="${esc(t)}">${inner}</button>`;
 }
 function render(){
