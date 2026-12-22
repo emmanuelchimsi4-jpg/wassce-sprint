@@ -26,9 +26,13 @@ const PAPERS={
  building:['Building/Buildmain.html','2023:Build240mc 2021:build233mc 2019:Build228mc 2018:Build227mc 2017:Build226mc 2016:Build225mc 2015:Build224mc','5,5,5,5,5,5,5'],
  wood:['Wood/woodmain.html','2023:wood240mc 2021:wood233mc 2020:wood230mc 2018:wood227mc 2017:wood226mc 2016:wood225mc 2015:wood224mc','3,4,3,3,3,3,3'],
  metal:['Metal/metalmain.html','2023:Metal240mc 2021:Metal233mc 2020:Metal230mc 2018:Metal227mc 2017:Metal226mc 2015:Metal224mc','5,5,5,5,5,5'],
- clothing:['Clothing/Clothmain.html','2023:Cloth240mc 2022:Cloth235mc 2021:Cloth233mc 2020:Cloth230mc 2019:Cloth228mc 2017:Cloth226mc 2016:Cloth225mc 2015:Cloth224mc','6,6,6,6,6,6,6,6']};
+ clothing:['Clothing/Clothmain.html','2023:Cloth240mc 2022:Cloth235mc 2021:Cloth233mc 2020:Cloth230mc 2019:Cloth228mc 2017:Cloth226mc 2016:Cloth225mc 2015:Cloth224mc','6,6,6,6,6,6,6,6'],
+ elec:['Applied/Applmain.html','2021:Appl230mc 2019:Appl228mc 2018:Appl227mc 2017:Appl226mc 2016:Appl225mc 2015:Appl224mc','7,7,7,7,7,7'],
+ electron:['Electronics/electmain.html','2023:Elect240mc 2022:Elect235mc 2021:Elect233mc 2019:Elect228mc 2017:Elect226mc 2016:Elect225mc 2015:Elect224mc','7,7,7,7,6,6,7'],
+ auto:['Auto/Automain.html','2023:Auto240mc 2020:Auto230mc 2018:Auto227mc 2017:Auto226mc 2016:Auto225mc','5,5,4,5,5'],
+ animal:['AHusbandry/AHusbandrymain.html','2023:AHusbandry240mc 2022:AHusbandry235mc 2021:AHusbandry230mc 2018:AHusbandry227mc 2017:AHusbandry226mc 2016:AHusbandry225mc 2015:AHusbandry224mc','6,6,6,6,6,6,6']};
 const GHREPORT='https://waecgh.org/chief-examiners-report/';
-const ALIAS={emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
+const ALIAS={elec:'Basic Electricity',electron:'Basic Electronics',emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
 // WAEC's pages open inside the app's reader on the live site. Where another site cannot be shown in the page, the year is a plain link.
 const READER=/github\.io$|^localhost$/.test(location.hostname);
 const paperList=s=>{const[p,y,q]=PAPERS[s],dir=WAEC+p.split('/')[0]+'/',c=q.split(',');return y.split(' ').map((x,i)=>{const[year,f]=x.split(':'),m=c[i].match(/^(?:(.+)\*)?(\d+)(o?)$/);return{year,n:+m[2],old:!!m[3],main:dir+f+'.html',at:k=>k?dir+(m[1]||f.replace(/c$/,'q'))+k+'.html':dir+f+'.html'}})};

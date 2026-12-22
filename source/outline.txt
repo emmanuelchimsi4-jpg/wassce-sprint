@@ -331,3 +331,60 @@ Clothing Design|Elements and principles of design; figure types
 Care of Clothes|Laundry; stains; care labels; repair and storage
 Fabric Craft|Patchwork, appliqué, embroidery, crochet and macramé
 Consumer & Business|Shopping; consumer rights; small business; fashion shows
+#elec
+Direct Current Circuits|Conductors and insulators; resistors and colour code; Ohm’s and Kirchhoff’s laws; power and energy
+Magnetism & Capacitors|Magnets; electromagnetism; induction; capacitors
+Measuring Instruments|Moving-coil, moving-iron and digital meters; shunts and multipliers
+A.C. Circuits|Waveforms; r.m.s. and peak values; reactance; power factor; resonance
+Transformers|Construction; turns ratio; losses; cooling
+Electrical Machines|D.C. generators and motors; a.c. motors; alternators; starters
+Power Supply|Cells and batteries; rectifiers, filters and regulators; generating stations
+Wiring & Safety|Cables; protective devices; earthing; testing; regulations; workshop safety
+Semiconductors & Logic|Diodes; transistors; other devices; binary numbers and logic gates
+Communication|Electromagnetic waves; AM and FM; amplifiers
+#electron
+Circuit Analysis|Current; Ohm’s law; components and colour code; series and parallel; a.c. circuits
+Electron Emission & Instruments|Types of emission; cathode ray tube; multimeter and oscilloscope
+Semiconductors & Diodes|Doping; p-type and n-type; p–n junction; types of diode
+Transistors & Other Devices|Bipolar and field effect transistors; thyristor, triac and thermistor; integrated circuits
+Amplifiers|Voltage and power amplifiers; classes; feedback; operational amplifiers
+Power Supply|Batteries; rectification; smoothing; regulation
+Oscillators & Multivibrators|Feedback; Hartley, Colpitts and phase-shift; astable, monostable and bistable
+Digital Basics|Number systems; logic gates; truth tables
+Communication Systems|Modulation; radio transmitters and receivers; fibre optics and satellites
+Transducers & Control|Microphones, loudspeakers and sensors; open-loop and closed-loop control; electromagnetic devices
+#auto
+Workshop Safety & Tools|Safety rules; fire extinguishers; hand tools; measuring instruments; jacks
+Vehicle Layout|Main parts; front-wheel, rear-wheel and four-wheel drive
+Engine|Two-stroke and four-stroke cycles; petrol and diesel engines; valves; firing order
+Fuel & Exhaust Systems|Carburettor; fuel injection; diesel supply; silencers
+Lubrication & Cooling|Oil pumps, filters and grades; water and air cooling; thermostat
+Transmission|Clutch; gearbox; propeller shaft; rear axle and differential
+Wheels, Steering & Suspension|Tyres; balancing; steering geometry; springs and shock absorbers
+Brakes|Drum and disc brakes; hydraulic system; handbrake; faults
+Electrical & Electronics|Battery; ignition; starting; charging; lighting; electronic control
+Air Conditioning & Safe Driving|Parts of the air conditioner; Highway Code; road signs; causes of accidents
+#animal
+Introduction & Breeds|Importance; classes of farm animals; breeds; problems of production
+Anatomy & Physiology|Digestion; reproduction; circulation; other body systems
+Animal Nutrition|Feedstuffs; rations; feeding; storage of feed
+Animal Health|Signs of health; diseases; parasites; control
+Genetics & Improvement|Heredity; selection; crossbreeding; artificial insemination
+Environment & Housing|Effects of climate; reducing stress; housing
+Poultry|Systems; brooding; incubation; management; marketing
+Pigs & Pets|Breeds; farrowing; management; care of pets
+Ruminants|Sheep, goats, beef cattle and dairy cattle
+Pasture & Range|Forage crops; establishing pasture; hay and silage
+Non-Traditional Animals|Rabbits, grasscutters and snails; starting an enterprise
+#crop
+Factors in Crop Production|Climate; soil; living factors; types of crops
+Breeding & Planting Materials|Improving crops; good seed; seed dormancy
+Cereals & Legumes|Maize, rice, sorghum and millet; cowpea, groundnut and soya bean
+Roots & Tubers|Cassava, yam, cocoyam and sweet potato
+Industrial Crops|Cotton and sugarcane
+Tree Crops|Cocoa, cashew, coconut and oil palm
+Fruit Crops|Citrus, mango, pineapple, banana and others
+Vegetables|Nursery; beds; tomato, onion, cabbage and carrot; cropping patterns
+Pests, Diseases & Weeds|Common pests and diseases; weed control; safe use of chemicals
+Ornamentals & Landscaping|House plants; lawns; hedges; design principles
+Harvesting & Marketing|Maturity; storage; grading; quality; farm enterprises

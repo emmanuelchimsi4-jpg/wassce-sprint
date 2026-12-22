@@ -1,0 +1,90 @@
+#elec
+=Direct Current Circuits|A 12 V battery supplies a 4 Ω resistor in series with two 6 Ω resistors that are in parallel.
+a|Calculate the total resistance.|Parallel part = (6 × 6) ÷ 12 = 3 Ω @2|Total = 4 + 3 = 7 Ω @1
+b|Calculate the current from the battery, to two decimal places.|12 ÷ 7 = 1.71 A @2
+c|Calculate the voltage across the 4 Ω resistor.|1.71 × 4 = 6.84 V (6.86 V without rounding) @2
+d|State Kirchhoff’s two laws.|The sum of currents entering a junction equals the sum leaving it @1|In a closed loop, the sum of the e.m.f.s equals the sum of the voltage drops @1
+=Transformers|A single-phase transformer has 800 primary turns and 100 secondary turns. The primary is connected to 240 V and the load current is 16 A.
+a|Calculate the secondary voltage.|240 × 100 ÷ 800 = 30 V @2
+b|Calculate the primary current, ignoring losses.|16 × 100 ÷ 800 = 2 A @2
+c|State two losses in a transformer and how each is reduced.|Copper loss: use thick wire @2|Eddy current loss: use a laminated core @2
+d|Is this a step-up or step-down transformer? Give a reason.|Step-down, because the secondary voltage is lower @2
+=Wiring & Safety|This question is about domestic wiring.
+a|State the function of a fuse, a switch and the earth wire.|Fuse: melts and cuts off the supply when too much current flows @1|Switch: opens and closes the circuit in the live wire @1|Earth wire: carries fault current to the ground to prevent shock @1
+b|Name three tests done on a new installation.|Continuity test @1|Insulation resistance test @1|Polarity test (or earth test) @1
+c|State four safety rules when working on electrical installations.|Switch off and lock the supply @1|Test that the circuit is dead @1|Use insulated tools and wear dry shoes @1|Do not overload sockets or join wires badly @1
+=Electrical Machines|This question is about d.c. machines.
+a|State the function of the field coils, armature, commutator and brushes.|Field coils: make the magnetic field @1|Armature: carries the conductors that turn in the field @1|Commutator: keeps the current in the right direction @1|Brushes: carry current to or from the commutator @1
+b|Name three types of d.c. motor and one use of each.|Series: cranes or trains @1|Shunt: lathes or fans @1|Compound: presses or lifts @1
+c|State two reasons why a motor may fail to start.|No supply or a blown fuse @1|Worn brushes, an open winding or an overload @1
+#electron
+=Semiconductors & Diodes|This question is about semiconductors.
+a|What is a semiconductor? Give two examples.|A material whose conductivity is between that of a conductor and an insulator @1|Silicon and germanium @1
+b|Explain how p-type and n-type materials are made.|p-type: add an element with three valence electrons, such as boron, to give holes @2|n-type: add an element with five valence electrons, such as phosphorus, to give free electrons @2
+c|Describe what happens in forward bias and reverse bias.|Forward bias: the barrier becomes narrow and current flows @1|Reverse bias: the barrier becomes wide and almost no current flows @1
+d|Name two special diodes and one use of each.|Zener diode: keeps a voltage steady @1|LED: gives light as an indicator @1
+=Power Supply|You are to build a 9 V d.c. supply from the 230 V mains.
+a|Name the four stages in order and give the function of each.|Transformer: reduces the voltage @1|Rectifier: changes a.c. to pulsating d.c. @1|Filter: smooths the d.c. @1|Regulator: keeps the output steady @1
+b|State two advantages of a bridge rectifier over a half-wave rectifier.|It uses both halves of the cycle @1|The output is smoother and higher on average @1
+c|State three safety steps when testing the supply.|Check the connections before switching on @1|Keep one hand away and do not touch live parts @1|Discharge the capacitor before touching the circuit @1
+=Digital Basics|This question is about number systems and logic.
+a|Convert 45 to binary.|32 + 8 + 4 + 1 @1|101101 @1
+b|Convert 11011 to base ten.|16 + 8 + 0 + 2 + 1 = 27 @2
+c|Write the truth table of a two-input NAND gate.|Inputs 00 and 01 give 1 @1|Input 10 gives 1 @1|Input 11 gives 0 @1
+d|State one use of logic gates.|In computers, calculators, alarms or traffic light control @1
+=Amplifiers|This question is about amplifiers.
+a|What is an amplifier?|A circuit that increases the strength of a signal @1|using energy from a d.c. supply @1
+b|Compare class A and class B amplifiers in two ways.|Class A conducts for the whole cycle and class B for half of it @1|Class A has low distortion but low efficiency, and class B is more efficient @1
+c|State three effects of negative feedback.|The gain is reduced @1|Distortion and noise are reduced @1|Bandwidth and stability are increased @1
+d|An amplifier gives 5 V output for 20 mV input. Find the voltage gain.|5,000 mV ÷ 20 mV = 250 @2
+#auto
+=Engine|This question is about the four-stroke petrol engine.
+a|Describe what happens in each stroke.|Induction: the inlet valve opens and the piston moves down, drawing in petrol and air @2|Compression: both valves are closed and the piston moves up @1|Power: the spark ignites the mixture and the piston is pushed down @2|Exhaust: the exhaust valve opens and the piston pushes out burnt gas @1
+b|State three differences between petrol and diesel engines.|Petrol engines use spark plugs and diesel engines use heat of compression @1|Diesel engines have a higher compression ratio @1|Diesel engines take in only air on the induction stroke, but most petrol engines take in a mixture @1
+c|State two causes of low compression.|Worn piston rings or cylinder @1|Burnt valves or a blown head gasket @1
+=Brakes|This question is about the hydraulic brake system.
+a|Name four main parts.|Brake pedal @1|Master cylinder @1|Pipes and hoses with brake fluid @1|Wheel cylinders or calipers @1
+b|Describe how to bleed the brakes.|Fill the master cylinder with the correct fluid @1|Put a tube from the bleed screw into a jar of fluid @1|Press the pedal, open the screw, close it, then release the pedal @1|Repeat until no air bubbles show, and top up the fluid @1
+c|State two causes of a spongy pedal or brake failure.|Air in the system @1|Leaking fluid or worn cylinder seals @1
+=Lubrication & Cooling|This question is about engine cooling.
+a|State the function of the radiator, water pump, fan and thermostat.|Radiator: gives heat from the water to the air @1|Water pump: moves the water round the engine @1|Fan: pulls air through the radiator @1|Thermostat: controls the flow to keep the right temperature @1
+b|State four causes of overheating.|Low water level or a leak @1|A broken or loose fan belt @1|A blocked radiator @1|A faulty thermostat or low engine oil @1
+c|What should a driver do when the engine overheats?|Stop safely and switch off the engine @1|Let it cool before opening the radiator cap, then add water slowly @1
+=Electrical & Electronics|This question is about the battery.
+a|State four ways to care for a lead-acid battery.|Keep the electrolyte above the plates with distilled water @1|Keep the terminals clean and greased @1|Hold it firmly in its place @1|Do not leave it discharged @1
+b|State three safety rules when charging a battery.|Charge in a place with good air flow @1|Keep flames and sparks away because hydrogen is given off @1|Wear goggles and gloves because of the acid @1
+c|Give three reasons why a starter motor may not turn the engine.|A flat battery @1|Loose or dirty terminals @1|A faulty solenoid or starter motor @1
+#animal
+=Poultry|This question is about raising broilers.
+a|State four things to do before day-old chicks arrive.|Clean and disinfect the brooder house @1|Spread dry litter @1|Set the heat source and warm the house @1|Put in feeders and drinkers with clean water @1
+b|State four management practices during brooding.|Keep the correct temperature @1|Give starter feed and clean water all the time @1|Vaccinate at the correct ages @1|Keep the litter dry and remove dead or sick birds @1
+c|A farmer buys 200 chicks and 188 are alive at sale. Find the percentage mortality.|12 birds died @1|12 ÷ 200 × 100 = 6% @1
+=Animal Health|This question is about diseases and parasites.
+a|State four signs of ill health in farm animals.|Loss of appetite @1|Dull eyes and rough coat @1|Diarrhoea or discharge @1|High temperature or fast breathing @1
+b|Explain four ways to prevent disease on a farm.|Vaccinate animals @1|Keep pens clean and dry @1|Isolate sick and new animals @1|Give good feed and clean water @1
+c|Name one endoparasite and one ectoparasite, with one effect of each.|Tapeworm or roundworm: takes food and causes weight loss @1|Tick: sucks blood and spreads disease @1
+=Ruminants|This question is about sheep and goats.
+a|State three differences between sheep and goats.|The tail of a goat usually points up and that of a sheep hangs down @1|A goat browses on leaves and a sheep grazes grass @1|A male goat often has a beard and a strong smell @1
+b|Describe the care of a ewe and lamb at lambing.|Put the ewe in a clean, dry pen before birth @1|Clean the lamb’s nose and mouth @1|Disinfect the navel @1|Make sure the lamb takes colostrum early @1
+c|State three reasons for castration.|To prevent unwanted mating @1|To make animals calm @1|To improve growth and the taste of meat @1
+=Animal Nutrition|This question is about feeding farm animals.
+a|Name the main nutrients and one source of each.|Carbohydrate: maize or cassava @1|Protein: fish meal or soya bean meal @1|Fat: palm oil or oil cakes @1|Minerals and vitamins: oyster shell and green leaves @1
+b|Distinguish between roughages and concentrates.|Roughages are high in fibre and low in energy, such as hay @1|Concentrates are low in fibre and high in energy or protein, such as maize @1
+c|State three factors that affect the amount of feed an animal eats.|Its age and size @1|Its purpose, such as milk or eggs @1|The weather or its health @1
+#crop
+=Tree Crops|This question is about cocoa.
+a|Describe how cocoa is processed after harvest.|Break the pods and remove the beans @1|Ferment the beans in heaps or boxes covered with leaves for 6 to 7 days, turning them @2|Dry them in the sun on raised mats, stirring often @1|Remove bad beans and store in clean, dry sacks @1
+b|State three reasons for fermenting cocoa beans.|To develop the chocolate flavour @1|To kill the germ so that the bean does not sprout @1|To remove the pulp @1
+c|Name two pests or diseases of cocoa and the control of each.|Black pod: remove infected pods and spray fungicide @1|Capsids: spray recommended insecticide @1
+=Vegetables|This question is about tomato production.
+a|Describe how to raise tomato seedlings in a nursery.|Prepare a fine, raised bed with manure @1|Sow seeds thinly in drills and cover lightly @1|Mulch and water, and give shade @1|Thin or prick out, then harden off before transplanting @1
+b|State four cultural practices after transplanting.|Watering @1|Weeding and mulching @1|Applying fertiliser @1|Staking and pruning @1
+c|State two reasons for tomato losses after harvest and one solution.|Bruising in large boxes and on bad roads @1|Rotting because of heat and delay @1|Use small crates, or process into paste @1
+=Cereals & Legumes|A farmer wants to plant maize at 75 cm × 25 cm, one plant per stand, on one hectare (10,000 m²).
+a|Calculate the plant population.|Area per plant = 0.75 × 0.25 = 0.1875 m² @1|10,000 ÷ 0.1875 = 53,333 plants @2
+b|State three advantages of rotating maize with cowpea.|Cowpea adds nitrogen to the soil @1|Pests and diseases are reduced @1|The farmer gets two different crops @1
+c|Describe how to store maize safely.|Harvest when mature and dry the grain to about 13% moisture @1|Shell and clean it @1|Treat it, or use airtight bags or a silo raised from the ground @1
+=Ornamentals & Landscaping|A school wants to improve its compound.
+a|State four benefits of landscaping.|It makes the place beautiful @1|It controls erosion @1|It gives shade and cool air @1|It breaks the wind or gives privacy @1
+b|Describe how to establish a lawn.|Clear and level the land and remove stones and weeds @1|Loosen the soil and add manure @1|Plant sprigs or turf of a suitable grass at close spacing @1|Water, weed and mow regularly @1
+c|Name two plants for a hedge or bed.|Hibiscus, Ixora or Duranta for a hedge @1|Canna, marigold or zinnia for a bed @1
