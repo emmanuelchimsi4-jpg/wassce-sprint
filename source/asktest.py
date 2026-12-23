@@ -1,6 +1,20 @@
 from playwright.sync_api import sync_playwright
 import re,sys
-Q='''what is a verb in english=>shows an action
+Q='''find the inverse of the matrix [2 1; 5 3]=>Inverse =
+if A = [1 2; 3 4] and B = [5 6; 7 8] find AB=>43 50
+differentiate 3x^2 + 5x - 2=>6x + 5
+find the turning points of y = x^3 - 3x + 2=>Maximum
+integrate x^2 from 0 to 3=>9
+the bearing of B from A is 060. find the bearing of A from B=>240
+a man walks 6 km east then 8 km north. how far is he from the start=>10 km
+a trader bought a phone for 400 cedis and sold it for 500. find the percentage profit=>25%
+a car travels 150 km in 2 hours 30 minutes. find its speed=>60 km/h
+in a class of 40, 25 like maths, 20 like science and 8 like both. how many like neither=>neither = 3
+find the 10th term of 3, 7, 11, 15, ...=>39
+find the mean of 4, 7, 9 and 12=>8
+what is differentiation=>
+what is a bearing=>
+what is a verb in english=>shows an action
 how do i form plurals in twi=>Nouns & Plurals
 what is photosinthesis=>photosynthesis
 what is the difference between osmosis and diffusion=>water
@@ -74,7 +88,7 @@ what are the colors of the ghana flag=>gold
 Who wrote the ghana national anthem=>
 how can i pass my exams=>
 what is the diffrence between mitosis and meiosis=>identical
-find the median of 3, 5, 7=>middle one is 5
+find the median of 3, 5, 7=>Median = 5
 what is a noun and what is a pronoun=>in place of a noun
 break even point=>
 who founded the CPP=>Nkrumah

@@ -59,7 +59,7 @@ h='''<!DOCTYPE html>
 <main id="app"></main>
 <dialog id="helper" aria-label="Study assistant"></dialog>
 <script>
-'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+'const mathsAnswer=(()=>{\n'+open('solver.js').read()+open('solver2.js').read()+'return t=>mathsMore(t)||mathsAnswer(t)})();\n'+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
+'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+'const mathsAnswer=(()=>{\n'+open('solver.js').read()+open('solver2.js').read()+open('solver3.js').read()+'return t=>mathsPlus(t)||mathsMore(t)||mathsAnswer(t)})();\n'+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
 </body>
 </html>
 '''

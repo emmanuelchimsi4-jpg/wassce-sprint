@@ -390,7 +390,7 @@ const HELP={
     const nt=NOTES[q.s]?.[q.t];return`${nt?`<p><b>Rules to know</b></p><ul>${nt.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p><b>${esc(q.t)}</b>${sub?` covers: ${esc(sub.charAt(0).toLowerCase()+sub.slice(1))}.`:''}</p>${f.length?`<p>Key points to know:</p><ul>${f.map(f=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}.</b> ${esc(f.x[6])}</li>`).join('')}</ul>`:`<p>The method for this question:</p>${work(q)}`}`}
 };
 function openHelp(q,done){
-  if(q?H.q!==q:H.q||!H.log.length){H.q=q;H.log=[{h:q?`<p class="soft">${SUBJ[q.s]}, ${esc(q.t)}</p><p><b>${esc(q.q)}</b></p><p>${done?'What would you like me to explain?':'Would you like a hint, or the full answer?'}</p>`:`<p>Hello. Ask me about anything in your subjects, such as <b>osmosis</b>, <b>break-even point</b> or <b>who founded the CPP</b>. I can also solve sums and equations with steps, such as <b>x² + 5x + 6 = 0</b>.</p><p>I answer from the ${WRITTEN.toLocaleString('en-GB')} questions in this app, so I work without data.</p>`}]}
+  if(q?H.q!==q:H.q||!H.log.length){H.q=q;H.log=[{h:q?`<p class="soft">${SUBJ[q.s]}, ${esc(q.t)}</p><p><b>${esc(q.q)}</b></p><p>${done?'What would you like me to explain?':'Would you like a hint, or the full answer?'}</p>`:`<p>Hello. Ask me about anything in your subjects, such as <b>osmosis</b>, <b>break-even point</b> or <b>who founded the CPP</b>. I can also solve maths with steps: equations, logs, trig, <b>differentiate 3x² + 5x</b>, <b>inverse of [2 1; 5 3]</b>, bearings, and word problems on money, speed, ratio, ages and sets.</p><p>I answer from the ${WRITTEN.toLocaleString('en-GB')} questions in this app, so I work without data.</p>`}]}
   H.done=!!done;drawHelp();if(!H.el.open)H.el.showModal();
   if(view==='home')try{if(!inside())history.pushState({inside:1},'')}catch{}
 }
@@ -416,9 +416,11 @@ async function viaClaude(me,text){
 }
 const also=r=>r.length?`<p class="soft">Also useful:</p><ul>${r.map(({f})=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}</b></li>`).join('')}</ul>`:'';
 const rules=o=>`<p><b>${esc(o.t)}</b> <span class="soft">${SUBJ[o.s]}</span></p>${HELP.teach({s:o.s,t:o.t,q:'',e:[''],o:[],c:0})}`;
+// a matrix from the solver, written ⟦1 | 2;3 | 4⟧
+const grid=h=>h.replace(/⟦(.+?)⟧/g,(m,a)=>{const r=a.replace(/&#(\d+);/g,'&#$1\u0001').split(';').map(x=>x.replace(/\u0001/g,';').split(' | '));return`<span class="mx" role="img" aria-label="matrix, rows ${r.map(x=>x.join(' ')).join('; ')}" style="grid-template-columns:repeat(${r[0].length},auto)">${r.flat().map(x=>`<i>${x}</i>`).join('')}</span>`});
 function answerOne(t,s,many){
   if(/\b(pass|prepare|study|revise|learn)\b.*\b(exam|exams|wassce|test|paper)\b/i.test(t)&&!/typ|proverb/i.test(t))return'<p><b>How to prepare</b></p><ol><li>Do one sheet of 20 questions every day.</li><li>Open your weakest topic, read the rules, then practise it.</li><li>Use “Fix my mistakes” until nothing is left there.</li><li>Write theory answers on paper, then mark them with the points.</li><li>Do a full mock exam each week, with the clock on.</li><li>Read the examiners’ comments in Past papers. They show why students lose marks.</li><li>Sleep well before the exam.</li></ol>';
-  const w=mathsAnswer(t)||sum(t);if(w)return`<div class="steps">${w.map((x,i)=>i===w.length-1?`<p><b>${esc(x)}</b></p>`:`<p>${esc(x)}</p>`).join('')}</div>`;
+  const w=mathsAnswer(t)||sum(t);if(w)return`<div class="steps">${w.map((x,i)=>i===w.length-1?`<p><b>${grid(esc(x))}</b></p>`:`<p>${grid(esc(x))}</p>`).join('')}</div>`;
   // the difference between A and B: answer both
   const d=t.match(/(?:dif\w+ between|distinguish between|differentiate between|compare)\s+(.+?)\s+(?:and|with|from|to)\s+(.+?)[?.]*$/i)||t.match(/^(.+?)\s+(?:vs\.?|versus)\s+(.+?)[?.]*$/i);
   if(d){const both=lookup(d[1]+' '+d[2],s)[0],a0=lookup(d[1],both?.f.s||s)[0],r=[a0,lookup(d[2],a0?.f.s||s)[0]];

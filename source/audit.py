@@ -45,7 +45,10 @@ with sync_playwright() as p:
         for i in range(9):g.select_option('#typ',str(i));ck(f'passage {i}')
         g.locator('#tyin').press_sequentially('The makret opnes before');ck('typing now');g.click('[data-ty=stop]');ck('typing result')
         for v in ['papers','progress','about','check']:g.evaluate(f"T.go('{v}')");ck(v)
-        g.evaluate("T.go('home')");g.click('.nav [data-help]');ck('assistant');g.fill('#ask','what is photosynthesis');g.press('#ask','Enter');g.wait_for_timeout(200);ck('assistant answer');g.keyboard.press('Escape');g.wait_for_timeout(200)
+        g.evaluate("T.go('home')");g.click('.nav [data-help]');ck('assistant');g.fill('#ask','what is photosynthesis');g.press('#ask','Enter');g.wait_for_timeout(200);ck('assistant answer');
+        for z in ['solve 2x + y = 5 and x + 3y = 10 using matrices','If A = [1 2 3; 4 5 6; 7 8 10] and B = [10 -20 30; 1/2 5 6; 7 8 9], find AB','find the equation of the tangent to the curve y = 3x^4 - 2x^3 + 12x - 7 at x = 2','A ship sails 8 km on a bearing of 060 then 6 km on a bearing of 150. How far is it from the start?','differentiate (3x+1)/(2x-5)']:
+            g.fill('#ask',z);g.press('#ask','Enter');g.wait_for_timeout(120);ck('solver '+z[:20]);g.screenshot(path=f'shots/s{W}_{z[:6].strip()}.png')
+        g.keyboard.press('Escape');g.wait_for_timeout(200)
         for s,i in [('biology',4),('foods',0),('history',10),('maths',0)]:
             g.evaluate(f"T.sub('{s}')")
             if g.locator('[data-paper]').count():g.click(f'[data-paper] >> nth={i}');g.wait_for_timeout(200);ck('paper '+s);g.screenshot(path=f'shots/p{W}_{s}.png');g.evaluate("T.go('home')")
