@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
 import os,shutil
-os.makedirs('/tmp/aud',exist_ok=True);h=open('out/index.html').read();k='/* ---------- taps ---------- */';assert h.count(k)==1;open('/tmp/aud/index.html','w').write(h.replace(k,"window.T={SUBJ,BANK,go:v=>{S.sess=null;go(v)},sub:s=>{S.sess=null;S.subj=s;go('subject')}};"+k))
+os.makedirs('/tmp/aud',exist_ok=True);shutil.copy('out/font.woff2','/tmp/aud/');h=open('out/index.html').read();k='/* ---------- taps ---------- */';assert h.count(k)==1;open('/tmp/aud/index.html','w').write(h.replace(k,"window.T={SUBJ,BANK,go:v=>{S.sess=null;go(v)},sub:s=>{S.sess=null;S.subj=s;go('subject')}};"+k))
 s=http.server.ThreadingHTTPServer(('127.0.0.1',8130),functools.partial(Q,directory='/tmp/aud'));threading.Thread(target=s.serve_forever,daemon=True).start()
 JS='''()=>{const W=innerWidth,o=[];if(document.documentElement.scrollWidth>W)o.push('page wider '+document.documentElement.scrollWidth);
 const sc=e=>{for(e=e.parentElement;e;e=e.parentElement){const c=getComputedStyle(e);if(/auto|scroll/.test(c.overflowX)&&e.scrollWidth>e.clientWidth)return true}return false};

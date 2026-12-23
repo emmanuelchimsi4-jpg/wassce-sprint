@@ -124,3 +124,28 @@ c|State two reasons for measuring trees.|To know how much timber there is @1|To 
 =Timber & Non-Timber Products|This question is about forest products.
 a|State three reasons for seasoning timber.|To reduce shrinking and bending @1|To prevent rot and insects @1|To make it lighter and stronger @1
 b|Name four non-timber forest products and a use of each.|Honey: food @1|Rattan: furniture and baskets @1|Shea nuts: butter for food and cream @1|Bark and leaves: medicine @1
+#twi
+=Letter & Essay Writing|Kyerɛw krataa kɔma w’adamfo na ka wo sukuu ho asɛm kyerɛ no. (Write a letter to your friend about your school.)
+a|What should come at the top of the letter?|Your address and the date @1|A greeting such as M’adamfo Kofi, @1
+b|Write an opening sentence in Twi.|For example: Me ho yɛ, na megye di sɛ wo nso wo ho yɛ @2
+c|State four points for the body.|The name of the school and where it is @1|The teachers and the subjects @1|The food and the dormitory @1|Games, or what you like best @1
+d|Write a correct ending.|Me na mewɔ hɔ, or Wo dɔfo, @1|Your name @1
+=Verbs, Tense & Aspect|Use the verb kɔ (go) with the subject Ama and the word sukuu.
+a|Write a sentence in each form: habitual, progressive, future, perfect and past.|Habitual: Ama kɔ sukuu @1|Progressive: Ama rekɔ sukuu @1|Future: Ama bɛkɔ sukuu @1|Perfect: Ama akɔ sukuu @1|Past: Ama kɔɔ sukuu @1
+b|Write the negative of the habitual, the future and the past.|Ama nkɔ sukuu @1|Ama renkɔ sukuu @1|Ama ankɔ sukuu @1
+=Nouns & Plurals|This question is about nouns.
+a|Give the plural of: ɔbarima, dua, ɔhene, okuani.|mmarima @1|nnua @1|ahene @1|akuafoɔ @1
+b|State three ways of forming plurals in Twi, with one example each.|By the prefix m- or n-: abɔfra, mmɔfra @2|By changing ɔ- to a-: ɔhene, ahene @2|By the ending -nom: agya, agyanom @2
+=Birth, Puberty & Marriage|This question is about the naming ceremony (abadintoɔ).
+a|Describe how an Akan child is named.|It is done early in the morning on the eighth day @1|The two families meet, usually in the father’s house @1|An elder of good character puts drops of water and drink on the child’s tongue @1|The name is announced, and people give gifts @1
+b|State three reasons why the ceremony is important.|It gives the child a name and a place in the family @1|It teaches the child to be truthful @1|It brings the two families together and thanks God @1
+c|Give the male and female names for Monday, Thursday and Saturday.|Kwadwo and Adwoa @1|Yaw and Yaa @1|Kwame and Ama @1
+=Chieftaincy & Clans|This question is about chieftaincy.
+a|Describe how an Akan chief is chosen.|The queen mother names a person from the royal family @1|The kingmakers consider the person’s character @1|If they agree, the people are told @1|He is enstooled and swears an oath @1
+b|State the work of: Krontihene, Nifahene, ɔkyeame.|Krontihene: second in command, and acts for the chief @1|Nifahene: leads the right wing @1|Ɔkyeame: speaks for the chief and advises him @1
+c|State three reasons for which a chief may be removed.|Misusing stool land or money @1|Drunkenness or bad behaviour @1|Refusing the advice of the elders @1
+=Idioms & Proverbs|Explain each proverb and say when it can be used.
+a|Ti korɔ nkɔ agyina.|One person cannot hold a council @1|Used to advise people to seek the views of others @1
+b|Anomaa antu a, ɔbua da.|A bird that does not fly goes to bed hungry @1|Used to encourage a lazy person to work @1
+c|Prayɛ, sɛ woyi baako a na ebu; wokabomu a emmu.|One broomstick breaks easily, but a bunch does not @1|Used to encourage unity @1
+d|Ahwene pa nkasa.|Good beads make no noise @1|Used to advise people not to boast @1

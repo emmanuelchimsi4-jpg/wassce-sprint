@@ -81,3 +81,19 @@ Negation, Questions & Adverbs|Ne … pas (not), jamais (never), rien (nothing), 
 Prepositions & Conjunctions|Country: en (feminine), au (masculine), aux (plural). Town: à.|Depuis + present: still going on. Il y a + time: ago. Pendant: during.|After a preposition, use the infinitive: pour réussir, sans parler.
 Voice & Reported Speech|Passive = être (in the tense of the active verb) + past participle + par.|After a past verb: present → imparfait, passé composé → plus-que-parfait, future → conditional.|Yes or no question → si. Command → de + infinitive.
 Letter & Essay Writing|Letter: place and date, greeting, opening, body, closing, signature.|Friend: tu, Cher or Chère, Amitiés. Official: vous, Monsieur or Madame, Veuillez agréer …|Write about 100 words, answer every part of the question, and check verbs, agreement and accents.
+#twi
+Sounds & Alphabet|22 letters: 7 vowels (a, e, ɛ, i, o, ɔ, u) and 15 consonants.|ky = ch, gy = j, hy = sh. Each pair is one sound.|The letters c, j, q, v, x and z are not used in Twi words.
+Vowel Harmony, Tone & Syllables|Vowels in a word come from one set: tongue root forward, or not forward.|Tone changes meaning: papa can be father, good or fan.|Syllables: V (a), CV (kɔ) and a nasal alone (n in nsuo).
+Nouns & Plurals|m- before b: abɔfra → mmɔfra. n- before d and k: dua → nnua, akokɔ → nkokɔ.|-ni → -foɔ: okuani → akuafoɔ.|Family words take -nom: agya → agyanom.
+Pronouns & Word Classes|Subject: me-, wo-, ɔ-, ɛ-, yɛ-, mo-, wɔ-.|Adjectives and place words come after the noun: ɛdan kɛseɛ, ɛpono no so.|Ne joins nouns. Na joins sentences.
+Verbs, Tense & Aspect|re- = going on, bɛ- = future, a- = perfect.|Past: Ɔbaeɛ (no object), Ɔtɔɔ nwoma (with object).|Me + bɛ = mɛ, me + a = ma, ɔ + a = wa.
+Negation|m- before p, b, m and f. n- before the others.|After the prefix, b → m, d → n and gy → ny: bu → mmu, di → nni, gye → nnye.|Mankɔ = I did not go. Menkɔeɛ = I have not gone. Merenkɔ = I will not go.
+Sentences & Clauses|Order: subject, verb, object.|Sɛ … a = if. A … no = who or which.|Na after a word puts focus on it: Kofi na ɔbaeɛ.
+Word Formation|Affix: dɔ → ɔdɔ, wu → owuo.|Compound: asɔre + ɛdan → asɔredan.|Reduplication: bu → bubu, ka → keka.
+Idioms & Proverbs|Bo fu = be angry, ani gye = be happy, ani wu = be ashamed.|To explain a proverb: give the plain meaning, then the lesson, then when it is used.|Ti korɔ nkɔ agyina: seek advice. Anomaa antu a, ɔbua da: work hard.
+Oral & Written Literature|Oral: passed on by mouth. Written: prose, drama and poetry.|Metaphor: is. Simile: te sɛ (is like). Personification: a thing acts like a person.|Dirge = mourning, lullaby = baby, libation = prayer with drink.
+Birth, Puberty & Marriage|Sunday Kwasi, Akosua. Monday Kwadwo, Adwoa. Tuesday Kwabena, Abena. Wednesday Kwaku, Akua.|Thursday Yaw, Yaa. Friday Kofi, Afia. Saturday Kwame, Ama.|Naming is on the eighth day. Tiri nsa seals the marriage.
+Funerals & Inheritance|Funeral = ayie. Donation = nsawa. Head of the family = abusuapanin.|Akan inheritance passes through the mother’s line.|PNDC Law 111 (1985) protects the spouse and children when there is no will.
+Chieftaincy & Clans|Clans: Ɔyokoɔ falcon, Asona crow, Aduana dog, Bretuo leopard.|Agona parrot, Asenie bat, Asakyiri vulture, Ɛkoɔna buffalo.|Krontihene = second in command, Nifahene = right, Benkumhene = left, ɔkyeame = linguist.
+#english
+Parts of Speech & Sentences|Noun names, verb acts, adjective describes a noun, adverb describes a verb.|Simple: one main clause. Compound: two main clauses. Complex: a main and a subordinate clause.|Grammatical name of a clause: noun (what?), adjectival (which?), adverbial (when, why, how, where?).

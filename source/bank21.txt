@@ -1,0 +1,196 @@
+#twi
+Sounds & Alphabet|How many letters does the Twi alphabet have?|22|26|24|20|It has 7 vowel letters and 15 consonant letters.
+Sounds & Alphabet|How many vowel letters are there in Twi?|7|5|10|12|They are a, e, ɛ, i, o, ɔ and u.
+Sounds & Alphabet|Which two letters are in Twi but not in English?|ɛ and ɔ|c and q|ɛ and x|ɔ and z|ɛ sounds like the “e” in “get”. ɔ sounds like the “o” in “hot”.
+Sounds & Alphabet|Which of these letters is NOT in the Twi alphabet?|j|w|y|h|The letters c, j, q, v, x and z are not used in Twi words. The “j” sound is written gy.
+Sounds & Alphabet|The letters “ky” in kyerɛ sound most like|ch in “church”|k in “king”|sh in “shoe”|j in “jug”|Kyerɛ means to show or teach.
+Sounds & Alphabet|The letters “gy” in gyae sound most like|j in “jug”|g in “goat”|ch in “church”|y in “yes”|Gyae means to stop.
+Sounds & Alphabet|The letters “hy” in hyɛ sound most like|sh in “shoe”|h in “hat”|ch in “church”|y in “yes”|Hyɛ means to wear.
+Sounds & Alphabet|Which word begins with a consonant written with two letters?|dwa|da|di|dua|dw is one sound written with two letters. Dwa means market.
+Sounds & Alphabet|Which of these is a nasal consonant?|m|k|s|t|In m and n, the air comes out through the nose.
+Sounds & Alphabet|Which organ is lowered to let air through the nose for a nasal sound?|The soft palate|The lower lip|The upper teeth|The tip of the tongue|The soft palate is also called the velum.
+Vowel Harmony, Tone & Syllables|What is vowel harmony?|Vowels in a word come from the same set|Every word has two vowels|Vowels are always long|Two vowels join into one|One set is said with the root of the tongue pushed forward. The other set is not.
+Vowel Harmony, Tone & Syllables|Papa can mean father, good or fan. What shows the difference in speech?|Tone|Spelling|Punctuation|Stress on the last letter|Twi is a tone language, so the pitch can change the meaning.
+Vowel Harmony, Tone & Syllables|What are the two basic tones in Twi?|High and low|Long and short|Strong and weak|Open and closed|Each syllable carries a tone.
+Vowel Harmony, Tone & Syllables|How many syllables are in the word aba (seed)?|2|1|3|4|a-ba. The first syllable is V and the second is CV.
+Vowel Harmony, Tone & Syllables|What is the syllable structure of kɔ (go)?|CV|V|CVC|VC|k is a consonant and ɔ is a vowel.
+Vowel Harmony, Tone & Syllables|In nsuo (water), the first syllable is|a nasal standing alone|a vowel|a consonant and a vowel|a double vowel|n-su-o: in Twi, m and n can form a syllable by themselves.
+Vowel Harmony, Tone & Syllables|What is elision?|Leaving out a sound in speech|Adding a sound to a word|Repeating a word|Raising the tone of a word|For example, me agya is said as m’agya.
+Vowel Harmony, Tone & Syllables|Which is the correct short form of “wo ani” (your eye)?|w’ani|wo’ni|wa’ni|woan’i|The vowel o is dropped and an apostrophe takes its place.
+Nouns & Plurals|What is the plural of abɔfra (child)?|mmɔfra|abɔfranom|nnɔfra|abɔfrafoɔ|The prefix a- changes to m-, and b becomes m.
+Nouns & Plurals|What is the plural of ɔbaa (woman)?|mmaa|abaa|nnaa|ɔbaanom|ɔ- drops, m- is added, and b becomes m.
+Nouns & Plurals|What is the plural of dua (tree)?|nnua|mmua|aduafoɔ|duanom|n- is added, and d becomes n.
+Nouns & Plurals|What is the plural of aduane (food)?|nnuane|mmuane|aduanefoɔ|aduanenom|a- changes to n-, and d becomes n.
+Nouns & Plurals|What is the plural of ɔhene (chief)?|ahene|mhene|nhene|ɔhenefoɔ|Some words change ɔ- to a-.
+Nouns & Plurals|What is the plural of agya (father)?|agyanom|mmagya|nagya|agyafoɔ|Many family words take -nom.
+Nouns & Plurals|What is the plural of ɔkyerɛkyerɛni (teacher)?|akyerɛkyerɛfoɔ|nkyerɛkyerɛ|ɔkyerɛkyerɛnom|mmɛkyerɛfoɔ|The ending -ni changes to -foɔ in the plural.
+Nouns & Plurals|What is the singular of mmoa (animals)?|aboa|ɔmoa|nboa|mmoani|a- becomes m- in the plural, and b becomes m.
+Nouns & Plurals|What is the singular of akuafoɔ (farmers)?|okuani|akuani|ɔkuafoɔnom|nkuani|The ending -foɔ (plural) goes with -ni (singular).
+Nouns & Plurals|What is the plural of akokɔ (fowl)?|nkokɔ|mkokɔ|akokɔnom|akokɔfoɔ|Before k, the plural prefix is n-.
+Pronouns & Word Classes|Which pronoun means “we”?|yɛn|mo|wɔn|ɔno|As a subject joined to a verb it is yɛ-: yɛkɔ.
+Pronouns & Word Classes|Which prefix completes “____kɔ sukuu” (They go to school)?|wɔ|mo|yɛ|ɔ|wɔ- is they, mo- is you (plural), yɛ- is we and ɔ- is he or she.
+Pronouns & Word Classes|What is “his book” or “her book”?|ne nwoma|me nwoma|wo nwoma|mo nwoma|Ne is his, her or its.
+Pronouns & Word Classes|In “ɛdan kɛseɛ” (a big house), kɛseɛ is|an adjective|a verb|an adverb|a pronoun|In Twi the adjective comes after the noun.
+Pronouns & Word Classes|Complete: Nwoma no da ɛpono no ____. (The book is on the table.)|so|mu|ase|akyi|So is on, mu is in, ase is under and akyi is behind.
+Pronouns & Word Classes|Complete: Agyinamoa no hyɛ adaka no ____. (The cat is in the box.)|mu|so|akyi|anim|Mu means inside.
+Pronouns & Word Classes|Which word joins “Kofi” and “Ama” in “Kofi ____ Ama”?|ne|na|nanso|sɛ|Ne joins nouns. Na joins sentences.
+Pronouns & Word Classes|Which word means “but”?|nanso|enti|anaa|ne|Enti is so, and anaa is or.
+Pronouns & Word Classes|Which question word means “who”?|hwan|deɛn|ɛhe|sɛn|Deɛn is what, ɛhe is where and sɛn is how or how much.
+Pronouns & Word Classes|What number is nwɔtwe?|8|7|9|6|Nsia is 6, nson is 7, nwɔtwe is 8 and nkron is 9.
+Pronouns & Word Classes|What is 20 in Twi?|aduonu|aduasa|edu|ɔha|Edu is 10, aduasa is 30 and ɔha is 100.
+Verbs, Tense & Aspect|Which sentence means “Kofi is eating”?|Kofi redidi.|Kofi didi.|Kofi bɛdidi.|Kofi adidi.|re- shows an action that is going on.
+Verbs, Tense & Aspect|Which sentence means “She will come”?|Ɔbɛba.|Ɔreba.|Waba.|Ɔbaeɛ.|bɛ- shows the future.
+Verbs, Tense & Aspect|Which sentence means “She has come”?|Waba.|Ɔba.|Ɔbɛba.|Ɔreba.|The perfect takes a-. Ɔ + a becomes wa-.
+Verbs, Tense & Aspect|What is the meaning of “Ɔbaeɛ”?|He or she came.|He or she comes.|He or she will come.|He or she is coming.|The ending shows the past.
+Verbs, Tense & Aspect|Which prefix marks the progressive?|re-|bɛ-|a-|n-|For example: Merekɔ, I am going.
+Verbs, Tense & Aspect|What is the tense of the verb in “Ama tɔɔ ntoma”?|Past|Future|Perfect|Progressive|Before an object, the last sound of the verb is doubled: tɔ becomes tɔɔ.
+Verbs, Tense & Aspect|“Me + bɛkɔ” is written as|mɛkɔ|mekɔ|makɔ|merekɔ|Mɛkɔ means I will go.
+Verbs, Tense & Aspect|What does “Merebɛkɔ” mean?|I am about to go.|I went.|I have gone.|I do not go.|re- and bɛ- together show the near future.
+Verbs, Tense & Aspect|Which is a command to more than one person?|Montena ase!|Tena ase!|Ɔtena ase.|Yɛtena ase.|Mon- is used for a command to many people: Sit down!
+Verbs, Tense & Aspect|What is the command form of ba (come)?|Bra!|Ba o!|Reba!|Aba!|Ba is irregular. Its command is bra.
+Verbs, Tense & Aspect|“Ɔkɔ sukuu dabiara” (He goes to school every day) shows|a habit|a finished action|an action in the future|a command|The plain verb is used for habits.
+Negation|What is the negative of “Mepɛ” (I like)?|Mempɛ|Menpɛ|Marepɛ|Mepɛn|m- comes before p, b, m and f.
+Negation|What is the negative of “Ɔkɔ” (He goes)?|Ɔnkɔ|Ɔmkɔ|Ɔkɔn|Ɔrekɔ|n- comes before k.
+Negation|What is the negative of “Mewɔ sika” (I have money)?|Menni sika|Menwɔ sika|Mewɔ sika na|Mempɛ sika|Wɔ (to have) is irregular. Its negative is nni.
+Negation|What is the negative of “Menim” (I know)?|Mennim|Memnim|Menimn|Manim|The negative prefix n- is added before nim.
+Negation|What does “Mankɔ” mean?|I did not go.|I do not go.|I will not go.|I have gone.|a- + n- gives the negative past.
+Negation|What does “Ɔremma” mean?|He will not come.|He did not come.|He has come.|He came.|re- + m- gives the negative future. b becomes m.
+Negation|What does “Ɔmmaeɛ” mean?|He has not come.|He will come.|He is coming.|He did come.|This is the negative perfect: he has not come yet.
+Negation|Which is the negative of “Bu” (break)?|mmu|nbu|nnu|mbuo|b becomes m after the prefix m-.
+Negation|Which prefix is used before the verb fa (take)?|m-|n-|a-|ɔ-|Mfa! means do not take it!
+Negation|What does “Nkɔ!” mean?|Do not go!|Go!|Let us go!|He is going!|The prefix n- makes the command negative.
+Sentences & Clauses|Which sentence has a transitive verb?|Esi noaa aduane.|Esi daeɛ.|Esi sereeɛ.|Esi baeɛ.|Noaa (cooked) has an object: aduane (food).
+Sentences & Clauses|“Kofi tɔɔ paanoo diiɛ” (Kofi bought bread and ate it) has|a serial verb construction|a passive verb|a relative clause|a question|Two verbs share one subject with no joining word.
+Sentences & Clauses|Complete: Sɛ osuo tɔ ____, mɛtena fie. (If it rains, I will stay home.)|a|no|na|sɛ|“Sɛ … a” means if.
+Sentences & Clauses|What does “Abɔfra a ɔbaeɛ no yɛ me nua” mean?|The child who came is my sibling.|The child came to my sibling.|My sibling saw the child.|If the child comes, call my sibling.|“a … no” marks a relative clause.
+Sentences & Clauses|In “Kofi na ɔbaeɛ”, what does na do?|It puts focus on Kofi.|It makes the sentence negative.|It shows the future.|It joins two names.|It means: It was Kofi who came.
+Sentences & Clauses|Change to reported speech: Ama se, “Mɛba.”|Ama se ɔbɛba.|Ama se mɛba no.|Ama se wobɛba.|Ama se yɛbaeɛ.|“I” changes to “she”: ɔ-.
+Sentences & Clauses|Which word means “because”?|ɛfiri sɛ|nanso|ansa na|enti|Ansa na means before.
+Sentences & Clauses|What is the normal word order in a Twi sentence?|Subject, verb, object|Verb, subject, object|Object, verb, subject|Subject, object, verb|For example: Ama (S) di (V) ɛmo (O).
+Sentences & Clauses|Which is a compound sentence?|Kofi kɔeɛ na Ama baeɛ.|Kofi kɔɔ sukuu.|Abɔfra a ɔdaeɛ no|Kɔ fie!|Two main clauses are joined with na.
+Word Formation|Sukuudan (school building) is formed by|compounding|reduplication|dropping a vowel|adding -nom|sukuu + ɛdan.
+Word Formation|“Bubu” from “bu” (break) is an example of|reduplication|compounding|borrowing|negation|Reduplication shows that the action is repeated or done to many things.
+Word Formation|Which noun is formed from the verb dɔ (to love)?|ɔdɔ|dɔdɔ|andɔ|dɔnom|The prefix ɔ- turns the verb into a noun: love.
+Word Formation|What does the ending -ni in Ghanani show?|One person from Ghana|Many people from Ghana|The language of Ghana|The land of Ghana|The plural is Ghanafoɔ.
+Word Formation|Asɔredan is made from asɔre and ɛdan. What does it mean?|Church building|Market place|Farm house|School room|Asɔre is church and ɛdan is house.
+Word Formation|Which word is a reduplicated verb?|keka|sukuu|nwoma|aduro|Ka (say or bite) becomes keka.
+Word Formation|What does the ending -foɔ usually show?|Many people|One thing|A place|A time|Akuafoɔ are farmers. Mpanimfoɔ are elders.
+Word Formation|The noun owuo (death) comes from which verb?|wu|wo|we|ware|Wu is to die. Wo is to give birth.
+Vocabulary|What is “nsuo”?|water|fire|salt|wind|Ogya is fire, nkyene is salt and mframa is wind.
+Vocabulary|Which word means “hand”?|nsa|nan|ani|aso|Nan is leg, ani is eye and aso is ear.
+Vocabulary|Who is “ɔyarefoɔ”?|A sick person|A driver|A trader|A singer|Yareɛ is sickness.
+Vocabulary|Which word means hospital?|ayaresabea|sukuu|asɔredan|dwam|It is the place where sickness is treated.
+Vocabulary|Which day is Yawoada?|Thursday|Tuesday|Friday|Wednesday|Boys born on Thursday are called Yaw.
+Vocabulary|Which day comes after Benada?|Wukuada|Dwoada|Fiada|Kwasiada|Benada is Tuesday and Wukuada is Wednesday.
+Vocabulary|What does an okuani do?|He farms.|He fishes.|He teaches.|He drives.|Afuo is a farm.
+Vocabulary|Which animal is ɔsono?|elephant|lion|tortoise|crab|Gyata is lion, akyekyedeɛ is tortoise and ɔkɔtɔ is crab.
+Vocabulary|Which colour is fitaa?|white|black|red|green|Tuntum is black and kɔkɔɔ is red.
+Vocabulary|What is the opposite of kɛseɛ (big)?|ketewa|tenten|papa|foforɔ|Ketewa is small, tenten is tall or long, and foforɔ is new.
+Vocabulary|Which word is the opposite of ba (come)?|kɔ|tena|di|hunu|Kɔ is go.
+Vocabulary|“Ɛyɛ sɛn?” is asked at the market to know the|price|time|weather|owner|It means: How much is it?
+Vocabulary|Who is your wɔfa?|Your mother’s brother|Your father’s brother|Your father’s sister|Your mother’s father|Your father’s sister is your sewaa.
+Translation|Translate: Me din de Kwame.|My name is Kwame.|I know Kwame.|I called Kwame.|Kwame is my friend.|Din is name.
+Translation|Translate: Osuo retɔ.|It is raining.|The water is hot.|The rain has stopped.|It will rain.|Osuo is rain. re- shows that it is going on.
+Translation|Translate: Yɛbɛhyia ɔkyena.|We will meet tomorrow.|We met yesterday.|They are meeting today.|We meet every day.|Ɔkyena is tomorrow, ɛnnora is yesterday and ɛnnɛ is today.
+Translation|Translate: Thank you very much.|Meda wo ase paa.|Mepa wo kyɛw.|Maakye.|Ɛte sɛn?|Mepa wo kyɛw is please. Maakye is good morning.
+Translation|Translate: I am hungry.|Ɛkɔm de me.|Nsukɔm de me.|Meredidi.|Me ho yɛ.|Nsukɔm de me means I am thirsty.
+Translation|Translate: Where do you live?|Wote he?|Wo din de sɛn?|Worekɔ he?|Wobaa da bɛn?|Te is to live in a place.
+Translation|Translate: Mmaa no reto nnwom.|The women are singing.|The children are dancing.|The women will cook.|The children are playing.|Mmaa is women. To nnwom is to sing.
+Translation|Translate: Please help me.|Mepa wo kyɛw, boa me.|Meda wo ase, kɔ.|Mepa wo kyɛw, frɛ me.|Tie me asɛm.|Boa is to help.
+Translation|What is the best rule for translating a proverb?|Give its meaning in natural English|Translate every word in the same order|Leave it out|Use only the longest words|A word-for-word translation can lose the meaning.
+Translation|Translate: Nwoma no yɛ den.|The book is difficult.|The book is new.|The book is lost.|The book is cheap.|Den is hard or difficult.
+Comprehension|“Ama yɛ sukuuni. Ɔte Kumase. Anɔpa biara ɔpra fie hɔ ansa na wakɔ sukuu.” What does Ama do before school?|She sweeps the house.|She cooks food.|She goes to the market.|She washes clothes.|Pra is to sweep. Ansa na means before.
+Comprehension|“Ama yɛ sukuuni. Ɔte Kumase. Anɔpa biara ɔpra fie hɔ ansa na wakɔ sukuu.” Where does Ama live?|Kumasi|Accra|Tamale|Cape Coast|Ɔte Kumase: she lives in Kumasi.
+Comprehension|“Yaa kɔɔ dwam. Ɔtɔɔ ntoosi ne mpataa. Ne sika annuru enti wantɔ ɛmo.” Why did Yaa not buy rice?|Her money was not enough.|The rice was bad.|She does not like rice.|The market was closed.|Ne sika annuru: her money was not enough.
+Comprehension|“Yaa kɔɔ dwam. Ɔtɔɔ ntoosi ne mpataa. Ne sika annuru enti wantɔ ɛmo.” What did she buy?|Tomatoes and fish|Rice and fish|Tomatoes and rice|Yam and salt|Ntoosi is tomatoes and mpataa is fish.
+Comprehension|“Kofi yɛ okuani. Ɔdua bankye ne borɔdeɛ. Afe yi osuo antɔ, enti nnuane no anyɛ yie.” What was the problem?|There was no rain.|There was no land.|Kofi was sick.|Thieves came.|Osuo antɔ: the rain did not fall.
+Comprehension|“Kofi yɛ okuani. Ɔdua bankye ne borɔdeɛ. Afe yi osuo antɔ, enti nnuane no anyɛ yie.” What does Kofi grow?|Cassava and plantain|Yam and maize|Rice and beans|Cocoa and coffee|Bankye is cassava and borɔdeɛ is plantain.
+Comprehension|“Abena maame yare. Ɛnnora ɔkɔɔ ayaresabea. Seesei ne ho atɔ no.” How is Abena’s mother now?|She is better.|She is worse.|She has died.|She is travelling.|Ne ho atɔ no means she has recovered.
+Comprehension|“Abena maame yare. Ɛnnora ɔkɔɔ ayaresabea. Seesei ne ho atɔ no.” When did she go to hospital?|Yesterday|Today|Tomorrow|Last year|Ɛnnora is yesterday.
+Comprehension|What should you read first in a comprehension test?|The whole passage, to get the main idea|Only the first word|Only the last question|The marks alone|Then read the questions, and read the passage again for details.
+Idioms & Proverbs|What does “Ne bo afu” mean?|He is angry.|He is hungry.|He is rich.|He is asleep.|Abufuo is anger.
+Idioms & Proverbs|What does “M’ani agye” mean?|I am happy.|I am tired.|I am blind.|I am afraid.|Anigyeɛ is happiness.
+Idioms & Proverbs|What does “N’ani awu” mean?|She is ashamed.|She is dead.|She is asleep.|She is proud.|Aniwuo is shame.
+Idioms & Proverbs|What does “hyɛ bɔ” mean?|To promise|To shout|To fight|To dress|Bɔhyɛ is a promise.
+Idioms & Proverbs|What does “tu mmirika” mean?|To run|To dig|To fly|To jump|Mmirika is a race or running.
+Idioms & Proverbs|“Ti korɔ nkɔ agyina” teaches us to|seek advice from others|travel alone|keep secrets|respect only chiefs|One head does not hold a council.
+Idioms & Proverbs|“Obi nkyerɛ abɔfra Nyame” means that|even a child knows that God exists|children should not pray|only elders know God|children must go to school|No one points out God to a child.
+Idioms & Proverbs|“Anomaa antu a, ɔbua da” encourages|hard work|patience with birds|early sleep|kindness to animals|If a bird does not fly, it sleeps hungry.
+Idioms & Proverbs|“Ahwene pa nkasa” means that|good people do not boast|beads are costly|silence is always bad|women like beads|Good beads do not make noise.
+Idioms & Proverbs|“Nsateaa nyinaa nnyɛ pɛ” means that|people are not all the same|fingers can break|all work is equal|children are weak|All fingers are not equal, but each one is useful.
+Idioms & Proverbs|“Obi nnim a, obi kyerɛ” is about|sharing knowledge|keeping quiet|punishing mistakes|choosing a chief|If one person does not know, another teaches.
+Oral & Written Literature|What is oral literature?|Literature passed on by word of mouth|Literature found only in books|Letters to the newspaper|School textbooks|Folktales, proverbs, songs and dirges are examples.
+Oral & Written Literature|What are folktales called in Asante Twi?|anansesɛm|abakɔsɛm|nsɛmmisa|amannebɔ|They are named after Ananse. Abakɔsɛm is history.
+Oral & Written Literature|Who is the wife of Ananse in the folktales?|Ɔkɔnnɔre Yaa|Yaa Asantewaa|Abrewa Tia|Nana Afia|Ntikuma is his son.
+Oral & Written Literature|What is a dirge?|A poem or song of mourning|A song for a baby|A song for hunters|A praise song for a winner|Women often perform dirges at funerals.
+Oral & Written Literature|Which instrument is best known for sending messages in Akan drum language?|atumpan|bell|flute|rattle|The atumpan is a pair of drums that copies the tones of speech.
+Oral & Written Literature|What is libation?|Pouring drink with prayer to God and the ancestors|A dance for chiefs|A story about animals|A song for work|It calls on God, the earth and the ancestors.
+Oral & Written Literature|What is the main purpose of a cradle song?|To calm a baby|To praise a chief|To call people to war|To mourn the dead|Cradle songs are also called lullabies.
+Oral & Written Literature|“Kofi yɛ gyata” (Kofi is a lion) is an example of|metaphor|simile|irony|alliteration|One thing is called another. “Kofi te sɛ gyata” is a simile.
+Oral & Written Literature|“Owuo bɛbɔɔ me pono mu” (Death came and knocked on my door) is|personification|simile|rhyme|irony|Death is given the action of a person.
+Oral & Written Literature|Which form of literature is written to be acted?|Drama|Prose|Essay|Biography|Drama has dialogue, acts and scenes.
+Oral & Written Literature|A story about how the world or a people began is a|myth|riddle|lullaby|proverb|A legend is about a hero or an event of the past.
+Birth, Puberty & Marriage|What name is given to a boy born on Friday?|Kofi|Kwame|Yaw|Kwaku|A girl born on Friday is Afia or Afua.
+Birth, Puberty & Marriage|What name is given to a girl born on Sunday?|Akosua|Adwoa|Abena|Ama|A boy born on Sunday is Kwasi.
+Birth, Puberty & Marriage|Which name pair is for Wednesday?|Kwaku and Akua|Kwabena and Abena|Kwadwo and Adwoa|Yaw and Yaa|Wukuada is Wednesday.
+Birth, Puberty & Marriage|On which day is an Akan child traditionally named?|The eighth day|The third day|The fortieth day|The day of birth|The child is kept indoors until then.
+Birth, Puberty & Marriage|Why is a drop of water and a drop of drink put on the baby’s tongue?|To teach the child to tell the truth|To make the child sleep|To cure sickness|To show wealth|If it is water, say it is water. If it is drink, say it is drink.
+Birth, Puberty & Marriage|What is a person’s day name called?|kradin|abusuadin|ntam|abodin|It is linked to the kra, or soul.
+Birth, Puberty & Marriage|What are puberty rites for girls called among the Asante?|bragorɔ|ayie|adwira|afahyɛ|They show that the girl is now a woman.
+Birth, Puberty & Marriage|What is the “tiri nsa”?|The drink that seals a customary marriage|The drink for a new chief|The water for a baby|The drink at a funeral|The man’s family gives it to the woman’s family.
+Birth, Puberty & Marriage|Why do both families make enquiries before marriage?|To know the character and health of the other family|To choose the food|To buy land|To name the children|They look for things like serious sickness, crime and quarrels.
+Birth, Puberty & Marriage|What are twins called in Akan?|Ata|Mensa|Badu|Anane|Mensa is a third-born boy, Anane a fourth-born and Badu a tenth-born.
+Funerals & Inheritance|What is a funeral called in Twi?|ayie|awareɛ|dwa|afahyɛ|Awareɛ is marriage.
+Funerals & Inheritance|Which colours are mainly worn at an Akan funeral?|Black and red|Blue and yellow|White and gold|Green and pink|White may be worn for a very old person or for thanksgiving.
+Funerals & Inheritance|What is “nsawa”?|A donation at a funeral|A type of coffin|A mourning cloth|A widow’s food|It helps the family to pay the cost of the funeral.
+Funerals & Inheritance|Who leads the family at a funeral?|abusuapanin|ɔkyeame|Nifahene|ɔkɔmfoɔ|He is the head of the family.
+Funerals & Inheritance|How do the Akan traditionally inherit?|Through the mother’s line|Through the father’s line|Through the chief|By age only|This is matrilineal inheritance.
+Funerals & Inheritance|By Akan custom, who could inherit a man’s property?|His sister’s son|His own son|His wife’s brother|His father’s brother’s son|His brothers from the same mother come first, and then his sister’s son, wɔfaase.
+Funerals & Inheritance|What does PNDC Law 111 deal with?|Property of a person who dies without a will|Payment of bride price|Choosing a chief|Registration of births|It is the Intestate Succession Law of 1985.
+Funerals & Inheritance|Whom did PNDC Law 111 mainly protect?|The surviving spouse and children|The chief|The landlord|The neighbours|Before it, they could be left with nothing.
+Funerals & Inheritance|The word “adaduanan” refers to the|fortieth day|eighth day|first year|third day|Aduanan is forty.
+Funerals & Inheritance|“Odupɔn atutu” (a great tree has been uprooted) is a polite way to say that|a chief has died|a farm was destroyed|a child was born|a war has ended|One does not say directly that a chief is dead.
+Chieftaincy & Clans|How many main clans do the Akan have?|8|6|7|12|They include Ɔyokoɔ, Asona, Aduana, Bretuo, Agona, Asenie, Asakyiri and Ɛkoɔna.
+Chieftaincy & Clans|To which clan does the Asantehene belong?|Ɔyokoɔ|Asona|Aduana|Agona|The symbol of the Ɔyokoɔ is the falcon.
+Chieftaincy & Clans|What is the symbol of the Aduana clan?|dog|crow|parrot|bat|Asona has the crow, Agona the parrot and Asenie the bat.
+Chieftaincy & Clans|Which animal is the symbol of the Bretuo clan?|leopard|falcon|vulture|dog|The vulture is the symbol of the Asakyiri.
+Chieftaincy & Clans|Who nominates a new chief among the Akan?|The queen mother|The linguist|The youngest elder|The chief priest|She is called ɔhemmaa. The kingmakers must agree.
+Chieftaincy & Clans|What is the work of the ɔkyeame?|To speak for the chief|To cook for the chief|To lead the army|To keep the farm|He is the chief’s linguist and adviser.
+Chieftaincy & Clans|Which chief leads the right wing?|Nifahene|Benkumhene|Gyaasehene|Kyidomhene|Nifa is right and benkum is left.
+Chieftaincy & Clans|Which chief is next in command to the paramount chief?|Krontihene|Odikro|Ankobeahene|Sanaahene|He takes charge when the chief is away.
+Chieftaincy & Clans|What is the symbol of a chief’s authority?|The stool|The drum|The cloth|The sandals|The stool is akonnwa. We say a chief is enstooled.
+Chieftaincy & Clans|What is the Golden Stool of the Asante called?|Sika Dwa Kofi|Sika Futuro|Akofena|Gye Nyame|It is believed to hold the soul of the Asante nation.
+Chieftaincy & Clans|What is Akwasidae?|A sacred Sunday for honouring the ancestors|A new yam market|A wedding day|A day for farming only|It comes every six weeks.
+Chieftaincy & Clans|Who is the head of a village?|Odikro|Ɔmanhene|Benkumhene|Ɔhemmaa|The ɔmanhene is a paramount chief.
+Letter & Essay Writing|How do you begin a letter to a friend called Ama?|M’adamfo Ama,|Owura,|Nana Hene,|Sir,|Adamfo is friend.
+Letter & Essay Writing|Which of these belongs in a formal letter but NOT in a friendly one?|The title of the letter|The date|The writer’s address|The body|A formal letter also has the address of the person who will receive it.
+Letter & Essay Writing|What should the first paragraph of an essay do?|Introduce the topic|Give the last point|Thank the examiner|List your marks|The introduction tells the reader what the essay is about.
+Letter & Essay Writing|An essay that tells a story is|narrative|argumentative|expository|formal|A descriptive essay paints a picture of a person, place or thing.
+Letter & Essay Writing|An essay on “How to prepare fufuo” is|expository|narrative|argumentative|a dialogue|It explains how something is done.
+Letter & Essay Writing|In a debate, what must you do besides giving your own points?|Answer the points of the other side|Tell a folktale|Write your address|Use only proverbs|This makes your argument stronger.
+Letter & Essay Writing|Which word is best for “finally” in an essay?|awieeɛ no|deɛ ɛdi kan|ɛnnora|nanso|Deɛ ɛdi kan means first.
+Letter & Essay Writing|What is the main use of a proverb in an essay?|To support a point in a beautiful way|To fill the page|To replace the conclusion|To hide the meaning|Use only proverbs that fit the point.
+#english
+Parts of Speech & Sentences|What is a noun?|A word that names a person, place, thing or idea|A word that shows an action|A word that joins two sentences|A word that describes a verb|Examples: Ama, Kumasi, table, honesty.
+Parts of Speech & Sentences|What is a verb?|A word that shows an action or a state|A word that names a person or thing|A word that describes a noun|A word used in place of a noun|Examples: run, write, is, seem.
+Parts of Speech & Sentences|What is an adjective?|A word that describes a noun|A word that shows an action|A word that joins clauses|A word that describes a verb|Examples: tall, honest, red. In “a tall boy”, tall describes boy.
+Parts of Speech & Sentences|What is an adverb?|A word that describes a verb, an adjective or another adverb|A word that names a person, a place or a thing|A word that takes the place of a noun|A word that joins nouns|Examples: quickly, very, often. In “She sings well”, well tells how she sings.
+Parts of Speech & Sentences|What is a pronoun?|A word used in place of a noun|A word that describes a noun|A word that shows an action|A word that shows strong feeling|Examples: he, she, it, they, who.
+Parts of Speech & Sentences|What is a preposition?|A word that shows how a noun relates to another word|A word that shows an action done by someone|A word that joins two main clauses|A word that takes the place of a noun|Examples: in, on, under, at. “The book is on the table.”
+Parts of Speech & Sentences|What is a conjunction?|A word that joins words or clauses|A word that describes a noun|A word that names a place|A word that shows feeling|Examples: and, but, because, although.
+Parts of Speech & Sentences|What part of speech is “Wow!”?|Interjection|Conjunction|Preposition|Adverb|An interjection shows sudden feeling.
+Parts of Speech & Sentences|Which word is an abstract noun?|courage|teacher|table|Accra|It names an idea that you cannot touch.
+Parts of Speech & Sentences|Which word is a collective noun?|flock|goat|kindness|Tamale|It names a group: a flock of birds.
+Parts of Speech & Sentences|In “The very old man sat quietly”, which word is a verb?|sat|very|old|quietly|Very and quietly are adverbs, and old is an adjective.
+Parts of Speech & Sentences|What is a main clause?|A clause that can stand alone as a sentence|A clause that begins with because|A group of words without a verb|A clause that describes a noun|A subordinate clause cannot stand alone.
+Parts of Speech & Sentences|“Because it rained, we stayed at home” is a|complex sentence|simple sentence|compound sentence|question|It has one main clause and one subordinate clause.
+Parts of Speech & Sentences|“Kofi cooked and Esi washed the plates” is a|compound sentence|complex sentence|simple sentence|command|Two main clauses are joined with and.
+Parts of Speech & Sentences|In “The girl who won the prize is my sister”, the clause “who won the prize” is|an adjectival clause|an adverbial clause|a noun clause|a main clause|It describes the noun girl.
+Parts of Speech & Sentences|In “I know that he is honest”, the clause “that he is honest” is|a noun clause|an adjectival clause|an adverbial clause|a main clause|It is the object of the verb know: know what?
+Parts of Speech & Sentences|In “She left when the bell rang”, the clause “when the bell rang” is|an adverbial clause of time|a noun clause|an adjectival clause|an adverbial clause of reason|It tells when she left.
+Literary Terms|What is a metaphor?|Calling one thing another without “like” or “as”|Comparing two things with “like” or “as”|Giving human actions to a thing|Repeating the same first sound|Example: Life is a journey.
+Literary Terms|What is a simile?|Comparing two things with “like” or “as”|Calling one thing another without “like” or “as”|Giving human actions to a thing|A great exaggeration|Example: He is as brave as a lion.
+Literary Terms|What is personification?|Giving human actions or feelings to a thing|Comparing two things with “like”|Saying the opposite of what you mean|Using words that copy sounds|Example: The wind whispered.
+Literary Terms|What is a proverb?|A short, wise saying that teaches a lesson|A long story about animals|A song for the dead|A joke with a question|Example: Many hands make light work.
+Oral English|What is a syllable?|A part of a word with one vowel sound|A word with no vowel|A pair of rhyming words|The loudest word in a sentence|Water has two syllables: wa-ter.
+Oral English|What is stress in a word?|Saying one syllable louder and stronger|Saying every syllable the same way|Leaving out the vowels|Raising the voice in a question|In TEAcher, the first syllable is stressed.

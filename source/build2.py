@@ -2,7 +2,7 @@ import json,re,collections
 SRC=open('app.html').read()
 gen=SRC[SRC.index('<script>\n{')+9:SRC.index('/* ---------- app ---------- */')]
 B={};cur=None
-for n in range(1,21):
+for n in range(1,22):
     for l in open(f'bank{n}.txt'):
         l=l.rstrip('\n')
         if not l.strip():continue

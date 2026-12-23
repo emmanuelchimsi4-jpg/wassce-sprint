@@ -34,6 +34,7 @@ Averages (Mean)|Mean, median and mode; frequency tables; histograms; quartiles; 
 Probability|Single and combined events; “and” and “or” rules
 Vectors & Transformation|Vectors in a plane; reflection, rotation, translation and enlargement
 #english
+Parts of Speech & Sentences|Nouns, verbs, adjectives and the other word classes; clauses; sentence types
 Concord|Subject and verb agreement
 Tenses|Tense forms; conditionals; irregular verbs
 Prepositions|Prepositions after verbs, nouns and adjectives; phrasal verbs
@@ -544,3 +545,21 @@ Vocabulary & Themes|School, health, food, travel, work, technology and environme
 Idioms & Speech Acts|Expressions with avoir and faire; proverbs; thanking, regretting, agreeing
 Letter & Essay Writing|Informal and formal letters; opening and closing; planning an essay
 Oral & Culture|Sounds and liaison; numbers and time; French-speaking countries
+#twi
+Sounds & Alphabet|Vowels and consonants; double letters such as ky, gy and hy; nasal sounds
+Vowel Harmony, Tone & Syllables|Two vowel sets; high and low tone; syllable types; elision
+Nouns & Plurals|Prefixes m-, n- and a-; the endings -foɔ and -nom
+Pronouns & Word Classes|Pronouns; adjectives; postpositions; conjunctions; question words; numbers
+Verbs, Tense & Aspect|Habitual, progressive, future, perfect and past; commands
+Negation|The prefixes n- and m-; negative of each tense; irregular verbs
+Sentences & Clauses|Transitive verbs; serial verbs; relative and conditional clauses; focus
+Word Formation|Affixes, compounding and reduplication
+Vocabulary|Home, body, farm, market, school, health, days and nature
+Translation|Twi to English and English to Twi
+Comprehension|Short passages with questions
+Idioms & Proverbs|Common expressions; proverbs and their meanings
+Oral & Written Literature|Folktales, dirges, drum language, songs, libation; prose, drama and poetry
+Birth, Puberty & Marriage|Day names; naming ceremony; puberty rites; customary marriage
+Funerals & Inheritance|Funeral rites; mourning; matrilineal inheritance; PNDC Law 111
+Chieftaincy & Clans|Chiefs and elders; the queen mother; stools, oaths and festivals; the eight clans
+Letter & Essay Writing|Informal and formal letters; planning an essay; essay types
