@@ -97,3 +97,13 @@ Funerals & Inheritance|Funeral = ayie. Donation = nsawa. Head of the family = ab
 Chieftaincy & Clans|Clans: Ɔyokoɔ falcon, Asona crow, Aduana dog, Bretuo leopard.|Agona parrot, Asenie bat, Asakyiri vulture, Ɛkoɔna buffalo.|Krontihene = second in command, Nifahene = right, Benkumhene = left, ɔkyeame = linguist.
 #english
 Parts of Speech & Sentences|Noun names, verb acts, adjective describes a noun, adverb describes a verb.|Simple: one main clause. Compound: two main clauses. Complex: a main and a subordinate clause.|Grammatical name of a clause: noun (what?), adjectival (which?), adverbial (when, why, how, where?).
+#fante
+Sounds & Spelling|Fante has ts and dz: tse (live), dzi (eat). It also has the letter z.|Fante keeps mb and nd: mbofra, ndua. Asante has mmɔfra, nnua.|Many Fante words drop the last vowel: nsu, ɔhen, dan.
+Nouns & Plurals|m- before b: abofra → mbofra. n- before d: dua → ndua. a-: dan → adan.|-nyi is one person and -fo is many: Mfantsenyi, Mfantsefo.|Family words take -nom: egya → egyanom.
+Pronouns & Word Classes|hɛn = our or us, hom = you (many), hɔn = their or them.|nye = and (for nouns), naaso = but, ntsi = so.|woana = who, ebɛnadze = what, henfa = where, ahen = how much.
+Verbs & Negation|Going on: ro-, ri-, re-. Future: bɛ-, be-, bɔ-. The vowel follows the verb.|Past before another word: double the last vowel. Ɔbaa ha.|Negative: add a nasal before the verb. Yenndzi, Monnom.
+Vocabulary|Dwowda, Benada, Wukuda, Yawda, Fida, Memenda, Kwesida.|ndeda = yesterday, ndɛ = today, ɔkyena = tomorrow.|tsir = head, nsa = hand, nan = foot, aso = ear, ano = mouth.
+Proverbs & Idioms|Explain a proverb in three parts: plain meaning, lesson, when it is used.|Tsir kor nnkɔ egyina: ask others before you decide.|Ɔkɔtɔ nnwo anoma: children are like their parents.
+Names, Puberty & Marriage|Sunday Kwesi, Esi. Monday Kojo, Adwoa. Tuesday Kobina, Araba. Wednesday Kweku, Ekua.|Thursday Ekow, Aba. Friday Kofi, Efua. Saturday Kwame, Ama.|Twins: Panyin is the elder and Kakra the younger. Tawia comes after twins.
+Funerals & Inheritance|Ebusua (clan) comes from the mother. Asafo comes from the father.|The ebusuapanyin is the head of the family.|No will: PNDC Law 111 is used to share the property.
+Chiefs, Clans & Asafo|Leaders: Obrumankoma, Odapagyan and Oson. First home on the coast: Mankessim.|Nsona crow, Anona parrot, Twidan leopard, Kona buffalo.|Fetu Afahye: Cape Coast. Bakatue: Elmina. Akwambo: path clearing.

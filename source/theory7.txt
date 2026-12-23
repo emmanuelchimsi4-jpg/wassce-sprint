@@ -149,3 +149,29 @@ a|Ti korɔ nkɔ agyina.|One person cannot hold a council @1|Used to advise peopl
 b|Anomaa antu a, ɔbua da.|A bird that does not fly goes to bed hungry @1|Used to encourage a lazy person to work @1
 c|Prayɛ, sɛ woyi baako a na ebu; wokabomu a emmu.|One broomstick breaks easily, but a bunch does not @1|Used to encourage unity @1
 d|Ahwene pa nkasa.|Good beads make no noise @1|Used to advise people not to boast @1
+#fante
+=Letter & Essay Writing|Kyerɛw krataa kɔma wo nyɛnko na ka afahyɛ bi ho asɛm kyerɛ no. (Write a letter to your friend about a festival.)
+a|What should come before the body of the letter?|Your address and the date @1|A greeting to your friend @1|An opening that asks about your friend’s health @1
+b|State five points for the body.|The name of the festival and the town @1|When it is held @1|Why it is celebrated @1|What people do: durbar, asafo parade, drumming and dancing @1|What you enjoyed most @1
+c|How should the letter end?|A closing sentence, such as an invitation for next year @1|Your name @1
+=Sounds & Spelling|This question compares Fante with Asante Twi.
+a|Write the Fante form of these Asante words: di, nsuo, ɔhene, mmɔfra, nnua.|dzi @1|nsu @1|ɔhen @1|mbofra @1|ndua @1
+b|State three differences between the two that your answers show.|Fante has dz where Asante has d before i @1|Fante often leaves out the last vowel @1|Fante keeps b and d after a nasal @1
+=Verbs & Negation|Translate these sentences into English.
+a|Morokɔ Legon.|I am going to Legon @2
+b|Ɔbaa ha ndeda.|He or she came here yesterday @2
+c|Yɛtɔɔ ekutu ndeda.|We bought oranges yesterday @2
+d|Yenndzi paanoo.|We do not eat bread @2
+=Chiefs, Clans & Asafo|This question is about asafo companies.
+a|What is an asafo company, and how does a person become a member?|It is a traditional group that defended the town @1|Membership comes from the father @1
+b|State four duties of the asafo today.|Rescue and search for missing people @1|Communal work @1|Performing at festivals and funerals @1|Taking part in the installation of chiefs @1
+c|State the work of the tufuhen and the safohen.|Tufuhen: head of all the companies @1|Safohen: captain of one company @1
+d|What do the flags of the asafo show?|The history, strength or proverbs of the company @1
+=Funerals & Inheritance|This question is about funerals and inheritance.
+a|State four reasons for performing funeral rites.|To give the dead a proper farewell @1|To comfort the family @1|To bring the family together @1|To show respect for the ancestors @1
+b|State two ways to reduce the cost of funerals.|Bury the dead early @1|Reduce food, drinks and special cloths @1
+c|Explain matrilineal inheritance.|Property and position pass through the mother’s line @1|A man’s brothers from one mother, and then his sister’s son, may inherit @1
+=Proverbs & Idioms|Explain each proverb and say when it can be used.
+a|Tsir kor nnkɔ egyina.|One person cannot hold a council @1|Used to advise a person to ask others before deciding @1
+b|Ɔkɔtɔ nnwo anoma.|A crab does not give birth to a bird @1|Used when a child behaves like the parents @1
+c|Obi nnkyerɛ abofra Nyame.|No one shows God to a child @1|Used to say that God is known to all @1

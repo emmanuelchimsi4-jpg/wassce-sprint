@@ -563,3 +563,17 @@ Birth, Puberty & Marriage|Day names; naming ceremony; puberty rites; customary m
 Funerals & Inheritance|Funeral rites; mourning; matrilineal inheritance; PNDC Law 111
 Chieftaincy & Clans|Chiefs and elders; the queen mother; stools, oaths and festivals; the eight clans
 Letter & Essay Writing|Informal and formal letters; planning an essay; essay types
+#fante
+Sounds & Spelling|Letters; ts and dz; tone; vowel and rounding harmony; how Fante differs from Asante Twi
+Nouns & Plurals|Prefixes a-, m- and n-; the endings -nyi, -fo and -nom
+Pronouns & Word Classes|Pronouns; joining words; place words; question words; numbers
+Verbs & Negation|Habitual, progressive, future, perfect and past; commands; the negative
+Vocabulary|Days and time, body, food, family, school and market
+Translation|Fante to English and English to Fante
+Comprehension|Short passages with questions
+Proverbs & Idioms|Common expressions; proverbs and their use
+Oral & Written Literature|Folktales, dirges, songs, riddles, libation; prose, drama and poetry
+Names, Puberty & Marriage|Day names; birth-order names; naming; puberty; customary marriage
+Funerals & Inheritance|Funeral rites; the family head; matrilineal inheritance
+Chiefs, Clans & Asafo|History of the Fante; chiefs; the seven clans; asafo companies; festivals
+Letter & Essay Writing|Informal and formal letters; planning; types of essay; articles and speeches

@@ -1,0 +1,124 @@
+#fante
+Sounds & Spelling|Which pair of sounds is found in Fante but not in Asante Twi?|ts and dz|ky and gy|tw and dw|kw and hw|Asante di (eat) is dzi in Fante. Asante te is tse.
+Sounds & Spelling|Which letter is in the Fante alphabet but not in the Asante Twi alphabet?|z|w|y|h|It is needed for the sound dz, as in dzi (eat).
+Sounds & Spelling|The Asante word di (eat) is written in Fante as|dzi|dwi|tsi|gyi|d becomes dz before the vowel i.
+Sounds & Spelling|The Asante word nsuo (water) is written in Fante as|nsu|nsuwa|ndzu|nsoo|Many Fante words do not have the last vowel that Asante has.
+Sounds & Spelling|The Asante word ɔhene (chief) is written in Fante as|ɔhen|ɔhini|ohendze|ahenɛ|The last vowel is left out.
+Sounds & Spelling|Asante says mmɔfra (children). What is the Fante form?|mbofra|mpofra|ndofra|abofranom|Fante keeps the b after m: mb.
+Sounds & Spelling|Asante says nnua (trees). What is the Fante form?|ndua|mbua|adua|ntua|Fante keeps the d after n: nd.
+Sounds & Spelling|In “Ɔrokɔ”, the prefix has o because the vowel in kɔ is round. What is this called?|Rounding harmony|Elision|Nasalisation|Reduplication|The lips are round for ɔ, so the prefix also takes a round vowel.
+Sounds & Spelling|Which vowel is said with rounded lips?|ɔ|e|i|a|o, ɔ and u are the round vowels.
+Sounds & Spelling|Which three dialects of Akan have their own written form?|Asante, Akuapem and Fante|Ga, Ewe and Fante|Bono, Nzema and Ga|Fante, Ewe and Dagbani|A speaker of one can understand much of the others.
+Nouns & Plurals|What is the plural of abofra (child) in Fante?|mbofra|abofrafo|nbofra|abofranom|a- changes to m-.
+Nouns & Plurals|What is the plural of dan (house) in Fante?|adan|ndan|mdan|dannom|The prefix a- is added.
+Nouns & Plurals|What is the plural of dua (tree) in Fante?|ndua|mbua|duafo|duanom|The prefix n- is added.
+Nouns & Plurals|What is the plural of bosom (a god)?|abosom|mbosom|nsom|bosomfo|The prefix a- is added.
+Nouns & Plurals|What is the plural of banyin (man)?|mbanyin|abanyin|banyinnom|nbanyin|m- is used before b.
+Nouns & Plurals|What is the plural of kyerɛkyerɛnyi (teacher)?|akyerɛkyerɛfo|kyerɛkyerɛnom|mkyerɛkyerɛ|akyerɛkyerɛnyi|-nyi is for one person and -fo is for many.
+Nouns & Plurals|What is one Fante person called?|Mfantsenyi|Mfantsefo|Mfantsenom|Mfantseman|Mfantsefo is the plural.
+Nouns & Plurals|What is the plural of egya (father)?|egyanom|megya|egyafo|ngya|-nom is used with family words.
+Nouns & Plurals|In “dan kɛse” (a big house), what happens to kɛse in the plural?|It becomes akɛse|It becomes kɛsenom|It becomes mkɛse|It is removed|Adan akɛse: big houses. Some adjectives also have a plural.
+Pronouns & Word Classes|Which Fante word means “you” (many people)?|hom|hɛn|hɔn|ɔno|Hɛn is us or our, and hɔn is them or their.
+Pronouns & Word Classes|“Hɛn Egya” means|our father|their father|your father|my father|Hɛn is our.
+Pronouns & Word Classes|What does “hɔn dan” mean?|their house|our house|his house|my house|Hɔn is their.
+Pronouns & Word Classes|Which word joins two names in Fante: Kofi ____ Ama?|nye|naaso|ntsi|sɛ|Asante uses ne. Fante uses nye.
+Pronouns & Word Classes|Which Fante word means “but”?|naaso|ntsi|anaa|nye|Ntsi is so or therefore, and anaa is or.
+Pronouns & Word Classes|Which Fante word means “where”?|henfa|woana|ahen|dɛn|Erokɔ henfa? Where are you going?
+Pronouns & Word Classes|Which Fante word means “who”?|woana|ebɛnadze|henfa|ahen|Ebɛnadze is what, and ahen is how much.
+Pronouns & Word Classes|“Ebɛnadze ntsi” is used to ask|why|when|who|how many|Ebɛnadze is what, and ntsi is because of.
+Pronouns & Word Classes|What is the Fante word for the number two?|ebien|ebiasa|anan|enum|kor 1, ebien 2, ebiasa 3, anan 4, enum 5.
+Pronouns & Word Classes|What number is esia?|6|5|7|10|Enum is 5, esia is 6, esuon is 7 and du is 10.
+Pronouns & Word Classes|What does “do” mean in “pon no do”?|on|under|inside|behind|On the table. Asante uses so.
+Verbs & Negation|What does “Morokɔ Legon” mean?|I am going to Legon.|I went to Legon.|I do not go to Legon.|I will come to Legon.|ro- shows that the action is going on.
+Verbs & Negation|What does “Ɔbɛba” mean in Fante?|He or she will come.|He or she came.|He or she is coming.|He or she has come.|bɛ- shows the future.
+Verbs & Negation|Complete: Ɔ____ ha ndeda. (He came here yesterday.)|baa|bɛba|reba|ba|Before another word, the last vowel is doubled to show the past.
+Verbs & Negation|What does “Yɛtɔɔ ekutu ndeda” mean?|We bought oranges yesterday.|We will buy oranges tomorrow.|We are eating oranges.|We do not buy oranges.|tɔ becomes tɔɔ in the past.
+Verbs & Negation|What does “Yenndzi paanoo” mean?|We do not eat bread.|We eat bread.|We ate bread.|We will buy bread.|nn- before dzi makes it negative.
+Verbs & Negation|What is the negative of “Monom nsu” (I drink water)?|Monnom nsu|Monom nsu na|Mbonom nsu|Moronom nsu|The nasal n is added before the verb.
+Verbs & Negation|“Oridzi edziban” means|He is eating food.|He has eaten food.|He will eat food.|He does not eat food.|ri- is used before dzi. ro- is used before kɔ.
+Verbs & Negation|Why is it “ri-” in oridzi but “ro-” in ɔrokɔ?|The prefix copies the kind of vowel in the verb|One is past and one is future|One is a question|One is for many people|This is vowel harmony.
+Verbs & Negation|What is the command for “Come!” in Fante?|Bra!|Kɔ!|Tsie!|Gyaa!|Kɔ is go, tsie is listen and gyaa is stop.
+Verbs & Negation|What does “Tsena ase” tell a person to do?|Sit down|Stand up|Go away|Keep quiet|In Asante Twi it is Tena ase.
+Vocabulary|Which day is Dwowda?|Monday|Tuesday|Thursday|Sunday|Dwowda, Benada, Wukuda, Yawda, Fida, Memenda, Kwesida.
+Vocabulary|Which day comes before Memenda?|Fida|Kwesida|Yawda|Benada|Fida is Friday and Memenda is Saturday.
+Vocabulary|What is ndɛ?|today|yesterday|tomorrow|last year|Ndeda is yesterday and ɔkyena is tomorrow.
+Vocabulary|What is edziban?|food|water|money|clothes|From dzi, to eat.
+Vocabulary|Which part of the body is tsir?|head|hand|foot|ear|Nsa is hand, nan is foot and aso is ear.
+Vocabulary|Which part of the body is ano?|mouth|ear|head|leg|Aso is ear.
+Vocabulary|What time of day is anapa?|morning|noon|evening|night|Ewia is noon, ewimbir is evening and anadwe is night.
+Vocabulary|What is ekutu?|orange|bread|fish|yam|Paanoo is bread and nam is fish or meat.
+Vocabulary|Which word means a market?|gua|asɔr|fie|skuul|Asɔr is church and fie is home.
+Vocabulary|Tuntum is the colour|black|white|red|yellow|Fitaa is white.
+Vocabulary|“Ahen?” is asked in the market to find the|price|seller|weight of the bag|time|It means how much.
+Translation|Translate: Me dzin dze Esi.|My name is Esi.|I know Esi.|Esi is my friend.|I am calling Esi.|Dzin is name. In Asante it is din.
+Translation|Translate: Metse Osu.|I live in Osu.|I am going to Osu.|I come from Osu.|I like Osu.|Tse is to live or stay.
+Translation|Translate: Erokɔ henfa?|Where are you going?|Who are you?|When did you come?|What are you eating?|Henfa is where.
+Translation|Translate: Me tsir yɛ me yaw.|My head hurts.|My foot is broken.|I am hungry.|I am happy.|Yaw is pain.
+Translation|Translate: Yɛpɛ ekutu.|We like oranges.|We sell oranges.|They bought oranges.|We have no oranges.|Pɛ is to like.
+Translation|Translate: Thank you.|Medaase|Akwaaba|Mepa wo kyɛw|Agoo|Akwaaba is welcome, and mepa wo kyɛw is please.
+Translation|Translate: How are you?|Wo ho tse dɛn?|Wo dzin dze dɛn?|Erokɔ henfa?|Itse henfa?|A common answer is Mo ho yɛ, I am well.
+Translation|Translate: Minnyim.|I do not know.|I know.|I am not going.|I do not eat.|Nyim is to know. The added n makes it negative.
+Translation|“Agoo” is said when|a person wants to enter a house|a person is angry|a meal is finished|a funeral ends|The answer is “Amee”.
+Translation|Translate: Fante is not difficult.|Mfantse nnyɛ dzen.|Mfantse yɛ dzen.|Mfantse yɛ dɛw.|Mennka Mfantse.|Dzen is hard or difficult. nnyɛ is “is not”.
+Comprehension|“Esi kɔ skuul wɔ Oguaa. Ɔpɛ akenkan. Ne maame yɛ kyerɛkyerɛnyi.” Where does Esi go to school?|Cape Coast|Elmina|Mankessim|Saltpond|Oguaa is the Fante name of Cape Coast.
+Comprehension|“Esi kɔ skuul wɔ Oguaa. Ɔpɛ akenkan. Ne maame yɛ kyerɛkyerɛnyi.” What does Esi like?|Reading|Dancing|Cooking|Football|Akenkan is reading.
+Comprehension|“Esi kɔ skuul wɔ Oguaa. Ɔpɛ akenkan. Ne maame yɛ kyerɛkyerɛnyi.” What work does her mother do?|She is a teacher.|She is a trader.|She is a nurse.|She is a farmer.|Kyerɛkyerɛnyi is teacher.
+Comprehension|“Ndeda, Kweku kɔɔ gua do. Ɔtɔɔ ekutu nye paanoo.” What did Kweku buy?|Oranges and bread|Fish and rice|Bread and water|Yam and fish|Ekutu nye paanoo: oranges and bread.
+Comprehension|“Ndeda, Kweku kɔɔ gua do. Ɔtɔɔ ekutu nye paanoo.” When did he go to the market?|Yesterday|Today|Tomorrow|On Sunday|Ndeda is yesterday.
+Comprehension|“Ndɛ yɛ Kwesida. Ama nye ne maame rokɔ asɔr.” Where are they going?|To church|To the market|To school|To the farm|Asɔr is church.
+Comprehension|“Ndɛ yɛ Kwesida. Ama nye ne maame rokɔ asɔr.” Which day is it?|Sunday|Saturday|Friday|Monday|Kwesida is Sunday.
+Comprehension|If a question asks for the title of a passage, choose the one that|covers the whole passage|repeats the first word|is the longest|speaks of one small detail|The title gives the main idea.
+Proverbs & Idioms|“Obi nnkyerɛ abofra Nyame” means that|even a child knows that there is a God|children do not need parents|only a priest knows God|children should be silent|No one has to show God to a child.
+Proverbs & Idioms|“Tsir kor nnkɔ egyina” is used to advise a person to|ask others before deciding|work alone|travel by night|save money|One head does not hold a council.
+Proverbs & Idioms|“Ɔkɔtɔ nnwo anoma” (A crab does not give birth to a bird) means that|children behave like their parents|crabs hate birds|animals are wiser than people|every birth is a surprise|Like father, like son.
+Proverbs & Idioms|Why do elders speak in proverbs?|To give advice wisely and politely|To confuse everyone|To make the talk longer|To hide that they do not know|A proverb can correct a person without insulting him or her.
+Proverbs & Idioms|How should you explain a proverb in the exam?|Give the plain meaning, the lesson and when it is used|Only translate the words|Write another proverb|Draw a picture of it|All three parts earn marks.
+Proverbs & Idioms|What is an idiom?|A phrase whose meaning is different from its words|A song for the dead|A sentence with a verb|A word borrowed from English|You learn the meaning of the whole phrase.
+Proverbs & Idioms|A proverb about ants carrying a snake together would teach|unity|pride|laziness|fear|Many weak people can do a big thing together.
+Oral & Written Literature|What are “kodzi” in Fante?|Folktales told in the evening|Songs for war|Rules for spelling|Letters from a chief|Ananse is in many of them.
+Oral & Written Literature|What does the audience do when a storyteller is telling a folktale?|They may break in with a song|They must sleep|They write it down|They leave one after another|The song is called mboguo. It keeps the people awake and joins them to the story.
+Oral & Written Literature|Which is a feature of a dirge?|It praises the dead person and the family|It makes people laugh|It teaches spelling|It calls people to the farm|It also calls the names of the ancestors.
+Oral & Written Literature|Songs sung by fishermen when pulling the net are|occupational songs|cradle songs|dirges|war songs|They help the men to pull together.
+Oral & Written Literature|“Adzewa” in Fanteland is|a women’s singing group linked with an asafo company|a type of canoe|a family head|a yam dish|They sing at festivals and funerals.
+Oral & Written Literature|What do you ask people to do in a riddle?|Find a hidden answer|Mourn the dead|Swear an oath|Pay a fine|Riddles sharpen the mind.
+Oral & Written Literature|The person who tells the story in a novel is the|narrator|audience|editor|hero|In first person, the narrator says “I”.
+Oral & Written Literature|What is the setting of a story?|The time and place|The main character|The lesson|The last chapter|The lesson or main idea is the theme.
+Oral & Written Literature|A conversation between characters in a play is|dialogue|stanza|chorus|prologue|A group of lines in a poem is a stanza.
+Names, Puberty & Marriage|What is the Fante name for a girl born on Sunday?|Esi|Ekua|Araba|Efua|A boy born on Sunday is Kwesi.
+Names, Puberty & Marriage|What is the Fante name for a girl born on Tuesday?|Araba|Aba|Esi|Ama|A boy born on Tuesday is Kobina. Abena is used too.
+Names, Puberty & Marriage|Ekow and Aba are names for people born on|Thursday|Monday|Wednesday|Saturday|Yaw is also used for boys.
+Names, Puberty & Marriage|What is the Fante name for a girl born on Friday?|Efua|Ekua|Araba|Adwoa|A boy born on Friday is Kofi.
+Names, Puberty & Marriage|What is the Fante name for a boy born on Wednesday?|Kweku|Kojo|Kwesi|Kobina|A girl born on Wednesday is Ekua.
+Names, Puberty & Marriage|What name is given to a third-born boy?|Mensa|Manu|Anan|Badu|Manu is the second-born. Anan is the fourth and Badu is the tenth.
+Names, Puberty & Marriage|What is the younger of two twins called?|Kakra|Panyin|Piesie|Tawia|The elder is Panyin. Tawia is born after twins.
+Names, Puberty & Marriage|Who usually chooses the name of a Fante child?|The father|The chief|The midwife|The teacher|The child belongs to the mother’s clan, but the father gives the name.
+Names, Puberty & Marriage|Which is a good effect of puberty rites?|They teach girls about adult life and good behaviour|They stop girls from going to school|They make families poor|They replace marriage|Today some parts have changed because of school and religion.
+Names, Puberty & Marriage|What makes a customary marriage valid?|The gifts and drinks accepted by the woman’s family|A ring only|A church choir|A photograph|The marriage joins two families, not only two people.
+Names, Puberty & Marriage|Which of these is a common cause of divorce?|Unfaithfulness|Respect|Patience|Good communication|Others are cruelty, childlessness and lack of care.
+Funerals & Inheritance|What is the family or clan called in Fante?|ebusua|asafo|oman|asɔr|In Asante Twi it is abusua.
+Funerals & Inheritance|Who is the ebusuapanyin?|The head of the family|The head of an asafo company|The youngest child|The chief’s linguist|He settles quarrels and leads the family at funerals.
+Funerals & Inheritance|A Fante person belongs to the clan of his or her|mother|father|husband or wife|chief|The Fante are matrilineal, like other Akan people.
+Funerals & Inheritance|A Fante man traditionally joins the asafo company of his|father|mother|wife|uncle|He gets his clan from his mother and his asafo from his father.
+Funerals & Inheritance|What is one good reason for holding a funeral?|To give the dead a proper farewell|To show off wealth|To avoid work|To start quarrels|It also brings the family together and comforts them.
+Funerals & Inheritance|What is one problem with modern funerals?|They cost too much|They are too quiet|Nobody attends|They are always in the morning|Families can fall into debt.
+Funerals & Inheritance|What does a will do?|It says who gets a person’s property after death|It names a new chief|It ends a marriage|It registers a birth|When there is no will, PNDC Law 111 is used.
+Funerals & Inheritance|What is a widow?|A woman whose husband has died|A woman who never married|A man whose wife has died|A girl at puberty|A man whose wife has died is a widower.
+Chiefs, Clans & Asafo|Who were the three leaders of the Fante in their migration story?|Obrumankoma, Odapagyan and Oson|Osei Tutu, Anokye and Opoku Ware|Kwesi, Kojo and Kobina|Amu, Sey and Brew|Their names stand for the whale, the eagle and the elephant.
+Chiefs, Clans & Asafo|Where did the Fante first settle after leaving Techiman?|Mankessim|Kumasi|Accra|Axim|The name means a big town. They later spread along the coast.
+Chiefs, Clans & Asafo|What is Nananom Pow?|The sacred grove where the early leaders were buried|A fishing harbour|A type of drum|A Fante dish|It is near Mankessim.
+Chiefs, Clans & Asafo|How many clans do the Fante have?|7|8|5|12|They include Nsona, Anona, Twidan, Kona, Ntwea, Aburadze and Adwenadze.
+Chiefs, Clans & Asafo|What is the symbol of the Anona clan?|parrot|crow|leopard|buffalo|The symbol of the Nsona is the crow.
+Chiefs, Clans & Asafo|What is the symbol of the Twidan clan?|leopard|parrot|crow|dog|Its Asante name is Bretuo.
+Chiefs, Clans & Asafo|What was the first work of the asafo companies?|To defend the town|To sell fish|To teach reading|To collect taxes for the Portuguese|Today they also help with rescue, communal work and festivals.
+Chiefs, Clans & Asafo|What are asafo companies famous for making and showing?|Flags|Beads|Pots|Baskets|The pictures on the flags often show proverbs.
+Chiefs, Clans & Asafo|Who is the head of all the asafo companies in a town?|Tufuhen|Ebusuapanyin|Ɔkyeame|Safohen|A safohen is the captain of one company.
+Chiefs, Clans & Asafo|What is the title of a paramount chief in Fante?|Ɔmanhen|Safohen|Supi|Ɔsɔfo|Ɔman is state and ɔhen is chief.
+Chiefs, Clans & Asafo|Which town celebrates the Fetu Afahye?|Cape Coast|Elmina|Winneba|Mankessim|It is held on the first Saturday in September.
+Chiefs, Clans & Asafo|Which festival in Elmina opens the fishing season?|Bakatue|Homowo|Odwira|Aboakyer|It is held in July. The name speaks of opening the lagoon.
+Chiefs, Clans & Asafo|What does the name of the Akwambo festival mean?|Path clearing|Yam eating|Deer catching|War dance|People clear the paths to streams and farms.
+Letter & Essay Writing|What tone should you use in a letter to a friend?|Warm and simple|Official and cold|Angry|Like a news report|A formal letter must be polite and direct.
+Letter & Essay Writing|What is the right number of points for one paragraph?|One main point|Five main points|No point|All the points|Explain the point and give an example.
+Letter & Essay Writing|Which part of an article shows who wrote it?|The name of the writer|The title|The first line|The date of birth|An article has a title and the writer’s name.
+Letter & Essay Writing|How should a speech begin?|By greeting the people present|With your address|With a list of marks|With the conclusion|For example: the chairman, the head, teachers and students.
+Letter & Essay Writing|In a dialogue, how do you show who is speaking?|Write the speaker’s name, then a colon|Use a new page|Underline every word|Write in red|For example: Esi: Akwaaba.
+Letter & Essay Writing|What must you avoid when writing Fante for the exam?|Mixing in Asante Twi or English spelling|Using paragraphs|Writing a conclusion|Using full stops|Choose one dialect and keep to its spelling.
