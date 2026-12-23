@@ -1,0 +1,244 @@
+#accounting
+=Incomplete Records|Yaa does not keep full books. Her capital on 1 January was GH₵24,000. On 31 December she had: equipment GH₵20,000; stock GH₵9,000; debtors GH₵6,000; cash GH₵5,000; creditors GH₵4,000. During the year she took GH₵6,000 for her own use and brought in new capital of GH₵5,000.
+a|Prepare a statement of affairs to find her capital on 31 December.|Total assets = 20,000 + 9,000 + 6,000 + 5,000 = GH₵40,000 @2|Less creditors 4,000 @1|Closing capital = GH₵36,000 @1
+b|Calculate her profit for the year.|Closing capital 36,000 + drawings 6,000 = 42,000 @1|Less opening capital 24,000 and new capital 5,000 @1|Profit = GH₵13,000 @1
+c|State three disadvantages of keeping incomplete records.|It is hard to know the true profit @1|Fraud and mistakes are hard to find @1|It is hard to get a bank loan @1
+=Manufacturing Accounts|These figures are for a factory for the year: opening raw materials GH₵5,000; purchases of raw materials GH₵45,000; closing raw materials GH₵8,000; direct wages GH₵25,000; royalties GH₵3,000; factory overheads GH₵18,000; opening work in progress GH₵6,000; closing work in progress GH₵4,000.
+a|Calculate the cost of raw materials used.|5,000 + 45,000 − 8,000 @1|= GH₵42,000 @1
+b|Calculate the prime cost.|42,000 + 25,000 + 3,000 @2|= GH₵70,000 @1
+c|Calculate the factory cost of goods completed.|70,000 + 18,000 = GH₵88,000 @1|Add opening work in progress 6,000 and take away closing 4,000 @1|= GH₵90,000 @1
+d|If 9,000 units were completed, find the factory cost of one unit.|90,000 ÷ 9,000 = GH₵10 @1
+e|Give two examples of factory overheads.|Factory rent @1|Depreciation of machines, or the supervisor’s salary @1
+=Control Accounts|For the month of June: debtors on 1 June GH₵12,000; credit sales GH₵80,000; cash received from debtors GH₵65,000; discounts allowed GH₵2,000; returns inwards GH₵3,000; bad debts GH₵1,000.
+a|Prepare the sales ledger control account and find the debtors on 30 June.|Debit side: balance b/d 12,000 and credit sales 80,000, total 92,000 @2|Credit side: cash 65,000, discounts 2,000, returns 3,000, bad debts 1,000, total 71,000 @2|Balance c/d = 92,000 − 71,000 = GH₵21,000 @1
+b|State three uses of control accounts.|They help to find errors @1|They give the total debtors or creditors quickly @1|They help to prevent fraud @1
+c|Why are cash sales left out of this account?|Cash customers do not owe the business, so they are not debtors @1
+=Final Accounts|A business bought a machine for GH₵50,000 on 1 January. It has no scrap value.
+a|Using the straight-line method at 20% a year, find the depreciation each year and the book value after 2 years.|20% × 50,000 = GH₵10,000 a year @1|50,000 − 20,000 = GH₵30,000 @1
+b|Using the reducing balance method at 20% a year, find the book value after 2 years.|Year 1: 50,000 − 10,000 = 40,000 @1|Year 2: 20% × 40,000 = 8,000 @1|Book value = GH₵32,000 @1
+c|State three causes of depreciation.|Wear and tear @1|A newer model comes out (obsolescence) @1|Passage of time @1
+d|Rent of GH₵12,000 was paid in the year, but GH₵2,000 of it is for next year. Wages of GH₵30,000 were paid and GH₵1,500 is still owed. Find the rent and the wages for the profit and loss account.|Rent = 12,000 − 2,000 = GH₵10,000 @1|Wages = 30,000 + 1,500 = GH₵31,500 @1
+=Company Accounts|A company has: sales GH₵200,000; gross profit GH₵80,000; net profit GH₵30,000; current assets GH₵60,000, which includes stock of GH₵20,000; current liabilities GH₵40,000.
+a|Calculate the gross profit margin and the net profit margin.|80,000 ÷ 200,000 × 100 = 40% @1|30,000 ÷ 200,000 × 100 = 15% @1
+b|Calculate the current ratio and the acid test ratio.|60,000 ÷ 40,000 = 1.5 : 1 @1|(60,000 − 20,000) ÷ 40,000 = 1 : 1 @2
+c|What does the current ratio tell a bank?|Whether the company can pay its short-term debts @1|Here it has GH₵1.50 for each GH₵1 it owes @1
+d|State three differences between ordinary shares and debentures.|Shareholders are owners, but debenture holders are lenders @1|Shareholders get dividends, but debenture holders get interest @1|Ordinary shareholders can vote, but debenture holders cannot @1
+#costing
+=Overheads|Factory rent is GH₵24,000. The floor areas are: department A 300 m², department B 200 m² and the store 100 m².
+a|Share the rent among the three on the basis of floor area.|Total area = 600 m², so the rent is GH₵40 per m² @1|A = GH₵12,000, B = GH₵8,000 @1|Store = GH₵4,000 @1
+b|The store serves A and B in the ratio 3 : 1. Share its cost and find the total rent for A and B.|A gets 3,000 and B gets 1,000 @1|A = GH₵15,000 and B = GH₵9,000 @1
+c|A will work 5,000 machine hours and B will work 3,000 labour hours. Find an absorption rate for each.|A = 15,000 ÷ 5,000 = GH₵3 per machine hour @1|B = 9,000 ÷ 3,000 = GH₵3 per labour hour @1
+d|Distinguish between allocation and apportionment.|Allocation charges a whole cost to one department @1|Apportionment shares a cost among departments on a fair basis @1
+=Budgeting|A trader has GH₵5,000 in cash on 1 January. Expected receipts are: January GH₵20,000, February GH₵15,000, March GH₵30,000. Expected payments are: January GH₵18,000, February GH₵25,000, March GH₵19,000.
+a|Prepare a cash budget for the three months.|January closing balance = 5,000 + 20,000 − 18,000 = GH₵7,000 @2|February = 7,000 + 15,000 − 25,000 = −GH₵3,000 @2|March = −3,000 + 30,000 − 19,000 = GH₵8,000 @2
+b|In which month is there a problem? Suggest two ways to solve it.|February, because more cash goes out than comes in @1|Arrange a bank overdraft @1|Ask suppliers for more time, or collect debts earlier @1
+c|State two reasons why depreciation is left out of a cash budget.|No cash is paid out for depreciation @1|It is only a share of a cost that was paid earlier @1
+=Methods|In a process, 1,000 kg of material costing GH₵7,000 was put in. Labour was GH₵3,000 and overheads were GH₵1,000. The normal loss is 10% of input and is sold for GH₵2 per kg.
+a|Find the normal loss in kg and its scrap value.|10% × 1,000 = 100 kg @1|100 × 2 = GH₵200 @1
+b|Find the cost per kg of good output.|Total cost = 7,000 + 3,000 + 1,000 = GH₵11,000 @1|(11,000 − 200) ÷ 900 @1|= GH₵12 per kg @1
+c|The actual output was 880 kg. Find the abnormal loss and its value at process cost.|900 − 880 = 20 kg @1|20 × 12 = GH₵240 @1
+d|State two differences between job costing and process costing.|Job costing is for separate orders, but process costing is for goods made without stopping @1|In job costing each job has its own cost, but in process costing an average cost is used @1
+=Materials & Labour|A store had these movements in January. 1 January: bought 100 units at GH₵10. 5 January: bought 200 units at GH₵13. 10 January: issued 150 units.
+a|Using FIFO, find the value of the issue and of the closing stock.|Issue = (100 × 10) + (50 × 13) @1|= GH₵1,650 @1|Closing stock = 150 × 13 = GH₵1,950 @1
+b|Using the weighted average method, find the value of the issue and of the closing stock.|Average = (1,000 + 2,600) ÷ 300 = GH₵12 @2|Issue = 150 × 12 = GH₵1,800 @1|Closing stock = GH₵1,800 @1
+c|When prices are rising, which method shows the higher profit? Explain.|FIFO @1|The older, cheaper prices are charged as cost, so the cost is lower @1
+d|State two documents used in a store and what each is for.|Bin card: shows the quantity of an item received, issued and left @1|Requisition note: allows materials to be taken from the store @1
+#busmgt
+=Finance|A company wants money to build a new factory.
+a|State two sources of short-term finance and two sources of long-term finance.|Short-term: bank overdraft, trade credit @2|Long-term: issue of shares, long-term bank loan @2
+b|Which type is better for the factory? Explain.|Long-term finance @1|The factory will take many years to pay for itself, so the loan should last long too @1
+c|State three functions of a stock exchange.|It is a market where shares are bought and sold @1|It helps companies to raise money @1|It shows the value of companies through share prices @1
+d|Explain the insurance principles of insurable interest and utmost good faith.|Insurable interest: you must lose something yourself if the thing is damaged @2|Utmost good faith: you must tell the insurer all the important facts @2
+=International Trade|Ghana sells cocoa, gold and oil abroad and buys machines, rice and medicine.
+a|What is international trade?|The buying and selling of goods and services between countries @1
+b|Explain three reasons why countries trade with one another.|They have different natural resources and climates @2|Some countries make certain goods more cheaply @2|People want a wider choice of goods @2
+c|State and explain three barriers to trade.|Tariff: a tax on imports @1|Quota: a limit on the quantity that can come in @1|Embargo: a complete ban on trade in a good or with a country @1
+d|Name two documents used in foreign trade.|Bill of lading @1|Certificate of origin, or commercial invoice @1
+=Entrepreneurship|Akosua wants to start a small bakery in her town.
+a|What is a business plan?|A written document that shows the aims of a business and how it will reach them @2
+b|State four things that her business plan should contain.|A description of the business @1|The market and the customers @1|The money needed and where it will come from @1|The workers, equipment and place needed @1
+c|Explain three reasons why small businesses fail.|Poor record keeping, so the owner does not know the true profit @2|Too little capital @2|Poor management, or mixing business money with family money @2
+d|State two ways in which small businesses help the economy.|They create jobs @1|They pay taxes, or supply goods to local people @1
+=Business & Society|A factory in a town pours its waste into a stream.
+a|What is the social responsibility of a business?|The duty of a business to act in a way that is good for society as well as making a profit @2
+b|State what the factory owes to: (i) its workers; (ii) its customers; (iii) the community.|Workers: fair pay and a safe place to work @1|Customers: safe goods at fair prices @1|Community: a clean environment, or help with local projects @1
+c|Explain two benefits to a business of being socially responsible.|It gets a good name, so more people buy from it @2|It avoids fines, court cases and trouble with the community @2
+d|Name three parts of the external environment of a business and give one example of the effect of each.|Economic: inflation raises costs @1|Legal: new laws may change how it works @1|Technological: new machines can make old ones useless @1
+=Government & the Economy|Every government needs money to provide services.
+a|What is a tax?|A payment that people and firms must make to the government by law @1
+b|Distinguish between direct and indirect taxes, with one example of each.|Direct: paid straight from income or profit, such as income tax @2|Indirect: paid through the price of goods and services, such as VAT @2
+c|State three qualities of a good tax system.|Fairness: people pay according to what they earn @1|Certainty: people know how much to pay and when @1|Economy: it costs little to collect @1
+d|What is privatisation? State two arguments for it and two against it.|The sale of state-owned businesses to private owners @1|For: better management, and less cost to the state @2|Against: workers may lose jobs, and prices may rise @2
+#economics
+=Basic Concepts|A farmer can use her land to grow either maize or tomatoes.
+a|Explain scarcity, choice and opportunity cost.|Scarcity: resources are limited but wants have no limit @1|Choice: we must pick some wants and leave others @1|Opportunity cost: the next best thing we give up when we choose @1
+b|If she grows maize, what is her opportunity cost?|The tomatoes she could have grown @1
+c|Draw a production possibility curve and explain a point on the curve, inside it and outside it.|A curve bending outwards, with maize and tomatoes on the axes @1|On the curve: all resources are fully used @1|Inside: some resources are not used or are wasted @1|Outside: it cannot be reached with present resources @1
+d|State two features of a capitalist economy and two features of a socialist economy.|Capitalist: private ownership, and prices set by the market @2|Socialist: state ownership, and central planning @2
+=Consumer Behaviour|The total utility Kofi gets from oranges is: 1 orange 20, 2 oranges 36, 3 oranges 48, 4 oranges 56, 5 oranges 60.
+a|Find the marginal utility of each orange.|20, 16, 12 @2|8, 4 @1
+b|State the law that these figures show.|The law of diminishing marginal utility @1|As a person takes more of a good, the extra satisfaction from each new unit falls @1
+c|If one unit of utility is worth GH₵1 and an orange costs GH₵8, how many oranges will Kofi buy? Explain.|4 oranges @1|At the 4th orange, marginal utility is equal to the price (8 = 8) @2
+d|Distinguish between utility in Economics and usefulness.|Utility is the satisfaction from using a good @1|A good can give utility even if it is harmful, such as cigarettes @1
+=National Income|These figures, in GH₵ billion, are for a country: consumer spending 500; investment 120; government spending 150; exports 90; imports 110; net income from abroad −20; depreciation 30.
+a|Calculate the gross domestic product (GDP).|500 + 120 + 150 + (90 − 110) @2|= GH₵750 billion @1
+b|Calculate the gross national product (GNP) and the net national product (NNP).|GNP = 750 − 20 = GH₵730 billion @1|NNP = 730 − 30 = GH₵700 billion @1
+c|The population is 35 million. Find the NNP per head.|700 billion ÷ 35 million = GH₵20,000 @2
+d|State three problems of measuring national income in West Africa.|Many people grow food for themselves and do not sell it @1|Many small traders keep no records @1|There is a risk of counting some goods twice @1
+=Population & Labour|A country has many young people who cannot find work.
+a|Explain these types of unemployment: structural, seasonal and frictional.|Structural: skills no longer fit the jobs, because the economy has changed @2|Seasonal: work is there only at some times of the year, such as farming @2|Frictional: people are moving from one job to another @2
+b|State the main idea of Malthus’ theory of population.|Population grows faster than food supply @1|so there will be hunger, disease or war unless births are checked @1
+c|State three functions of a trade union.|To bargain for better pay @1|To seek better working conditions @1|To protect members from unfair treatment @1
+=Economic Development|This question is about growth and development.
+a|Distinguish between economic growth and economic development.|Growth is a rise in the output or income of a country @2|Development is growth with a better life for the people, such as better health, education and housing @2
+b|State four features of a developing country.|Low income per head @1|Fast population growth @1|Dependence on farming and raw materials @1|High unemployment, or poor roads and hospitals @1
+c|Explain three benefits of economic integration, using ECOWAS as an example.|A larger market for goods @2|Free movement of people and workers @2|Members can share the cost of big projects @2
+#government
+=Political Parties & Groups|This question is about parties and pressure groups.
+a|What is a political party?|An organised group of people with the same political ideas @1|who want to win power and form a government @1
+b|State three functions of a political party.|To choose candidates for elections @1|To educate the people on politics @1|To form the government, or to check it from the opposition side @1
+c|State two differences between a political party and a pressure group.|A party wants to form the government, but a pressure group only wants to influence it @2|A party has policies on many matters, but a pressure group has a narrow interest @2
+d|Explain three methods used by pressure groups, with a Ghanaian example of such a group.|Talks and petitions to the government @1|Strikes and demonstrations @1|Use of radio, television and newspapers @1|Example: TUC, GMA or GNAT @1
+=Public Administration|Government policies are carried out by public officers.
+a|What is the civil service?|The body of permanent officials who help the government to make and carry out policy @2
+b|Explain these features of the civil service: permanence, neutrality and anonymity.|Permanence: officers stay in office when governments change @2|Neutrality: they serve any government and do not take part in party politics @2|Anonymity: they are not praised or blamed in public. The minister answers for them @2
+c|State three functions of a District Assembly in Ghana.|To make by-laws for the district @1|To provide markets, sanitation and other local services @1|To collect local rates and plan development @1
+d|State two sources of money for a District Assembly.|The District Assemblies Common Fund @1|Rates, fees, licences or fines @1
+=Citizenship|This question is about citizens and their rights.
+a|Who is a citizen?|A person who is a full legal member of a state @1|with rights and duties in it @1
+b|State three ways in which a person can become a citizen of Ghana.|By birth, when a parent or grandparent is a Ghanaian @1|By registration, such as through marriage @1|By naturalisation, after living in the country and meeting the conditions @1
+c|State three civic duties and three rights of a citizen.|Duties: obey the law, pay taxes and defend the country @3|Rights: life, personal liberty and freedom of speech @3
+d|Explain two ways in which the rights of citizens are protected.|The courts are independent and can order the state to respect rights @2|Bodies such as CHRAJ look into complaints @2
+=Pre-Colonial & Colonial Rule|This question is about how Africa was ruled in the past.
+a|State three checks on the power of a chief in an Akan state before colonial rule.|The council of elders advised him, and he had to listen @1|He swore an oath to rule well @1|He could be destooled if he ruled badly @1
+b|What was indirect rule?|A British system of ruling the people through their own chiefs @1|under the control of British officers @1
+c|Explain two reasons why the British used indirect rule.|They had few officers and little money @2|The people already respected their chiefs, so there was less trouble @2
+d|Explain the French policy of assimilation and state one reason why it failed.|Africans were to become French in language, culture and law @2|It cost too much, or many Africans wanted to keep their own culture @1
+#geography
+=Statistical Geography|A district produced these crops in one year: cassava 400 tonnes, yam 300 tonnes, maize 200 tonnes and rice 100 tonnes.
+a|Calculate the angle of each crop for a pie chart.|Total = 1,000 tonnes @1|Cassava = 400 ÷ 1,000 × 360° = 144° @1|Yam = 108° and maize = 72° @2|Rice = 36° @1
+b|Draw the pie chart.|A neat circle with correct angles @2|Each part labelled or shaded, with a key and a title @2
+c|State two advantages and one disadvantage of a pie chart.|It is easy to see the share of each part @1|It looks attractive and is easy to understand @1|It is hard to read exact values from it @1
+=Maps & Weather|This question is about longitude, time and weather.
+a|Define longitude.|The angular distance of a place east or west of the Greenwich Meridian @2
+b|When it is 12:00 noon in Accra (0°), what is the time at a place on longitude 45° E?|The Earth turns 15° in 1 hour, so 45 ÷ 15 = 3 hours @2|Places to the east are ahead, so the time is 3:00 p.m. @1
+c|Name the instrument used to measure each: (i) rainfall; (ii) air pressure; (iii) humidity; (iv) wind speed.|Rain gauge @1|Barometer @1|Wet and dry bulb thermometer (hygrometer) @1|Anemometer @1
+d|State two rules for placing a rain gauge.|Put it in an open place, away from trees and buildings @1|Sink it partly into the ground, so that it does not fall and no splashed water enters @1
+=Physical Geography|This question is about rocks and natural hazards.
+a|Name the three main types of rock, how each is formed and one example.|Igneous: formed when magma or lava cools, such as granite @2|Sedimentary: formed from layers of sediment pressed together, such as sandstone @2|Metamorphic: formed when rocks are changed by heat or pressure, such as marble @2
+b|State three uses of rocks to people.|Building houses and roads @1|They hold minerals such as gold @1|They break down to form soil for farming @1
+c|Explain two causes of floods in Accra and one way to prevent them.|Drains are blocked with refuse @2|Houses are built in the path of water @2|Clear the drains and stop building in waterways @1
+=Surveying & GIS|Your class wants to make a map of the school compound.
+a|Name four instruments used in chain surveying and the use of each.|Chain or tape: to measure distance @1|Ranging poles: to mark points and keep a straight line @1|Arrows: to mark the end of each chain length @1|Cross staff: to set out right angles @1
+b|State two advantages and one disadvantage of chain surveying.|The instruments are simple and cheap @1|It is easy to learn @1|It does not suit large or hilly areas @1
+c|What is a Geographic Information System (GIS)?|A computer system that collects, stores, studies and shows information about places @2
+d|State three uses of GIS or remote sensing in Ghana.|Finding places damaged by illegal mining @1|Planning towns and roads @1|Watching forests, floods or the weather @1
+=Human & Economic Geography|This question is about settlements and industry.
+a|Distinguish between a nucleated settlement and a linear settlement.|Nucleated: houses are close together round a centre @1|Linear: houses are in a line along a road, river or coast @1
+b|Explain three factors that affect where people settle.|Water supply for homes and farms @2|Fertile land for farming @2|Roads, jobs or safety @2
+c|Explain three reasons why many industries are in Tema.|The harbour makes it easy to bring in materials and send out goods @2|There is good power and water supply @2|It is near Accra, which has many buyers and workers @2
+#history
+=Early States|This question is about the empires of the Western Sudan.
+a|Name three great empires of the Western Sudan in the order in which they rose.|Ghana @1|Mali @1|Songhai @1
+b|Explain three reasons for the rise of ancient Ghana.|It controlled the trade in gold and salt across the Sahara @2|It taxed goods that came in and went out @2|It had a strong army with iron weapons @2
+c|Who was Mansa Musa, and why was his pilgrimage to Mecca important?|He was a ruler of Mali @1|He took so much gold that Mali became famous in the world @1|He came back with scholars and builders, and Timbuktu grew as a centre of learning @1
+d|State two reasons for the fall of Songhai.|The Moroccans attacked in 1591 with guns @1|There were quarrels over who should be king @1
+=Peopling of Ghana|This question is about the origins of the people of Ghana.
+a|State two sources that tell us about the origins of the peoples of Ghana.|Oral tradition @1|Archaeology, or language studies @1
+b|Give the tradition of origin of two of these groups: the Ga-Adangbe, the Ewe, the Mole-Dagbani.|Ga-Adangbe: many traditions say that they came from the east, from around present-day Nigeria @2|Ewe: they came from Notsie in Togo, where they fled from King Agokoli @2|Mole-Dagbani: they came from the north-east of Lake Chad and trace their founders to Tohazie @2
+c|Explain three reasons why people moved from place to place in early times.|To find fertile land and water @1|To escape wars or cruel rulers @1|To find trade or places for hunting and fishing @1
+d|State two results of these movements.|New states and towns were formed @1|People mixed and shared language and culture @1
+=Colonial Ghana|This question is about the Gold Coast in the 1920s and before.
+a|Who is remembered for bringing cocoa pods from Fernando Po to the Gold Coast in 1879?|Tetteh Quarshie @1
+b|Explain two effects of cocoa on the Gold Coast.|Farmers earned more money and could send their children to school @2|The government built roads and railways to carry it @2
+c|State three achievements of Governor Guggisberg.|Takoradi Harbour @1|Achimota School @1|Korle Bu Hospital @1
+d|Explain three effects of the Second World War on the Gold Coast.|Goods were few and prices went up @2|Ex-servicemen came home with new ideas about freedom, and were not treated well @2|More people joined the struggle for self-rule @2
+=Post-Independence Ghana|This question is about governments of Ghana after independence.
+a|Give the date and the leaders of the first military government after Nkrumah.|24 February 1966 @1|The National Liberation Council (NLC), led by J. A. Ankrah and later A. A. Afrifa @1
+b|Explain three reasons given for the 1966 coup.|The economy was weak, with shortages and high prices @2|People could be held without trial under the Preventive Detention Act @2|Ghana had become a one-party state in 1964, and the army was unhappy @2
+c|Name the leader of the government in the Second Republic and in the Third Republic.|Second Republic: Dr K. A. Busia @1|Third Republic: Dr Hilla Limann @1
+d|State three bad effects of military rule on Ghana.|The constitution was set aside @1|Human rights were abused @1|Investors lost trust, so the economy suffered @1
+=Ghana in the World|This question is about Ghana’s place in Africa and the world.
+a|In which year was each body formed: (i) the OAU; (ii) ECOWAS?|OAU: 1963 @1|ECOWAS: 1975 @1
+b|Explain three ways in which Nkrumah helped the struggle for African unity.|He held the Conference of Independent African States in Accra in 1958 @2|He gave money and support to freedom fighters @2|He helped to form the OAU, and spoke for a union of African states @2
+c|State three aims of the OAU.|To promote unity among African states @1|To end colonial rule in Africa @1|To defend the freedom and borders of member states @1
+d|Name two Ghanaians who held high office at the United Nations or in the Commonwealth, or who led UN peacekeeping forces.|Kofi Annan, UN Secretary-General @1|Lt Gen. Emmanuel Erskine, commander of the UN force in Lebanon @1
+#literature
+=Figures of Speech|This question is about literary devices.
+a|Explain these terms with one example each: metaphor, personification and irony.|Metaphor: one thing is said to be another, such as “Time is a thief” @2|Personification: a thing is given human actions, such as “The wind sang” @2|Irony: the words or events mean the opposite of what is said or expected @2
+b|What is the difference between a simile and a metaphor?|A simile compares with “like” or “as” @1|A metaphor compares directly, without those words @1
+c|What is symbolism? Give one example.|An object stands for an idea @1|A dove stands for peace, or another correct example @1
+d|Why do writers use figures of speech?|To make pictures in the reader’s mind and to show feelings with more force @2
+=Drama|This question is about the structure and types of drama.
+a|State and explain the five parts of a plot.|Exposition: we meet the characters and the situation @1|Rising action: the conflict grows @1|Climax: the point of highest tension @1|Falling action: the results of the climax are seen @1|Resolution (denouement): the conflict is settled @1
+b|State three differences between a tragedy and a comedy.|A tragedy ends in suffering or death, but a comedy ends happily @1|A tragedy creates pity and fear, but a comedy makes us laugh @1|A tragic hero falls through a weakness, but in a comedy problems are solved @1
+c|What is comic relief, and why is it used?|A funny scene in a serious play @1|It eases the tension for a while @1
+d|How does conflict help a play?|It moves the story on and keeps the audience interested @2
+=Unseen Prose & Poetry|Read these original lines, then answer the questions. “My father’s hoe leans on the wall, / Its mouth is red with rust. / It asks me, each evening, where I have been, / And I answer in dust.”
+a|What has probably happened to the farm, and how do you know?|It has been left, because the hoe is rusty and not used @2
+b|Name and explain the figure of speech in “It asks me, each evening, where I have been”.|Personification: the hoe asks a question like a person @2|It shows the speaker’s feeling of guilt @1
+c|What does “red” in line 2 suggest?|The colour of rust, and also blood or shame @2
+d|Describe the rhyme and its effect.|“rust” and “dust” rhyme @1|Both words suggest things that are dying or left behind @1
+e|What is the main theme of the lines?|Guilt at leaving the land, or losing a family tradition @2
+=Set Books|Choose a play from this year’s WAEC list. Discuss how the writer presents a conflict between two characters.
+a|Check your introduction.|You name the play and the writer correctly @2|You name the two characters and say what the conflict is @2
+b|Check your main points.|You explain how the conflict begins, with an event from the play @3|You explain how it grows, with an event from the play @3|You explain how it ends and what it causes @3
+c|Check how you use the text.|You use short quotations or clear references to scenes @2|You comment on dramatic devices such as irony or soliloquy @2
+d|Check your ending and language.|You link the conflict to a theme of the play @2|You do not just tell the story @1
+=Poetry & Prose|This question is about how stories and poems are written.
+a|Explain first-person narration and state one advantage and one disadvantage.|A character tells the story using “I” @1|Advantage: the reader feels close to the character @1|Disadvantage: we know only what that character knows @1
+b|Distinguish between theme and plot.|Theme is the main idea or message @1|Plot is the order of events and how they are linked @1
+c|Distinguish between a round character and a flat character.|A round character has many sides and can change @1|A flat character shows one side and hardly changes @1
+d|What are these: (i) a sonnet; (ii) an elegy; (iii) free verse?|Sonnet: a poem of fourteen lines @1|Elegy: a poem that mourns the dead @1|Free verse: a poem with no regular rhyme or metre @1
+#crs
+=Old Testament|This question is about the creation stories in Genesis 1 and 2.
+a|State what God created on any four of the six days in Genesis 1.|Day 1: light @1|Day 2: the sky @1|Day 3: dry land, seas and plants @1|Day 4: sun, moon and stars. Day 5: birds and sea creatures. Day 6: land animals and human beings (any one) @1
+b|State two differences between the accounts in Genesis 1 and Genesis 2.|In Genesis 1 man and woman are made last and together, but in Genesis 2 the man is made first and the woman later @2|In Genesis 1 God creates by his word, but in Genesis 2 he forms man from dust @2
+c|What does it mean to say that human beings are made in the image of God?|They can think, choose, love and know God @2
+d|State two lessons on how we should treat the environment.|We should care for the earth, because God gave it to us to look after @1|We should not waste or destroy its resources @1
+=Old Testament|This question is about Elijah on Mount Carmel in 1 Kings 18.
+a|Who was the king of Israel at this time, and who was his wife?|King Ahab @1|Jezebel @1
+b|Describe the contest between Elijah and the prophets of Baal.|Each side prepared a bull but put no fire to it @1|The prophets of Baal called on their god from morning, but there was no answer @1|Elijah repaired the altar and poured water on the sacrifice @1|He prayed, and the fire of the Lord burnt up the offering, the wood and the water @1
+c|What did the people say after this?|They fell down and said that the Lord is God @1
+d|State three lessons that Christians can learn from the story.|There is only one true God @1|We should stand for the truth, even alone @1|God answers prayer @1
+=Old Testament|This question is about the message of the prophet Amos.
+a|What was Amos’ work before God called him, and where did he come from?|He was a shepherd and took care of sycamore fig trees @1|He came from Tekoa in Judah @1
+b|State four sins of Israel that Amos spoke against.|The rich cheated and oppressed the poor @1|Judges took bribes @1|Traders used false scales @1|People worshipped with empty ceremonies while they did evil @1
+c|What did Amos say that God wanted more than feasts and sacrifices?|Justice and righteousness @2
+d|How does his message apply to Ghana today? Give two points.|Leaders and officers should not take bribes @2|The rich and the powerful should be fair to the poor @2
+=New Testament|This question is about the day of Pentecost in Acts 2.
+a|Describe what happened to the disciples on that day.|They were together in one place @1|There was a sound like a strong wind @1|Tongues like fire rested on each of them @1|They were filled with the Holy Spirit and spoke in other languages @1
+b|What did some people in the crowd say about them, and how did Peter answer?|Some said that they were drunk @1|Peter said that it was only nine in the morning, and that the prophet Joel had spoken of this day @2
+c|What did Peter tell the people to do, and what was the result?|To repent and be baptised @1|About three thousand people joined them that day @1
+d|State two ways in which the Holy Spirit helps Christians.|He gives them courage to speak about Jesus @1|He guides them and helps them to live good lives @1
+=Epistles|This question is about good citizenship in 1 Peter 2.
+a|What does Peter say about the way Christians should treat rulers?|They should obey the king and the governors, for the Lord’s sake @2
+b|State two reasons Peter gives for good behaviour.|It is God’s will @1|It silences the foolish talk of people who speak against Christians @1
+c|State four things that a good Christian citizen in Ghana should do.|Obey the law @1|Pay taxes @1|Vote in elections and pray for leaders @1|Protect public property @1
+d|Should a Christian obey a law that tells him or her to do evil? Explain.|No @1|We must obey God rather than men, as Peter and the apostles said in Acts 5:29 @2
+#irs
+=Qur’an & Hadith|This question is about the revelation and preservation of the Qur’an.
+a|Where and during which month was the Qur’an first revealed, and through which angel?|In the Cave of Hira, near Makkah @1|In the month of Ramadan @1|Through Angel Jibril @1
+b|State three ways in which the Qur’an was preserved in the time of the Prophet (S.A.W.).|Many Companions learnt it by heart @1|Scribes wrote it on leather, bones and palm stalks @1|It was recited in the daily prayers @1
+c|Explain the part played by Caliph Abu Bakr and Caliph Uthman in the compilation of the Qur’an.|Abu Bakr had it collected into one book after many who knew it by heart died at the battle of Yamamah @2|Zaid bn Thabit was in charge of the work @1|Uthman had standard copies made and sent to the Muslim lands @2
+d|State two differences between the Qur’an and the Hadith.|The Qur’an is the word of Allah, but Hadith are the sayings, actions and approvals of the Prophet (S.A.W.) @2|The Qur’an is recited in Salah, but Hadith are not recited in its place @1
+=Worship|This question is about fasting in the month of Ramadan.
+a|What is Sawm?|Keeping away from food, drink and marital relations from dawn to sunset @1|with the intention of worshipping Allah @1
+b|State four groups of people who are excused from fasting in Ramadan.|The sick @1|Travellers @1|Pregnant women and nursing mothers who fear harm @1|The very old, or children who are not yet of age @1
+c|State three things that make a fast invalid.|Eating or drinking on purpose @1|Marital relations during the day @1|The start of menstruation @1
+d|Explain three benefits of fasting.|It teaches self-control and patience @2|It helps the rich to feel the hunger of the poor @2|It brings a Muslim closer to Allah (taqwa) @2
+=Family & Law|This question is about marriage in Islam.
+a|State four conditions for a valid marriage in Islam.|The consent of both the man and the woman @1|The guardian (wali) of the bride @1|Two witnesses @1|Mahr (dowry) given to the bride @1
+b|State three duties of a husband and two duties of a wife.|Husband: to provide food, clothing and shelter @2|Husband: to be kind to his wife @1|Wife: to care for the home and children @1|Wife: to be faithful, and to look after the family’s property @1
+c|State four women, or groups of women, whom a Muslim man may not marry.|His mother @1|His daughter @1|His sister @1|His aunt, niece or foster-mother @1
+d|What are the four main sources of Shari’ah?|The Qur’an and the Sunnah @1|Ijma (agreement of scholars) and Qiyas (comparison) @1
+=History of Islam|This question is about the rightly guided Caliphs.
+a|Name the four rightly guided Caliphs in order.|Abu Bakr and Umar @1|Uthman and Ali @1
+b|State three achievements of Caliph Abu Bakr.|He fought those who refused to pay Zakah and those who left Islam @1|He defeated false prophets such as Musaylimah @1|He had the Qur’an collected into one book @1
+c|State three achievements of Caliph Umar.|Many lands came under Islam in his time @1|He set up a public treasury and offices for the state @1|He began the Hijrah calendar @1
+d|State three qualities of these Caliphs that leaders should copy today.|Honesty @1|Simple living @1|Justice, or listening to advice @1
+=Islamic Civilisation|This question is about Islam and learning.
+a|What is the first word that was revealed to the Prophet (S.A.W.), and what does it teach?|Iqra, which means “Read” or “Recite” @1|It teaches that Muslims should seek knowledge @1
+b|Name the field in which each scholar is known: (i) Ibn Sina; (ii) Al-Khwarizmi; (iii) Ibn Khaldun.|Ibn Sina: medicine @1|Al-Khwarizmi: mathematics (algebra) @1|Ibn Khaldun: history and the study of society @1
+c|Explain three ways in which Islam helped learning in West Africa.|Qur’anic schools taught people to read and write in Arabic @2|Cities such as Timbuktu became centres of learning @2|Scholars wrote books on law, history and religion @2
+d|State two reasons why seeking knowledge is important to a Muslim.|It helps him or her to worship Allah correctly @1|It helps him or her to serve society @1
