@@ -91,7 +91,7 @@ function finish(){
 }
 
 /* ---------- pieces ---------- */
-const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD',graphic:'GD',wood:'Wo',metal:'Me',building:'BC',clothing:'CT',elec:'AE',electron:'El',auto:'AM',animal:'AH',crop:'CH',fisheries:'Fi',forestry:'Fo',picture:'PM',textiles:'Te',ceramics:'Ce',sculpture:'Su',leather:'Le',basketry:'Ba',jewellery:'Je',music:'Mu',watr:'TR',clerical:'CO'};
+const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD',graphic:'GD',wood:'Wo',metal:'Me',building:'BC',clothing:'CT',elec:'AE',electron:'El',auto:'AM',animal:'AH',crop:'CH',fisheries:'Fi',forestry:'Fo',picture:'PM',textiles:'Te',ceramics:'Ce',sculpture:'Su',leather:'Le',basketry:'Ba',jewellery:'Je',music:'Mu',watr:'TR',clerical:'CO',french:'Fr'};
 const ICON={home:'<path d="M3 11l9-7 9 7v9H3z M10 20v-6h4v6"/>',papers:'<path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/>',help:'<path d="M4 5h16v11h-9l-5 4v-4H4z M8.500 10.500h.01 M12 10.500h.01 M15.500 10.500h.01"/>',progress:'<path d="M4 20V11 M10 20V5 M16 20v-7 M21 20H3"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
 const brand='<div class="brand"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>WASSCE Sprint</div>';

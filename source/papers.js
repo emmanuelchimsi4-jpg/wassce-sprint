@@ -34,7 +34,8 @@ const PAPERS={
  fisheries:['Fisheries/Fishmain.html','2023:Fish240mc 2022:Fish235mc 2021:Fish230mc 2019:Fish228mc 2018:Fish227mc 2017:Fish226mc 2016:Fish225mc 2014:Fish223mc','6,6,6,6,6,6,6,6o'],
  leather:['Leather/Leathermain.html','2023:Leather240mc 2022:Leather235mc 2021:Leather230mc 2019:Leather228mc 2018:Leather227mc 2017:Leather226mc 2016:Leather225mc 2015:Leather224mc 2014:Leather223mc','6,6,6,6,6,6,6,6,4o'],
  music:['Music/Musicmain.html','2023:music240mc 2020:music230mc 2019:music228mc 2015:music224mc 2014:music223mc 2012:music221mc','5,5,5,5,5o,5o'],
- clerical:['Office/Officemain.html','2023:Office240mc 2022:Office235mc 2019:Office228mc 2018:Office227mc 2017:Office226mc 2016:Office225mc 2015:Office224mc','7,7,7,7,7,7,7']};
+ clerical:['Office/Officemain.html','2023:Office240mc 2022:Office235mc 2019:Office228mc 2018:Office227mc 2017:Office226mc 2016:Office225mc 2015:Office224mc','7,7,7,7,7,7,7'],
+ french:['French/Frechmain.html','2023:Frech240mc 2022:Frech235mc 2019:Frech228mc 2018:Frech227mc 2017:Frech226mc 2016:Frech225mc 2015:Frech224mc 2014:Frech223mc 2013:Frech122mc 2012:Frech121mc 2011:Frech120mc 2010:Frech219mc 2009:Frech218mc 2008:Frech217mc','6,6,6,6,6,6,6,6o,5o,5o,5o,5o,5o,5o']};
 const GHREPORT='https://waecgh.org/chief-examiners-report/';
 const ALIAS={clerical:'Office Practice',leather:'Leather Goods Manufacturing and Repairs',elec:'Basic Electricity',electron:'Basic Electronics',emaths:'Further Mathematics',living:'Home Management',gka:'Visual Art',ict:'Computer Studies',agric:'Agricultural Science',maths:'General Mathematics'};
 // WAEC's newer pages cut the ends of indented lines, by an amount that depends on the page width. Each page was measured with Android's

@@ -1,0 +1,126 @@
+#french
+=Letter & Essay Writing|Essay: Écrivez une composition d’environ 100 mots sur « Une journée au marché ». (Write about a day at the market.)
+a|What should the introduction have?|Say when and with whom you went: Samedi dernier, je suis allé(e) au marché avec ma mère @2
+b|What should the body have?|Describe the place in the imparfait: Il y avait beaucoup de monde @2|Tell what you did in the passé composé: Nous avons acheté des tomates et du poisson @2|Join ideas with d’abord, ensuite and enfin @1
+c|What should the conclusion have?|Give your feeling: J’étais fatigué(e) mais très content(e) @1
+d|What must you check before you finish?|Agreement of verbs and adjectives @1|Accents, spelling and the number of words @1
+=Letter & Essay Writing|Letter: Votre ami(e) au Togo vous invite pour les vacances. Écrivez une lettre pour accepter l’invitation. (Accept a friend’s invitation.)
+a|Write a correct place, date and greeting.|Kumasi, le 10 juin 2026 @1|Cher Koffi, or Chère Afi, @1
+b|Write an opening that thanks your friend.|Je te remercie beaucoup de ton invitation @2
+c|Give three things to put in the body.|You accept: Je viendrai avec plaisir @1|When and how you will travel: J’arriverai le 2 août en car @1|What you would like to do: Je voudrais visiter la plage de Lomé @1
+d|Write a correct ending.|J’ai hâte de te voir. @1|Amitiés, and your name @1
+=Letter & Essay Writing|Formal letter: Écrivez une lettre au directeur de votre école pour demander une permission de deux jours. (Ask the head for two days’ leave.)
+a|Which greeting and pronoun should you use?|Monsieur le Directeur, or Madame la Directrice, @1|Vous, never tu @1
+b|Write one sentence that makes the request politely.|J’ai l’honneur de vous demander une permission de deux jours @2
+c|Write two sentences for the reason and the promise.|Ma grand-mère est malade et je dois aller la voir @1|Je serai de retour lundi matin et je copierai les leçons @1
+d|Write a formal ending.|Dans l’attente de votre réponse, @1|je vous prie d’agréer, Monsieur le Directeur, l’expression de mes sentiments respectueux @2
+=Past Tenses|Mettez les verbes au temps qui convient. (Put the verbs in the right past tense.)
+a|Hier, Ama et Esi (aller) à la plage.|sont allées @2
+b|Il (faire) beau et les enfants (jouer) sur le sable.|faisait @1|jouaient @1
+c|Tout à coup, le ciel (devenir) noir et il (commencer) à pleuvoir.|est devenu @1|a commencé @1
+d|Elles (oublier) leur parapluie à la maison avant de partir.|avaient oublié @2
+=Voice & Reported Speech|Transformez les phrases. (Change the sentences.)
+a|Passive: Les élèves nettoient la classe.|La classe est nettoyée par les élèves @2
+b|Passive: Le vent a cassé la fenêtre.|La fenêtre a été cassée par le vent @2
+c|Reported speech: Il a dit : « J’ai perdu mon sac. »|Il a dit qu’il avait perdu son sac @2
+d|Reported speech: Elle m’a demandé : « Où vas-tu ? »|Elle m’a demandé où j’allais @2
+#picture
+=Painting|This question is about painting materials.
+a|State two differences between oil paint and watercolour.|Oil paint is mixed with oil and watercolour with water @1|Oil paint dries slowly and is opaque, but watercolour dries fast and is transparent @1
+b|State four ways to care for brushes.|Wash them at once after use @1|Use the right solvent, such as turpentine for oil paint @1|Reshape the hairs with your fingers @1|Store them flat or with the hairs up @1
+c|Explain impasto and wash.|Impasto: thick paint that stands out from the surface @1|Wash: a thin, transparent layer of paint @1
+=Exhibition & Business|You are planning an exhibition of your paintings.
+a|State five things to do before the exhibition.|Choose a theme and date @1|Find and book a place @1|Select, frame and label the works @1|Prepare a budget @1|Send invitations and advertise @1
+b|State three reasons for holding an exhibition.|To show your skill to the public @1|To sell works @1|To educate people and get ideas from others @1
+#textiles
+=Yarns|This question is about yarns.
+a|Describe how cotton fibres are made into yarn by hand.|Remove the seeds and clean the cotton @1|Card it to straighten the fibres @1|Draw out the fibres and twist them with a spindle @1|Wind the yarn on the spindle @1
+b|State two reasons for plying yarns.|To make them stronger @1|To make them more even, or for a fancy effect @1
+c|Give two advantages of blending polyester with cotton.|The cloth is strong and lasts long @1|It creases less and is still comfortable to wear @1
+=Printing|A student is to print a cloth with a screen.
+a|List five tools or materials.|Screen with frame @1|Squeegee @1|Printing paste @1|Cotton cloth @1|Padded table @1
+b|Describe the process.|Put the design on the screen by blocking the parts not needed @1|Spread the cloth flat on the padded table @1|Place the screen and pull the paste across with the squeegee @1|Lift the screen, repeat the design and let the cloth dry @1|Fix the colour by ironing or steaming @1
+#ceramics
+=Glazes|This question is about glazes.
+a|State the three main parts of a glaze and the work of each.|Silica: forms the glass @1|Flux: lowers the melting point @1|Alumina: stiffens the glaze so that it does not run @1
+b|Name three ways of applying glaze.|Dipping @1|Pouring @1|Spraying or brushing @1
+c|Explain crazing and crawling.|Crazing: fine cracks in the glaze @1|Crawling: glaze pulls away and leaves bare spots @1
+=Decoration|This question is about decorating pots.
+a|Describe sgraffito, sprigging and slip trailing.|Sgraffito: scratch through slip to show the clay below @1|Sprigging: stick small moulded shapes on the pot @1|Slip trailing: squeeze lines of slip on the surface @1
+b|At what stage is each of the methods in (a) done, and why?|At the leather-hard stage @1|The clay is firm enough to handle and damp enough for the slip to stick @1
+c|State three reasons for decorating pots.|To make them attractive @1|To show culture or symbols @1|To increase their value, or to give a better grip @1
+#sculpture
+=Construction & Assemblage|This question is about sculpture from scrap.
+a|What is assemblage?|Making a sculpture by joining different objects or materials @2
+b|Name three ways of joining the parts.|Welding @1|Bolting or riveting @1|Gluing or tying with wire @1
+c|State three advantages of using scrap.|It is cheap @1|It keeps the environment clean @1|It gives interesting shapes and textures @1
+=Appreciation & Business|You are asked to appreciate a carved stool.
+a|Describe the four steps of art criticism.|Describe: say what you see @1|Analyse: show how the parts are arranged @1|Interpret: explain the meaning @1|Judge: say if it is successful and give reasons @1
+b|State three things that the stool may stand for in Akan society.|The authority of the chief @1|The unity of the people @1|The memory of an ancestor, or a proverb in its symbol @1
+#leather
+=Finishing & Care|This question is about caring for leather shoes.
+a|Describe how to clean and polish leather shoes.|Remove the dirt with a brush or damp cloth @1|Let them dry in the shade @1|Put on a little polish of the right colour @1|Brush and shine with a soft cloth @1
+b|State three things that damage leather.|Too much water @1|Strong sun or fire @1|Mould, insects or sharp objects @1
+=Tools & Equipment|This question is about tools for leatherwork.
+a|State the use of each: awl, revolving punch, skiving knife, bone folder.|Awl: makes holes for stitching @1|Revolving punch: makes round holes of different sizes @1|Skiving knife: thins the edges @1|Bone folder: creases, folds and smooths edges @1
+b|State four safety rules in the workshop.|Cut away from the body @1|Keep knives sharp and cover them after use @1|Use glue and dyes where there is good air flow @1|Keep tools in their right places @1
+#basketry
+=Scope & Importance|This question is about the importance of basketry.
+a|State three economic and two cultural uses of basketry.|It gives jobs @1|It earns money from exports @1|It provides baskets for farming and trade @1|Baskets carry gifts at ceremonies @1|Skills and patterns keep our traditions alive @1
+b|State three problems of basket weavers in Ghana.|Shortage of cane or straw @1|Competition from plastics @1|Lack of money, or a poor market @1
+=Coiling, Plaiting & Macramé|This question is about other methods.
+a|Distinguish between coiling and plaiting.|Coiling winds a core in a spiral and stitches each row to the last @2|Plaiting passes flat strips over and under one another @2
+b|Name two articles made by each method.|Coiling: storage baskets and table mats @1|Plaiting: sleeping mats and hats @1
+c|What is macramé? Name one article made with it.|The art of knotting cords in patterns @1|A plant hanger or bag @1
+#jewellery
+=Decoration & Finishing|This question is about finishing jewellery.
+a|Describe the steps for finishing a silver ring.|File off rough parts @1|Rub with emery paper from coarse to fine @1|Polish on the buff with compound @1|Wash in warm soapy water and dry @1
+b|Explain repoussé and filigree.|Repoussé: the design is pushed out from the back of the metal @1|Filigree: the design is made with fine twisted wire @1
+c|State two reasons for electroplating.|To improve the look of cheap metal @1|To protect it from corrosion @1
+=Business & Sustainability|A jeweller uses 5 g of gold at GH₵1,000 a gram. Labour costs GH₵800 and overheads are GH₵200.
+a|Calculate the total cost.|Gold: 5 × 1,000 = GH₵5,000 @1|Total: 5,000 + 800 + 200 = GH₵6,000 @1
+b|Calculate the selling price with a 20% profit.|20% of 6,000 = GH₵1,200 @1|6,000 + 1,200 = GH₵7,200 @1
+c|State three ways in which illegal gold mining harms the country.|It pollutes rivers @1|It destroys farms and forests @1|It causes deaths and disease @1
+#music
+=Musical Instruments|This question is about instruments.
+a|Name the four families of the Western orchestra with one example each.|Strings: violin @1|Woodwind: flute or clarinet @1|Brass: trumpet or trombone @1|Percussion: timpani or cymbals @1
+b|State three ways to care for a drum.|Loosen the skin when it is not in use @1|Keep it dry and away from strong heat @1|Cover it and do not beat it with the wrong sticks @1
+c|What is the role of the master drummer?|He leads the group and gives signals to the drummers and dancers @2
+=Ghanaian Musicians|This question is about Ephraim Amu.
+a|State three contributions of Ephraim Amu to music in Ghana.|He composed songs in Ghanaian languages, such as Yen Ara Asaase Ni @1|He used African rhythms and melodies in choral music @1|He taught music and made the atenteben popular in schools @1
+b|State two differences between art music and highlife.|Art music is written down for trained singers or players to perform @1|Highlife is dance music played by bands for entertainment @1
+c|State two reasons why young people should learn traditional music.|To keep our culture alive @1|To learn history and moral lessons, or to earn a living @1
+#watr
+=God, Divinities & Ancestors|This question is about the ancestors.
+a|State four conditions for becoming an ancestor among the Akan.|The person must have been an adult @1|He or she must have had children @1|He or she must have lived a good life @1|He or she must have died a natural death @1
+b|State three ways in which ancestors are remembered.|By pouring libation @1|By festivals such as Odwira @1|By naming children after them, or by their blackened stools @1
+c|State two effects of this belief on people’s lives.|People try to live good lives @1|It unites the family @1
+=Humanity, Destiny & Morality|This question is about taboos.
+a|What is a taboo?|Something that custom or religion forbids @1
+b|Give three examples of taboos and the use of each.|No fishing on Tuesday: the sea rests and fish increase @2|No farming on the sacred day of the earth: people and soil rest @2|No cutting of trees in a sacred grove: forests and water are protected @2
+c|State one thing done when a taboo is broken.|A cleansing rite or sacrifice is performed @1
+#clerical
+=Banking|This question is about cheques.
+a|Name the three parties to a cheque.|Drawer @1|Drawee, which is the bank @1|Payee @1
+b|State four reasons why a bank may refuse to pay a cheque.|Not enough money in the account @1|The signature is different @1|The amounts in words and figures differ @1|The cheque is stale or post-dated @1
+c|State one advantage of crossing a cheque.|It must go through a bank account, so a thief cannot easily cash it @1
+=Communication & Mail|This question is about incoming mail.
+a|Describe the steps for handling incoming mail.|Receive and sort the letters, and separate private and confidential ones @1|Open the others and check the enclosures @1|Stamp the date and record them in the register @1|Send each one to the right person or department @1
+b|State four barriers to good communication in an office.|Noise @1|Difficult language @1|Faulty machines or poor network @1|Poor listening or bad feeling between workers @1
+#fisheries
+=Fishing Gear & Crafts|This question is about fishing gear.
+a|State how each works: gill net, cast net, hook and line.|Gill net: fish swim into it and are caught by the gills @1|Cast net: it is thrown, opens and falls over the fish @1|Hook and line: fish are caught when they take the bait @1
+b|State four ways to care for nets.|Wash them after use @1|Dry them in the shade @1|Mend torn parts @1|Store them in a dry place away from rats @1
+c|State one reason for the rule on mesh size.|Young fish can escape and grow @1
+=Stocking & Breeding|This question is about stocking a pond.
+a|State three qualities of good fingerlings.|Healthy and active @1|The same size @1|From a trusted hatchery, with no wounds @1
+b|Describe how to stock fingerlings safely.|Carry them in cool, clean water in the morning or evening @1|Float the bag in the pond for about 15 to 30 minutes @1|Let pond water into the bag little by little @1|Let the fish swim out by themselves @1
+c|A farmer stocks 1,500 fish and harvests 1,200. Calculate the survival rate.|1,200 ÷ 1,500 × 100 @1|80% @1
+#forestry
+=Forest Mensuration|A log is 5 m long and has a diameter of 60 cm all through. Take π = 3.14.
+a|Calculate its volume.|Radius = 0.3 m @1|Volume = 3.14 × 0.3² × 5 @1|1.413 m³ @1
+b|Name two instruments for measuring trees and their uses.|Calliper or diameter tape: measures diameter @1|Clinometer: measures height @1
+c|State two reasons for measuring trees.|To know how much timber there is @1|To plan harvesting and planting, or to fix the price @1
+=Timber & Non-Timber Products|This question is about forest products.
+a|State three reasons for seasoning timber.|To reduce shrinking and bending @1|To prevent rot and insects @1|To make it lighter and stronger @1
+b|Name four non-timber forest products and a use of each.|Honey: food @1|Rattan: furniture and baskets @1|Shea nuts: butter for food and cream @1|Bark and leaves: medicine @1

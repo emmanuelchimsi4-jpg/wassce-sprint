@@ -1,0 +1,144 @@
+#french
+Articles & Nouns|Choose the correct article: J’achète ______ pain.|du|de la|des|un de|“Pain” is masculine, and the partitive “du” means some.
+Articles & Nouns|Choose the correct article: Elle boit ______ eau.|de l’|du|de la|des|Use “de l’” before a singular noun that starts with a vowel sound.
+Articles & Nouns|Choose the correct word: Je n’ai pas ______ argent.|d’|de l’|un|des|After “ne … pas”, un, une, du, de la and des become de or d’.
+Articles & Nouns|What is the plural of “un journal”?|des journaux|des journals|des journales|des journeaux|Most nouns ending in -al change to -aux.
+Articles & Nouns|What is the plural of “un œil”?|des yeux|des œils|des œilles|des yeuxs|This plural is irregular and must be learnt.
+Articles & Nouns|What is the plural of “un bijou”?|des bijoux|des bijous|des bijou|des bijeaux|Bijou, caillou, chou, genou, hibou, joujou and pou take -x.
+Articles & Nouns|What is the feminine of “un acteur”?|une actrice|une acteuse|une acteure|une acteresse|Many nouns ending in -teur change to -trice.
+Articles & Nouns|Which of these nouns is feminine?|voiture|livre|cahier|stylo|We say une voiture. Most nouns ending in -ure are feminine.
+Articles & Nouns|Choose the correct article: J’aime ______ football.|le|du|un|de|After aimer, adorer and détester, use the definite article.
+Articles & Nouns|Complete: Un kilo ______ tomates, s’il vous plaît.|de|des|du|les|After an expression of quantity, use de.
+Adjectives|Complete: Ma sœur est très ______.|gentille|gentil|gentils|gentilles|“Sœur” is feminine singular, and gentil becomes gentille.
+Adjectives|What is the feminine of “beau”?|belle|beaue|belles|beauté|Beau, bel (before a vowel), belle, beaux, belles.
+Adjectives|Complete: C’est un ______ homme.|vieil|vieux|vieille|vieuxe|“Vieux” becomes “vieil” before a masculine word that starts with a vowel sound.
+Adjectives|What is the feminine of “heureux”?|heureuse|heureuxe|heureure|heureusse|Adjectives ending in -eux change to -euse.
+Adjectives|Complete: ______ école est grande. (my)|Mon|Ma|Mes|Moi|Use mon, not ma, before a feminine noun that starts with a vowel sound.
+Adjectives|Complete: Kofi et Ama aiment ______ parents.|leurs|leur|ses|sa|Several people have several parents, so use leurs.
+Adjectives|Complete: ______ arbre est très haut. (this)|Cet|Ce|Cette|Ces|Use cet before a masculine noun that starts with a vowel sound.
+Adjectives|Complete: ______ heure est-il ?|Quelle|Quel|Quels|Quelles|“Heure” is feminine singular.
+Adjectives|Complete: Accra est ______ grande que Ho.|plus|très|le plus|beaucoup|Plus … que means more … than.
+Adjectives|What is the comparative of “bon”?|meilleur|plus bon|mieux|le bon|Meilleur is for nouns. Mieux is the comparative of the adverb bien.
+Adjectives|Which word order is correct?|une petite maison blanche|une blanche petite maison|une maison petite blanche|une petite blanche maison|Petit goes before the noun, and colours go after it.
+Pronouns|Replace the noun: Je vois Marie. → Je ______ vois.|la|lui|le|leur|Marie is a feminine direct object.
+Pronouns|Replace the noun: Je parle à mon père. → Je ______ parle.|lui|le|la|leur|Parler à takes an indirect object. Lui means to him or to her.
+Pronouns|Replace the noun: Il va au marché. → Il ______ va.|y|en|le|lui|Y replaces à, dans, sur or en with a place.
+Pronouns|Replace the noun: Elle mange des mangues. → Elle ______ mange.|en|y|les|leur|En replaces de, du, de la or des with a noun.
+Pronouns|Complete: Voici le livre ______ j’ai acheté.|que|qui|dont|où|The pronoun is the object of “j’ai acheté”.
+Pronouns|Complete: La fille ______ chante est ma cousine.|qui|que|dont|laquelle|The pronoun is the subject of “chante”.
+Pronouns|Complete: C’est l’homme ______ je parle.|dont|que|qui|où|Parler de someone needs dont.
+Pronouns|Complete: La ville ______ je suis né est Kumasi.|où|que|dont|qui|Où is used for place and time.
+Pronouns|Ce stylo est à moi. C’est ______.|le mien|la mienne|mon|les miens|“Stylo” is masculine singular.
+Pronouns|Complete: Je préfère cette robe à ______ d’Akosua.|celle|celui|ceux|ce|Celle stands for “la robe”.
+Pronouns|Put in order: Il donne le livre à Paul.|Il le lui donne.|Il lui le donne.|Il donne le lui.|Il le donne lui.|Le, la and les come before lui and leur.
+Pronouns|Which word means “nobody” in “______ n’est venu”?|Personne|Rien|Aucun de|Jamais|Personne … ne means nobody. Rien … ne means nothing.
+Present Tense & Imperative|Complete: Nous ______ français. (parler)|parlons|parlez|parlent|parle|With nous, regular -er verbs end in -ons.
+Present Tense & Imperative|Complete: Ils ______ leurs devoirs. (finir)|finissent|finissons|finent|finit|Verbs like finir take -iss- in the plural.
+Present Tense & Imperative|Complete: Vous ______ le professeur ? (attendre)|attendez|attendent|attendons|attends|Verbs in -re take -ez with vous.
+Present Tense & Imperative|Complete: Tu ______ quinze ans. (avoir)|as|es|a|ont|French uses avoir for age.
+Present Tense & Imperative|Complete: Je ______ à l’école à pied. (aller)|vais|vas|va|allons|Je vais, tu vas, il va, nous allons, vous allez, ils vont.
+Present Tense & Imperative|Complete: Vous ______ du bruit. (faire)|faites|faisez|font|faisons|The vous form of faire is irregular.
+Present Tense & Imperative|Complete: Elles ______ nager. (savoir)|savent|sachent|savons|sait|Savoir is used for a skill. Connaître is used for people and places.
+Present Tense & Imperative|Complete: Je ______ à six heures. (se lever)|me lève|se lève|me lever|te lèves|The reflexive pronoun changes with the subject.
+Present Tense & Imperative|Which is the command to a friend: “Listen!”?|Écoute !|Écoutes !|Écouter !|Écoutons !|Drop the -s of the tu form of -er verbs.
+Present Tense & Imperative|Which is the polite command: “Sit down”?|Asseyez-vous !|Assis-toi !|Vous asseyez !|S’asseoir !|In a positive command the pronoun follows the verb with a hyphen.
+Present Tense & Imperative|Complete: ______ sages, les enfants ! (être)|Soyez|Êtes|Sois|Étez|The imperative of être is sois, soyons, soyez.
+Past Tenses|Complete: Hier, j’______ un bon film. (voir)|ai vu|ai voir|suis vu|ai voyé|The past participle of voir is vu.
+Past Tenses|Complete: Ama ______ au marché. (aller)|est allée|a allé|est allé|a allée|Aller takes être, and the participle agrees with Ama.
+Past Tenses|Which verb takes être in the passé composé?|naître|manger|finir|voir|Others are aller, venir, partir, arriver, entrer, sortir, mourir, rester and tomber.
+Past Tenses|Complete: Ils ______ à huit heures. (se lever)|se sont levés|s’ont levé|se sont levé|ont levé|Reflexive verbs take être, and the participle agrees with ils.
+Past Tenses|What is the past participle of “prendre”?|pris|prendu|prené|prit|Je prends, j’ai pris.
+Past Tenses|Complete: Les mangues que j’ai ______ sont mûres. (acheter)|achetées|acheté|achetés|achetée|With avoir, the participle agrees with a direct object that comes before it.
+Past Tenses|Complete: Quand j’étais petit, je ______ au football tous les jours. (jouer)|jouais|ai joué|jouerai|joue|The imparfait is used for habits in the past.
+Past Tenses|Complete: Il ______ quand je suis arrivé. (dormir)|dormait|a dormi|dormira|dort|The imparfait describes what was going on.
+Past Tenses|Complete: Quand nous sommes arrivés, le train ______. (partir)|était parti|est parti|partait|partira|The plus-que-parfait shows an action that was finished before another.
+Past Tenses|What does “Je viens de manger” mean?|I have just eaten.|I am going to eat.|I come to eat.|I used to eat.|Venir de + infinitive is the recent past.
+Future, Conditional & Subjunctive|Complete: Demain, nous ______ voyager. (futur proche)|allons|allez|irons|vont|Aller in the present + infinitive.
+Future, Conditional & Subjunctive|Complete: L’année prochaine, je ______ médecin. (être)|serai|serais|suis|étais|The future stem of être is ser-.
+Future, Conditional & Subjunctive|What is the future of “avoir” with “ils”?|ils auront|ils avoiront|ils auraient|ils ont|The stem is aur-.
+Future, Conditional & Subjunctive|Complete: Je ______ un café, s’il vous plaît. (polite)|voudrais|veux|voudrai|voulais|The conditional makes a request polite.
+Future, Conditional & Subjunctive|Complete: S’il pleut, je ______ à la maison. (rester)|resterai|resterais|restais|suis resté|Si + present is followed by the future.
+Future, Conditional & Subjunctive|Complete: Si j’avais de l’argent, j’______ une voiture. (acheter)|achèterais|achèterai|achetais|ai acheté|Si + imparfait is followed by the conditional.
+Future, Conditional & Subjunctive|Complete: Si tu avais étudié, tu ______ à l’examen. (réussir)|aurais réussi|réussirais|avais réussi|réussiras|Si + plus-que-parfait is followed by the past conditional.
+Future, Conditional & Subjunctive|Complete: Il faut que tu ______ tes devoirs. (faire)|fasses|fais|feras|faire|Il faut que is followed by the subjunctive.
+Future, Conditional & Subjunctive|Complete: Je veux que vous ______ à l’heure. (être)|soyez|êtes|serez|étiez|Vouloir que is followed by the subjunctive.
+Future, Conditional & Subjunctive|Which expression is followed by the subjunctive?|bien que|parce que|pendant que|depuis que|Bien que means although. Pour que and avant que also take it.
+Negation, Questions & Adverbs|Make it negative: Il mange toujours à midi.|Il ne mange jamais à midi.|Il ne mange pas toujours jamais.|Il ne mange rien à midi.|Il mange ne jamais à midi.|Jamais is the opposite of toujours.
+Negation, Questions & Adverbs|Make it negative: J’ai vu quelque chose.|Je n’ai rien vu.|Je n’ai vu rien.|Je n’ai vu personne.|Je n’ai jamais.|Rien goes between avoir and the participle.
+Negation, Questions & Adverbs|Complete: Elle ne travaille ______ ici. (no longer)|plus|pas|rien|que|Ne … plus means no longer.
+Negation, Questions & Adverbs|What does “Je n’ai que dix cedis” mean?|I have only ten cedis.|I do not have ten cedis.|I have more than ten cedis.|I never have ten cedis.|Ne … que means only.
+Negation, Questions & Adverbs|Which question asks for a reason?|Pourquoi es-tu en retard ?|Quand arrives-tu ?|Où habites-tu ?|Comment vas-tu ?|Pourquoi means why.
+Negation, Questions & Adverbs|Put the question in the formal form: Il parle français.|Parle-t-il français ?|Parle il français ?|Il parle-t français ?|Parle-il français ?|Put -t- between two vowels when you invert.
+Negation, Questions & Adverbs|Find the question: “J’habite à Tamale.”|Où habites-tu ?|Quand habites-tu ?|Qui habites-tu ?|Combien habites-tu ?|The answer gives a place.
+Negation, Questions & Adverbs|Someone says: “Tu n’aimes pas le riz ?” You do like it. What do you answer?|Si, je l’aime.|Oui, je l’aime.|Non, je l’aime.|Moi non plus.|Si is used to say yes to a negative question.
+Negation, Questions & Adverbs|What is the adverb from “lent”?|lentement|lentment|lentamment|lente|Add -ment to the feminine form lente.
+Negation, Questions & Adverbs|What is the adverb from “bon”?|bien|bonnement|mieux|bonne|Il parle bien. The adverb from mauvais is mal.
+Prepositions & Conjunctions|Complete: Elle habite ______ Ghana.|au|en|à la|dans|Ghana is masculine. Use en for feminine countries, as in en France.
+Prepositions & Conjunctions|Complete: Mon oncle travaille ______ Côte d’Ivoire.|en|au|à|aux|Côte d’Ivoire is feminine.
+Prepositions & Conjunctions|Complete: Je vais ______ le médecin.|chez|à|dans|au|Chez is used with people.
+Prepositions & Conjunctions|Complete: J’apprends le français ______ trois ans.|depuis|pendant|il y a|dans|Depuis with the present shows that the action still goes on.
+Prepositions & Conjunctions|Complete: Il est arrivé ______ deux jours. (two days ago)|il y a|depuis|dans|pour|Il y a + time means ago.
+Prepositions & Conjunctions|Complete: Le chat est ______ la table. (under)|sous|sur|dans|devant|Sur is on, dans is in and devant is in front of.
+Prepositions & Conjunctions|Complete: Il est absent ______ il est malade.|parce qu’|donc|mais|ou|Parce que gives the cause.
+Prepositions & Conjunctions|Complete: Il a beaucoup travaillé, ______ il a réussi.|donc|mais|car|ou|Donc gives the result.
+Prepositions & Conjunctions|Complete: J’étudie ______ réussir à l’examen.|pour|parce que|donc|sans que|Pour + infinitive gives the purpose.
+Prepositions & Conjunctions|Complete: Il est sorti sans ______ au revoir. (dire)|dire|disant|dit|dise|After a preposition, use the infinitive. En is the exception.
+Voice & Reported Speech|Put in the passive: Le chat mange la souris.|La souris est mangée par le chat.|La souris a mangé le chat.|La souris est mangé par le chat.|La souris mange par le chat.|Être + past participle, which agrees with “la souris”.
+Voice & Reported Speech|Put in the active: La lettre a été écrite par Yaw.|Yaw a écrit la lettre.|Yaw écrit la lettre.|Yaw écrivait la lettre.|Yaw est écrit la lettre.|“A été écrite” is the passé composé, so keep that tense.
+Voice & Reported Speech|Put in the passive: On construira une école.|Une école sera construite.|Une école est construite.|Une école a été construite.|Une école construira.|Keep the future with sera.
+Voice & Reported Speech|Report: Il dit : « Je suis fatigué. »|Il dit qu’il est fatigué.|Il dit que je suis fatigué.|Il dit qu’il était fatigué.|Il dit s’il est fatigué.|The person changes, but the tense stays because dit is present.
+Voice & Reported Speech|Report: Elle a dit : « Je viendrai demain. »|Elle a dit qu’elle viendrait le lendemain.|Elle a dit qu’elle viendra demain.|Elle a dit que je viendrais demain.|Elle a dit qu’elle venait hier.|After a past verb, the future becomes conditional and demain becomes le lendemain.
+Voice & Reported Speech|Report: Il me demande : « Est-ce que tu as faim ? »|Il me demande si j’ai faim.|Il me demande que j’ai faim.|Il me demande est-ce que j’ai faim.|Il me demande si tu as faim.|A yes or no question is reported with si.
+Voice & Reported Speech|Report: Le maître nous dit : « Écoutez ! »|Le maître nous dit d’écouter.|Le maître nous dit que écoutez.|Le maître nous dit écouter.|Le maître nous dit si nous écoutons.|A command becomes de + infinitive.
+Comprehension|Read: « Kwame se réveille à cinq heures. Il puise de l’eau, balaie la cour et prend son petit déjeuner. Ensuite, il va à l’école à vélo. » What does Kwame do last?|He cycles to school.|He sweeps the yard.|He fetches water.|He eats breakfast.|“Ensuite, il va à l’école à vélo” comes at the end.
+Comprehension|Read: « Kwame se réveille à cinq heures. Il puise de l’eau, balaie la cour et prend son petit déjeuner. » What does “balaie la cour” mean?|sweeps the yard|washes the plates|goes to court|feeds the hens|Un balai is a broom and la cour is the yard.
+Comprehension|Read: « Madame Mensah vend des légumes au marché. Aujourd’hui, il pleut et il y a peu de clients. Elle rentre donc plus tôt. » Pourquoi rentre-t-elle plus tôt ?|Il y a peu de clients.|Elle est malade.|Elle a tout vendu.|Le marché est fermé.|“Donc” shows that the lack of customers is the reason.
+Comprehension|Read: « Madame Mensah vend des légumes au marché. » Quel est son métier ?|Vendeuse|Infirmière|Institutrice|Couturière|She sells vegetables.
+Comprehension|Read: « Le téléphone portable est utile, mais il est dangereux au volant. Beaucoup d’accidents arrivent parce que les chauffeurs téléphonent en conduisant. » What is the writer’s warning?|Do not use a phone while driving.|Do not buy a phone.|Phones are never useful.|Only drivers need phones.|“Au volant” means at the wheel.
+Comprehension|Read: « Beaucoup d’accidents arrivent parce que les chauffeurs téléphonent en conduisant. » What does “en conduisant” mean?|while driving|by walking|before parking|after sleeping|En + the -ant form means while or by doing.
+Comprehension|Read: « Afi voulait devenir pilote. Ses amis se moquaient d’elle, mais son père l’a encouragée. Aujourd’hui, elle travaille pour une grande compagnie aérienne. » Qui a aidé Afi ?|Son père|Ses amis|Son professeur|Sa mère|“Son père l’a encouragée.”
+Comprehension|Read: « Afi voulait devenir pilote. Ses amis se moquaient d’elle, mais son père l’a encouragée. Aujourd’hui, elle travaille pour une grande compagnie aérienne. » What lesson does the story teach?|Work for your dream even if others laugh.|Friends are always right.|Flying is dangerous.|Fathers should choose jobs.|She kept on and succeeded.
+Comprehension|Read: « La forêt nous donne du bois, des fruits et des médicaments. Si nous coupons tous les arbres, la pluie deviendra rare. » What will happen if all trees are cut?|Rain will become rare.|There will be more fruit.|Medicine will be cheaper.|Rivers will rise.|“La pluie deviendra rare.”
+Comprehension|Read: « La cérémonie devait commencer à neuf heures, mais le ministre est arrivé avec deux heures de retard. » À quelle heure le ministre est-il arrivé ?|À onze heures|À neuf heures|À sept heures|À deux heures|Nine o’clock plus two hours late is eleven.
+Vocabulary & Themes|Where do you go to borrow books?|à la bibliothèque|à la librairie|à la papeterie|à la boulangerie|A librairie is a bookshop, where you buy books.
+Vocabulary & Themes|Who treats sick animals?|le vétérinaire|le menuisier|le pompier|le facteur|Le pompier fights fires and le facteur brings letters.
+Vocabulary & Themes|What do you buy at “la boucherie”?|de la viande|du pain|des médicaments|des fleurs|Bread is from la boulangerie and medicine from la pharmacie.
+Vocabulary & Themes|What is the opposite of “riche”?|pauvre|rare|fort|cher|Others: grand / petit, lourd / léger, propre / sale.
+Vocabulary & Themes|Which word does not belong?|chaise|mangue|orange|ananas|Une chaise is furniture. The others are fruits.
+Vocabulary & Themes|Which word means “traffic jam”?|un embouteillage|un carrefour|un trottoir|un virage|Un carrefour is a junction and un trottoir is a pavement.
+Vocabulary & Themes|What does “J’ai mal à la tête” mean?|I have a headache.|I have a stomach ache.|I am tired.|I have a cold.|Avoir mal à + part of the body.
+Vocabulary & Themes|Which word means “rubbish”?|les ordures|les outils|les meubles|les vêtements|Les outils are tools and les meubles are furniture.
+Vocabulary & Themes|The son of your uncle is your ______.|cousin|neveu|frère|beau-père|Le neveu is the son of your brother or sister.
+Vocabulary & Themes|Which is a means of transport?|le car|la gare|le quai|le billet|Le car is a coach. La gare is a station.
+Vocabulary & Themes|Which word means “unemployment”?|le chômage|le métier|le salaire|le congé|Le congé is leave from work.
+Vocabulary & Themes|What does “télécharger un fichier” mean?|to download a file|to delete a file|to print a file|to buy a file|Un fichier is a file and un ordinateur is a computer.
+Vocabulary & Themes|Which season is dry and dusty in West Africa?|l’harmattan|l’hiver|le printemps|la saison des pluies|The harmattan wind blows from the Sahara.
+Idioms & Speech Acts|What does “avoir faim” mean?|to be hungry|to be thirsty|to be afraid|to be right|Avoir soif is to be thirsty, avoir peur to be afraid and avoir raison to be right.
+Idioms & Speech Acts|Complete: J’ai ______ de toi. (I need you)|besoin|envie|honte|tort|Avoir besoin de means to need.
+Idioms & Speech Acts|What does “Il pleut des cordes” mean?|It is raining heavily.|It is very hot.|The rope is wet.|The rain has stopped.|It is like the English “raining cats and dogs”.
+Idioms & Speech Acts|What does “Petit à petit, l’oiseau fait son nid” teach?|Patience and steady work bring success.|Birds are lazy.|Small birds cannot fly.|Build a house quickly.|Its meaning is that little by little, things get done.
+Idioms & Speech Acts|What does “coûter les yeux de la tête” mean?|to be very expensive|to have eye trouble|to look carefully|to be free|It is like “to cost an arm and a leg”.
+Idioms & Speech Acts|Which expression shows regret?|Je suis désolé.|Félicitations !|À bientôt !|Bon appétit !|Je regrette and excusez-moi are similar.
+Idioms & Speech Acts|Your friend has passed the examination. What do you say?|Félicitations !|Bon courage !|Quel dommage !|Bonne nuit !|Quel dommage means what a pity.
+Idioms & Speech Acts|Someone says “Merci beaucoup.” What is a polite reply?|Je vous en prie.|S’il vous plaît.|Pardon.|À vos souhaits.|De rien is less formal.
+Idioms & Speech Acts|Which expression shows agreement?|D’accord.|Pas question.|Jamais de la vie.|Ça m’est égal.|Ça m’est égal means I do not mind.
+Idioms & Speech Acts|In “Il est fort comme un lion”, which figure of speech is used?|a simile (comparaison)|a metaphor|a hyperbole|a proverb|It compares with “comme”.
+Letter & Essay Writing|Which opening suits a letter to a friend?|Cher Kofi,|Monsieur le Directeur,|Messieurs,|À qui de droit,|Use Chère for a girl or woman.
+Letter & Essay Writing|Which opening suits a letter to the head of your school?|Monsieur le Directeur,|Salut !|Mon cher ami,|Coucou,|Write Madame la Directrice for a woman.
+Letter & Essay Writing|Which closing suits a formal letter?|Veuillez agréer, Monsieur, l’expression de mes sentiments distingués.|Gros bisous.|À plus !|Ton ami.|Grosses bises and amitiés are for friends and family.
+Letter & Essay Writing|How should the date be written in a French letter?|Accra, le 5 mai 2026|Accra, 5th May 2026|Mai 5, 2026|Le 5 Mai, 2026, Accra|Months take a small letter, and le comes before the number.
+Letter & Essay Writing|Which pronoun should you use when you write to a person you do not know?|vous|tu|on|toi|Do not mix tu and vous in the same letter.
+Letter & Essay Writing|Which word introduces the last point of an essay?|enfin|d’abord|ensuite|par exemple|D’abord is first and ensuite is next.
+Letter & Essay Writing|Which phrase gives an opinion?|À mon avis|Il était une fois|D’une part|Tout à coup|Je pense que and selon moi also do this.
+Letter & Essay Writing|Which phrase introduces a contrast?|par contre|de plus|c’est-à-dire|en effet|Cependant and mais are similar.
+Letter & Essay Writing|Which phrase thanks someone for a letter?|Je te remercie de ta lettre.|Je te demande une lettre.|Je n’ai pas de lettre.|J’attends la lettre.|Remercier quelqu’un de or pour quelque chose.
+Oral & Culture|In which pair is there a liaison?|les amis|le livre|un bon café|la table|The s of les is heard as z before a vowel.
+Oral & Culture|Which word starts with the same sound as “chat”?|cheval|cahier|citron|cadeau|In French, ch is usually the English “sh” sound.
+Oral & Culture|What is 75 in French?|soixante-quinze|septante et cinq|soixante-cinq|quatre-vingt-cinq|It is sixty and fifteen.
+Oral & Culture|What is 92 in French?|quatre-vingt-douze|quatre-vingt-deux|soixante-douze|quatre-vingt-vingt-deux|It is eighty and twelve.
+Oral & Culture|What time is “trois heures moins le quart”?|2:45|3:15|3:45|2:15|It is a quarter to three.
+Oral & Culture|Which country shares Ghana’s western border and uses French?|la Côte d’Ivoire|le Togo|le Burkina Faso|le Bénin|Togo is to the east and Burkina Faso is to the north.
+Oral & Culture|What is the capital of Togo?|Lomé|Cotonou|Ouagadougou|Niamey|Ouagadougou is in Burkina Faso and Niamey is in Niger.
+Oral & Culture|When is the national day of France?|le 14 juillet|le 6 mars|le 25 décembre|le 1er janvier|It recalls the storming of the Bastille in 1789.
+Oral & Culture|What are the colours of the French flag?|bleu, blanc, rouge|rouge, or, vert|vert, blanc, orange|noir, jaune, rouge|They are three vertical bands.
+Oral & Culture|What is the motto of France?|Liberté, Égalité, Fraternité|Unité, Discipline, Travail|Liberté et Justice|Travail, Liberté, Patrie|“Travail, Liberté, Patrie” is the motto of Togo.

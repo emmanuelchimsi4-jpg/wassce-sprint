@@ -529,3 +529,18 @@ Meetings|Notice; agenda; minutes; terms
 Filing & Reference|Classification; indexing; filing equipment; reference books
 Post & Courier Services|Registered, express and other mail; money transfer
 People, Safety & Work|Human relations; office safety; applying for a job; small business
+#french
+Articles & Nouns|Definite, indefinite and partitive articles; gender; plural of nouns
+Adjectives|Agreement; position; possessive, demonstrative and interrogative; comparison
+Pronouns|Personal, possessive, demonstrative, relative and indefinite; y and en
+Present Tense & Imperative|Regular and irregular verbs; reflexive verbs; commands
+Past Tenses|Passé composé; imparfait; plus-que-parfait; agreement of the past participle
+Future, Conditional & Subjunctive|Futur proche; futur simple; conditionnel; si clauses; subjonctif
+Negation, Questions & Adverbs|Ne … pas, rien, jamais; asking questions; forming adverbs
+Prepositions & Conjunctions|À, de, en, chez, depuis; joining sentences; cause, time and purpose
+Voice & Reported Speech|Active and passive; direct and reported speech
+Comprehension|Short passages with questions
+Vocabulary & Themes|School, health, food, travel, work, technology and environment
+Idioms & Speech Acts|Expressions with avoir and faire; proverbs; thanking, regretting, agreeing
+Letter & Essay Writing|Informal and formal letters; opening and closing; planning an essay
+Oral & Culture|Sounds and liaison; numbers and time; French-speaking countries
