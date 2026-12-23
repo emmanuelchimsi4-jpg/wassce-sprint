@@ -577,3 +577,29 @@ Names, Puberty & Marriage|Day names; birth-order names; naming; puberty; customa
 Funerals & Inheritance|Funeral rites; the family head; matrilineal inheritance
 Chiefs, Clans & Asafo|History of the Fante; chiefs; the seven clans; asafo companies; festivals
 Letter & Essay Writing|Informal and formal letters; planning; types of essay; articles and speeches
+#typing
+Keyboard & Machine|Home keys; which finger types each key; parts of the machine; care and posture
+Speed & Accuracy|Words per minute; errors; proofreading; good typing technique
+Paper, Margins & Spacing|Paper and envelope sizes; pica and elite; margins; line spacing; centring
+Punctuation & Correction Signs|Spacing after punctuation; manuscript and printers’ correction signs; abbreviations
+Headings & Paragraphs|Main, sub, shoulder, paragraph and side headings; blocked, indented and hanging paragraphs; numbering
+Letters & Envelopes|Parts and styles of a business letter; special marks; carbon copies; circular letters; envelopes
+Memos & Meetings|Memoranda; notice of meeting; agenda; chairman’s agenda; minutes; reports
+Tabulation|Columns; column headings; ruling; leader dots; working out the display
+Display & Literary Work|Menus, adverts, programmes and itineraries; plays, poems and footnotes
+Forms & Financial Work|Invoices, order forms, delivery notes, cards, statements of account and legal work
+#arabic
+Letters & Vowels|The 28 letters; short and long vowels; sukun, shadda and tanwin; sun and moon letters
+Nouns: Gender & Number|Masculine and feminine; singular, dual and plural; sound and broken plurals
+Definite Nouns, Idafa & Adjectives|The article al-; possession; agreement of adjectives
+Pronouns|Personal, attached, demonstrative and relative pronouns
+Verbs|Perfect, imperfect and imperative; conjugation; the five verbs; the passive
+Sentences & Case Endings|Nominal and verbal sentences; subject and object; prepositions; the three cases
+Kana, Inna & Zanna|What each group does to the nominal sentence
+Particles & Negation|Lam, lan, la and ma; particles before the imperfect verb; conjunctions
+Derived Words|Verbal noun; active and passive participles; the elative; nouns of place
+Numbers|Counting from 1 to 1,000; agreement with the counted noun
+Vocabulary & Translation|Common words and sentences in both directions
+Comprehension|Short vocalised passages with questions
+Literature|Pre-Islamic, Islamic, Abbasid and modern periods; writers and poets; Arabic in West Africa
+Composition|Formal and informal letters; narrative, descriptive and argumentative essays; dialogue

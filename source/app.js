@@ -91,7 +91,7 @@ function finish(){
 }
 
 /* ---------- pieces ---------- */
-const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD',graphic:'GD',wood:'Wo',metal:'Me',building:'BC',clothing:'CT',elec:'AE',electron:'El',auto:'AM',animal:'AH',crop:'CH',fisheries:'Fi',forestry:'Fo',picture:'PM',textiles:'Te',ceramics:'Ce',sculpture:'Su',leather:'Le',basketry:'Ba',jewellery:'Je',music:'Mu',watr:'TR',clerical:'CO',french:'Fr',twi:'Tw',fante:'Fn'};
+const MONO={maths:'Ma',english:'En',science:'Sc',social:'So',emaths:'EM',physics:'Ph',chemistry:'Ch',biology:'Bi',accounting:'FA',costing:'CA',busmgt:'BM',economics:'Ec',government:'Go',geography:'Ge',history:'Hi',literature:'Li',crs:'CR',irs:'IR',agric:'Ag',ict:'IT',living:'ML',foods:'FN',gka:'GA',techdraw:'TD',graphic:'GD',wood:'Wo',metal:'Me',building:'BC',clothing:'CT',elec:'AE',electron:'El',auto:'AM',animal:'AH',crop:'CH',fisheries:'Fi',forestry:'Fo',picture:'PM',textiles:'Te',ceramics:'Ce',sculpture:'Su',leather:'Le',basketry:'Ba',jewellery:'Je',music:'Mu',watr:'TR',clerical:'CO',french:'Fr',twi:'Tw',fante:'Fn',typing:'Ty',arabic:'Ar'};
 const ICON={home:'<path d="M3 11l9-7 9 7v9H3z M10 20v-6h4v6"/>',papers:'<path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/>',help:'<path d="M4 5h16v11h-9l-5 4v-4H4z M8.500 10.500h.01 M12 10.500h.01 M15.500 10.500h.01"/>',progress:'<path d="M4 20V11 M10 20V5 M16 20v-7 M21 20H3"/>'};
 const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
 const brand='<div class="brand"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>WASSCE Sprint</div>';
@@ -151,7 +151,7 @@ function paperView(){
     :'<p class="msg">Opening the paper from WAEC’s website…</p>'+(paperFull()?fr:`<div>${fr}</div>`);
   const back=`<button class="sec" data-pp="back" aria-label="Back to ${SUBJ[PP.s]}">Back</button>`;
   return`<div class="reader ${t?'turned':''}">${t?'':`<div class="rtop">${back}<b>${SUBJ[PP.s]} ${x.year}</b><a class="b sec" target="_blank" rel="noopener" href="${x.at(PP.n)}">WAEC site</a></div>
-    ${x.n?`<div class="qs" role="group" aria-label="Questions">${q.map(k=>`<button data-pp="${k}" ${PP.n===k?'aria-current="true"':''}>${k}</button>`).join('')}<button data-pp="0" ${PP.n===0?'aria-current="true"':''}>Comments</button></div>`:'<p class="qs soft">Use the numbers on WAEC’s page to move between questions.</p>'}`}
+    ${x.n?`<div class="qs" role="group" aria-label="Questions">${q.map(k=>`<button data-pp="${k}" ${PP.n===k?'aria-current="true"':''}>${x.lab(k)}</button>`).join('')}<button data-pp="0" ${PP.n===0?'aria-current="true"':''}>Comments</button></div>`:'<p class="qs soft">Use the numbers on WAEC’s page to move between questions.</p>'}`}
     <div class="rbox ${paperFull()?'':'wide'}" tabindex="0">${box}</div>
     <div class="rfoot">${t?back:`<span>© WAEC${up&&g.wide?'. Small? Tap Turn.':''}</span>`}${paperFull()?'':'<button class="sec" data-pp="out" aria-label="Smaller">−</button><button class="sec" data-pp="in" aria-label="Bigger">+</button>'}${up&&g.wide?`<button class="sec" data-pp="turn" aria-pressed="${t}">${t?'Upright':'Turn'}</button>`:''}${nx&&PP.n?'<button class="pri" data-pp="next">Next</button>':''}</div></div>`;
 }
@@ -260,7 +260,7 @@ quiz(){
     <span class="bar w" style="flex-basis:100%"><u style="width:${(x.i+(a!==null?1:0))/x.qs.length*100}%"></u></span></div></div>
   <div class="wrap narrow col">
     ${x.mode==='mock'?'':`<span class="soft">${esc(q.t)}</span>`}
-    <p class="q">${esc(q.q)}</p>${pic(q)}
+    <p class="q${x.s==='arabic'?' ar':''}">${esc(q.q).replace(/^(.+)\n/,'<span class="pas" dir="rtl" lang="ar">$1</span>')}</p>${pic(q)}
     <div class="opts">${q.o.map((o,i)=>{const good=show&&i===q.c,bad=show&&i===a&&i!==q.c;return`<button class="opt ${i===a?'sel':''} ${good?'good':''} ${bad?'bad':''}" data-pick="${i}" ${show?'disabled':''}><em>${L[i]}</em><span>${esc(o)}${good?'<small>Correct answer</small>':bad?'<small>Your answer</small>':''}</span></button>`}).join('')}</div>
     ${show?`<div class="work" role="status"><b>${a===q.c?'Correct!':'Not this time.'}</b>${work(q)}</div>`:''}
     <div class="row">${show?`<button class="pri" data-act="next">${x.i+1===x.qs.length?'See my score':'Next question'}</button>`:''}${learn?askBtn('quiz',show?'Explain more':'Help me with this'):''}${show?report(q):''}</div>
@@ -311,13 +311,13 @@ const H={el:document.getElementById('helper'),q:null,done:false,log:[],busy:fals
 let claudeAsk=null;try{self.claude?.use?.('sample').then(x=>{claudeAsk=x;if(H.el.open)drawHelp()}).catch(()=>{})}catch{}
 const FACTS=Object.entries(BANK).flatMap(([s,b])=>b.map(x=>({s,x})));
 const STOP=new Set('the a an of is are was were be to in on at for and or by with from as it its this that these those which what who whom whose when where why how does do did can could will would should has have had not no most more than then i me my you your we they he she his her tell explain mean means meaning define give name find please about called following'.split(' '));
-const words=t=>(t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(w=>w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w);
+const words=t=>(t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(w=>w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w);
 const DF={};FACTS.forEach(f=>{f.k=new Set(words(f.x[1]+' '+f.x[2]));f.a=new Set(words(f.x[2]));f.w=new Set(words(f.x[6]));f.q=[...new Set(words(f.x[1]))].sort().join(' ');for(const w of new Set([...f.k,...f.w]))DF[w]=(DF[w]||0)+1});
 const idf=w=>Math.log(1+FACTS.length/(DF[w]||.5));
 function lookup(text,s){
   const ws=[...new Set(words(text))];if(!ws.length)return[];
   // Twi and French facts come second unless the student is in that subject, names it, or uses its letters
-  const other=k=>(k==='twi'&&s!=='twi'&&!/twi|akan|asante|[ɛɔ]/i.test(text))||(k==='fante'&&s!=='fante'&&!/fant[ei]|mfantse|[ɛɔ]/i.test(text))||(k==='french'&&s!=='french'&&!/french|[éèàçêù]/i.test(text));
+  const LANG={twi:/twi|akan|asante|[ɛɔ]/i,fante:/fant[ei]|mfantse|[ɛɔ]/i,french:/french|[éèàçêù]/i,arabic:/arab|[\u0600-\u06ff]/i},other=k=>LANG[k]&&s!==k&&!LANG[k].test(text);
   const qs=[...ws].sort().join(' ');
   const max=ws.reduce((a,w)=>a+idf(w),0);
   return FACTS.map(f=>{let v=0;for(const w of ws)v+=idf(w)*(f.a.has(w)?1.15:f.k.has(w)?1:f.w.has(w)?.55:0);return{f,v:v/max+(f.s===s?.04:0)+(f.q===qs?.3:other(f.s)?-.2:0)}}).filter(r=>r.v>=.5).sort((a,b)=>b.v-a.v).slice(0,3);

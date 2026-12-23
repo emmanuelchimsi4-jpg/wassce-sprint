@@ -1,0 +1,128 @@
+#arabic
+Letters & Vowels|How many letters are in the Arabic alphabet?|28|26|24|30|Arabic is written from right to left.
+Letters & Vowels|Which mark gives the short sound “a”?|fatha|kasra|damma|sukun|Kasra gives “i” and damma gives “u”.
+Letters & Vowels|Which mark shows that a letter has no vowel?|sukun|shadda|fatha|tanwin|For example, the {نْ} in {مِنْ}.
+Letters & Vowels|What does a shadda show?|The letter is doubled|The letter is silent|The word is plural|The vowel is long|For example: {مُدَرِّس} mudarris, a teacher.
+Letters & Vowels|Which are the three long vowel letters?|{ا و ي}|{ب ت ث}|{د ذ ر}|{س ش ص}|They make the sounds aa, uu and ii.
+Letters & Vowels|What is tanwin?|An “n” sound at the end of an indefinite noun|A long vowel|A doubled letter|A silent letter|For example: {كِتَابٌ} kitabun, a book.
+Letters & Vowels|In {الشَّمْسُ}, the lam of al- is not pronounced. What is {ش} called?|A sun letter|A moon letter|A weak letter|A vowel letter|We say ash-shams. The sun letter is doubled instead.
+Letters & Vowels|Which word begins with a moon letter after al-?|{القَمَر}|{الشَّمْس}|{النَّهْر}|{الرَّجُل}|The lam is pronounced: al-qamar.
+Letters & Vowels|Which letter does NOT join to the letter after it?|{د}|{ب}|{س}|{م}|Six letters do not join to the next one: {ا د ذ ر ز و}.
+Letters & Vowels|What is the letter {ة} called?|ta marbuta|alif maqsura|hamza|ta maftuha|It is often found at the end of feminine nouns: {مَدْرَسَة}.
+Nouns: Gender & Number|Which noun is feminine?|{مَدْرَسَة}|{كِتَاب}|{بَيْت}|{قَلَم}|It ends in ta marbuta.
+Nouns: Gender & Number|Which of these is feminine even without a feminine ending?|{شَمْس}|{بَاب}|{وَلَد}|{مَسْجِد}|The sun is feminine in Arabic. So are {أَرْض} (earth) and {يَد} (hand).
+Nouns: Gender & Number|What is the feminine of {طَالِب} (student)?|{طَالِبَة}|{طُلَّاب}|{طَالِبَان}|{طَالِبُونَ}|Add ta marbuta.
+Nouns: Gender & Number|What is the dual of {كِتَابٌ}?|{كِتَابَانِ}|{كُتُبٌ}|{كَاتِبَانِ}|{كِتَابُونَ}|Add {انِ} for two in the nominative case.
+Nouns: Gender & Number|What is the dual of {كِتَاب} after a preposition?|{كِتَابَيْنِ}|{كِتَابَانِ}|{كُتُبٍ}|{كِتَابِينَ}|The dual ends in {يْنِ} in the accusative and genitive.
+Nouns: Gender & Number|What is the plural of {مُسْلِمٌ}?|{مُسْلِمُونَ}|{مُسْلِمَانِ}|{مُسْلِمَاتٌ}|{مَسَالِمُ}|This is the sound masculine plural.
+Nouns: Gender & Number|What is the plural of {مُعَلِّمَةٌ} (female teacher)?|{مُعَلِّمَاتٌ}|{مُعَلِّمُونَ}|{مُعَلِّمَتَانِ}|{مَعَالِمُ}|The sound feminine plural ends in {ات}.
+Nouns: Gender & Number|What is the plural of {كِتَابٌ}?|{كُتُبٌ}|{كِتَابُونَ}|{كِتَابَاتٌ}|{كَاتِبُونَ}|It is a broken plural: the inside of the word changes.
+Nouns: Gender & Number|What is the plural of {قَلَمٌ} (pen)?|{أَقْلَامٌ}|{قُلُومٌ}|{قَلَمُونَ}|{قَلَمَاتٌ}|Like {وَلَدٌ}, {أَوْلَادٌ}.
+Nouns: Gender & Number|What is the singular of {رِجَالٌ}?|{رَجُلٌ}|{رِجْلٌ}|{رَاجِلَةٌ}|{رَجُلَانِ}|{رَجُلٌ} is man. {رِجْلٌ} is leg, and its plural is {أَرْجُلٌ}.
+Nouns: Gender & Number|What is the plural of {مَسْجِدٌ} (mosque)?|{مَسَاجِدُ}|{مَسْجِدُونَ}|{سُجُودٌ}|{مَسْجِدَاتٌ}|{مَدْرَسَةٌ} follows the same pattern: {مَدَارِسُ}.
+Definite Nouns, Idafa & Adjectives|What happens to tanwin when {ال} is added to a noun?|It is dropped|It stays|It becomes a shadda|It becomes a long vowel|{كِتَابٌ} becomes {الكِتَابُ}.
+Definite Nouns, Idafa & Adjectives|What does {كِتَابُ الطَّالِبِ} mean?|the student’s book|a book and a student|the student wrote|the book is for reading|This is idafa, the possessive phrase.
+Definite Nouns, Idafa & Adjectives|In idafa, the second noun is always|genitive|nominative|accusative|without a vowel|In {بَابُ البَيْتِ}, the word {البَيْتِ} takes kasra.
+Definite Nouns, Idafa & Adjectives|Which is correct for “the door of the house”?|{بَابُ البَيْتِ}|{البَابُ البَيْتِ}|{بَابٌ البَيْتِ}|{البَابُ بَيْتٌ}|The first noun has no {ال} and no tanwin.
+Definite Nouns, Idafa & Adjectives|An Arabic adjective comes|after the noun|before the noun|at the start of the sentence|before the verb|{بَيْتٌ كَبِيرٌ} is a big house.
+Definite Nouns, Idafa & Adjectives|An adjective agrees with its noun in|gender, number, case and definiteness|gender only|number only|case only|All four must match.
+Definite Nouns, Idafa & Adjectives|Which is correct for “a new school”?|{مَدْرَسَةٌ جَدِيدَةٌ}|{مَدْرَسَةٌ جَدِيدٌ}|{جَدِيدَةٌ مَدْرَسَةٌ}|{مَدْرَسَةٌ الجَدِيدَةُ}|The noun is feminine and indefinite, so the adjective is too.
+Definite Nouns, Idafa & Adjectives|What does {البَيْتُ الكَبِيرُ} mean?|the big house|the house is big|a big house|houses are big|Both words have {ال}. “The house is big” is {البَيْتُ كَبِيرٌ}.
+Definite Nouns, Idafa & Adjectives|Which adjective completes {كُتُبٌ ______} (new books)?|{جَدِيدَةٌ}|{جَدِيدُونَ}|{جَدِيدٌ}|{جَدِيدَانِ}|Plurals of things are treated as feminine singular.
+Pronouns|Which pronoun means “I”?|{أَنَا}|{أَنْتَ}|{هُوَ}|{نَحْنُ}|{أَنْتَ} is you, {هُوَ} is he and {نَحْنُ} is we.
+Pronouns|Which pronoun means “she”?|{هِيَ}|{هُوَ}|{هُمْ}|{أَنْتِ}|{هُمْ} is they and {أَنْتِ} is you for one female.
+Pronouns|What does {كِتَابُهُ} mean?|his book|her book|my book|your book|{هُ} is his, {هَا} is her, {ي} is my and {كَ} is your.
+Pronouns|How do you say “our house”?|{بَيْتُنَا}|{بَيْتُهُمْ}|{بَيْتُكُمْ}|{بَيْتِي}|{نَا} is our.
+Pronouns|Which word means “this” before a feminine noun?|{هَذِهِ}|{هَذَا}|{ذَلِكَ}|{الَّذِي}|{هَذَا} is used for masculine nouns.
+Pronouns|Which word means “that” before a masculine noun?|{ذَلِكَ}|{تِلْكَ}|{هَذَا}|{هَؤُلَاءِ}|{تِلْكَ} is for feminine nouns. {هَؤُلَاءِ} means these people.
+Pronouns|Complete: {جَاءَ الطَّالِبُ ______ نَجَحَ}. (The student who passed came.)|{الَّذِي}|{الَّتِي}|{الَّذِينَ}|{هَذِهِ}|{الَّذِي} is for one male. {الَّتِي} is for one female and {الَّذِينَ} is for many males.
+Pronouns|What is the relative pronoun for a feminine singular noun?|{الَّتِي}|{الَّذِي}|{الَّذِينَ}|{هِيَ}|For example: {المَرْأَةُ الَّتِي تَعْمَلُ}, the woman who works.
+Verbs|What does {كَتَبَ} mean?|he wrote|he writes|write!|I wrote|This is the perfect, for finished actions.
+Verbs|Which is “she wrote”?|{كَتَبَتْ}|{كَتَبْتُ}|{كَتَبُوا}|{تَكْتُبُ}|{كَتَبْتُ} is I wrote and {كَتَبُوا} is they wrote.
+Verbs|Which is “I wrote”?|{كَتَبْتُ}|{كَتَبْتَ}|{كَتَبْنَا}|{أَكْتُبُ}|{تُ} is I, {تَ} is you (male) and {نَا} is we.
+Verbs|What is the imperfect of {كَتَبَ} for “he”?|{يَكْتُبُ}|{تَكْتُبُ}|{أَكْتُبُ}|{نَكْتُبُ}|The prefix {يَـ} is for he.
+Verbs|Which is “we go”?|{نَذْهَبُ}|{أَذْهَبُ}|{يَذْهَبُ}|{ذَهَبْنَا}|{نَـ} is for we. {ذَهَبْنَا} is we went.
+Verbs|What is the command “Write!” to one male?|{اُكْتُبْ}|{كَتَبَ}|{يَكْتُبُ}|{كِتَابٌ}|The command ends in sukun.
+Verbs|What do the letters {سَـ} and {سَوْفَ} show before a verb?|The future|The past|A command|A question|{سَأَذْهَبُ} means I will go.
+Verbs|Which of these is one of the “five verbs”?|{يَكْتُبُونَ}|{يَكْتُبُ}|{كَتَبَ}|{نَكْتُبُ}|They end in {انِ}, {ونَ} or {ينَ}.
+Verbs|What happens to the final nun of the five verbs after {لَمْ} or {لَنْ}?|It is dropped|It is doubled|It takes kasra|Nothing|{يَكْتُبُونَ} becomes {لَمْ يَكْتُبُوا}.
+Verbs|What is the passive of {كَتَبَ}?|{كُتِبَ}|{كَاتِبٌ}|{كَتَّبَ}|{مَكْتُوبٌ}|It means “it was written”: damma on the first letter and kasra before the last.
+Verbs|What is a transitive verb?|A verb that takes an object|A verb with no subject|A verb in the past|A verb that ends in a vowel|{قَرَأَ الوَلَدُ الكِتَابَ}: the boy read the book.
+Sentences & Case Endings|What kind of sentence is {الجَوُّ جَمِيلٌ}?|Nominal|Verbal|Passive|Command|It begins with a noun: The weather is beautiful.
+Sentences & Case Endings|What kind of sentence is {ذَهَبَ الوَلَدُ}?|Verbal|Nominal|Conditional|Exclamation|It begins with a verb: The boy went.
+Sentences & Case Endings|What are the two parts of a nominal sentence?|{مُبْتَدَأ} and {خَبَر}|{فِعْل} and {فَاعِل}|{مُضَاف} and {مُضَاف إِلَيْهِ}|{صِفَة} and {مَوْصُوف}|The mubtada is the subject and the khabar tells us about it. Both are nominative.
+Sentences & Case Endings|In {أَكَلَ أَحْمَدُ الخُبْزَ}, what is {الخُبْزَ}?|The object|The subject|The verb|The predicate|Ahmad ate the bread. The object is accusative, with fatha.
+Sentences & Case Endings|What case does the doer ({فَاعِل}) take?|Nominative|Accusative|Genitive|No case|It takes damma: {ذَهَبَ الوَلَدُ}.
+Sentences & Case Endings|What case does a noun take after a preposition?|Genitive|Nominative|Accusative|Any case|{فِي البَيْتِ}: in the house.
+Sentences & Case Endings|Complete: {الكِتَابُ ______ المَكْتَبِ}. (The book is on the desk.)|{عَلَى}|{فِي}|{مِنْ}|{إِلَى}|{فِي} is in, {مِنْ} is from and {إِلَى} is to.
+Sentences & Case Endings|Which word means “from”?|{مِنْ}|{إِلَى}|{مَعَ}|{عَنْ}|{مَعَ} is with, and {عَنْ} is about.
+Sentences & Case Endings|How does the sound masculine plural show the accusative and genitive?|With {ينَ}|With {ونَ}|With damma|With {ات}|{رَأَيْتُ المُسْلِمِينَ}: I saw the Muslims.
+Kana, Inna & Zanna|What does {كَانَ} do to the predicate (khabar)?|Makes it accusative|Makes it genitive|Removes it|Leaves it nominative|{كَانَ الجَوُّ جَمِيلًا}.
+Kana, Inna & Zanna|What does {إِنَّ} do to the subject (mubtada)?|Makes it accusative|Makes it genitive|Removes it|Leaves it nominative|{إِنَّ الطَّالِبَ مُجْتَهِدٌ}.
+Kana, Inna & Zanna|Which is correct?|{كَانَ الوَلَدُ مَرِيضًا}|{كَانَ الوَلَدَ مَرِيضٌ}|{كَانَ الوَلَدِ مَرِيضٍ}|{كَانَ الوَلَدَ مَرِيضًا}|The boy was ill: subject with damma, predicate with fathatan.
+Kana, Inna & Zanna|Which is correct?|{إِنَّ العِلْمَ نُورٌ}|{إِنَّ العِلْمُ نُورًا}|{إِنَّ العِلْمِ نُورٍ}|{إِنَّ العِلْمُ نُورٌ}|Knowledge is light. Inna is the opposite of kana.
+Kana, Inna & Zanna|Which of these is a sister of {كَانَ}?|{أَصْبَحَ}|{لَكِنَّ}|{لَعَلَّ}|{ظَنَّ}|It means became. {لَيْسَ}, {صَارَ} and {ظَلَّ} are also sisters of kana.
+Kana, Inna & Zanna|Which of these is a sister of {إِنَّ}?|{لَعَلَّ}|{صَارَ}|{لَيْسَ}|{بَاتَ}|The others are {أَنَّ}, {كَأَنَّ}, {لَكِنَّ} and {لَيْتَ}.
+Kana, Inna & Zanna|{ظَنَّ} and its sisters take|two objects|no object|only a genitive noun|a verb in the past only|{ظَنَنْتُ الرَّجُلَ عَالِمًا}: I thought the man was a scholar.
+Kana, Inna & Zanna|What does {لَيْسَ} mean?|is not|was|perhaps|became|{لَيْسَ البَيْتُ كَبِيرًا}: the house is not big.
+Particles & Negation|What does {لَمْ يَكْتُبْ} mean?|he did not write|he will not write|he does not write|do not write|Lam makes the verb jussive, with sukun, and gives a past meaning.
+Particles & Negation|What does {لَنْ يَكْتُبَ} mean?|he will not write|he did not write|he does not write|he wrote|Lan makes the verb subjunctive, with fatha.
+Particles & Negation|Which is “Do not write!”?|{لَا تَكْتُبْ}|{لَمْ تَكْتُبْ}|{لَنْ تَكْتُبَ}|{مَا كَتَبَ}|This is the la of prohibition.
+Particles & Negation|How is {مَا ذَهَبَ} translated?|he did not go|he will not go|what is gone?|do not go|{مَا} makes a perfect verb negative.
+Particles & Negation|After {أَنْ}, the imperfect verb takes|fatha|sukun|damma|kasra|{أُرِيدُ أَنْ أَذْهَبَ}: I want to go.
+Particles & Negation|Which particle puts the imperfect verb in the jussive?|{لَمْ}|{لَنْ}|{كَيْ}|{أَنْ}|The other three make it subjunctive.
+Particles & Negation|What does the conjunction {ثُمَّ} mean?|then, after some time|or|but|and at once|{فَـ} means and then at once. {أَوْ} is or.
+Particles & Negation|Which particle begins a yes or no question?|{هَلْ}|{مَنْ}|{أَيْنَ}|{مَتَى}|{مَنْ} is who, {أَيْنَ} is where and {مَتَى} is when.
+Derived Words|What is the active participle of {كَتَبَ}?|{كَاتِبٌ}|{مَكْتُوبٌ}|{كِتَابَةٌ}|{مَكْتَبٌ}|It names the doer: writer.
+Derived Words|What is the passive participle of {كَتَبَ}?|{مَكْتُوبٌ}|{كَاتِبٌ}|{كُتُبٌ}|{مَكْتَبَةٌ}|It means written.
+Derived Words|What is the verbal noun (masdar) of {كَتَبَ}?|{كِتَابَةٌ}|{كَاتِبٌ}|{مَكْتُوبٌ}|{كُتِبَ}|It means writing.
+Derived Words|What does {مَكْتَبٌ} mean?|office or desk|writer|letter|book|It is a noun of place: a place for writing.
+Derived Words|What is the elative of {كَبِيرٌ} (big)?|{أَكْبَرُ}|{كِبَارٌ}|{كَبِيرَةٌ}|{مُكَبِّرٌ}|{أَكْبَرُ مِنْ} means bigger than.
+Derived Words|Which means “Ali is taller than Umar”?|{عَلِيٌّ أَطْوَلُ مِنْ عُمَرَ}|{عَلِيٌّ طَوِيلٌ عُمَرَ}|{عَلِيٌّ طَوِيلٌ مَعَ عُمَرَ}|{عُمَرُ أَطْوَلُ مِنْ عَلِيٍّ}|Use the pattern {أَفْعَلُ} with {مِنْ}.
+Derived Words|What are the root letters of {مَدْرَسَة}?|{د ر س}|{م د ر}|{ر س ة}|{م ر س}|The root has to do with studying: {دَرَسَ}, he studied.
+Numbers|What is the number {خَمْسَة}?|5|4|6|7|{أَرْبَعَة} is 4, {سِتَّة} is 6 and {سَبْعَة} is 7.
+Numbers|What is {عَشَرَة}?|10|20|9|100|{عِشْرُونَ} is 20 and {تِسْعَة} is 9.
+Numbers|Which is correct for “three boys”?|{ثَلَاثَةُ أَوْلَادٍ}|{ثَلَاثُ أَوْلَادٍ}|{ثَلَاثَةُ وَلَدٍ}|{ثَلَاثَةٌ أَوْلَادًا}|From 3 to 10, the number takes the opposite gender of the noun.
+Numbers|Which is correct for “five girls”?|{خَمْسُ بَنَاتٍ}|{خَمْسَةُ بَنَاتٍ}|{خَمْسُ بِنْتٍ}|{خَمْسَةُ بِنْتٍ}|The noun is feminine, so the number has no ta marbuta.
+Numbers|After the numbers 3 to 10, the counted noun is|plural and genitive|singular and accusative|singular and genitive|dual|{سَبْعَةُ أَيَّامٍ}: seven days.
+Numbers|After the numbers 11 to 99, the counted noun is|singular and accusative|plural and genitive|plural and nominative|dual|{عِشْرُونَ كِتَابًا}: twenty books.
+Numbers|What is {مِائَة}?|100|10|1,000|50|{أَلْف} is 1,000 and {خَمْسُونَ} is 50.
+Vocabulary & Translation|Translate: {أَنَا طَالِبٌ فِي هَذِهِ المَدْرَسَةِ}.|I am a student in this school.|I am a teacher in that school.|He is a student in this school.|I went to this school.|{طَالِب} is student.
+Vocabulary & Translation|Translate: {ذَهَبَ أَبِي إِلَى السُّوقِ}.|My father went to the market.|My brother is in the market.|My father came from the market.|Your father goes to the mosque.|{السُّوق} is the market.
+Vocabulary & Translation|Translate: {أُحِبُّ اللُّغَةَ العَرَبِيَّةَ}.|I love the Arabic language.|I speak the Arabic language.|He loves the Arabs.|I study English.|{أُحِبُّ} is I love.
+Vocabulary & Translation|Translate “Where is the book?”|{أَيْنَ الكِتَابُ؟}|{مَا الكِتَابُ؟}|{مَتَى الكِتَابُ؟}|{مَنِ الكَاتِبُ؟}|{أَيْنَ} is where.
+Vocabulary & Translation|Translate “The boy drank the water.”|{شَرِبَ الوَلَدُ المَاءَ}|{أَكَلَ الوَلَدُ المَاءَ}|{شَرِبَ الوَلَدَ المَاءُ}|{يَشْرَبُ المَاءُ}|{شَرِبَ} is he drank. The boy takes damma and the water takes fatha.
+Vocabulary & Translation|What is {يَوْمُ الجُمُعَةِ}?|Friday|Sunday|Thursday|Saturday|{الأَحَد} is Sunday and {السَّبْت} is Saturday.
+Vocabulary & Translation|What is the opposite of {كَبِيرٌ}?|{صَغِيرٌ}|{طَوِيلٌ}|{جَدِيدٌ}|{جَمِيلٌ}|Big and small.
+Vocabulary & Translation|What does {مُسْتَشْفَى} mean?|hospital|airport|kitchen|library|{مَطَار} is airport and {مَكْتَبَة} is library.
+Vocabulary & Translation|What does {شُكْرًا} mean?|thank you|please|sorry|welcome|{مِنْ فَضْلِكَ} is please.
+Vocabulary & Translation|What does {العِلْمُ نُورٌ} mean?|Knowledge is light.|The world is a flag.|The teacher is here.|The lamp is new.|{عِلْم} is knowledge and {نُور} is light.
+Comprehension|{يَسْكُنُ خَالِدٌ فِي أَكْرَا. يَذْهَبُ إِلَى المَدْرَسَةِ بِالحَافِلَةِ كُلَّ يَوْمٍ. وَالِدُهُ طَبِيبٌ.}⏎Where does Khalid live?|Accra|Kumasi|Tamale|Cairo|{يَسْكُنُ} is he lives.
+Comprehension|{يَسْكُنُ خَالِدٌ فِي أَكْرَا. يَذْهَبُ إِلَى المَدْرَسَةِ بِالحَافِلَةِ كُلَّ يَوْمٍ. وَالِدُهُ طَبِيبٌ.}⏎How does he go to school?|By bus|On foot|By car|By bicycle|{حَافِلَة} is bus.
+Comprehension|{يَسْكُنُ خَالِدٌ فِي أَكْرَا. يَذْهَبُ إِلَى المَدْرَسَةِ بِالحَافِلَةِ كُلَّ يَوْمٍ. وَالِدُهُ طَبِيبٌ.}⏎What is his father’s work?|Doctor|Teacher|Farmer|Trader|{طَبِيب} is doctor.
+Comprehension|{فَاطِمَةُ تُسَاعِدُ أُمَّهَا فِي المَطْبَخِ. تَغْسِلُ الأَطْبَاقَ بَعْدَ العَشَاءِ، ثُمَّ تَكْتُبُ وَاجِبَهَا.}⏎Whom does Fatima help?|Her mother|Her father|Her teacher|Her sister|{أُمَّهَا} is her mother.
+Comprehension|{فَاطِمَةُ تُسَاعِدُ أُمَّهَا فِي المَطْبَخِ. تَغْسِلُ الأَطْبَاقَ بَعْدَ العَشَاءِ، ثُمَّ تَكْتُبُ وَاجِبَهَا.}⏎When does she wash the plates?|After supper|Before school|In the morning|On Friday|{بَعْدَ العَشَاءِ} is after supper.
+Comprehension|{فَاطِمَةُ تُسَاعِدُ أُمَّهَا فِي المَطْبَخِ. تَغْسِلُ الأَطْبَاقَ بَعْدَ العَشَاءِ، ثُمَّ تَكْتُبُ وَاجِبَهَا.}⏎What does she do last?|Her homework|The cooking|The shopping|The washing|{ثُمَّ} is then, and {وَاجِب} is homework.
+Comprehension|{الزِّرَاعَةُ مُهِمَّةٌ فِي غَانَا. يَزْرَعُ الفَلَّاحُونَ الكَاكَاوَ وَالذُّرَةَ.}⏎What is the passage about?|Farming in Ghana|Schools in Ghana|Trade in Egypt|A journey|{الزِّرَاعَة} is farming.
+Comprehension|{الزِّرَاعَةُ مُهِمَّةٌ فِي غَانَا. يَزْرَعُ الفَلَّاحُونَ الكَاكَاوَ وَالذُّرَةَ.}⏎Which crops are named?|Cocoa and maize|Rice and yam|Dates and wheat|Cotton and cocoa|{الذُّرَة} is maize.
+Literature|What is the period before Islam called in Arabic literature?|Jahili|Abbasid|Umayyad|Modern|It is known for the great odes, the Mu‘allaqat.
+Literature|What are the Mu‘allaqat?|Famous long poems from before Islam|Chapters of the Qur’an|Letters of the caliphs|Modern short stories|Imru’ al-Qays and Zuhayr are among their poets.
+Literature|Which poet is known for wise sayings about peace and life in his Mu‘allaqa?|Zuhayr ibn Abi Sulma|Ahmad Shawqi|Al-Farazdaq|Hafiz Ibrahim|He praised two men who made peace after a long war.
+Literature|For whom did Al-Khansa write her famous elegies?|Her brother Sakhr|Her teacher|A king of Persia|Her horse|She is the best-known woman poet of early Arabic. She later became a Muslim.
+Literature|Who is called “the poet of the Prophet”?|Hassan ibn Thabit|Al-Mutanabbi|Zuhayr|Al-Jahiz|He defended the Prophet and Islam with his poems.
+Literature|Which speech is Al-Hajjaj ibn Yusuf famous for?|His harsh speech to the people of Kufa|A speech on farming|A wedding speech|A speech on grammar|He was the Umayyad governor of Iraq.
+Literature|Al-Farazdaq, Jarir and Al-Akhtal were poets of which period?|Umayyad|Jahili|Abbasid|Modern|Al-Farazdaq and Jarir attacked each other in verse for many years.
+Literature|Which book of animal stories did Ibn al-Muqaffa‘ translate into Arabic?|Kalila wa Dimna|The Book of Misers|Al-‘Abarat|The Prophet|The animals teach lessons about rulers and friends.
+Literature|Who wrote “The Book of Misers” (Al-Bukhala)?|Al-Jahiz|Ibn Khaldun|Al-Khansa|Hassan ibn Thabit|He was a great prose writer of the Abbasid period.
+Literature|Who is called “the Prince of Poets”?|Ahmad Shawqi|Hafiz Ibrahim|Al-Mutanabbi|Mikhail Naimy|Hafiz Ibrahim is called “the Poet of the Nile”. Both were Egyptians.
+Literature|What is Mustafa Lutfi al-Manfaluti known for?|Essays and stories such as An-Nazarat and Al-‘Abarat|The Mu‘allaqat|War speeches|A dictionary|He was an Egyptian prose writer.
+Literature|Mikhail Naimy belonged to a group of Arab writers who lived in|America|Ghana|Spain|India|It is called the Mahjar (emigrant) literature. Khalil Gibran was in it too.
+Literature|Abdullahi ibn Fodio, who wrote Tazyin al-Waraqat, came from which land?|Hausaland, in today’s Nigeria|Egypt|Morocco|Iraq|He was the brother of Uthman dan Fodio.
+Literature|How did Arabic first spread in West Africa?|Through trade and Islamic teachers|Through radio|Through European schools|Through sports|Timbuktu became a great centre of learning.
+Composition|How does a letter to a friend begin in Arabic?|{صَدِيقِي العَزِيزَ}|{المُدِيرَ المُحْتَرَمَ}|{وَالسَّلَامُ}|{المُخْلِصُ}|It means my dear friend.
+Composition|Which greeting comes after the salutation in most letters?|{السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ}|{مَعَ السَّلَامَةِ}|{تُصْبِحُ عَلَى خَيْرٍ}|{مَبْرُوكٌ}|Peace be upon you, and the mercy of God.
+Composition|Which word is used before your name at the end of a formal letter?|{المُخْلِصُ}|{العَزِيزُ}|{التَّارِيخُ}|{المَوْضُوعُ}|It means the sincere one: yours sincerely.
+Composition|Which phrase means “firstly”?|{أَوَّلًا}|{أَخِيرًا}|{ثَانِيًا}|{لِذَلِكَ}|{ثَانِيًا} is secondly, {أَخِيرًا} is finally and {لِذَلِكَ} is therefore.
+Composition|What is the best plan for an essay?|Introduction, body and conclusion|Body only|A list of words|Conclusion, then introduction|In Arabic: {المُقَدِّمَة}, {العَرْض} and {الخَاتِمَة}.
+Composition|Which essay needs reasons for and against?|Argumentative|Narrative|Descriptive|Dialogue|For example: city life is better than village life.
+Composition|What should you check last in your composition?|Verb agreement, case endings and spelling|The colour of the ink|The number of the page only|The name of the school|Check hamza, ta marbuta and the dots too.

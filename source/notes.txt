@@ -107,3 +107,24 @@ Proverbs & Idioms|Explain a proverb in three parts: plain meaning, lesson, when 
 Names, Puberty & Marriage|Sunday Kwesi, Esi. Monday Kojo, Adwoa. Tuesday Kobina, Araba. Wednesday Kweku, Ekua.|Thursday Ekow, Aba. Friday Kofi, Efua. Saturday Kwame, Ama.|Twins: Panyin is the elder and Kakra the younger. Tawia comes after twins.
 Funerals & Inheritance|Ebusua (clan) comes from the mother. Asafo comes from the father.|The ebusuapanyin is the head of the family.|No will: PNDC Law 111 is used to share the property.
 Chiefs, Clans & Asafo|Leaders: Obrumankoma, Odapagyan and Oson. First home on the coast: Mankessim.|Nsona crow, Anona parrot, Twidan leopard, Kona buffalo.|Fetu Afahye: Cape Coast. Bakatue: Elmina. Akwambo: path clearing.
+#typing
+Keyboard & Machine|Home keys: A S D F and J K L ;. Return each finger to its home key.|First fingers type two columns each. A thumb strikes the space bar.|Shift = one capital. Margin release = type past the margin. Tabulator = jump to a set point.
+Speed & Accuracy|1 standard word = 5 strokes, counting spaces.|Speed = strokes ÷ 5 ÷ minutes. 1,000 strokes in 5 minutes = 40 words per minute.|Keep your eyes on the copy. No corrections in the speed test.
+Paper, Margins & Spacing|A4 = 210 × 297 mm, 70 lines. A5 = 148 × 210 mm.|Pica = 10 letters to an inch. Elite = 12. Down the page: 6 lines to an inch.|To centre down the page: (lines on the paper − lines used) ÷ 2.
+Punctuation & Correction Signs|stet = leave it, NP = new paragraph, trs = change the order.|lc = small letters, uc = capitals, ∧ = insert, run on = no new paragraph.|After a comma: 1 space. After a full stop: 2 spaces.
+Headings & Paragraphs|Shoulder: at the margin, on its own line. Paragraph: on the same line as the text. Side: in the margin.|Blocked: all lines at the margin. Indented: first line 5 spaces in.|Hanging: second and later lines 2 spaces in.
+Letters & Envelopes|Dear Sir → Yours faithfully. Dear Mr Mensah → Yours sincerely.|Order: reference, date, address, salutation, heading, body, close, Enc.|Envelope: start half way down and one third across. Post town in capitals.
+Memos & Meetings|Memo: To, From, Date, Subject. No salutation and no close.|Notice: type of meeting, place, date and time. Agenda: list of items.|Order: apologies, minutes, matters arising, main items, any other business, next date.
+Tabulation|Width = longest item in each column + the spaces between columns.|Left margin = (paper width − table width) ÷ 2.|Units under units, and decimal points in line.
+Forms & Financial Work|Invoice asks for payment. Delivery note goes with the goods.|Total: one line above and a double line below.|E & O E = errors and omissions excepted.
+#arabic
+Letters & Vowels|28 letters, written from right to left.|Fatha = a, kasra = i, damma = u, sukun = no vowel, shadda = doubled letter.|Six letters do not join to the next one: {ا د ذ ر ز و}.
+Nouns: Gender & Number|Most feminine nouns end in {ة}.|Dual: {انِ} (nominative), {يْنِ} (accusative and genitive).|Plural: {ونَ} for men, {ات} for women, and broken plurals such as {كُتُبٌ}.
+Definite Nouns, Idafa & Adjectives|A noun never has {ال} and tanwin together.|Idafa: the first noun has no {ال} and no tanwin. The second noun is genitive.|The adjective follows the noun and agrees in gender, number, case and definiteness.
+Verbs|Perfect endings: {كَتَبَ} he, {كَتَبَتْ} she, {كَتَبْتُ} I, {كَتَبْنَا} we, {كَتَبُوا} they.|Imperfect prefixes: {أَ} I, {نَـ} we, {يَـ} he, {تَـ} she or you.|The five verbs drop their nun after {لَمْ} and {لَنْ}.
+Sentences & Case Endings|Nominal: mubtada + khabar, both nominative. Verbal: verb + doer + object.|Doer = nominative. Object = accusative. After a preposition = genitive.|Damma = nominative, fatha = accusative, kasra = genitive.
+Kana, Inna & Zanna|{كَانَ}: subject nominative, predicate accusative.|{إِنَّ}: subject accusative, predicate nominative.|{ظَنَّ}: takes two objects.
+Particles & Negation|{لَمْ} + jussive = did not. {لَنْ} + subjunctive = will not. {لَا} = does not.|{لَا} + jussive = do not!|Questions: {هَلْ}, {مَنْ} who, {مَا} what, {أَيْنَ} where, {مَتَى} when.
+Derived Words|From {كَتَبَ}: {كَاتِبٌ} writer, {مَكْتُوبٌ} written, {كِتَابَةٌ} writing, {مَكْتَبٌ} office.|Comparing: {أَفْعَلُ} + {مِنْ}, as in {أَكْبَرُ مِنْ}.|Look for the three root letters.
+Numbers|3 to 10: the number takes the opposite gender. The noun is plural and genitive.|11 to 99: the noun is singular and accusative.|100 and 1,000: the noun is singular and genitive.
+Literature|Before Islam: the Mu‘allaqat and Zuhayr. Early Islam: Hassan and Al-Khansa. Umayyad: Al-Farazdaq and Al-Hajjaj.|Abbasid: Ibn al-Muqaffa‘, Al-Jahiz and Al-Mutanabbi. Modern: Shawqi, Hafiz Ibrahim and Al-Manfaluti.|For a poet’s life write: birth and family, period, works, style and one or two lines.

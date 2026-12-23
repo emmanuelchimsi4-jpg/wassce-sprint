@@ -2,11 +2,13 @@ import json,re,collections
 SRC=open('app.html').read()
 gen=SRC[SRC.index('<script>\n{')+9:SRC.index('/* ---------- app ---------- */')]
 B={};cur=None
-for n in range(1,23):
+for n in range(1,25):
     for l in open(f'bank{n}.txt'):
         l=l.rstrip('\n')
         if not l.strip():continue
         if l[0]=='#':cur=l[1:];B.setdefault(cur,[]);continue
+        # Arabic between { } is kept together and shown from right to left
+        if cur=='arabic':l=l.replace('{','\u2067').replace('}','\u2069').replace('⏎','\n')
         l=l.replace("Working at a rate that gives high output in the time available is called ______.","Output compared with the resources used to produce it is called ______.").replace("Productivity compares output with the resources used.","High productivity means more output from the same resources.")
         p=l.split('|');assert len(p)==7,l;B[cur].append(p)
 OUT={};cur=None
@@ -20,13 +22,15 @@ for l in open('notes.txt'):
     l=l.rstrip('\n')
     if not l:continue
     if l[0]=='#':cur=l[1:];NOTES[cur]={};continue
+    if cur=='arabic':l=l.replace('{','\u2067').replace('}','\u2069').replace('⏎','\n')
     v=l.replace('|a||b|','∣a∣∣b∣').split('|');assert len(v)==4,l;assert v[0] in OUT[cur],(cur,v[0]);NOTES[cur][v[0]]=v[1:]
 TH={};cur=None
-for f in ('theory1.txt','theory2.txt','theory3.txt','theory4.txt','theory5.txt','theory6.txt','theory7.txt'):
+for f in ('theory1.txt','theory2.txt','theory3.txt','theory4.txt','theory5.txt','theory6.txt','theory7.txt','theory8.txt'):
     for l in open(f):
         l=l.rstrip('\n')
         if not l:continue
         if l[0]=='#':cur=l[1:];TH[cur]=[];continue
+        if cur=='arabic':l=l.replace('{','\u2067').replace('}','\u2069').replace('⏎','\n')
         if l[0]=='=':t,q=l[1:].split('|');assert t in OUT[cur],(cur,t);TH[cur].append([t,q,[]]);continue
         v=l.split('|');pts=[]
         for x in v[2:]:

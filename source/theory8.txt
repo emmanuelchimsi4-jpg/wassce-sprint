@@ -1,0 +1,42 @@
+#typing
+=Letters & Envelopes|You are to type a fully blocked letter from Asempa Stores, Kumasi, to Mr K. Owusu about chairs that he ordered.
+a|List six parts of the letter in the order in which you will type them.|Reference and date @1|Name and address of Mr Owusu @1|Salutation: Dear Mr Owusu @1|Subject heading @1|Body of the letter @1|Complimentary close: Yours sincerely, with space for the signature @1
+b|The letter has a price list with it and a copy goes to the Accountant. What will you type at the foot?|Enc @1|cc The Accountant @1
+c|Describe how to address the envelope.|Start about half way down and one third across @1|Type each line of the address on a new line @1|Type the post town in capitals @1
+=Tabulation|A table has three columns. The longest items have 18, 12 and 10 letters. Leave 6 spaces between columns. The paper is 100 elite spaces wide.
+a|Calculate the width of the table.|18 + 12 + 10 = 40 @1|2 × 6 = 12 @1|40 + 12 = 52 spaces @1
+b|Calculate the left margin.|100 − 52 = 48 @1|48 ÷ 2 = 24 spaces @1
+c|State four rules for a neat table.|Centre the main heading @1|Put column headings evenly over the columns @1|Line up units under units @1|Leave equal space above and below each ruled line @1
+=Memos & Meetings|The Business Club will hold a meeting in the Library on Friday 12 March at 2.00 pm.
+a|Draft the notice of the meeting.|Name of the club @1|A meeting of the club will be held in the Library @1|On Friday 12 March at 2.00 pm @1|Name and title of the secretary @1
+b|Write a suitable agenda with six items in the correct order.|Opening, and apologies for absence @1|Minutes of the last meeting @1|Matters arising @1|A main item, such as the club’s excursion @1|Any other business @1|Date of next meeting @1
+c|State two differences between a memo and a business letter.|A memo is used inside the organisation, and a letter is sent outside @1|A memo has no salutation or complimentary close @1
+=Punctuation & Correction Signs|This question is about manuscript work.
+a|Explain these signs: stet, NP, trs, lc, uc.|stet: leave it as it was @1|NP: start a new paragraph @1|trs: change the order @1|lc: use small letters @1|uc: use capital letters @1
+b|Type these short forms in full: recd, shd, yr, wh, hv.|received @1|should @1|your or year, as the sense shows @1|which @1|have @1
+=Speed & Accuracy|A candidate types 1,250 strokes in 5 minutes and makes 4 errors.
+a|Calculate the speed.|1,250 ÷ 5 = 250 words @1|250 ÷ 5 minutes = 50 words per minute @1
+b|State three causes of errors in a speed test.|Looking at the keys @1|Typing faster than you can control @1|Poor posture or wrong fingering @1
+c|State three ways to improve speed.|Practise touch typing every day @1|Keep an even rhythm @1|Practise the letters and words you find difficult @1
+#arabic
+=Sentences & Case Endings|Look at this sentence: {قَرَأَ الطَّالِبُ الكِتَابَ فِي المَكْتَبَةِ}.
+a|Translate the sentence.|The student read the book in the library @2
+b|Give the grammatical name of each word: {قَرَأَ}, {الطَّالِبُ}, {الكِتَابَ}, {المَكْتَبَةِ}.|Perfect verb @1|Doer, nominative with damma @1|Object, accusative with fatha @1|Noun after a preposition, genitive with kasra @1
+c|Change the sentence into a nominal sentence.|{الطَّالِبُ قَرَأَ الكِتَابَ فِي المَكْتَبَةِ} @2
+=Kana, Inna & Zanna|Use this sentence: {الجَوُّ جَمِيلٌ}.
+a|Add {كَانَ} and give the vowels.|{كَانَ الجَوُّ جَمِيلًا} @2
+b|Add {إِنَّ} and give the vowels.|{إِنَّ الجَوَّ جَمِيلٌ} @2
+c|Name two sisters of each.|Sisters of kana: {أَصْبَحَ}, {لَيْسَ}, {صَارَ} or {ظَلَّ} @2|Sisters of inna: {أَنَّ}, {لَكِنَّ}, {لَيْتَ} or {لَعَلَّ} @2
+=Verbs|Use the verb {كَتَبَ}.
+a|Write it in the perfect with: I, she, we.|{كَتَبْتُ} @1|{كَتَبَتْ} @1|{كَتَبْنَا} @1
+b|Write it in the imperfect with: he, we, they (men).|{يَكْتُبُ} @1|{نَكْتُبُ} @1|{يَكْتُبُونَ} @1
+c|Put {لَمْ} before “he” and “they (men)”.|{لَمْ يَكْتُبْ} @1|{لَمْ يَكْتُبُوا} @1
+d|Give the active and passive participles.|{كَاتِبٌ} @1|{مَكْتُوبٌ} @1
+=Literature|Write short notes on two literary figures.
+a|Zuhayr ibn Abi Sulma.|A poet of the period before Islam @1|One of the poets of the Mu‘allaqat @1|He praised peace after a long war between tribes @1|His poetry is known for wise sayings @1
+b|Hassan ibn Thabit.|Born in Yathrib, later called Madina @1|He was a poet before and after Islam came @1|He was called the poet of the Prophet @1|He defended Islam with his poems @1
+c|State two reasons why students should learn a few lines of each poet.|To support their points in the exam @1|To show the style of the poet @1
+=Composition|{اُكْتُبْ رِسَالَةً إِلَى صَدِيقِكَ تَدْعُوهُ إِلَى زِيَارَةِ مَدِينَتِكَ}. (Write a letter inviting your friend to visit your town.)
+a|Write a suitable opening in Arabic.|{صَدِيقِي العَزِيزَ} @1|{السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ} @1|A question about his health: {كَيْفَ حَالُكَ؟} @1
+b|State three points for the body.|The invitation and the date @1|The places you will visit together @1|What he should bring, or how he will travel @1
+c|Write a suitable ending.|{وَالسَّلَامُ عَلَيْكُمْ} @1|{صَدِيقُكَ} and your name @1

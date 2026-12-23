@@ -1,0 +1,106 @@
+#typing
+Keyboard & Machine|Which are the home keys for the left hand?|A S D F|Q W E R|Z X C V|J K L ;|The right hand rests on J K L ;.
+Keyboard & Machine|Which are the home keys for the right hand?|J K L ;|A S D F|U I O P|N M , .|Every finger goes back to its home key after a stroke.
+Keyboard & Machine|Which finger types the letter F?|Left first finger|Left little finger|Right first finger|Left second finger|The left first finger also types G, R, T, V and B.
+Keyboard & Machine|Which finger types the letter P?|Right little finger|Right first finger|Right second finger|Left little finger|P is above the semi-colon key.
+Keyboard & Machine|Which finger types the letter E?|Left second finger|Left first finger|Left third finger|Right second finger|E is above D.
+Keyboard & Machine|What is used to strike the space bar?|A thumb|The first finger|The little finger|The palm|Use a quick, light tap.
+Keyboard & Machine|Why do the F and J keys often have a small raised mark?|To help the fingers find the home keys without looking|To show capital letters|To mark the margins|To stop the keys sticking|This helps touch typing.
+Keyboard & Machine|What is the platen?|The roller that holds the paper|The key for capital letters|The box for the ribbon|The bell near the margin|It is also called the cylinder.
+Keyboard & Machine|Which key is held down to type one capital letter?|Shift key|Tab key|Backspace key|Space bar|The shift lock is for typing many capitals.
+Keyboard & Machine|What does the margin release key do?|Lets you type beyond the set margin|Clears all the tabs|Moves the paper up|Changes the ribbon|Use it to finish a short word at the end of a line.
+Keyboard & Machine|What does the tabulator do?|Moves the carriage to a set point|Rules lines|Counts the words|Corrects mistakes|It is used for columns and for indenting paragraphs.
+Keyboard & Machine|What is the correct sitting position for typing?|Back straight and both feet flat on the floor|Leaning over the keys|Legs crossed|Wrists resting on the machine|Good posture prevents tiredness and errors.
+Keyboard & Machine|What should you do to a typewriter after the day’s work?|Cover it|Leave the paper in it|Pour oil on the keys|Lock the shift key|The cover keeps out dust.
+Speed & Accuracy|In a speed test, one standard word is how many strokes?|5|3|7|10|Spaces and punctuation marks count as strokes.
+Speed & Accuracy|A student types 1,000 strokes in 5 minutes. What is the speed?|40 words per minute|200 words per minute|20 words per minute|50 words per minute|1,000 ÷ 5 = 200 words. 200 ÷ 5 minutes = 40.
+Speed & Accuracy|A student types 750 strokes in 5 minutes. What is the speed?|30 words per minute|150 words per minute|75 words per minute|25 words per minute|750 ÷ 5 = 150 words. 150 ÷ 5 minutes = 30.
+Speed & Accuracy|How many strokes must you type in 5 minutes to reach 40 words per minute?|1,000|200|800|2,000|40 × 5 strokes × 5 minutes = 1,000.
+Speed & Accuracy|What does touch typing mean?|Typing without looking at the keys|Typing with two fingers|Typing only capitals|Typing on a phone|It is faster than sight typing, because your eyes stay on the copy.
+Speed & Accuracy|In the speed and accuracy test, where should your eyes be?|On the passage you are copying|On the keys|On the clock|On your hands|Looking up and down makes you lose your place and leave out lines.
+Speed & Accuracy|What is proofreading?|Checking the typed work for mistakes|Typing a second copy|Folding the letter|Setting the margins|Check it before you take the paper out of the machine.
+Speed & Accuracy|Why should you read the whole task before typing?|To see the instructions and plan the layout|To learn it by heart|To count the vowels|To save paper|Instructions in the margin and in balloons carry marks.
+Speed & Accuracy|Which habit helps to build even speed?|Striking the keys with a steady rhythm|Hitting the keys very hard|Resting after each word|Watching the keys|Accuracy first, and then speed.
+Speed & Accuracy|What is a typographical error?|A mistake made in typing|A mistake in the date only|A torn page|A wrong address on purpose|For example: teh for the.
+Speed & Accuracy|May you erase or correct mistakes in the speed and accuracy test?|No, corrections are not allowed|Yes, as many as you like|Only with a pen|Only in the last line|Keep typing if you make a mistake.
+Paper, Margins & Spacing|What is the size of A4 paper?|210 mm × 297 mm|148 mm × 210 mm|297 mm × 420 mm|114 mm × 162 mm|It is the most common size for letters and reports.
+Paper, Margins & Spacing|What is the size of A5 paper?|148 mm × 210 mm|210 mm × 297 mm|105 mm × 148 mm|162 mm × 229 mm|A5 is half of A4.
+Paper, Margins & Spacing|How many sheets of A5 can be cut from one sheet of A4?|2|3|4|8|Cut the long side into halves.
+Paper, Margins & Spacing|How many letters does pica type have in one inch?|10|12|15|6|Elite has 12.
+Paper, Margins & Spacing|How many letters does elite type have in one inch?|12|10|8|15|Elite type is smaller than pica.
+Paper, Margins & Spacing|How many single lines of typing are there in one inch down the page?|6|5|10|12|So 1 inch at the top is 6 blank lines.
+Paper, Margins & Spacing|How many single lines are there on A4 paper with the short side at the top?|70|50|35|100|297 mm is about 11.7 inches, and 11.7 × 6 = 70.
+Paper, Margins & Spacing|How many blank lines are left between typed lines in double-line spacing?|1|2|0|3|Single spacing leaves none, and treble spacing leaves two.
+Paper, Margins & Spacing|A notice has 20 lines, counting the blank ones. How many lines should be left above it on A4 (70 lines) to centre it?|25|50|20|35|70 − 20 = 50. 50 ÷ 2 = 25.
+Paper, Margins & Spacing|How do you centre a heading by back-spacing?|From the centre point, back-space once for every two letters|Back-space once for every letter|Start at the left margin|Back-space five times|Count spaces too, and ignore a last odd letter.
+Paper, Margins & Spacing|Which envelope takes an A4 letter folded into three?|DL|C6|A5|C7|DL is 110 mm × 220 mm.
+Paper, Margins & Spacing|Which envelope takes an A5 sheet folded once?|C6|DL only|C4|A3|C6 is 114 mm × 162 mm. It also takes A4 folded twice.
+Punctuation & Correction Signs|How many spaces are usually left after a full stop at the end of a sentence?|Two|None|Four|Five|Some styles use one. Whichever you use, be the same all through.
+Punctuation & Correction Signs|How many spaces come after a comma?|One|None|Two|Three|No space is left before it.
+Punctuation & Correction Signs|How is a dash typed?|A hyphen with a space before and after it|Two full stops|An underscore|A hyphen with no spaces|A hyphen itself has no space on either side: part-time.
+Punctuation & Correction Signs|What does “stet” in the margin mean?|Let it stand; do not change it|Delete it|Type in capitals|Start a new page|Dots under the crossed-out words show what to keep.
+Punctuation & Correction Signs|What does “NP” in the margin mean?|New paragraph|No punctuation|Next page|Not printed|The sign [ or // may also be used.
+Punctuation & Correction Signs|What does “trs” mean?|Change the order of the letters or words|Type it in red|Translate it|Treble spacing|It is short for transpose.
+Punctuation & Correction Signs|What does “lc” mean?|Use small letters|Leave a clear space|Last copy|Large capitals|It is short for lower case. “uc” or “caps” means capital letters.
+Punctuation & Correction Signs|What does the caret sign (∧) show?|Something must be put in here|Something must be removed|The line must be centred|The word is correct|The words to insert are written above or in the margin.
+Punctuation & Correction Signs|What does “run on” mean?|Do not start a new paragraph|Type faster|Start a new line|Use a bigger margin|A curved line joins the two parts.
+Punctuation & Correction Signs|Which is typed in full in a typed letter, not shortened?|“shld” (should)|“Mr”|“e.g.”|“Ltd”|Writers shorten words in a manuscript. The typist must spell them out: should, which, yours.
+Punctuation & Correction Signs|What is open punctuation?|No punctuation after the date, address, salutation and close|No punctuation anywhere|A full stop after every line|Using only commas|The body of the letter still has normal punctuation.
+Headings & Paragraphs|What is a shoulder heading?|A heading at the left margin, on a line by itself|A heading in the centre|A heading in the left margin beside the text|A heading at the foot of the page|The text starts on a new line under it.
+Headings & Paragraphs|What is a paragraph heading?|A heading on the same line as the first words of the paragraph|A heading on a new page|A heading in the centre|A heading in the right margin|It is often underlined.
+Headings & Paragraphs|What is a side (marginal) heading?|A heading typed in the left margin beside the text|A heading at the centre|A heading under the text|The main title|A wide left margin is needed.
+Headings & Paragraphs|How is a blocked paragraph typed?|All lines start at the left margin|The first line starts five spaces in|Only the first line starts at the margin|All the lines are centred|Leave a blank line between paragraphs.
+Headings & Paragraphs|How is an indented paragraph typed?|The first line starts five spaces in|All lines start at the margin|The last line starts five spaces in|All the lines are centred|The other lines start at the left margin.
+Headings & Paragraphs|How is a hanging paragraph typed?|The second and later lines start two spaces in|The first line starts five spaces in|All lines are blocked|It is typed upside down|The first line “hangs” over the others to the left.
+Headings & Paragraphs|Which list uses decimal numbering?|1.1, 1.2, 1.3|(a), (b), (c)|i, ii, iii|A, B, C|1.1 is the first point under section 1.
+Headings & Paragraphs|What is the Roman numeral for 9?|IX|VIIII|XI|IV|X − I = 9. XI is 11 and IV is 4.
+Headings & Paragraphs|What are spaced capitals?|Capitals with one space between letters and three between words|Capitals with no spaces|Small capitals|Capitals in red|For example: A N N U A L   R E P O R T.
+Headings & Paragraphs|What is an inset?|Matter set in from both margins|A mistake in a line|A page number|An extra envelope|Indent it equally from the left and right.
+Letters & Envelopes|Which close goes with “Dear Sir”?|Yours faithfully|Yours sincerely|Love|Yours ever|“Dear Mr Mensah” goes with Yours sincerely.
+Letters & Envelopes|What is the name for “Dear Madam” in a letter?|Salutation|Complimentary close|Reference|Enclosure|The complimentary close comes at the end.
+Letters & Envelopes|What does “Enc” at the foot of a letter show?|Something else is sent with the letter|The letter is urgent|The letter is private|A copy was kept|“Encs” is used for more than one.
+Letters & Envelopes|What does “cc” mean at the foot of a letter?|Copies are sent to the persons named|Carbon colour|Close carefully|Company cheque|It is short for carbon copy or copies circulated.
+Letters & Envelopes|Where does the subject heading of a letter go?|After the salutation|Before the date|After the signature|On the envelope|It tells the reader what the letter is about.
+Letters & Envelopes|In a fully blocked letter, where does every line begin?|At the left margin|At the centre|Five spaces in|At the right margin|In the semi-blocked style, the paragraphs are indented.
+Letters & Envelopes|What is an attention line for?|To send the letter to one person or department in a firm|To warn the reader|To show that money is enclosed|To give the date|For example: For the attention of Mr K Owusu.
+Letters & Envelopes|What is a continuation sheet?|A second or later page of a letter|A copy for the file|A page with the letterhead|A blank envelope|Type the page number, the date and the name of the addressee at the top.
+Letters & Envelopes|What is a circular letter?|One letter with the same message sent to many people|A round letter|A reply to a complaint|A letter to a bank only|Some have a tear-off part for the reply.
+Letters & Envelopes|Where do you start typing the address on an envelope?|About half way down and one third across|In the top left corner|On the back|At the bottom edge|The post town is typed in capitals.
+Letters & Envelopes|Where is “CONFIDENTIAL” typed on an envelope?|Two lines above the name and address|Below the address|Under the stamp|On the flap|Marks like PRIVATE, PERSONAL and URGENT go there too.
+Letters & Envelopes|When making a carbon copy, which way does the shiny side of the carbon face?|Towards the copy sheet|Towards the top sheet|Towards the typist|Either way|The shiny side has the ink.
+Memos & Meetings|What is a memorandum used for?|Messages inside an organisation|Letters to customers|Ordering goods from abroad|Inviting wedding guests|It is called a memo for short.
+Memos & Meetings|Which of these is NOT found in a memorandum?|“Dear Sir” and “Yours faithfully”|To|From|Date and subject|A memo has no salutation or complimentary close.
+Memos & Meetings|What is an agenda?|A list of things to be discussed at a meeting|The record of a meeting|The list of members|A letter of apology|It is often sent out with the notice of the meeting.
+Memos & Meetings|What must a notice of meeting contain?|Type of meeting, place, date and time|The votes|The signature of every member|The minutes|It invites the members to attend.
+Memos & Meetings|Why does the chairman’s agenda have a wide right margin?|For the chairman to write notes|To save ink|For the stamp|To make it look long|It also has more detail than the ordinary agenda.
+Memos & Meetings|What are minutes?|A written record of what was decided at a meeting|The time a meeting lasted|A list for the next meeting|A type of report on sales|They are written in the past tense.
+Memos & Meetings|What is usually the last item on an agenda?|Date of next meeting|Apologies for absence|Minutes of the last meeting|Matters arising|Any other business comes just before it.
+Memos & Meetings|“Matters arising” means matters that come from|the minutes of the last meeting|the next agenda|the newspapers|the visitors|They are discussed after the minutes are signed.
+Memos & Meetings|What does AGM stand for?|Annual General Meeting|All Group Members|Annual Government Memo|Agenda for General Meeting|It is held once a year.
+Tabulation|What is tabulation?|Arranging information in columns|Typing in capitals|Writing minutes|Folding paper|It makes figures easy to read and compare.
+Tabulation|How do you line up whole numbers in a column?|Units under units|First figures under each other|In the centre of the column|Any way|With decimals, the points must be in line.
+Tabulation|What are leader dots for?|To lead the eye from one column to the next|To show errors|To fill the page|To mark a new paragraph|Leave one space before and after the dots.
+Tabulation|What is a boxed table?|A table with ruled lines on all sides and between columns|A table with no lines|A table on a card|A table with only one column|An open table has no ruled lines.
+Tabulation|A table has columns of 20, 10 and 12 letters with 5 spaces between columns. What is its width?|52 spaces|42 spaces|47 spaces|57 spaces|20 + 10 + 12 = 42. Two gaps of 5 = 10. 42 + 10 = 52.
+Tabulation|A table is 52 spaces wide. The paper is 100 elite spaces wide. What is the left margin?|24|48|26|52|100 − 52 = 48. 48 ÷ 2 = 24.
+Tabulation|What decides the width of a column?|The longest item in it, including the heading|The first item|The shortest item|The number of rows|Mark the longest item before you start.
+Tabulation|How are items arranged in chronological order?|By date|By the alphabet|By size|By price|Alphabetical order is from A to Z.
+Tabulation|Which name comes first in alphabetical order?|Addo|Adjei|Agyeman|Amoah|Compare letter by letter: d-d comes before d-j.
+Tabulation|How much space is left before and after a horizontal line in a ruled table?|Turn up once before it and twice after it|None|Five lines each|Ten lines after it|This leaves an equal space above and below the line.
+Display & Literary Work|What is an itinerary?|A plan of a journey with dates, times and places|A list of food|A record of a meeting|A type of envelope|It often shows travel times, hotels and meetings.
+Display & Literary Work|How is a menu usually displayed?|Centred on the page or card|In double columns of figures|As one paragraph|With leader dots only|The dishes are listed in the order in which they are served.
+Display & Literary Work|What makes an advertisement attract attention?|Capitals, spacing and good balance|Very small type|No margins|Long paragraphs|Do not use too many styles at once.
+Display & Literary Work|Where is a footnote typed?|At the foot of the page it belongs to|On the cover|In the heading|In the middle of the text|A line separates it from the text, and it is in single spacing.
+Display & Literary Work|How is a footnote sign typed in the text?|Raised, with no space before it|On the line, with two spaces before it|Underlined|In the margin|For example: export¹ or export*.
+Display & Literary Work|In a typed play, how are the names of the speakers usually shown?|In capitals, away from the speech|In small letters inside the speech|At the end of the play|They are left out|Stage directions are underlined or put in brackets.
+Display & Literary Work|How should the lines of a poem be typed?|Exactly as the poet arranged them|As one paragraph|In columns|In alphabetical order|Leave a blank line between verses.
+Display & Literary Work|What line spacing is best for an article going to a printer?|Double|Single|None|Any|It leaves room for corrections. Type on one side of the paper only.
+Forms & Financial Work|Which document tells a buyer how much to pay for goods supplied?|Invoice|Delivery note|Order form|Advice note|It shows the quantity, description, price and total.
+Forms & Financial Work|Which document goes with the goods and is signed by the person who receives them?|Delivery note|Invoice|Quotation|Statement of account|It proves that the goods arrived.
+Forms & Financial Work|What does E & O E on an invoice mean?|Errors and omissions excepted|Every order is exact|Extra office expenses|End of entry|The seller may correct a mistake later.
+Forms & Financial Work|What does a statement of account show?|All dealings with a customer in a period and the balance owed|One sale only|The workers’ wages|The names of the directors|It is often sent every month.
+Forms & Financial Work|How do you show that a figure in a financial statement is a total?|A line above it and a double line below it|A circle round it|Red capitals|Leader dots|One line above shows adding. The double line shows the final total.
+Forms & Financial Work|When you type on a ruled form, the words should be|just above the line|on the line|below the line|across two lines|The tails of letters like g and y should almost touch the line.
+Forms & Financial Work|What should you do with details on a form that do not apply?|Cross them out with x|Leave the form blank|Tear them off|Type over them in red|For example: Mr/Mrs/Miss.
+Forms & Financial Work|An invoice shows 12 chairs at GH₵85 each. What is the total?|GH₵1,020|GH₵970|GH₵1,200|GH₵850|12 × 85 = 1,020.
+Forms & Financial Work|How are the figures in a legal agreement usually written?|In words, and sometimes in figures too|In figures only|In Roman numerals only|They are left out|This prevents mistakes and fraud.
