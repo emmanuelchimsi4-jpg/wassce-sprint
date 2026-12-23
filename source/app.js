@@ -138,7 +138,7 @@ function paperGeo(){
   let w=fit(x.at(PP.n));if(!up&&w<1130)w=1260;
   return w<700?{w,h:3400,x:0,cw:w,top:PP.n?290:0,wide:w>540}:{w,h:3000,x:w>1200?245:w*.18-6,cw:w>1200?985:w*.82+6,top:PP.n?188:0,wide:true}}
 const paperTurn=g=>g.wide&&PP.turn&&phone()&&innerHeight>innerWidth;
-const paperZoom=(g=paperGeo())=>PP.k*(paperTurn(g)?app.querySelector('.rbox')?.clientHeight||innerHeight-62:Math.min(innerWidth,g.w))/g.cw;
+const paperZoom=(g=paperGeo())=>PP.k*(paperTurn(g)?app.querySelector('.rbox')?.clientHeight||innerHeight-62:phone()?innerWidth:Math.min(innerWidth,g.w))/g.cw;
 const paperFull=()=>!paperList(PP.s)[PP.i].old&&innerWidth>=1260; // a big screen shows the page as it is
 function paperSize(z){const g=paperGeo(),t=paperTurn(g),b=app.querySelector('.rbox'),f=b.querySelector('iframe');if(!f||paperFull())return;
   z=z||paperZoom(g);const d=f.parentNode,H=g.h*z;d.style.cssText=t?`width:${H}px;height:${g.w*z}px`:`width:${Math.max(b.clientWidth,g.w*z)}px;height:${H}px`;
