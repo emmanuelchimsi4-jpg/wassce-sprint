@@ -40,6 +40,14 @@ how to cook jollof=>do not have
 hello=>do not have
 who won the world cup in 2022=>do not have
 what is my name=>do not have
+solve x^2 - 5x + 6 = 0=>x = 3 or x = 2
+2x + 3y = 13 and 3x - 2y = 0=>x = 2, y = 3
+factorise x^2 + 7x + 12=>(x + 3)(x + 4)
+expand (2x-1)^2=>4x
+find the lcm of 12 and 18=>36
+5 - 2x < 11=>x > −3
+what are quadratic equations=>Quadratic
+what is a hybrid=>offspring
 find the mean of 4, 6 and 11=>= 7
 median of 9 2 5 4=>4.5
 mode of 2,2,3,5=>Mode = 2

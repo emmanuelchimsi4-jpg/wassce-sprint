@@ -2,7 +2,7 @@ import json,re,collections
 SRC=open('app.html').read()
 gen=SRC[SRC.index('<script>\n{')+9:SRC.index('/* ---------- app ---------- */')]
 B={};cur=None
-for n in range(1,26):
+for n in range(1,27):
     for l in open(f'bank{n}.txt'):
         l=l.rstrip('\n')
         if not l.strip():continue
@@ -21,15 +21,15 @@ NOTES={};cur=None
 for l in open('notes.txt'):
     l=l.rstrip('\n')
     if not l:continue
-    if l[0]=='#':cur=l[1:];NOTES[cur]={};continue
+    if l[0]=='#':cur=l[1:];NOTES.setdefault(cur,{});continue
     if cur=='arabic':l=l.replace('{','\u2067').replace('}','\u2069').replace('⏎','\n')
-    v=l.replace('|a||b|','∣a∣∣b∣').split('|');assert len(v)==4,l;assert v[0] in OUT[cur],(cur,v[0]);NOTES[cur][v[0]]=v[1:]
+    v=l.replace('|a||b|','∣a∣∣b∣').split('|');assert len(v)==4,l;assert v[0] not in NOTES[cur],l;assert v[0] in OUT[cur],(cur,v[0]);NOTES[cur][v[0]]=v[1:]
 TH={};cur=None
 for f in ('theory1.txt','theory2.txt','theory3.txt','theory4.txt','theory5.txt','theory6.txt','theory7.txt','theory8.txt'):
     for l in open(f):
         l=l.rstrip('\n')
         if not l:continue
-        if l[0]=='#':cur=l[1:];TH[cur]=[];continue
+        if l[0]=='#':cur=l[1:];TH.setdefault(cur,[]);continue
         if cur=='arabic':l=l.replace('{','\u2067').replace('}','\u2069').replace('⏎','\n')
         if l[0]=='=':t,q=l[1:].split('|');assert t in OUT[cur],(cur,t);TH[cur].append([t,q,[]]);continue
         v=l.split('|');pts=[]
@@ -59,10 +59,13 @@ h='''<!DOCTYPE html>
 <main id="app"></main>
 <dialog id="helper" aria-label="Study assistant"></dialog>
 <script>
-'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
+'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+'const mathsAnswer=(()=>{\n'+open('solver.js').read()+'return mathsAnswer})();\n'+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
 </body>
 </html>
 '''
+import glob
+assert sum(len(x) for x in TH.values())==sum(1 for f in glob.glob('theory*.txt') for l in open(f) if l[0]=='='),'theory lost'
+assert sum(len(x) for x in NOTES.values())==sum(1 for l in open('notes.txt') if l.strip() and l[0]!='#'),'notes lost'
 open('out/index.html','w').write(h)
 qs=[(k,q[1]+q[2]) for k,v in B.items() for q in v];print('theory',len(TH),sum(map(len,TH.values())),{k:[sum(p[1] for a in q[2] for p in a[1]) for q in v] for k,v in TH.items()});print('dups',[x for x,c in collections.Counter(qs).items() if c>1])
 print(sum(map(len,B.values())),len(h))

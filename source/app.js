@@ -390,7 +390,7 @@ const HELP={
     const nt=NOTES[q.s]?.[q.t];return`${nt?`<p><b>Rules to know</b></p><ul>${nt.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p><b>${esc(q.t)}</b>${sub?` covers: ${esc(sub.charAt(0).toLowerCase()+sub.slice(1))}.`:''}</p>${f.length?`<p>Key points to know:</p><ul>${f.map(f=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}.</b> ${esc(f.x[6])}</li>`).join('')}</ul>`:`<p>The method for this question:</p>${work(q)}`}`}
 };
 function openHelp(q,done){
-  if(q?H.q!==q:H.q||!H.log.length){H.q=q;H.log=[{h:q?`<p class="soft">${SUBJ[q.s]}, ${esc(q.t)}</p><p><b>${esc(q.q)}</b></p><p>${done?'What would you like me to explain?':'Would you like a hint, or the full answer?'}</p>`:`<p>Hello. Ask me about anything in your subjects, such as <b>osmosis</b>, <b>break-even point</b> or <b>who founded the CPP</b>.</p><p>I answer from the ${WRITTEN.toLocaleString('en-GB')} questions in this app, so I work without data.</p>`}]}
+  if(q?H.q!==q:H.q||!H.log.length){H.q=q;H.log=[{h:q?`<p class="soft">${SUBJ[q.s]}, ${esc(q.t)}</p><p><b>${esc(q.q)}</b></p><p>${done?'What would you like me to explain?':'Would you like a hint, or the full answer?'}</p>`:`<p>Hello. Ask me about anything in your subjects, such as <b>osmosis</b>, <b>break-even point</b> or <b>who founded the CPP</b>. I can also solve sums and equations with steps, such as <b>x² + 5x + 6 = 0</b>.</p><p>I answer from the ${WRITTEN.toLocaleString('en-GB')} questions in this app, so I work without data.</p>`}]}
   H.done=!!done;drawHelp();if(!H.el.open)H.el.showModal();
   if(view==='home')try{if(!inside())history.pushState({inside:1},'')}catch{}
 }
@@ -418,7 +418,7 @@ const also=r=>r.length?`<p class="soft">Also useful:</p><ul>${r.map(({f})=>`<li>
 const rules=o=>`<p><b>${esc(o.t)}</b> <span class="soft">${SUBJ[o.s]}</span></p>${HELP.teach({s:o.s,t:o.t,q:'',e:[''],o:[],c:0})}`;
 function answerOne(t,s,many){
   if(/\b(pass|prepare|study|revise|learn)\b.*\b(exam|exams|wassce|test|paper)\b/i.test(t)&&!/typ|proverb/i.test(t))return'<p><b>How to prepare</b></p><ol><li>Do one sheet of 20 questions every day.</li><li>Open your weakest topic, read the rules, then practise it.</li><li>Use “Fix my mistakes” until nothing is left there.</li><li>Write theory answers on paper, then mark them with the points.</li><li>Do a full mock exam each week, with the clock on.</li><li>Read the examiners’ comments in Past papers. They show why students lose marks.</li><li>Sleep well before the exam.</li></ol>';
-  const w=sum(t);if(w)return`<ol>${w.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`;
+  const w=mathsAnswer(t)||sum(t);if(w)return`<div class="steps">${w.map((x,i)=>i===w.length-1?`<p><b>${esc(x)}</b></p>`:`<p>${esc(x)}</p>`).join('')}</div>`;
   // the difference between A and B: answer both
   const d=t.match(/(?:dif\w+ between|distinguish between|differentiate between|compare)\s+(.+?)\s+(?:and|with|from|to)\s+(.+?)[?.]*$/i)||t.match(/^(.+?)\s+(?:vs\.?|versus)\s+(.+?)[?.]*$/i);
   if(d){const both=lookup(d[1]+' '+d[2],s)[0],a0=lookup(d[1],both?.f.s||s)[0],r=[a0,lookup(d[2],a0?.f.s||s)[0]];
@@ -430,7 +430,7 @@ function answerOne(t,s,many){
 function askText(t){
   t=t.trim().slice(0,600);if(!t)return;const s=H.q?.s||S.subj;
   // more than one question in a message: answer each one
-  const parts=t.split(/\?\s+|\n+|;\s+/).map(x=>x.trim()).filter(x=>words(x).length||/\d/.test(x)).slice(0,4);
+  const parts=(mathsAnswer(t)?[t]:t.split(/\?\s+|\n+|;\s+/)).map(x=>x.trim()).filter(x=>words(x).length||/\d/.test(x)).slice(0,4);
   const got=(parts.length>1?parts:[t]).map(x=>[x,answerOne(x,s,parts.length>1)]),ok=got.filter(x=>x[1]);
   const fixed=[...new Set(words(t))].filter(w=>spell(w)!==w).map(w=>spell(w)),note=fixed.length?`<p class="soft">I read that as: ${fixed.map(w=>esc(ORIG[w]||w)).join(', ')}.</p>`:'';
   if(ok.length)reply(t,note+(parts.length>1?got.map(([x,h],i)=>`<p class="soft">${i+1}. ${esc(x.replace(/\?*$/,'?'))}</p>${h||'<p>I do not have this one in the app.</p>'}`).join('<hr>'):ok[0][1]));

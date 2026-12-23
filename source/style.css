@@ -129,3 +129,4 @@ body.full{overflow:hidden}
 .tyr{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:16px}.tyr p{display:grid;gap:4px}.tyr b{font-size:28px;line-height:1}.tyr .big{font-size:64px}.tyr span{font-size:14px;color:var(--soft)}
 .tym{line-height:1.9;overflow-wrap:anywhere}.tym del{color:var(--no);background:var(--nobg);padding:1px 3px;border-radius:4px}.tym ins{color:var(--ok);background:var(--okbg);padding:1px 3px;border-radius:4px;font-weight:650}.kbd{display:inline-grid;place-items:center;min-width:34px;height:34px;border:1.5px solid var(--line);border-bottom-width:3px;border-radius:8px;margin:2px}
 .say hr{border:0;border-top:1px solid var(--line);margin:6px 0}.say ol{padding-left:22px;display:grid;gap:6px}
+.steps{display:grid;gap:8px}.steps p{margin:0}
