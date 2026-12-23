@@ -1,0 +1,322 @@
+#maths
+=Variation|The cost C of printing a school magazine is partly constant and partly varies as the number of copies n. It costs GH₵700 to print 100 copies and GH₵1,200 to print 200 copies.
+a|Write an equation connecting C and n, using constants a and b.|C = a + bn @1
+b|Find the values of a and b.|a + 100b = 700 and a + 200b = 1,200 @2|Subtract: 100b = 500, so b = 5 @2|a = 700 − 500 = 200 @1
+c|Find the cost of printing 350 copies.|C = 200 + 5 × 350 @1|= GH₵1,950 @1
+d|How many copies can be printed for GH₵2,700?|200 + 5n = 2,700 @1|n = 2,500 ÷ 5 = 500 copies @1
+=Functions & Graphs|The relation y = x² − 2x − 3 is defined for values of x from −2 to 4.
+a|Copy and complete a table of values for x = −2, −1, 0, 1, 2, 3, 4.|y = 5, 0, −3, −4, −3, 0, 5 @3
+b|Using a scale of 2 cm to 1 unit on the x-axis and 1 cm to 1 unit on the y-axis, draw the graph.|Correct scales and labelled axes @1|All seven points plotted correctly @2|One smooth curve through the points, not straight lines @1
+c|Use the graph to solve x² − 2x − 3 = 0.|The curve cuts the x-axis at x = −1 and x = 3 @2
+d|State the least value of y and the value of x where it happens.|Least value of y = −4 @1|when x = 1 @1
+e|For what values of x is y less than 0?|−1 < x < 3 @2
+=Probability|A box holds 5 red pens and 3 blue pens. Two pens are taken out one after the other, without putting the first one back.
+a|Draw a tree diagram to show the probabilities.|First pen: red 5/8, blue 3/8 @1|After red: red 4/7, blue 3/7 @1|After blue: red 5/7, blue 2/7 @1
+b|Find the probability that both pens are red.|5/8 × 4/7 = 20/56 @1|= 5/14 @1
+c|Find the probability that the pens have different colours.|(5/8 × 3/7) + (3/8 × 5/7) @2|= 30/56 = 15/28 @1
+d|Find the probability that at least one pen is blue.|1 − P(both red) = 1 − 5/14 @1|= 9/14 @1
+=Volume|A cylindrical water tank has a radius of 7 m and a height of 10 m. [Take π = 22/7]
+a|Find the volume of the tank.|V = πr²h = 22/7 × 7² × 10 @1|= 1,540 m³ @1
+b|Find the curved surface area of the tank.|2πrh = 2 × 22/7 × 7 × 10 @1|= 440 m² @1
+c|The curved surface is painted. One tin of paint covers 40 m² and costs GH₵85. Find the total cost of the paint.|Tins needed = 440 ÷ 40 = 11 @1|11 × 85 = GH₵935 @1
+d|Water is pumped into the empty tank at 22 m³ per minute. How long will it take to fill the tank?|1,540 ÷ 22 @1|= 70 minutes, or 1 hour 10 minutes @1
+=Simple Interest|Mr Boateng puts GH₵8,000 in a savings account that pays compound interest at 10% a year.
+a|Find the amount in the account after 2 years.|End of year 1: 8,000 + 800 = GH₵8,800 @2|End of year 2: 8,800 + 880 = GH₵9,680 @2
+b|Find the compound interest for the 2 years.|9,680 − 8,000 = GH₵1,680 @1
+c|Find the simple interest on GH₵8,000 at 10% a year for 2 years.|(8,000 × 10 × 2) ÷ 100 @1|= GH₵1,600 @1
+d|How much more does compound interest give, and why?|1,680 − 1,600 = GH₵80 more @1|In year 2, interest is also paid on the first year’s interest @1
+=Coordinate Geometry|A(2, 3) and B(8, 11) are two points on a plane.
+a|Find the gradient of the line AB.|(11 − 3) ÷ (8 − 2) = 8/6 @1|= 4/3 @1
+b|Find the length of AB.|√(6² + 8²) = √100 @1|= 10 units @1
+c|Find the midpoint M of AB.|((2 + 8) ÷ 2, (3 + 11) ÷ 2) @1|M = (5, 7) @1
+d|Find the equation of the line through M that is perpendicular to AB.|Gradient = −1 ÷ 4/3 = −3/4 @1|y − 7 = −3/4(x − 5) @1|3x + 4y = 43 @2
+=Vectors & Transformation|Triangle PQR has vertices P(1, 2), Q(4, 2) and R(4, 6).
+a|Draw triangle PQR on graph paper, with both axes from −6 to 8.|Axes drawn with an even scale and labelled @1|The three points plotted and joined @1
+b|Find the image P₁Q₁R₁ after a reflection in the y-axis.|(x, y) becomes (−x, y) @1|P₁(−1, 2), Q₁(−4, 2), R₁(−4, 6) @2
+c|Find the image P₂Q₂R₂ of triangle PQR after a rotation of 180° about the origin.|(x, y) becomes (−x, −y) @1|P₂(−1, −2), Q₂(−4, −2), R₂(−4, −6) @2
+d|Find the length of PR.|PR² = 3² + 4² = 25 @1|PR = 5 units @1
+e|Describe the single transformation that maps triangle P₁Q₁R₁ onto triangle P₂Q₂R₂.|Reflection @1|in the x-axis @1
+=Circle Theorems|A, B, C and D are points on a circle with centre O. ABCD is a cyclic quadrilateral. Angle AOC = 140° and D is on the major arc AC.
+a|Find angle ADC. Give a reason.|140° ÷ 2 = 70° @1|The angle at the centre is twice the angle at the circumference @1
+b|Find angle ABC. Give a reason.|180° − 70° = 110° @1|Opposite angles of a cyclic quadrilateral add up to 180° @1
+c|Find angle OAC. Give a reason.|(180° − 140°) ÷ 2 = 20° @1|OA = OC (radii), so triangle OAC is isosceles @1
+d|TA is a tangent to the circle at A. State the size of angle OAT and give a reason.|90° @1|A tangent is perpendicular to the radius at the point of contact @1
+=Indices|This question is about indices and logarithms.
+a|Evaluate 27^(2/3).|The cube root of 27 is 3 @1|3² = 9 @1
+b|Solve 2^(x + 1) = 32.|32 = 2⁵ @1|x + 1 = 5, so x = 4 @1
+c|Without using tables, evaluate log₁₀ 25 + log₁₀ 8 − log₁₀ 2.|log₁₀ (25 × 8 ÷ 2) = log₁₀ 100 @2|= 2 @1
+d|Simplify (3x²y³ × 4x³y) ÷ 6x⁴y².|Top = 12x⁵y⁴ @1|= 2xy² @1
+=Algebraic Expressions|Answer all parts of this question on algebra.
+a|Factorise completely 3x² − 12.|3(x² − 4) @1|= 3(x − 2)(x + 2) @1
+b|Make r the subject of the formula V = πr²h.|r² = V ÷ πh @1|r = √(V ÷ πh) @1
+c|Write as a single fraction: 2/(x − 1) + 3/(x + 2).|[2(x + 2) + 3(x − 1)] ÷ (x − 1)(x + 2) @2|= (5x + 1) ÷ (x − 1)(x + 2) @1
+d|If a = 3 and b = −2, find the value of a² − 2ab.|9 − 2 × 3 × (−2) = 9 + 12 @1|= 21 @1
+=Speed & Distance|A bus leaves Accra at 8:00 a.m. and travels 120 km to Cape Coast road junction at an average speed of 60 km/h. It stops for 30 minutes, then travels another 135 km at 90 km/h.
+a|Find the time taken for the first part of the journey.|120 ÷ 60 = 2 hours @2
+b|Find the time taken for the last part of the journey.|135 ÷ 90 = 1.5 hours, or 1 hour 30 minutes @2
+c|At what time does the bus arrive?|Total time = 2 h + 30 min + 1 h 30 min = 4 hours @1|It arrives at 12:00 noon @1
+d|Find the average speed for the whole journey, including the stop.|Total distance = 120 + 135 = 255 km @1|255 ÷ 4 = 63.75 km/h @1
+e|Describe how the stop looks on a distance-time graph.|A flat (horizontal) line, because the distance does not change @1
+=Sequences|The 3rd term of a linear sequence (A.P.) is 11 and the 7th term is 27.
+a|Write two equations in a and d.|a + 2d = 11 @1|a + 6d = 27 @1
+b|Find the common difference and the first term.|4d = 16, so d = 4 @1|a = 11 − 8 = 3 @1
+c|Find the nth term.|3 + (n − 1)4 @1|= 4n − 1 @1
+d|Which term of the sequence is 79?|4n − 1 = 79 @1|n = 20, so it is the 20th term @1
+e|Find the sum of the first 20 terms.|20/2 × (3 + 79) @1|= 820 @1
+=Inequalities|Kwesi wants to buy exercise books at GH₵6 each and pens at GH₵3 each. He has GH₵60.
+a|Solve the inequality 3(x − 2) ≤ 5x + 4 and show the answer on a number line.|3x − 6 ≤ 5x + 4 @1|−10 ≤ 2x, so x ≥ −5 @2|Closed circle at −5 with an arrow to the right @1
+b|If he buys x books and y pens, write an inequality for the money he spends.|6x + 3y ≤ 60, or 2x + y ≤ 20 @2
+c|He buys 7 books. Find the greatest number of pens he can buy.|42 + 3y ≤ 60 @1|3y ≤ 18, so y ≤ 6. He can buy 6 pens @1
+=Number Bases|This question is about number bases and modular arithmetic.
+a|Convert 243 in base five to a base ten numeral.|2 × 25 + 4 × 5 + 3 × 1 @1|= 73 @1
+b|Convert 45 in base ten to a base two numeral.|Divide by 2 again and again and write the remainders @1|= 101101 in base two @1
+c|If 34 in base x equals 22 in base ten, find x.|3x + 4 = 22 @1|x = 6 @1
+d|Today is Tuesday. What day of the week will it be in 100 days?|100 ÷ 7 = 14 remainder 2 @1|Two days after Tuesday is Thursday @1
+#english
+=Essay Writing|Write an article for publication in a national newspaper on the topic: “Why every student should learn a trade.” (About 450 words.)
+a|Check your layout.|A clear title in capital letters or underlined @2|Your full name, and your school or address, as the writer @2
+b|Check your points.|An introduction that catches the reader’s interest @2|First reason with an example, such as earning money after school @3|Second reason with an example, such as creating jobs for others @3|Third reason with an example, such as not depending only on office work @3|A conclusion that calls for action @2
+c|Check your language.|Each paragraph has one main idea @2|Formal language, with no slang or short forms @2|Tenses, spelling and punctuation are correct @3
+=Essay Writing|Your friend in another school wants to drop out because of money problems. Write a letter advising him or her to stay in school. (About 450 words.)
+a|Check your layout.|Only one address (yours), at the top right, with the date @2|“Dear” with the friend’s first name @1|A friendly ending such as “Yours sincerely” or “Your friend”, with your first name @1
+b|Check your points.|A warm opening that shows you understand the problem @2|First reason to stay in school, well explained @3|Second reason to stay in school, well explained @3|Practical help, such as scholarships, a talk with the head or holiday work @3|A closing that gives hope @1
+c|Check your language.|Friendly but respectful tone @2|Short forms like “I’m” are allowed, but not text-message spelling @1|Tenses, spelling and punctuation are correct @3
+=Essay Writing|As the Senior Prefect of your school, write a report to the Head on a fight that happened at the dining hall. (About 450 words.)
+a|Check your layout.|Your name, office and the date are given @2|A clear title that says what happened, where and when @2|It is addressed to the Head of the school @1
+b|Check your facts.|When and where the fight started, and who was there @2|The cause of the fight @3|What happened, in the correct order @3|The result, such as injuries or broken items @2|What was done to stop it @2|Suggestions to stop it from happening again @3
+c|Check your language.|Past tense is used @2|You report facts only and do not take sides @2|Spelling and punctuation are correct @2
+=Comprehension|Read the passage, then answer the questions. “Mr Tetteh had driven the same trotro between Kasoa and Circle for nineteen years, and he believed that he knew every pothole by name. So when the new mate, a thin boy called Fiifi, told him that the bridge ahead was unsafe, he laughed until his shoulders shook. ‘This road is my mother,’ he said. Fiifi did not argue. He simply got down, walked ahead in the rain, and pushed his long stick into the brown water where the edge of the bridge should have been. The stick went down and did not come up. Mr Tetteh stopped laughing. For the rest of the journey, by the longer road, he drove like a man carrying eggs.”
+a|What was Mr Tetteh’s job, and how long had he done it?|He was a trotro driver @1|He had done it for nineteen years @1
+b|Why did Mr Tetteh laugh when Fiifi spoke?|He thought he knew the road better than the new boy, so he did not believe him @2
+c|How did Fiifi prove that he was right?|He pushed his stick into the water at the edge of the bridge and it sank, which showed that part of the bridge was gone @2
+d|“This road is my mother.” What figure of speech is this, and what does it mean?|Metaphor @1|He knows the road very well and trusts it @2
+e|“He drove like a man carrying eggs.” Name the figure of speech and say what it tells us.|Simile @1|He now drove slowly and very carefully @2
+f|What lesson does Mr Tetteh learn?|Long experience does not make a person always right, so we should listen to others, even the young @2
+g|“when the new mate told him that the bridge ahead was unsafe”. What is the function of “that the bridge ahead was unsafe”?|It is a noun clause @1|It is the object of the verb “told” @1
+=Comprehension|Read the passage, then answer the questions. “Sleep is often the first thing a student gives up before an examination. It feels like a brave choice. Yet the brain uses the hours of sleep to sort and store what was learnt during the day. A student who reads until dawn may cover many pages, but much of it will slip away like water through a basket. Tired students also misread questions, lose their tempers and make careless mistakes. It is wiser to read a little every day for several weeks than to swallow a whole textbook in one night.”
+a|According to the passage, what do many students give up before an examination?|Sleep @1
+b|What does the brain do during sleep?|It sorts and stores what was learnt in the day @2
+c|State two problems that tired students face in the examination.|They misread questions @1|They make careless mistakes, or lose their tempers @1
+d|“slip away like water through a basket”. Name the figure of speech and explain it.|Simile @1|The student quickly forgets what was read @2
+e|What is meant by “to swallow a whole textbook in one night”?|To try to read or learn everything in a very short time @2
+f|What advice does the writer give?|Read a little every day over many weeks @2
+g|Give another word or phrase for these words as used in the passage: “brave”, “wiser”.|brave: courageous, bold @1|wiser: more sensible, better @1
+=Summary|Read the passage, then answer the question. “Trees do more for a town than most people think. On a hot afternoon, a street with trees can be several degrees cooler than one without them. Their roots hold the soil, so heavy rain does not wash it into gutters. Their leaves trap dust and take in harmful gases from cars. Birds and other small animals make their homes in them. Still, many town councils cut trees down. Some do it to widen roads. Others do it because branches fall on electricity lines, or because sweeping up the leaves costs money. Traders also ask for trees to be removed because they hide their shops from customers.”
+a|In four sentences, one for each, state four benefits of trees in a town.|They keep streets cool @2|Their roots hold the soil and stop erosion @2|They clean the air @2|They give birds and small animals a home @2
+b|In three sentences, one for each, state three reasons why trees are cut down.|To make roads wider @2|To protect electricity lines from falling branches @2|To save the cost of sweeping leaves, or to let customers see shops @2
+c|Check your answer.|Each answer is a full sentence @1|You used your own words and left out examples @1
+=Reported Speech|Rewrite these sentences as you are told, without changing the meaning.
+a|“I will visit my grandmother tomorrow,” said Abena. (Change to reported speech.)|Abena said that she would visit @1|her grandmother the next day @1
+b|“Have you finished your homework?” the teacher asked Yaw. (Change to reported speech.)|The teacher asked Yaw if (or whether) @1|he had finished his homework @1
+c|“Close the door,” Father told me. (Change to reported speech.)|Father told me to close the door @2
+d|The carpenter repaired the chairs. (Change to the passive voice.)|The chairs were repaired by the carpenter @2
+e|Kofi is too short to reach the shelf. (Rewrite with “so … that”.)|Kofi is so short that he cannot reach the shelf @2
+f|Although it rained, we played the match. (Begin with “In spite of”.)|In spite of the rain, we played the match @2
+=Literary Terms|Read these lines from an original poem, then answer the questions. “The harmattan is an old man coughing, / He shakes his grey cloth over the town. / Dry leaves dance, dance down the pathways, / And the river lies thin as a string.”
+a|Name the figure of speech in line 1 and explain it.|Metaphor (or personification) @1|The harmattan is compared to an old, coughing man because it is dry and dusty @2
+b|What is the “grey cloth” in line 2?|The dust and haze that cover the town @2
+c|Find a simile in the lines and explain it.|“thin as a string” @1|The river has little water left in the dry season @2
+d|What is the effect of repeating “dance” in line 3?|It gives a sense of movement, like leaves blown again and again @2
+e|What is the mood of the lines?|Dry, tired or lonely @1
+#science
+=Cells|This question is about cells.
+a|What is a cell?|The basic unit of all living things @1
+b|State three differences between a plant cell and an animal cell.|A plant cell has a cell wall and an animal cell has none @1|A plant cell has chloroplasts and an animal cell has none @1|A plant cell has one large vacuole and an animal cell has small ones or none @1
+c|State one function each of the nucleus, the cell membrane and the mitochondrion.|Nucleus: controls what the cell does @1|Cell membrane: controls what enters and leaves the cell @1|Mitochondrion: releases energy from food @1
+d|A piece of yam is put in strong salt water for one hour. State what happens to it and explain why.|It becomes soft and smaller @1|Water moves out of its cells by osmosis @1|from the weaker solution inside to the stronger solution outside @1
+=Transport|The heart pumps blood round the body.
+a|Name the four chambers of the heart.|Right and left atria (auricles) @1|Right and left ventricles @1
+b|State three differences between arteries and veins.|Arteries carry blood away from the heart and veins carry it to the heart @1|Arteries have thick walls and veins have thin walls @1|Veins have valves along them and arteries do not @1
+c|State the function of red blood cells, white blood cells and platelets.|Red cells carry oxygen @1|White cells fight germs @1|Platelets help blood to clot @1
+d|Why is the wall of the left ventricle thicker than the wall of the right ventricle?|It pumps blood to the whole body, which needs more force @1|The right ventricle pumps only to the lungs @1
+e|State two ways of keeping the heart healthy.|Exercise often @1|Eat less fat and salt, or do not smoke @1
+=Respiration|This question is about breathing and respiration.
+a|State the difference between breathing and respiration.|Breathing is taking air into the lungs and pushing it out @1|Respiration is the release of energy from food in the cells @1
+b|Write a word equation for aerobic respiration.|glucose + oxygen → carbon dioxide + water + energy @2
+c|State two differences between aerobic and anaerobic respiration.|Aerobic uses oxygen and anaerobic does not @1|Aerobic releases much more energy @1
+d|State three features of the alveoli that help gases to pass through quickly.|They are very many, so the surface is large @1|Their walls are very thin and moist @1|They have many blood capillaries around them @1
+e|Explain why a sprinter breathes fast for some time after a race.|The muscles used up oxygen and made lactic acid @1|Extra oxygen is needed to break down the lactic acid @1
+=Ecology|In a farm, maize is eaten by grasshoppers, grasshoppers are eaten by toads, and toads are eaten by snakes.
+a|Write this as a food chain.|maize → grasshopper → toad → snake @2
+b|Name the producer and the primary consumer.|Producer: maize @1|Primary consumer: grasshopper @1
+c|What will happen to the maize if all the toads die? Explain.|There will be more grasshoppers, because nothing eats them @1|so more of the maize will be eaten @1
+d|Why is there less energy at each step of the food chain?|Some energy is used for movement and other life processes, and some is lost as heat or waste @2
+e|State three human activities that pollute water, and one way to prevent water pollution.|Dumping refuse in rivers @1|Washing farm chemicals into rivers @1|Illegal mining near rivers @1|Treat waste before it is released, or enforce the law @1
+=Atoms & Elements|An atom of sodium has atomic number 11 and mass number 23.
+a|State the number of protons, neutrons and electrons in the atom.|Protons = 11 and electrons = 11 @1|Neutrons = 23 − 11 = 12 @1
+b|Write its electronic configuration.|2, 8, 1 @1
+c|To which group and period of the periodic table does sodium belong? Give reasons.|Group 1, because it has 1 electron in the outer shell @1|Period 3, because it has 3 shells @1
+d|Explain how sodium and chlorine (2, 8, 7) form a bond.|Sodium loses 1 electron and becomes Na⁺ @1|Chlorine gains that electron and becomes Cl⁻ @1|The opposite charges attract, which is an ionic bond @1
+e|State two properties of ionic compounds.|They have high melting points @1|They conduct electricity when melted or dissolved in water @1
+=Matter|A student has a mixture of sand, common salt and iron filings.
+a|Describe how to get each substance out of the mixture.|Use a magnet to take out the iron filings @1|Add water and stir, so that the salt dissolves @1|Filter, so that the sand stays on the filter paper @1|Heat the filtrate to evaporate the water and leave the salt @1
+b|State two differences between a mixture and a compound.|A mixture can be separated by physical means and a compound cannot @1|A mixture can have any amounts, but a compound has fixed amounts @1
+c|Name the method used to separate: (i) the colours in ink; (ii) ethanol and water.|Paper chromatography @1|Fractional distillation @1
+d|State what happens to the particles of ice as it melts.|They gain energy and move faster @1|They move out of their fixed positions and can slide past each other @1
+=Metals & Alloys|This question is about metals and rusting.
+a|State three physical properties of metals.|They conduct heat and electricity @1|They can be beaten into sheets (malleable) @1|They are shiny when polished @1
+b|What two things are needed for iron to rust?|Water or moisture @1|Oxygen from the air @1
+c|Describe an experiment to show that both are needed.|Tube 1: an iron nail in ordinary water with air. It rusts @1|Tube 2: a nail in boiled water covered with oil, so there is no air. It does not rust @1|Tube 3: a nail in dry air with calcium chloride, so there is no water. It does not rust @1
+d|State three ways of preventing rust.|Painting @1|Oiling or greasing @1|Coating with zinc (galvanising) @1
+e|What is an alloy? Give one example and its main metals.|A mixture of a metal with one or more other elements @1|Brass: copper and zinc, or another correct example @1
+=Light & Sound|This question is about light and sound.
+a|State the two laws of reflection of light.|The angle of incidence equals the angle of reflection @1|The incident ray, the reflected ray and the normal are all in the same plane @1
+b|State three features of the image in a plane mirror.|It is the same size as the object @1|It is virtual @1|It is turned left to right (laterally inverted) @1
+c|Why does a pool of water look shallower than it is?|Light bends as it leaves the water and enters air (refraction) @1|so the bottom seems to be nearer @1
+d|A girl shouts at a cliff and hears the echo after 2 seconds. If sound travels at 340 m/s, how far is the cliff?|Distance for sound = 340 × 2 = 680 m @1|The sound goes there and back, so 680 ÷ 2 = 340 m @2
+e|Why can sound not travel through a vacuum?|Sound needs particles to carry the vibration, and a vacuum has none @1
+=Work, Energy & Power|A boy of mass 50 kg runs up a stairway 6 m high in 10 seconds. [g = 10 m/s²]
+a|Calculate his weight.|50 × 10 = 500 N @1
+b|Calculate the work he does against gravity.|Work = force × distance = 500 × 6 @1|= 3,000 J @1
+c|Calculate his power.|Power = work ÷ time = 3,000 ÷ 10 @1|= 300 W @1
+d|State the law of conservation of energy.|Energy cannot be created or destroyed @1|It can only change from one form to another @1
+e|State the energy change in: (i) a torch battery; (ii) an electric fan; (iii) a solar panel.|Chemical energy to electrical energy @1|Electrical energy to kinetic energy @1|Light energy to electrical energy @1
+=Density & Pressure|A block of wood measures 10 cm by 5 cm by 4 cm and has a mass of 160 g.
+a|Calculate the volume of the block.|10 × 5 × 4 = 200 cm³ @1
+b|Calculate its density.|160 ÷ 200 @1|= 0.8 g/cm³ @1
+c|Will the block float in water? Give a reason.|Yes @1|Its density is less than the density of water, which is 1 g/cm³ @1
+d|A woman of weight 600 N stands on shoes with a total area of 0.02 m². Calculate the pressure on the floor.|600 ÷ 0.02 @1|= 30,000 Pa (or N/m²) @1
+e|Explain why it is easier to cut yam with a sharp knife than with a blunt one.|A sharp edge has a very small area @1|so the same force gives a larger pressure @1
+=Genetics|A man with sickle cell trait (AS) marries a woman who also has the trait (AS).
+a|What is heredity?|The passing of characters from parents to their children @1
+b|Draw a table to show the possible genotypes of their children.|Man gives A or S, and woman gives A or S @1|Children: AA, AS, AS and SS @2
+c|What is the probability that a child will have sickle cell disease?|Only SS has the disease @1|1/4, or 25% @1
+d|Why should couples test their blood before marriage?|To know the risk of having a child with sickle cell disease @1|and to plan and get advice before having children @1
+e|Which parent decides the sex of a baby? Explain.|The father @1|The mother gives only X, but the father gives X or Y. XX is a girl and XY is a boy @2
+=Excretion|This question is about how the body removes waste.
+a|What is excretion?|The removal from the body of waste made by the body’s own cells @1
+b|Name four excretory organs and one waste product each removes.|Lungs: carbon dioxide @1|Kidneys: urea in urine @1|Skin: sweat, with salt and water @1|Liver: bile pigments @1
+c|Why is getting rid of faeces not called excretion?|Faeces are mostly undigested food, which was not made by the body’s cells. This is called egestion @2
+d|How does sweating help to cool the body?|Sweat takes heat from the skin when it evaporates @2
+e|State two ways of caring for the kidneys.|Drink enough clean water every day @1|Do not misuse medicines, or eat less salt @1
+=Agriculture|A farmer grows maize on the same land every year, and the yield keeps falling.
+a|Give two reasons why the yield is falling.|The same nutrients are used up each year @1|Pests and diseases of maize build up in the soil @1
+b|Explain what crop rotation is, and give a three-year plan for the farmer.|Growing different crops on the same land in a planned order @1|For example: year 1 maize, year 2 cowpea or groundnut, year 3 cassava or yam @2
+c|Why is a legume put in the plan?|Bacteria in its root nodules fix nitrogen from the air @1|This makes the soil more fertile @1
+d|State one advantage and one disadvantage of chemical fertiliser.|Advantage: it acts quickly and gives exact nutrients @1|Disadvantage: it is costly, or it can pollute water @1
+e|State two ways of storing maize safely after harvest.|Dry it well before storage @1|Keep it in a clean silo or airtight sacks @1
+=Safety in the Community|This question is about safety at home, at school and on the road.
+a|State three things that are needed for a fire to burn.|Fuel @1|Oxygen @1|Heat @1
+b|Why should water not be used on an electrical fire?|Water conducts electricity @1|so the person can get an electric shock @1
+c|What first aid would you give to someone with a small burn?|Cool the burn under clean running water for about 20 minutes @1|Cover it with a clean cloth. Do not put butter, oil or toothpaste on it @1
+d|State what each hazard symbol means: (i) a skull and crossbones; (ii) a flame.|Toxic (poisonous) @1|Flammable (catches fire easily) @1
+e|State three ways of preventing road accidents.|Do not drink and drive @1|Obey speed limits and traffic signs @1|Wear seat belts, or use the zebra crossing @1
+#social
+=Culture & Socialisation|Culture gives a people their identity.
+a|Explain the term “culture”.|The total way of life of a people @1|such as their language, food, dress, beliefs and customs @1
+b|Distinguish between material and non-material culture, with one example of each.|Material culture can be seen and touched, such as kente or drums @2|Non-material culture cannot be touched, such as language or beliefs @2
+c|Explain three agents of socialisation.|The family teaches a child to talk and to behave well @2|The school teaches knowledge, skills and discipline @2|Religious groups, friends or the media teach values and habits @2
+d|State two cultural practices in Ghana that should be stopped, and give a reason for each.|Widowhood rites that harm women, because they take away their dignity @2|Trokosi or female genital mutilation, because it breaks human rights and harms health @2
+=Education & Social Change|Education brings change to people and to society.
+a|What is social change?|A change in the way of life, values or behaviour of a society over time @2
+b|Distinguish between formal and informal education.|Formal education is planned and takes place in schools, with certificates @2|Informal education is learnt from daily life, at home and from others @2
+c|Explain four ways in which education helps a country to develop.|It trains skilled workers such as doctors and teachers @2|It helps people to live healthier lives @2|It reduces poverty, because people get better jobs @2|It teaches people their rights and duties @2
+=Leadership & Followership|Good leaders and good followers help a community to grow.
+a|Who is a leader?|A person who guides or directs others towards a goal @2
+b|State and explain three types of leadership.|Democratic: the leader takes decisions together with the people @2|Autocratic: the leader takes all the decisions alone @2|Laissez-faire: the leader lets the people do as they like @2
+c|Explain three qualities of a good leader.|Honesty, so that people trust the leader @2|Fairness, so that everyone is treated equally @2|Vision, so that the group knows where it is going @2
+d|State three duties of a good follower.|Obeying lawful instructions @1|Taking part in group work @1|Giving honest advice to the leader @1
+=Ghana & the World|Ghana belongs to many international organisations.
+a|What is international cooperation?|Countries working together to solve problems and to reach common goals @2
+b|Write these in full: ECOWAS, AU, UN.|Economic Community of West African States @1|African Union @1|United Nations @1
+c|Explain three benefits that Ghana gets from belonging to ECOWAS.|Free movement of people within West Africa @2|A larger market for Ghana’s goods @2|Help in keeping peace in the sub-region @2
+d|Explain two problems that face international cooperation in Africa.|Many countries do not pay their dues, so there is little money @2|Wars and political instability make it hard to work together @2
+=Science & Technology|Science and technology affect every part of our lives.
+a|Distinguish between science and technology.|Science is the study of nature through observation and experiment @2|Technology is the use of that knowledge to make things and solve problems @2
+b|Explain how technology has helped in: (i) health; (ii) agriculture; (iii) communication.|Health: machines and medicines help to find and treat diseases @2|Agriculture: tractors, irrigation and better seeds increase food @2|Communication: mobile phones and the internet let people share news quickly @2
+c|Explain two bad effects of technology on society.|Machines can take away jobs @2|It can cause pollution, or fraud on the internet @2
+=Resources & Development|Ghana has many resources, but it is still developing.
+a|What are resources? State the two main types.|Things that can be used to produce goods and services or to improve life @1|Natural resources and human resources @1
+b|Name four natural resources found in Ghana.|Gold @1|Cocoa land or forests @1|Oil and gas @1|Bauxite, manganese or rivers @1
+c|Explain three reasons why human resources are important for development.|People use their skills to turn natural resources into goods @2|Skilled people build and manage schools, hospitals and industries @2|Workers pay taxes, which the state uses for development @2
+d|What is sustainable development? State one way to achieve it.|Meeting our needs today without spoiling things for people in the future @2|For example, planting new trees when others are cut @1
+=Economy & Work|Ghana wants more young people to start their own businesses.
+a|Who is an entrepreneur?|A person who sees a business chance, starts a business and takes the risk @2
+b|State four qualities of a good entrepreneur.|Hard work @1|Willingness to take risks @1|New ideas (creativity) @1|Honesty, or good use of money @1
+c|Explain three problems that face small businesses in Ghana.|It is hard to get loans, and interest rates are high @2|Electricity, rent and other costs are high @2|Cheap imported goods take their customers @2
+d|What is labour productivity? State two ways to increase it.|The amount of work that a worker produces in a given time @1|Train workers and give them good tools @1|Pay workers fairly and on time @1
+=Population|The population of Ghana is growing quickly.
+a|What is a population census?|An official count of all the people in a country @1|done at a particular time, usually every ten years @1
+b|State three reasons why a census is important.|It helps the government to plan schools, hospitals and roads @1|It helps to share resources fairly among districts @1|It gives information on jobs, ages and housing @1
+c|Explain three effects of rapid population growth.|Schools and hospitals become crowded @2|More people compete for few jobs, so unemployment rises @2|More land is cleared for houses and farms, which harms the environment @2
+d|Explain two causes of rural-urban migration and one way to reduce it.|People look for jobs in towns @1|They want better schools, water, light and hospitals @1|Provide jobs and social services in the villages @2
+=Our Nation|This question is about the constitution and human rights.
+a|What is a constitution?|The set of basic laws and rules by which a country is governed @2
+b|State four fundamental human rights in the 1992 Constitution of Ghana.|The right to life @1|The right to personal liberty @1|Freedom of speech @1|The right to education, or freedom of worship @1
+c|Explain three duties of a Ghanaian citizen.|Obey the laws of the land @2|Pay taxes, so that the state can provide services @2|Protect public property, or defend the country @2
+d|State two reasons why the rights of a person may be limited.|To protect the rights of other people @1|To keep public safety, order or health @1
+=Marriage & Family|Preparing well for marriage helps to build strong homes.
+a|What is marriage?|A union between a man and a woman as husband and wife @1|recognised by law, custom or religion @1
+b|State and explain the three types of marriage recognised in Ghana.|Customary marriage: done by the families with drinks and gifts @2|Marriage under the Ordinance: done under the law, with one wife only @2|Islamic (Mohammedan) marriage: done under Islamic law @2
+c|Explain three things to consider before choosing a partner.|Good character and shared values @2|Health, such as sickle cell and HIV tests @2|Readiness to earn a living and care for a home @2
+d|Explain two results of irresponsible parenthood.|Children may drop out of school or live on the streets @2|Children may join bad groups or become teenage parents @2
+#emaths
+=Sequences & Series|The 2nd term of an exponential sequence (G.P.) is 6 and the 5th term is 48.
+a|Find the common ratio and the first term.|ar = 6 and ar⁴ = 48 @1|r³ = 8, so r = 2 @1|a = 3 @1
+b|Find the 8th term.|3 × 2⁷ @1|= 384 @1
+c|Find the sum of the first 8 terms.|3(2⁸ − 1) ÷ (2 − 1) @1|= 3 × 255 = 765 @1
+d|Explain why this sequence has no sum to infinity.|The common ratio 2 is not between −1 and 1, so the terms keep growing @1
+=Matrices|A is the matrix with rows (3, 1) and (5, 2). B is the matrix with rows (2, −1) and (0, 4).
+a|Find the determinant of A.|3 × 2 − 1 × 5 @1|= 1 @1
+b|Find A⁻¹.|Rows (2, −1) and (−5, 3) @2
+c|Find the product AB.|First row: (3 × 2 + 1 × 0, 3 × −1 + 1 × 4) = (6, 1) @1|Second row: (5 × 2 + 2 × 0, 5 × −1 + 2 × 4) = (10, 3) @1
+d|Use A⁻¹ to solve 3x + y = 7 and 5x + 2y = 12.|x = 2 × 7 − 1 × 12 = 2 @2|y = −5 × 7 + 3 × 12 = 1 @2
+=Trigonometry|This question is about trigonometric ratios and equations.
+a|Without using tables, find sin 75° in surd form.|sin (45° + 30°) = sin 45° cos 30° + cos 45° sin 30° @1|= (√2/2)(√3/2) + (√2/2)(1/2) @1|= (√6 + √2) ÷ 4 @1
+b|Solve 2 cos² x − cos x − 1 = 0 for 0° ≤ x ≤ 360°.|(2 cos x + 1)(cos x − 1) = 0 @1|cos x = −1/2 or cos x = 1 @1|x = 120°, 240° @1|or x = 0°, 360° @1
+c|Prove that (1 − cos² x) ÷ (sin x cos x) = tan x.|1 − cos² x = sin² x @1|sin² x ÷ (sin x cos x) = sin x ÷ cos x = tan x @1
+#physics
+=Matter & Heat|A gas has a volume of 600 cm³ at a temperature of 27 °C and a pressure of 100 kPa.
+a|State Charles’ law.|The volume of a fixed mass of gas is directly proportional to its absolute (kelvin) temperature @1|when the pressure is constant @1
+b|The gas is heated to 127 °C at constant pressure. Find its new volume.|27 °C = 300 K and 127 °C = 400 K @1|V₂ = 600 × 400 ÷ 300 @1|= 800 cm³ @1
+c|The gas at 127 °C is then squeezed to 400 cm³ at constant temperature. Find its new pressure.|100 × 800 = P × 400 @1|P = 200 kPa @1
+d|Use the kinetic theory to explain why the pressure of a gas rises when it is heated at constant volume.|The molecules move faster @1|They hit the walls harder and more often, so the pressure rises @1
+=Modern Physics|A radioactive element has a half-life of 8 days.
+a|Define half-life.|The time taken for half of the atoms in a radioactive sample to decay @1
+b|A sample has a mass of 80 g. Find the mass that is left after 32 days.|32 ÷ 8 = 4 half-lives @1|80 → 40 → 20 → 10 → 5 g @1
+c|State one difference each between alpha, beta and gamma radiation in terms of charge.|Alpha is positive @1|Beta is negative @1|Gamma has no charge @1
+d|Complete the equation: ²³⁸₉₂U → ______ + ⁴₂He.|Mass number 234 and atomic number 90 @1|The element is thorium, Th @1
+e|State two uses of radioactivity and one safety rule.|Treating cancer @1|Finding the age of old remains, or tracing leaks @1|Handle the source with tongs, or store it in a lead box @1
+=Mechanics|A box of mass 10 kg is pulled along a rough level floor by a horizontal force of 50 N. The coefficient of friction is 0.3. [g = 10 m/s²]
+a|State Newton’s second law of motion.|The rate of change of momentum is directly proportional to the force acting @1|and takes place in the direction of the force @1
+b|Calculate the frictional force.|Normal reaction = 10 × 10 = 100 N @1|Friction = 0.3 × 100 = 30 N @1
+c|Calculate the acceleration of the box.|Net force = 50 − 30 = 20 N @1|a = 20 ÷ 10 = 2 m/s² @1
+d|If the box starts from rest, how far does it go in 5 seconds?|s = ½ × 2 × 5² @1|= 25 m @1
+e|State two ways of reducing friction.|Use oil or grease @1|Use rollers or ball bearings, or polish the surfaces @1
+#chemistry
+=Redox & Electrolysis|Copper(II) sulphate solution is electrolysed with copper electrodes. A current of 2.0 A flows for 1,930 seconds. [Cu = 64, F = 96,500 C/mol]
+a|Define oxidation and reduction in terms of electrons.|Oxidation is the loss of electrons @1|Reduction is the gain of electrons @1
+b|Write the equation for the reaction at the cathode.|Cu²⁺ + 2e⁻ → Cu @2
+c|Calculate the mass of copper deposited.|Charge = 2.0 × 1,930 = 3,860 C @1|Moles of electrons = 3,860 ÷ 96,500 = 0.04 @1|Moles of copper = 0.02 @1|Mass = 0.02 × 64 = 1.28 g @1
+d|What happens to the colour of the solution? Explain.|It stays the same @1|because copper dissolves at the anode as fast as it is deposited at the cathode @1
+e|Find the oxidation number of manganese in KMnO₄.|+1 + Mn + 4(−2) = 0 @1|Mn = +7 @1
+=Periodic Table|The elements Na, Mg, Al, Si, P, S, Cl and Ar form Period 3.
+a|Why are these elements in the same period?|Their atoms all have three electron shells @1
+b|State and explain how atomic size changes from sodium to chlorine.|It becomes smaller @1|The nuclear charge increases while the number of shells stays the same, so the electrons are pulled closer @2
+c|Define first ionisation energy.|The energy needed to remove one mole of electrons from one mole of gaseous atoms @2
+d|Why is the first ionisation energy of sodium lower than that of magnesium?|Sodium has a smaller nuclear charge and a bigger atom, so its outer electron is held less strongly @2
+e|State three properties of transition metals.|They have more than one oxidation state @1|They form coloured compounds @1|They act as catalysts @1
+=Practical Chemistry|A student tests a white solid X, which dissolves in water.
+a|A few drops of sodium hydroxide are added to the solution of X. A white precipitate forms, which dissolves in excess. Aqueous ammonia gives a white precipitate that does not dissolve in excess. Name two cations that sodium hydroxide alone could show.|Al³⁺ @1|Zn²⁺ (or Pb²⁺) @1
+b|Which of aluminium and zinc is shown by the ammonia test? Explain.|Aluminium @1|Zinc hydroxide dissolves in excess ammonia but aluminium hydroxide does not @1
+c|Barium chloride and dilute hydrochloric acid give a white precipitate. Name the anion and write the ionic equation.|Sulphate, SO₄²⁻ @1|Ba²⁺ + SO₄²⁻ → BaSO₄ @1
+d|Describe the test for each gas: (i) oxygen; (ii) hydrogen; (iii) carbon dioxide.|Oxygen lights a glowing splint again @1|Hydrogen burns with a “pop” sound @1|Carbon dioxide turns lime water milky @1
+e|State two precautions to take when using a burette.|Rinse it first with the solution to be used @1|Read it at eye level at the bottom of the curve, or remove air bubbles @1
+#biology
+=Plants|This question is about transport and photosynthesis in flowering plants.
+a|Define transpiration.|The loss of water vapour from the leaves of a plant @1|mainly through the stomata @1
+b|State four factors that increase the rate of transpiration.|High temperature @1|Wind @1|Dry air (low humidity) @1|Bright light @1
+c|State two ways in which plants of dry places reduce water loss.|They have small leaves or spines @1|They have a thick waxy cuticle, or sunken stomata @1
+d|State the functions of xylem and phloem.|Xylem carries water and mineral salts from the roots @1|Phloem carries made food from the leaves @1
+e|Explain two features that make a leaf suitable for photosynthesis.|It is broad and flat to take in more light @1|It has many chloroplasts in the palisade layer to trap light @1
+=Evolution|This question is about variation and natural selection.
+a|What is variation?|The differences between individuals of the same species @1
+b|Distinguish between continuous and discontinuous variation, with one example of each.|Continuous: there is a range with no clear groups, such as height @2|Discontinuous: there are clear groups, such as blood groups @2
+c|Outline Darwin’s theory of natural selection.|Organisms produce more young than can survive @1|The young vary, and they compete for food and space @1|Those with useful features survive and breed @1|They pass these features to their young, so the species slowly changes @1
+d|State two pieces of evidence for evolution.|Fossils @1|Similar bones in the limbs of different vertebrates @1
+=Microorganisms & Health|This question is about microorganisms and disease.
+a|Name four groups of microorganisms.|Bacteria @1|Viruses @1|Fungi @1|Protozoa @1
+b|Name the organism that causes each disease: (i) cholera; (ii) ringworm; (iii) AIDS.|Cholera: a bacterium (Vibrio cholerae) @1|Ringworm: a fungus @1|AIDS: a virus (HIV) @1
+c|State three ways in which HIV is spread.|Unprotected sex with an infected person @1|Infected blood, or sharing needles and blades @1|From mother to child at birth or through breast milk @1
+d|What is a vaccine and how does it work?|It holds weakened or dead germs, or parts of them @1|It makes the body produce antibodies, so the body is ready to fight the real germ @1
+e|State two ways in which microorganisms are useful.|Yeast is used to make bread and alcohol @1|Bacteria break down dead matter and make the soil fertile @1
