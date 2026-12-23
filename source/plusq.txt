@@ -109,3 +109,83 @@ if a = 3i + 4j and b = i - 2j find a + 2b
 a car moving at 20 m/s is brought to rest in 4 s. find the retardation
 how many molecules are in 2 moles of water
 a car starts from rest and accelerates at 3 m/s2 for 4 s. find the final velocity and the distance covered
+balance H2 + O2 -> H2O
+balance the equation C3H8 + O2 → CO2 + H2O
+balance Fe2O3 + CO = Fe + CO2
+balance fe + o2 -> fe2o3
+balance Al + H2SO4 -> Al2(SO4)3 + H2
+balance H2 + O2 -> CO2
+KMnO4 + HCl -> KCl + MnCl2 + H2O + Cl2 balance
+2H2 + O2 → 2H2O. What mass of water is formed from 4 g of hydrogen?
+CaCO3 → CaO + CO2. Calculate the mass of CaO produced when 25 g of CaCO3 is heated. [Ca = 40, C = 12, O = 16]
+what mass of CO2 is produced when 10 g of CaCO3 decomposes
+what volume of carbon dioxide at stp is produced when 50 g of calcium carbonate is heated
+Mg + 2HCl → MgCl2 + H2. What volume of hydrogen at s.t.p. is produced from 12 g of magnesium?
+25 cm³ of NaOH is neutralised by 20 cm³ of 0.1 mol/dm³ HCl. find the concentration of the NaOH
+20 cm³ of 0.5 mol/dm³ H2SO4 neutralises 25 cm³ of NaOH solution. Calculate the concentration of the NaOH
+what volume of 0.1 M HCl is needed to neutralise 25 cm³ of 0.2 M NaOH
+A compound contains 40% carbon, 6.7% hydrogen and 53.3% oxygen. find its empirical formula
+A compound contains 40% C, 6.7% H and 53.3% O. Its molar mass is 180 g/mol. find the molecular formula
+an oxide of iron contains 70% iron and 30% oxygen. find the empirical formula [Fe = 56, O = 16]
+a hydrocarbon contains 80% carbon and the rest is hydrogen. find its empirical formula
+find the mass of copper deposited when a current of 2 A flows for 965 s [Cu = 64, F = 96500]
+Fixed costs are GH₵12,000 and contribution per unit is GH₵4. find the break-even point
+Selling price is GH₵40 per unit, variable cost is GH₵25 per unit and fixed costs are GH₵60,000. Find the break-even point in units
+Selling price is GH₵40 per unit, variable cost is GH₵25 per unit and fixed costs are GH₵60,000. Find the break-even sales
+Selling price is GH₵40 per unit, variable cost is GH₵25 per unit and fixed costs are GH₵60,000. find the profit if 6,000 units are sold
+Selling price is GH₵40 per unit, variable cost is GH₵25 per unit and fixed costs are GH₵60,000. how many units must be sold to make a profit of GH₵45,000
+Opening stock 8,000, purchases 52,000, closing stock 10,000. find cost of sales
+Sales GH₵90,000; Purchases GH₵52,000; Opening stock GH₵8,000; Closing stock GH₵10,000. Calculate the gross profit.
+Sales GH₵90,000; Purchases GH₵52,000; Opening stock GH₵8,000; Closing stock GH₵10,000; expenses GH₵19,500. Calculate the gross profit and net profit
+Assets are GH₵20,000 and liabilities are GH₵8,000. What is the capital?
+A van costs GH₵40,000 and is depreciated at 10% a year on cost. What is its book value after 2 years?
+a machine costs GH₵10,000 and is depreciated at 20% per year using the reducing balance method. find its book value after 3 years
+A machine cost GH₵50,000. It has a useful life of 5 years and a scrap value of GH₵5,000. find the yearly depreciation
+Debtors: opening GH₵2,000, closing GH₵3,000, cash received GH₵9,000. What were the credit sales?
+opening debtors 2000, closing debtors 3000, cash received from debtors 9000. find credit sales
+Selling price is GH₵200 and margin is 20%. What is the cost?
+Cost is GH₵100 and margin is 20%. what is the selling price
+Opening capital is GH₵5,000, closing capital is GH₵7,000 and drawings are GH₵1,000. Find the profit.
+Output tax is GH₵800 and input tax is GH₵500. How much is due to the tax authority?
+current assets are 60000 and current liabilities 30000. find the current ratio and working capital
+sales are 100,000 and gross profit is 25,000. find the gross profit margin
+cost of sales is 60,000, opening stock 8,000 and closing stock 12,000. find the stock turnover
+A worker earns GH₵10 an hour for 40 hours. Overtime is paid at time and a half. What is the pay for 44 hours?
+Overheads are GH₵20,000 and machine hours are 4,000. find the absorption rate
+Standard price is GH₵5 a kilo, actual price is GH₵6 and 100 kilos were bought. The price variance is ______.
+standard price is 5, actual price is 6 and actual quantity is 100. find the material price variance
+Price rises by 10% and quantity demanded falls by 5%. Price elasticity of demand is ______.
+When price rises from GH₵10 to GH₵12, quantity demanded falls from 100 to 70 units. Calculate the price elasticity of demand
+total cost rises from 500 to 540 when output rises from 10 to 12 units. find the marginal cost
+if the MPC is 0.8 find the multiplier
+Exports are GH₵600 million and imports are GH₵800 million. The balance of trade is ______.
+annual demand is 10,000 units, ordering cost is GH₵50 and holding cost per unit is GH₵4. find the EOQ
+maximum usage is 500 units, maximum lead time is 4 weeks. find the reorder level
+direct material GH₵4,000, direct labour GH₵3,000, factory overhead GH₵2,000. find the prime cost and factory cost
+total cost is 5000 for 200 units. find the average cost
+fixed cost is 2000 and variable cost is 3000 for 100 units. find average cost
+a product sells for GH₵25 and its variable cost is GH₵15. find the contribution per unit
+Sales are GH₵10,000 and variable costs are GH₵6,000. Find the contribution to sales ratio.
+Rent paid 6000, prepaid 1000. find the rent for the year
+sales are 50000, electricity is 3000, find the profit
+who won elections in 2000 with sales of 500
+explain break even point
+what is gross profit
+the company made a profit of 5000 in 2020
+Debtors: opening GH₵2,000, closing GH₵3,000, cash received GH₵9,000. What were the credit sales?
+Standard price is GH₵5 a kilo, actual price is GH₵6 and 100 kilos were bought. The price variance is ______.
+opening stock is 5000 and closing 3000, purchases 20000. find the cost of sales
+Sales 90,000, returns inwards 2,000, opening stock 8,000, purchases 50,000, carriage inwards 1,000, returns outwards 3,000, closing stock 6,000. find the gross profit
+Sales are 800 units, opening stock is 100 and closing stock is to be 150. How many units must be produced?
+A worker is paid GH₵3 for each shirt and makes 50 shirts. What are the earnings?
+find the profit if sales are 5000 and cost of sales is 3000
+cost price is 200 and selling price is 250. find the profit
+a business has fixed costs of GH₵5000, sells each unit for GH₵20 and variable cost per unit is GH₵10. what is the break even point?
+the price of kenkey rises from 2 to 3 cedis and quantity demanded falls from 50 to 40. calculate price elasticity of demand
+how do i calculate break even point
+Assets 20000 liabilities 8000 find capital
+N2 + H2 -> NH3
+balance Na + H2O = NaOH + H2
+What mass of magnesium oxide is formed when 6 g of magnesium burns in oxygen? [Mg = 24, O = 16]
+the atomic number of carbon is 6. how many neutrons has carbon 14
+x + y = 5 balance
