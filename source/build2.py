@@ -65,6 +65,8 @@ h='''<!DOCTYPE html>
 '''
 import glob
 assert sum(len(x) for x in TH.values())==sum(1 for f in glob.glob('theory*.txt') for l in open(f) if l[0]=='='),'theory lost'
+GV=[q[1] for v in B.values() for q in v if len(q[2])>1.4*max(map(len,q[3:6])) and len(q[2])>12]
+assert not GV,('right answer stands out',GV[:5])
 assert sum(len(x) for x in NOTES.values())==sum(1 for l in open('notes.txt') if l.strip() and l[0]!='#'),'notes lost'
 open('out/index.html','w').write(h)
 qs=[(k,q[1]+q[2]) for k,v in B.items() for q in v];print('theory',len(TH),sum(map(len,TH.values())),{k:[sum(p[1] for a in q[2] for p in a[1]) for q in v] for k,v in TH.items()});print('dups',[x for x,c in collections.Counter(qs).items() if c>1])

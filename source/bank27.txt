@@ -38,35 +38,35 @@ Policy & Institutions|What does a logging permit do?|Gives legal right to cut ti
 Policy & Institutions|What is a CREMA?|A community resource management area|A disease that kills young forest trees|A forest disease|A tree seed|Communities manage and benefit from the wildlife on their own land.
 #animal
 Introduction & Breeds|Which system lets animals roam freely to find food?|Extensive|Intensive|Battery cage|Zero grazing|It is cheap, but animals can be stolen, get sick or destroy crops.
-Introduction & Breeds|What is the intensive system?|Keeping animals indoors and giving them feed and water|Letting animals roam|Moving with cattle over long distances|Keeping only one animal|It needs more money but gives better control.
+Introduction & Breeds|What is the intensive system?|Keeping animals indoors and giving them feed and water|Letting animals roam and find their own food|Moving with cattle over long distances|Keeping only one animal|It needs more money but gives better control.
 Anatomy & Physiology|Which organ makes bile?|Liver|Kidney|Lung|Spleen|Bile helps to break fat into small drops.
-Anatomy & Physiology|What is colostrum?|The first milk after birth, rich in antibodies|Milk that has gone bad|Milk from a goat only|Water in the milk|The young should drink it within the first few hours.
-Environment & Housing|What is a deep litter house?|A poultry house with a floor covered in wood shavings or similar material|A house with wire cages|A house on water|A house without a roof|The litter soaks up droppings and must be kept dry.
+Anatomy & Physiology|What is colostrum?|The first milk after birth, rich in antibodies|Milk that has been kept until it goes sour|Milk from a goat only|Water in the milk|The young should drink it within the first few hours.
+Environment & Housing|What is a deep litter house?|A poultry house with a floor covered in wood shavings or similar material|A house with many wire cages on stilts over a pond for poultry and fish|A house on water|A house without a roof|The litter soaks up droppings and must be kept dry.
 Environment & Housing|Why is a footbath placed at the door of a poultry house?|To kill germs on shoes|To wash the birds|To give the birds water|To cool the house|It is part of biosecurity.
-Environment & Housing|How should animal houses be cleaned between batches?|Remove litter, wash, disinfect and leave empty for some time|Only sweep the floor|Paint over the dirt|Bring in new animals at once|The rest period breaks the life cycle of germs.
-Pasture & Range|What is silage?|Green forage preserved without air|Dried grass|Burnt grass|Grass seed|It is made in a silo or in sealed bags.
-Pasture & Range|What is the carrying capacity of a pasture?|The number of animals it can feed without damage|The weight of the fence|The amount of rain|The number of trees|More animals than this leads to overgrazing.
+Environment & Housing|How should animal houses be cleaned between batches?|Remove litter, wash, disinfect and leave empty for some time|Sweep the floor and bring in the new animals on the same day|Paint over the dirt|Bring in new animals at once|The rest period breaks the life cycle of germs.
+Pasture & Range|What is silage?|Green forage preserved without air|Grass dried in the sun until brown|Burnt grass|Grass seed|It is made in a silo or in sealed bags.
+Pasture & Range|What is the carrying capacity of a pasture?|The number of animals it can feed without damage|The total weight of grass that is cut in one day|The amount of rain|The number of trees|More animals than this leads to overgrazing.
 Pigs & Pets|What is farrowing?|Giving birth in pigs|Feeding pigs|Castrating pigs|Washing pigs|A sow farrows about 114 days after mating.
 Pigs & Pets|Which food can harm or kill a dog?|Chocolate|Cooked rice|Boiled meat|Clean water|Dogs cannot break down some of the chemicals in chocolate.
-Non-Traditional Animals|Why are grasscutters farmed?|For meat that many people like|For wool|For milk|For riding|Farming them also reduces bush burning by hunters.
-Animal Nutrition|What is a concentrate?|Feed rich in energy or protein and low in fibre|Dry grass|Plain water|Straw|Maize, soya bean meal and fish meal are examples.
+Non-Traditional Animals|Why are grasscutters farmed?|For meat that many people like|For wool that is made into cloth|For milk|For riding|Farming them also reduces bush burning by hunters.
+Animal Nutrition|What is a concentrate?|Feed rich in energy or protein and low in fibre|Dry grass or straw that is high in fibre|Plain water|Straw|Maize, soya bean meal and fish meal are examples.
 Genetics & Improvement|What is inbreeding?|Mating closely related animals|Mating different breeds|Mating by insemination|Feeding from one bowl|It can bring out bad traits and reduce growth.
 Ruminants|What is a young goat called?|Kid|Lamb|Calf|Foal|A lamb is a young sheep and a calf is a young cow.
 #metal
-Workshop Safety|What should you do before leaving a machine?|Switch it off and wait until it stops|Leave it running|Cover it while it turns|Open the guard|Moving parts can hurt other people.
-Workshop Safety|Why should files always have handles?|The sharp tang can pierce the hand|To make them heavier|To clean the teeth|To hide rust|Fit the handle tightly before use.
-Workshop Safety|What is the first aid for a small burn from hot metal?|Cool it under clean running water for about 20 minutes|Put butter on it|Rub it with sand|Break the blisters|Get medical help for a large or deep burn.
-Forging|What is bending over the edge of an anvil used for?|Making a sharp or curved turn in a hot bar|Polishing the bar|Cutting threads|Measuring the bar|The beak (horn) is used for curves.
-Forging|What is a blacksmith’s hearth?|A fireplace for heating metal|A water tank|A cutting tool|A type of hammer|Air is blown in to make the fire hotter.
+Workshop Safety|What should you do before leaving a machine?|Switch it off and wait until it stops|Leave it running for the next person|Cover it while it turns|Open the guard|Moving parts can hurt other people.
+Workshop Safety|Why should files always have handles?|The sharp tang can pierce the hand|To make them heavier in use|To clean the teeth|To hide rust|Fit the handle tightly before use.
+Workshop Safety|What is the first aid for a small burn from hot metal?|Cool it under clean running water for about 20 minutes|Put butter or toothpaste on it and cover it with a tight cloth|Rub it with sand|Break the blisters|Get medical help for a large or deep burn.
+Forging|What is bending over the edge of an anvil used for?|Making a sharp or curved turn in a hot bar|Polishing the bar until it shines like a mirror|Cutting threads|Measuring the bar|The beak (horn) is used for curves.
+Forging|What is a blacksmith’s hearth?|A fireplace for heating metal|A tank of water for cooling|A cutting tool|A type of hammer|Air is blown in to make the fire hotter.
 Foundry Work|Why is a pattern made a little larger than the casting?|Metal shrinks as it cools|Sand expands|To waste metal|To make it lighter|This extra size is the shrinkage allowance.
-Foundry Work|Why does a pattern have a slight taper (draft)?|So that it comes out of the sand easily|To make it stand up|To save paint|To hold more metal|It keeps the mould from breaking.
+Foundry Work|Why does a pattern have a slight taper (draft)?|So that it comes out of the sand easily|So that it can stand up without support|To save paint|To hold more metal|It keeps the mould from breaking.
 Sheet Metalwork|What is a folded seam used for?|Joining two sheet edges|Cutting a circle|Making a hole|Hardening the sheet|It may be grooved and soldered to make it tight.
-Sheet Metalwork|What is a development (pattern) in sheet metalwork?|The flat shape that folds into the article|The finished article|A photo of the article|A kind of solder|It is marked out on the sheet before cutting.
-Machine Tools|What is facing on a lathe?|Making the end of the work flat|Making a long taper|Cutting a gear|Drilling from the side|The tool moves across the end of the work.
-Machine Tools|What is a milling machine used for?|Cutting flat surfaces, slots and gears with a turning cutter|Melting metal|Bending pipes|Joining plates|The work moves past the cutter.
-Finishing & Design|Why is steel painted?|To stop rust and improve its look|To make it harder|To make it magnetic|To melt it easily|Clean off rust and grease before you paint.
-Finishing & Design|What is blueing (oil blacking) of steel?|Heating it and dipping it in oil to give a dark protective coat|Painting it blue|Washing it in blue soap|Covering it with zinc|The oil burns onto the surface.
-Metals & Properties|What is toughness in a metal?|The ability to take shocks without breaking|The ability to melt fast|The ability to shine|The ability to float|Hammer heads need to be tough.
+Sheet Metalwork|What is a development (pattern) in sheet metalwork?|The flat shape that folds into the article|The finished article after painting|A photo of the article|A kind of solder|It is marked out on the sheet before cutting.
+Machine Tools|What is facing on a lathe?|Making the end of the work flat|Making a long, even taper|Cutting a gear|Drilling from the side|The tool moves across the end of the work.
+Machine Tools|What is a milling machine used for?|Cutting flat surfaces, slots and gears with a turning cutter|Melting metal and pouring it into a sand mould to cool|Bending pipes|Joining plates|The work moves past the cutter.
+Finishing & Design|Why is steel painted?|To stop rust and improve its look|To make it harder and heavier|To make it magnetic|To melt it easily|Clean off rust and grease before you paint.
+Finishing & Design|What is blueing (oil blacking) of steel?|Heating it and dipping it in oil to give a dark protective coat|Washing it in blue soap and drying it in the sun for one full day|Washing it in blue soap|Covering it with zinc|The oil burns onto the surface.
+Metals & Properties|What is toughness in a metal?|The ability to take shocks without breaking|The ability to melt at a low temperature|The ability to shine|The ability to float|Hammer heads need to be tough.
 Joining Metals|Which joint can be taken apart without damage?|Bolt and nut|Weld|Rivet|Braze|This is called a temporary joint.
 #watr
 Nature & Study|Which statement about West African Traditional Religion is true?|It is part of daily life: birth, farming, marriage and death|It is practised only on one day of the week in a special building|It has one holy book|It began in Europe|There is no sharp line between religion and ordinary life.
@@ -84,7 +84,7 @@ Festivals|What is the meaning of the word Homowo?|To hoot at hunger|To hunt a de
 Contemporary Society|What has weakened some traditional practices today?|Formal education, Christianity, Islam and city life|More rainfall, bigger farms and the use of drums|More rainfall|The use of drums|Some people keep parts of the tradition along with their new faith.
 Contemporary Society|How can harmful customs be changed?|Through education, dialogue with elders and the law|By insulting the elders and burning their shrines|By fighting|By ignoring them|Ghana’s laws ban practices such as trokosi and female genital mutilation.
 #maths
-Pythagoras|What is the hypotenuse?|The longest side of a right-angled triangle, opposite the right angle|The shortest side of any triangle|The side next to the angle you are using|The height of a circle above its centre|In a 3, 4, 5 triangle the hypotenuse is 5.
+Pythagoras|What is the hypotenuse?|The longest side of a right-angled triangle, opposite the right angle|The shorter of the two sides that meet to form the right angle|The side next to the angle you are using|The height of a circle above its centre|In a 3, 4, 5 triangle the hypotenuse is 5.
 Logarithms|What is a logarithm?|The power to which a base is raised to give a number|The square root of a number to the base ten|The number that a base is divided by to give one|The sum of all the powers of a number|2³ = 8, so log₂ 8 = 3.
 Trigonometry|What is the angle of elevation?|The angle between the horizontal and the line looking up to an object|The angle between the vertical and the line looking down|The angle at the top of any triangle|The angle between two walls of a building|The angle of depression is measured down from the horizontal.
 Coordinate Geometry|What is the gradient of a line?|How steep it is: change in y ÷ change in x|How long it is: x added to y|Where it cuts the x-axis: x ÷ y|How far it is from the origin: y − x|In y = mx + c, m is the gradient and c is where the line cuts the y-axis.

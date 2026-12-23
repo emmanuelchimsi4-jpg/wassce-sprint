@@ -3,37 +3,37 @@ Workshop Safety & Tools|Which fire extinguisher is best for a petrol fire?|Foam 
 Workshop Safety & Tools|What must be used after a car is raised with a jack before working under it?|Axle stands|Wooden boxes|Blocks of soap|Nothing more|A jack can slip or leak, so it must never be trusted alone.
 Workshop Safety & Tools|Which tool tightens a bolt to a set force?|Torque wrench|Adjustable spanner|Pliers|Hammer|Cylinder head bolts must be tightened to the maker’s torque.
 Workshop Safety & Tools|Which instrument is used to check spark plug and tappet gaps?|Feeler gauge|Steel rule|Hydrometer|Pressure gauge|It has thin blades of known thickness.
-Workshop Safety & Tools|Why should an engine never be run in a closed garage?|Exhaust gas contains poisonous carbon monoxide|It uses too much oil|The tyres will burst|The battery will freeze|Carbon monoxide has no smell and can kill.
+Workshop Safety & Tools|Why should an engine never be run in a closed garage?|Exhaust gas contains poisonous carbon monoxide|It uses too much engine oil when it is indoors|The tyres will burst|The battery will freeze|Carbon monoxide has no smell and can kill.
 Workshop Safety & Tools|Which spanner grips a nut on all its sides?|Ring spanner|Open-ended spanner|Monkey wrench|Pipe wrench|It is less likely to slip and damage the nut.
 Vehicle Layout|What does FWD mean?|Front-wheel drive|Four-wheel disc|Fast wheel drive|Fixed wheel disc|The engine turns the front wheels.
 Vehicle Layout|Which part joins the front engine to the rear axle in a rear-wheel drive car?|Propeller shaft|Tie rod|Camshaft|Handbrake cable|It carries the drive from the gearbox to the final drive.
 Vehicle Layout|Which is an advantage of front-wheel drive?|More space inside the car|Heavier steering in all cars|A longer propeller shaft|It needs no gearbox|There is no propeller shaft tunnel.
-Vehicle Layout|Why is four-wheel drive good on muddy roads?|All four wheels can grip the ground|It uses no fuel|The car becomes lighter|It needs no brakes|If two wheels slip, the others can still pull.
+Vehicle Layout|Why is four-wheel drive good on muddy roads?|All four wheels can grip the ground|The tyres never touch the mud|The car becomes lighter|It needs no brakes|If two wheels slip, the others can still pull.
 Engine|What is the correct order of strokes in a four-stroke engine?|Induction, compression, power, exhaust|Compression, induction, exhaust, power|Power, compression, induction, exhaust|Exhaust, power, induction, compression|The cycle needs two turns of the crankshaft.
-Engine|How is the fuel ignited in a diesel engine?|By the heat of compressed air|By a spark plug|By a match|By the battery alone|Diesel engines have high compression ratios.
+Engine|How is the fuel ignited in a diesel engine?|By the heat of compressed air|By a spark from the spark plug|By a match|By the battery alone|Diesel engines have high compression ratios.
 Engine|Which part changes the up-and-down motion of the piston to turning motion?|Crankshaft|Camshaft|Gudgeon pin|Valve spring|The connecting rod links the piston to the crankshaft.
 Engine|What opens the valves of an engine?|Camshaft|Flywheel|Crank pin|Water pump|The lobes of the cams push the valves open.
 Engine|The camshaft of a four-stroke engine turns at ______ of the crankshaft.|half the speed|twice the speed|the same speed|four times the speed|Each valve opens once in two turns of the crankshaft.
-Engine|What do piston rings do?|Seal the cylinder and control oil|Open the valves|Cool the radiator|Drive the fan|The upper rings hold the gas and the lower one scrapes oil.
-Engine|What is the purpose of the flywheel?|To keep the engine turning smoothly|To cool the oil|To mix fuel and air|To charge the battery|It stores energy from the power stroke.
+Engine|What do piston rings do?|Seal the cylinder and control oil|Open and close the valves|Cool the radiator|Drive the fan|The upper rings hold the gas and the lower one scrapes oil.
+Engine|What is the purpose of the flywheel?|To keep the engine turning smoothly|To cool the oil and the water|To mix fuel and air|To charge the battery|It stores energy from the power stroke.
 Engine|Which firing order is common for a four-cylinder in-line engine?|1-3-4-2|1-2-3-4|4-3-2-1|1-4-2-3|It spreads the power strokes evenly along the crankshaft.
 Engine|A cylinder has a swept volume of 450 cm³ and a clearance volume of 50 cm³. Find the compression ratio.|10 : 1|9 : 1|8 : 1|500 : 1|(450 + 50) ÷ 50 = 10.
-Fuel & Exhaust Systems|What does a carburettor do?|Mixes petrol and air in the right amounts|Pumps oil round the engine|Cools the engine|Charges the battery|Modern cars use fuel injection instead.
+Fuel & Exhaust Systems|What does a carburettor do?|Mixes petrol and air in the right amounts|Pumps oil round the moving parts|Cools the engine|Charges the battery|Modern cars use fuel injection instead.
 Fuel & Exhaust Systems|About what air to petrol ratio by mass burns completely?|15 : 1|1 : 15|5 : 1|50 : 1|A richer mixture has more petrol and a weaker one has less.
 Fuel & Exhaust Systems|Which part supplies extra petrol for starting a cold engine?|Choke|Main jet|Float|Venturi|It reduces the air so that the mixture is richer.
 Fuel & Exhaust Systems|Which part sprays diesel into the cylinder at high pressure?|Injector|Spark plug|Carburettor|Silencer|The injection pump gives it the pressure.
 Fuel & Exhaust Systems|What must be removed from a diesel system after it runs dry?|Air|Oil|Water vapour in the radiator|Carbon|This is called bleeding the system.
-Fuel & Exhaust Systems|What is the main function of the silencer?|To reduce the noise of the exhaust|To increase the speed|To cool the engine oil|To clean the petrol|It breaks up the pressure waves of the gas.
+Fuel & Exhaust Systems|What is the main function of the silencer?|To reduce the noise of the exhaust|To increase the speed of the car|To cool the engine oil|To clean the petrol|It breaks up the pressure waves of the gas.
 Fuel & Exhaust Systems|Black smoke from a petrol engine usually shows ______.|too rich a mixture|burning oil|water in the cylinder|too weak a mixture|Blue smoke shows burning oil and white smoke can show water.
 Lubrication & Cooling|What is the main purpose of engine oil?|To reduce friction and wear|To burn with the petrol|To cool the tyres|To charge the battery|It also cools, cleans and seals.
 Lubrication & Cooling|What does SAE 40 on an oil can show?|Its viscosity|Its price|Its colour|Its age|A higher number means a thicker oil.
 Lubrication & Cooling|Which part removes dirt from engine oil?|Oil filter|Dipstick|Sump plug|Thermostat|It should be changed when the oil is changed.
-Lubrication & Cooling|What does the thermostat do?|Controls the temperature of the engine|Measures oil pressure|Drives the fan belt|Pumps water|It stays closed until the engine is warm.
-Lubrication & Cooling|Why should a hot radiator cap never be opened quickly?|Boiling water and steam can burn you|The oil will leak|The battery will die|The fan will stop|The system is under pressure.
+Lubrication & Cooling|What does the thermostat do?|Controls the temperature of the engine|Measures the pressure of the oil|Drives the fan belt|Pumps water|It stays closed until the engine is warm.
+Lubrication & Cooling|Why should a hot radiator cap never be opened quickly?|Boiling water and steam can burn you|The oil will leak onto the road|The battery will die|The fan will stop|The system is under pressure.
 Lubrication & Cooling|Which is a likely cause of engine overheating?|A broken fan belt|A full radiator|A new thermostat|Clean oil|The water pump and fan then stop working.
-Transmission|What is the purpose of the clutch?|To connect and disconnect the engine and gearbox|To stop the car|To steer the wheels|To start the engine|It allows smooth starting and gear changing.
+Transmission|What is the purpose of the clutch?|To connect and disconnect the engine and gearbox|To stop the car when the brakes fail|To steer the wheels|To start the engine|It allows smooth starting and gear changing.
 Transmission|Which clutch fault happens when the lining is worn or oily?|Slipping|Overcharging|Knocking of valves|Under-steering|The engine speeds up but the car does not.
-Transmission|Why does a vehicle need a gearbox?|To give different torque and speed|To cool the engine|To store fuel|To reduce noise only|Low gears give more pull for starting and climbing.
+Transmission|Why does a vehicle need a gearbox?|To give different torque and speed|To cool the engine on long trips|To store fuel|To reduce noise only|Low gears give more pull for starting and climbing.
 Transmission|Which part lets the propeller shaft work at changing angles?|Universal joint|Piston pin|Tie rod end|Brake shoe|The rear axle moves up and down on the springs.
 Transmission|Which unit lets the outer wheel turn faster than the inner wheel in a corner?|Differential|Clutch|Synchroniser|Flywheel|The outer wheel travels a longer path.
 Wheels, Steering & Suspension|On a tyre marked 185/65 R14, what does 14 stand for?|Rim diameter in inches|Tyre width in mm|Maximum speed|Number of plies|185 is the width in mm and 65 is the height as a percentage of the width.
@@ -42,7 +42,7 @@ Wheels, Steering & Suspension|Why are wheels balanced?|To stop vibration|To incr
 Wheels, Steering & Suspension|The distance between the front of the front wheels being less than at the back is ______.|toe-in|toe-out|camber|castor|It helps the wheels to run straight when the car moves.
 Wheels, Steering & Suspension|The tilt of a wheel from the vertical, seen from the front, is ______.|camber|castor|toe-in|offset|Castor is the tilt of the steering axis seen from the side.
 Wheels, Steering & Suspension|What do shock absorbers do?|Control the bouncing of the springs|Carry the weight of the engine|Turn the wheels|Drive the axle|Without them the car would keep bouncing.
-Brakes|What is the principle of the hydraulic brake system?|Pressure in a liquid acts equally in all directions|Hot air rises|Metals expand when heated only|Like poles repel|This is Pascal’s law.
+Brakes|What is the principle of the hydraulic brake system?|Pressure in a liquid acts equally in all directions|Hot air rises and pushes the pads against the wheels|Metals expand when heated only|Like poles repel|This is Pascal’s law.
 Brakes|Which part changes the push on the brake pedal into hydraulic pressure?|Master cylinder|Wheel hub|Handbrake lever|Brake drum|The pressure moves the wheel cylinders or calipers.
 Brakes|Removing air from a hydraulic brake system is called ______.|bleeding|tuning|flushing the sump|balancing|Air makes the pedal feel soft and spongy.
 Brakes|Which brake uses pads that squeeze a turning plate?|Disc brake|Drum brake|Transmission brake|Exhaust brake|Drum brakes use shoes that push outward.
@@ -50,16 +50,16 @@ Brakes|On which wheels does the handbrake usually act?|Rear wheels|Front wheels|
 Electrical & Electronics|What is the liquid in a lead-acid battery?|Dilute sulphuric acid|Pure water only|Petrol|Brake fluid|It is called the electrolyte.
 Electrical & Electronics|Which instrument measures the relative density of battery acid?|Hydrometer|Feeler gauge|Ammeter|Tachometer|A fully charged cell reads about 1.28.
 Electrical & Electronics|Which unit charges the battery when the engine is running?|Alternator|Starter motor|Ignition coil|Distributor|Its a.c. is changed to d.c. by diodes.
-Electrical & Electronics|What does the ignition coil do?|Changes low voltage to high voltage|Stores petrol|Turns the crankshaft|Charges the battery|The high voltage makes a spark at the plug.
-Electrical & Electronics|What is the usual spark plug gap in many cars?|About 0.6 to 1.1 mm|About 5 mm|About 10 mm|0.01 mm|Always follow the maker’s figure.
-Electrical & Electronics|What does the ECU in a modern car do?|Controls fuel and ignition using sensors|Cools the cabin|Holds the wheels|Filters the oil|ECU means electronic control unit.
+Electrical & Electronics|What does the ignition coil do?|Changes low voltage to high voltage|Stores petrol for cold starting|Turns the crankshaft|Charges the battery|The high voltage makes a spark at the plug.
+Electrical & Electronics|What is the usual spark plug gap in many cars?|About 0.6 to 1.1 mm|About 5 to 10 mm|About 10 mm|0.01 mm|Always follow the maker’s figure.
+Electrical & Electronics|What does the ECU in a modern car do?|Controls fuel and ignition using sensors|Cools the cabin and cleans the air|Holds the wheels|Filters the oil|ECU means electronic control unit.
 Air Conditioning & Safe Driving|Which part of the air conditioner takes heat from the cabin air?|Evaporator|Compressor|Condenser|Dryer|The refrigerant boils inside it and absorbs heat.
 Air Conditioning & Safe Driving|Which part of the air conditioner is driven by the engine and pumps the refrigerant?|Compressor|Evaporator|Condenser|Expansion valve|The condenser then gives off the heat outside.
 Air Conditioning & Safe Driving|What does a red traffic light mean?|Stop|Go|Get ready to turn|Slow down and pass|Green means go if the way is clear.
 Air Conditioning & Safe Driving|What is the usual shape of a warning road sign?|Triangle|Circle|Square|Star|Circular signs give orders.
 Air Conditioning & Safe Driving|Which is a major human cause of road accidents?|Speeding and tiredness|Good brakes|Wearing seat belts|Wide roads|Drink-driving and phone use are others.
 #animal
-Introduction & Breeds|What is animal husbandry?|The care and breeding of farm animals|The growing of crops|The study of rocks|The making of tools|It covers feeding, housing, health, breeding and marketing.
+Introduction & Breeds|What is animal husbandry?|The care and breeding of farm animals|The growing of crops on farm land|The study of rocks|The making of tools|It covers feeding, housing, health, breeding and marketing.
 Introduction & Breeds|Which of these animals is a monogastric?|Pig|Goat|Sheep|Cow|It has a simple stomach. Ruminants have four chambers.
 Introduction & Breeds|Which is a main problem of animal production in Ghana?|High cost of feed|Too much cold weather|Too many vets|Lack of buyers for meat|Others are diseases, poor breeds and lack of capital.
 Introduction & Breeds|Meat from cattle is called ______.|beef|pork|mutton|chevon|Pork is from pigs, mutton from sheep and chevon from goats.
@@ -68,7 +68,7 @@ Anatomy & Physiology|What is the correct order of the stomach chambers of a rumi
 Anatomy & Physiology|In which chamber do microbes break down cellulose?|Rumen|Abomasum|Omasum|Duodenum|It is the largest chamber.
 Anatomy & Physiology|Which part of a fowl grinds food?|Gizzard|Crop|Proventriculus|Cloaca|Small stones help it to grind.
 Anatomy & Physiology|Where is food stored and softened in a fowl?|Crop|Gizzard|Caecum|Liver|It is a bag at the base of the neck.
-Anatomy & Physiology|In which part of the hen’s oviduct is the shell formed?|Uterus (shell gland)|Magnum|Infundibulum|Isthmus|The egg stays there for about 20 hours.
+Anatomy & Physiology|In which part of the hen’s oviduct is the shell formed?|Uterus (shell gland)|Magnum (white-forming part)|Infundibulum|Isthmus|The egg stays there for about 20 hours.
 Anatomy & Physiology|What is the average gestation period of a sow?|About 114 days|About 150 days|About 283 days|About 30 days|It is easy to remember as 3 months, 3 weeks and 3 days.
 Anatomy & Physiology|What is the normal body temperature of a fowl?|About 41 °C|About 37 °C|About 35 °C|About 45 °C|Birds have a higher temperature than mammals.
 Animal Nutrition|Which feedstuff is mainly a source of energy?|Maize|Fish meal|Groundnut cake|Oyster shell|Fish meal and groundnut cake supply protein.
@@ -77,18 +77,18 @@ Animal Nutrition|The total amount of feed given to an animal in 24 hours is ____
 Animal Nutrition|A ration that only keeps an animal alive and healthy without gain is a ______ ration.|maintenance|production|starter|finisher|Extra feed for growth, milk or eggs is a production ration.
 Animal Nutrition|Which feed is highest in fibre?|Hay|Maize|Fish meal|Soya bean meal|It is a roughage and suits ruminants.
 Animal Nutrition|Giving extra good feed to ewes before mating is ______.|flushing|steaming up|creep feeding|weaning|It increases the number of eggs released.
-Animal Nutrition|Why should stored feed be kept dry?|To prevent mould and poisoning|To make it heavier|To add vitamins|To attract weevils|Moulds can produce aflatoxin, which harms animals.
-Animal Health|Which is a sign of good health in an animal?|A smooth, shiny coat and a good appetite|Dull eyes|Standing alone|Watery droppings|It is also alert and moves freely.
+Animal Nutrition|Why should stored feed be kept dry?|To prevent mould and poisoning|To make it heavier and sweeter|To add vitamins|To attract weevils|Moulds can produce aflatoxin, which harms animals.
+Animal Health|Which is a sign of good health in an animal?|A smooth, shiny coat and a good appetite|Dull eyes, rough coat and a dry nose|Standing alone|Watery droppings|It is also alert and moves freely.
 Animal Health|Which disease of poultry is caused by a virus and twists the neck?|Newcastle disease|Coccidiosis|Fowl typhoid|Aspergillosis|It is prevented by vaccination.
 Animal Health|Which disease of poultry gives bloody droppings and is caused by a protozoan?|Coccidiosis|Newcastle disease|Fowl pox|Gumboro|Keep the litter dry and give coccidiostats.
 Animal Health|Which insect spreads trypanosomiasis in cattle?|Tsetse fly|Housefly|Mosquito|Louse|The disease causes weakness and anaemia.
 Animal Health|Which disease can pass from dogs to humans through a bite?|Rabies|Newcastle disease|Foot rot|Mastitis|Diseases shared by animals and humans are zoonotic.
 Animal Health|Which of these is an endoparasite?|Liver fluke|Tick|Mite|Flea|It lives inside the body. The others live outside.
-Animal Health|How are ticks on cattle commonly controlled?|Dipping or spraying with acaricide|Giving more water|Cutting the horns|Painting the pen|Rotational grazing also helps.
+Animal Health|How are ticks on cattle commonly controlled?|Dipping or spraying with acaricide|Giving more water and salt|Cutting the horns|Painting the pen|Rotational grazing also helps.
 Animal Health|Keeping new animals apart for some time before mixing them is ______.|quarantine|culling|castration|flushing|It stops new diseases from entering the farm.
 Genetics & Improvement|Mating animals of different breeds is ______.|crossbreeding|inbreeding|line breeding|cloning|The offspring often grow better than the parents. This is hybrid vigour.
 Genetics & Improvement|A trait that appears even when only one gene for it is present is ______.|dominant|recessive|sex-linked only|acquired|A recessive trait needs two genes.
-Genetics & Improvement|Putting semen into a female with an instrument is ______.|artificial insemination|embryo culture|natural service|castration|One good male can serve many females.
+Genetics & Improvement|Putting semen into a female with an instrument is ______.|artificial insemination|embryo transfer to a cow|natural service|castration|One good male can serve many females.
 Genetics & Improvement|Which is a sign of heat in a cow?|Standing still when mounted|Sleeping all day|Loss of hair|Eating more than usual|She is also restless and may have clear mucus.
 Genetics & Improvement|Removing poor or unproductive animals from a herd is ______.|culling|weaning|flushing|branding|It saves feed and improves the herd.
 Environment & Housing|What is the main effect of high temperature on layers?|They eat less and lay fewer eggs|They grow feathers faster|They lay bigger eggs|They need no water|Give shade, cool water and good air flow.
@@ -98,16 +98,16 @@ Poultry|What is a day-old chick kept in for warmth?|A brooder|An incubator|A bat
 Poultry|What is the brooding temperature for chicks in the first week?|About 32 to 35 °C|About 15 to 18 °C|About 45 to 50 °C|About 22 to 24 °C|It is reduced a little each week.
 Poultry|Chicks crowding under the heat source shows that they are ______.|cold|hot|hungry|sick only|If they move away from the heat, it is too hot.
 Poultry|What is used to check if an egg is fertile during incubation?|Candling|Weighing|Washing|Grading|A bright light shows the embryo and blood vessels.
-Poultry|Why are eggs turned during incubation?|To stop the embryo from sticking to the shell|To cool them|To make them bigger|To clean them|They are turned several times a day until about day 18.
+Poultry|Why are eggs turned during incubation?|To stop the embryo from sticking to the shell|To cool them and make the shells harder|To make them bigger|To clean them|They are turned several times a day until about day 18.
 Poultry|Which birds are raised mainly for meat?|Broilers|Layers|Pullets|Cockerels of light breeds only|They are ready for sale at about 6 to 8 weeks.
 Poultry|Cutting off the tip of the beak to prevent pecking is ______.|debeaking|dubbing|moulting|sexing|It also reduces feed waste.
 Pigs & Pets|What is a young pig called?|Piglet|Kid|Lamb|Calf|A group born together is a litter.
 Pigs & Pets|Which breed of pig is white with upright ears and is good for bacon?|Large White|Large Black|Duroc|Hampshire|It is also called Yorkshire.
 Pigs & Pets|Why are piglets given iron injections?|To prevent anaemia|To stop them from biting|To make them white|To increase teeth|Sow’s milk is low in iron.
-Pigs & Pets|What stops a sow from lying on her piglets?|Guard rails or a farrowing crate|A deep pool|A high roof|Loose sand|The piglets can escape under the rail.
+Pigs & Pets|What stops a sow from lying on her piglets?|Guard rails or a farrowing crate|A deep pool of water in the pen|A high roof|Loose sand|The piglets can escape under the rail.
 Pigs & Pets|Which pet should be vaccinated against rabies?|Dog|Goldfish|Tortoise|Parrot|Cats should be vaccinated too.
 Ruminants|What is a castrated male sheep called?|Wether|Ram|Ewe|Lamb|A castrated bull is a bullock or steer.
-Ruminants|Which goat breed is small and resists trypanosomiasis?|West African Dwarf|Saanen|Boer|Anglo-Nubian|It is common in southern Ghana.
+Ruminants|Which goat breed is small and resists trypanosomiasis?|West African Dwarf|Saanen dairy goat|Boer|Anglo-Nubian|It is common in southern Ghana.
 Ruminants|Which breed of cattle is best known for high milk yield?|Friesian|N’dama|Sokoto Gudali|Hereford|It is black and white and does best in cool places.
 Ruminants|Which disease causes swelling of the udder of a cow?|Mastitis|Bloat|Foot rot|Anthrax|Clean milking and clean hands help to prevent it.
 Ruminants|What is the condition in which gas collects in the rumen?|Bloat|Milk fever|Scours|Mange|It can follow eating much wet, young legume.
@@ -115,7 +115,7 @@ Ruminants|Heating milk to about 72 °C for 15 seconds and cooling it quickly is 
 Pasture & Range|Which of these is a pasture legume?|Centrosema|Guinea grass|Elephant grass|Gamba grass|Legumes add nitrogen to the soil and protein to the feed.
 Pasture & Range|What is hay?|Dried forage|Fermented green forage|Fresh cut grass|Crushed grain|Green forage preserved by fermentation without air is silage.
 Pasture & Range|Moving animals from one part of the pasture to another in turn is ______ grazing.|rotational|continuous|zero|strip only|The grass has time to grow again and worms are reduced.
-Pasture & Range|Too many animals on a pasture leads to ______.|overgrazing and erosion|more grass|better soil|less trampling|The number of animals should match the carrying capacity.
+Pasture & Range|Too many animals on a pasture leads to ______.|overgrazing and erosion|taller grass and better soil|better soil|less trampling|The number of animals should match the carrying capacity.
 Non-Traditional Animals|What is the gestation period of a rabbit?|About 31 days|About 60 days|About 114 days|About 150 days|Giving birth in rabbits is called kindling.
 Non-Traditional Animals|What is a house for rabbits called?|Hutch|Sty|Coop|Kennel|A sty is for pigs, a coop for fowls and a kennel for dogs.
 Non-Traditional Animals|What is the gestation period of a grasscutter?|About 5 months|About 1 month|About 9 months|About 2 weeks|The young are born with fur and open eyes.
@@ -132,12 +132,12 @@ Breeding & Planting Materials|100 seeds are tested and 85 germinate. What is the
 Breeding & Planting Materials|Breaking or scratching a hard seed coat to help germination is ______.|scarification|vernalisation|pollination|hardening off|It lets in water and air.
 Breeding & Planting Materials|Which is a quality of good planting material?|Free from disease|Broken|Old and mouldy|Mixed with weed seeds|It should also be mature, true to type and able to grow.
 Cereals & Legumes|What is the usual spacing for one plant per stand of maize in Ghana?|About 75 cm × 25 cm|About 10 cm × 5 cm|About 3 m × 3 m|About 9 m × 9 m|Close spacing causes competition, and wide spacing wastes land.
-Cereals & Legumes|When should top dressing with nitrogen be done on maize?|About 4 to 6 weeks after planting|At harvest|Before clearing|After storage|The crop needs much nitrogen before tasselling.
-Cereals & Legumes|Rice grown in a flooded field is called ______ rice.|lowland (paddy)|upland|hill|dry-land|The water also helps to control weeds.
+Cereals & Legumes|When should top dressing with nitrogen be done on maize?|About 4 to 6 weeks after planting|About 1 to 2 days before harvest|Before clearing|After storage|The crop needs much nitrogen before tasselling.
+Cereals & Legumes|Rice grown in a flooded field is called ______ rice.|lowland (paddy)|upland (rain-fed)|hill|dry-land|The water also helps to control weeds.
 Cereals & Legumes|Which cereal does best in the dry savanna?|Millet|Lowland rice|Wheat|Barley|Millet and sorghum resist drought.
 Cereals & Legumes|What are the swellings on the roots of cowpea called?|Nodules|Tubers|Galls of disease|Bulbs|Bacteria in them fix nitrogen.
 Cereals & Legumes|Where do groundnut pods develop?|Under the soil|On the main stem|At the top of the plant|On the leaves|The flower stalk, or peg, grows down into the soil.
-Cereals & Legumes|Which insect attacks stored cowpea?|Bruchid (bean weevil)|Stem borer|Aphid|Termite queen|Dry the seeds well and store them in airtight bags.
+Cereals & Legumes|Which insect attacks stored cowpea?|Bruchid (bean weevil)|Stem borer (caterpillar)|Aphid|Termite queen|Dry the seeds well and store them in airtight bags.
 Cereals & Legumes|Which pest eats the inside of maize stems?|Stem borer|Mealybug|Capsid|Thrips|Its larvae tunnel through the stem and cause “dead heart”.
 Roots & Tubers|What is used to plant cassava?|Stem cuttings|Seeds only|Leaves|Suckers|Cuttings are about 20 to 25 cm long.
 Roots & Tubers|Why are yams staked?|To hold the leaves up to the light|To stop them from flowering|To keep them dry|To make them bitter|Staked yams usually give a higher yield.
@@ -145,26 +145,26 @@ Roots & Tubers|What is used to plant sweet potato?|Vine cuttings|Suckers|Grafted
 Roots & Tubers|Which virus disease makes cassava leaves yellow and twisted?|Cassava mosaic|Black pod|Swollen shoot|Rosette|It is spread by whiteflies and by infected cuttings.
 Roots & Tubers|Holding harvested yams in warm, moist air to heal wounds is ______.|curing|staking|ginning|milking|It makes them store longer.
 Industrial Crops|Separating cotton fibre from the seed is called ______.|ginning|threshing|shelling|retting|The fibre is called lint.
-Industrial Crops|Which insect stains cotton lint?|Cotton stainer|Aphid|Locust|Weevil|It feeds on the seeds and leaves a coloured stain.
-Industrial Crops|What is used to plant sugarcane?|Stem cuttings (setts)|Seeds|Roots|Leaves|Each sett should have about three buds.
+Industrial Crops|Which insect stains cotton lint?|Cotton stainer|Bean aphid|Locust|Weevil|It feeds on the seeds and leaves a coloured stain.
+Industrial Crops|What is used to plant sugarcane?|Stem cuttings (setts)|Dried seeds (grains)|Roots|Leaves|Each sett should have about three buds.
 Industrial Crops|What is the crop that grows after sugarcane has been cut called?|Ratoon crop|Relay crop|Cover crop|Trap crop|New shoots grow from the old stumps.
 Tree Crops|Why is young cocoa given shade?|To protect it from strong sun|To attract capsids|To stop it from growing|To dry the soil|Plantain and cocoyam are common temporary shade crops.
 Tree Crops|About how many days does cocoa take to ferment?|6 to 7|1|20|30|Fermentation develops the chocolate flavour.
 Tree Crops|Which fungus disease turns cocoa pods black?|Black pod|Swollen shoot|Mosaic|Rust|Remove infected pods and spray with fungicide.
 Tree Crops|Which variety of oil palm has a thin shell and much oil?|Tenera|Dura|Pisifera|Criollo|It is a cross of Dura and Pisifera.
 Tree Crops|What is the dried white flesh of coconut called?|Copra|Coir|Latex|Lint|Coir is the fibre from the husk.
-Tree Crops|Which part of the cashew is sold as the nut?|The true fruit hanging below the apple|The swollen stalk|The root|The leaf bud|The cashew apple is a swollen stalk.
+Tree Crops|Which part of the cashew is sold as the nut?|The true fruit hanging below the apple|The swollen juicy stalk above the seed|The root|The leaf bud|The cashew apple is a swollen stalk.
 Fruit Crops|Which method is commonly used to propagate improved oranges?|Budding|Tubers|Ratooning|Broadcasting|A bud of the sweet orange is joined to a strong rootstock.
-Fruit Crops|What is used to plant pineapple?|Suckers, slips or crowns|Seeds only|Stem tubers|Vine cuttings|They give fruits that are the same as the parent plant.
+Fruit Crops|What is used to plant pineapple?|Suckers, slips or crowns|Dried seeds or leaves only|Stem tubers|Vine cuttings|They give fruits that are the same as the parent plant.
 Fruit Crops|What is used to plant plantain?|Suckers|Seeds|Leaves|Bulbs|Sword suckers are best.
-Fruit Crops|Which chemical is used to make pineapples flower at the same time?|Ethephon or calcium carbide|Table salt|Lime|Paraffin|The fruits can then be harvested together.
+Fruit Crops|Which chemical is used to make pineapples flower at the same time?|Ethephon or calcium carbide|Table salt or washing soda|Lime|Paraffin|The fruits can then be harvested together.
 Fruit Crops|What is an advantage of grafted mango over mango from seed?|It fruits earlier|It has no roots|It grows taller|It never needs water|It is also true to the parent type.
-Vegetables|Why are vegetable seedlings raised in a nursery?|To give young plants special care|To save sunlight|To stop germination|To avoid transplanting|They get shade, water and protection from pests.
+Vegetables|Why are vegetable seedlings raised in a nursery?|To give young plants special care|To save sunlight and water|To stop germination|To avoid transplanting|They get shade, water and protection from pests.
 Vegetables|Reducing water and shade before transplanting seedlings is ______.|hardening off|thinning out|pricking out|earthing up|It prepares them for conditions in the field.
 Vegetables|When is the best time to transplant seedlings?|In the evening or on a cloudy day|At noon on a hot day|During strong wind|In the dry harmattan sun|They lose less water and recover quickly.
 Vegetables|Which vegetable is a bulb?|Onion|Carrot|Cabbage|Tomato|Carrot is a root, cabbage is a leaf vegetable and tomato is a fruit.
-Vegetables|Why are tomatoes staked?|To keep the fruits off the soil|To make them sour|To reduce sunlight|To shorten their life|It reduces rot and makes harvesting easier.
-Vegetables|Carrots should be sown directly because ______.|transplanting makes the roots fork|the seeds are very large|they need no water|they do not germinate|The soil should be loose and free from stones.
+Vegetables|Why are tomatoes staked?|To keep the fruits off the soil|To make the fruits sour and hard|To reduce sunlight|To shorten their life|It reduces rot and makes harvesting easier.
+Vegetables|Carrots should be sown directly because ______.|transplanting makes the roots fork|the seeds are too large for a nursery bed|they need no water|they do not germinate|The soil should be loose and free from stones.
 Vegetables|Planting one crop before another is harvested on the same land is ______ cropping.|relay|sole|mono|phased only|It uses the season fully.
 Pests, Diseases & Weeds|Which is a chemical used to kill insects?|Insecticide|Herbicide|Fungicide|Nematicide|Herbicides kill weeds and fungicides kill fungi.
 Pests, Diseases & Weeds|What should a farmer do after spraying chemicals?|Bath and wash the clothes|Eat at once|Rinse the sprayer in a stream|Reuse the containers for water|Empty containers should be punctured and disposed of safely.
@@ -178,5 +178,5 @@ Ornamentals & Landscaping|Cutting plants into special shapes such as birds is __
 Ornamentals & Landscaping|Which landscape design principle means equal weight on both sides?|Balance|Rhythm|Scale|Contrast|Formal balance has matching halves.
 Harvesting & Marketing|How dry should maize be for safe storage?|About 13% moisture|About 30% moisture|About 50% moisture|0% moisture|Wet grain goes mouldy.
 Harvesting & Marketing|Sorting produce by size and quality is called ______.|grading|ginning|staking|curing|Graded produce sells at a better price.
-Harvesting & Marketing|Which is a cause of post-harvest losses?|Poor storage and transport|Good packaging|Quick sale|Proper drying|Pests, bruising and lack of processing are others.
+Harvesting & Marketing|Which is a cause of post-harvest losses?|Poor storage and transport|Good packaging and cold storage|Quick sale|Proper drying|Pests, bruising and lack of processing are others.
 Harvesting & Marketing|A farmer spends GH₵2,000 and sells vegetables for GH₵3,200. What is the profit?|GH₵1,200|GH₵5,200|GH₵1,600|GH₵800|3,200 − 2,000.

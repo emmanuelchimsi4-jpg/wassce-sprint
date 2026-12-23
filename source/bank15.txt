@@ -2,10 +2,10 @@
 Direct Current Circuits|Which material is a good conductor of electricity?|Copper|Rubber|Glass|Mica|Copper has many free electrons. The others are insulators.
 Direct Current Circuits|What is the unit of electric charge?|Coulomb|Ampere|Volt|Joule|One ampere is one coulomb per second.
 Direct Current Circuits|A 24 V supply is connected across a 6 Ω resistor. What is the current?|4 A|144 A|18 A|0.25 A|I = V ÷ R = 24 ÷ 6 = 4 A.
-Direct Current Circuits|Which law says that the sum of currents entering a junction equals the sum leaving it?|Kirchhoff’s first law|Ohm’s law|Lenz’s law|Faraday’s law|His second law is about the voltages round a closed loop.
+Direct Current Circuits|Which law says that the sum of currents entering a junction equals the sum leaving it?|Kirchhoff’s first law|Ohm’s law of resistance|Lenz’s law|Faraday’s law|His second law is about the voltages round a closed loop.
 Direct Current Circuits|What does the colour red stand for in the resistor colour code?|2|1|3|5|The order starts black 0, brown 1, red 2, orange 3, yellow 4.
 Direct Current Circuits|A resistor has bands brown, black, red. What is its value?|1,000 Ω|100 Ω|120 Ω|10,000 Ω|1, 0, then two zeros: 1,000 Ω.
-Direct Current Circuits|Which three factors, with the material, decide the resistance of a wire?|Length, cross-sectional area and temperature|Colour, weight and price|Voltage, shape and colour|Smell, length and hardness|R = ρL ÷ A, and resistance of metals rises with temperature.
+Direct Current Circuits|Which three factors, with the material, decide the resistance of a wire?|Length, cross-sectional area and temperature|Colour, weight and price of the wire coil|Voltage, shape and colour|Smell, length and hardness|R = ρL ÷ A, and resistance of metals rises with temperature.
 Direct Current Circuits|A 2 kW heater runs for 5 hours. How much energy does it use?|10 kWh|2.5 kWh|7 kWh|0.4 kWh|Energy = power × time = 2 × 5.
 Direct Current Circuits|Energy costs GH₵1.50 a unit. What does a 100 W lamp cost for 20 hours?|GH₵3|GH₵30|GH₵2|GH₵1.50|0.1 kW × 20 h = 2 kWh, and 2 × 1.50 = GH₵3.
 Magnetism & Capacitors|Which material is used for the core of an electromagnet?|Soft iron|Hard steel|Copper|Wood|Soft iron loses its magnetism quickly when the current stops.
@@ -15,7 +15,7 @@ Magnetism & Capacitors|Two capacitors of 4 µF and 6 µF are connected in parall
 Magnetism & Capacitors|Two capacitors of 6 µF and 3 µF are connected in series. What is the total?|2 µF|9 µF|18 µF|4.5 µF|(6 × 3) ÷ (6 + 3) = 2 µF.
 Magnetism & Capacitors|What is the unit of inductance?|Henry|Farad|Weber|Tesla|The weber is for magnetic flux and the tesla is for flux density.
 Measuring Instruments|How is a galvanometer changed to an ammeter?|By adding a low resistance in parallel|By adding a high resistance in series|By removing its coil|By adding a capacitor|The low resistance is called a shunt.
-Measuring Instruments|How is a galvanometer changed to a voltmeter?|By adding a high resistance in series|By adding a shunt|By connecting a fuse|By heating it|The high resistance is called a multiplier.
+Measuring Instruments|How is a galvanometer changed to a voltmeter?|By adding a high resistance in series|By adding a low resistance in parallel|By connecting a fuse|By heating it|The high resistance is called a multiplier.
 Measuring Instruments|Which meter can measure both a.c. and d.c. without a rectifier?|Moving-iron meter|Moving-coil meter|Megger|Hydrometer|The moving-coil meter works only with d.c. unless a rectifier is added.
 Measuring Instruments|Which instrument measures insulation resistance?|Megger|Ammeter|Wattmeter|Tachometer|It tests with a high voltage, such as 500 V.
 Measuring Instruments|Which instrument measures electrical power directly?|Wattmeter|Voltmeter|Ohmmeter|Galvanometer|It has a current coil and a voltage coil.
@@ -35,28 +35,28 @@ Electrical Machines|Which part of a d.c. generator changes the a.c. in the armat
 Electrical Machines|What are motor brushes usually made of?|Carbon|Rubber|Aluminium|Mica|Carbon conducts and is soft, so it does not wear the commutator quickly.
 Electrical Machines|Which d.c. motor has a high starting torque and is used for cranes?|Series motor|Shunt motor|Separately excited generator|Synchronous motor|A series motor must never be run without a load.
 Electrical Machines|Why is a star-delta starter used for a large three-phase motor?|To reduce the starting current|To increase the noise|To change its colour|To stop it from rusting|The windings start in star and change to delta when the motor speeds up.
-Electrical Machines|What helps a single-phase induction motor to start?|A starting winding, often with a capacitor|A commutator|A battery|A permanent magnet only|A single winding cannot make a rotating field by itself.
+Electrical Machines|What helps a single-phase induction motor to start?|A starting winding, often with a capacitor|A commutator with two carbon brushes|A battery|A permanent magnet only|A single winding cannot make a rotating field by itself.
 Power Supply|Which cell can be recharged?|Lead-acid cell|Zinc-carbon dry cell|Simple cell|Leclanché cell|It is a secondary cell.
 Power Supply|Four 1.5 V cells are connected in series. What is the total e.m.f.?|6 V|1.5 V|4 V|0.375 V|In series, the e.m.f.s are added.
 Power Supply|Which device changes a.c. to d.c.?|Rectifier|Inverter|Transformer|Alternator|An inverter changes d.c. to a.c.
 Power Supply|How many diodes does a bridge rectifier have?|4|1|2|6|Two diodes conduct in each half cycle.
 Power Supply|Which component smooths the output of a rectifier?|Capacitor|Fuse|Switch|Lamp|It charges at the peaks and discharges between them.
 Power Supply|What turns the turbines at the Akosombo generating station?|Falling water|Steam from coal|Wind|Diesel engines|It is a hydroelectric station.
-Wiring & Safety|What is the colour of the earth wire under the modern colour code?|Green and yellow|Brown|Blue|Red|Live is brown and neutral is blue.
+Wiring & Safety|What is the colour of the earth wire under the modern colour code?|Green and yellow|Brown and blue|Blue|Red|Live is brown and neutral is blue.
 Wiring & Safety|In which conductor is a single-pole switch connected?|Live|Neutral|Earth|Any of them|The appliance is then dead when the switch is off.
-Wiring & Safety|Why are the metal parts of appliances earthed?|To prevent electric shock if there is a fault|To save energy|To make them heavier|To increase the voltage|The fault current goes to earth and blows the fuse.
-Wiring & Safety|Which protective device can be reset after it trips?|Miniature circuit breaker|Cartridge fuse|Rewirable fuse|Resistor|A fuse must be replaced.
+Wiring & Safety|Why are the metal parts of appliances earthed?|To prevent electric shock if there is a fault|To save energy when the appliance is switched off|To make them heavier|To increase the voltage|The fault current goes to earth and blows the fuse.
+Wiring & Safety|Which protective device can be reset after it trips?|Miniature circuit breaker|Glass cartridge fuse|Rewirable fuse|Resistor|A fuse must be replaced.
 Wiring & Safety|Which circuit allows a lamp to be controlled from two places on a staircase?|Two-way switching|One-way switching|Ring circuit|Series circuit|It uses two two-way switches.
 Wiring & Safety|Which test makes sure that a conductor is not broken?|Continuity test|Insulation resistance test|Polarity test|Hydrometer test|A polarity test checks that switches are in the live conductor.
 Wiring & Safety|What should be done first if someone is being shocked?|Switch off the supply|Pull the person with bare hands|Pour water|Run away|You would also be shocked if you touched the person.
-Wiring & Safety|Which current-operated device trips when current leaks to earth?|Residual current device (RCD)|Cartridge fuse|Transformer|Choke|It is also called an earth leakage circuit breaker.
+Wiring & Safety|Which current-operated device trips when current leaks to earth?|Residual current device (RCD)|Glass cartridge fuse (5 A)|Transformer|Choke|It is also called an earth leakage circuit breaker.
 Semiconductors & Logic|Which part of a transistor controls the current between the other two?|Base|Emitter|Collector|Anode|A small base current controls a large collector current.
 Semiconductors & Logic|Which diode gives out light?|LED|Zener diode|Varactor|Tunnel diode|LED means light emitting diode.
 Semiconductors & Logic|Which gate gives 1 only when all its inputs are 1?|AND|OR|NOT|NOR|An OR gate gives 1 when any input is 1.
 Semiconductors & Logic|What is 1101 in base ten?|13|11|14|12|8 + 4 + 0 + 1 = 13.
 Communication|In AM, which part of the carrier wave is changed by the signal?|Amplitude|Frequency|Speed|Colour|In FM, the frequency is changed.
 Communication|Which is an advantage of FM over AM?|Less noise|Longer range|Smaller bandwidth|It needs no aerial|Most electrical noise affects the amplitude of a wave.
-Communication|What does an amplifier do?|Increases the strength of a signal|Changes a.c. to d.c.|Stores charge|Measures frequency|The extra energy comes from the power supply.
+Communication|What does an amplifier do?|Increases the strength of a signal|Changes a.c. to d.c. for a radio|Stores charge|Measures frequency|The extra energy comes from the power supply.
 #electron
 Circuit Analysis|What is the unit of electrical resistance?|Ohm|Volt|Watt|Farad|It is named after Georg Ohm.
 Circuit Analysis|A resistor has bands yellow, violet, brown. What is its value?|470 Ω|47 Ω|4,700 Ω|740 Ω|Yellow 4, violet 7, brown one zero: 470 Ω.
@@ -69,7 +69,7 @@ Circuit Analysis|Which capacitor must be connected with the correct polarity?|El
 Electron Emission & Instruments|The release of electrons from a heated metal is ______ emission.|thermionic|photoelectric|secondary|field|It is used in the cathode ray tube.
 Electron Emission & Instruments|The release of electrons when light falls on a metal is ______ emission.|photoelectric|thermionic|field|secondary|It is used in photocells.
 Electron Emission & Instruments|Which instrument shows the shape of a waveform on a screen?|Oscilloscope|Ammeter|Ohmmeter|Megger|It can also measure voltage, time and frequency.
-Electron Emission & Instruments|A multimeter can measure ______.|current, voltage and resistance|speed, weight and time|heat, light and sound|pressure only|Set the correct range before you connect it.
+Electron Emission & Instruments|A multimeter can measure ______.|current, voltage and resistance|speed, weight and temperature|heat, light and sound|pressure only|Set the correct range before you connect it.
 Electron Emission & Instruments|How should an ohmmeter be used?|With the power switched off|With the supply on|In series with the mains|Across a live battery|An outside voltage gives a wrong reading and can damage the meter.
 Semiconductors & Diodes|Which of these is a semiconductor material?|Germanium|Copper|Plastic|Aluminium|Silicon and germanium are the most common.
 Semiconductors & Diodes|Adding a small amount of impurity to a pure semiconductor is ______.|doping|etching|soldering|biasing|It increases the conductivity.
@@ -82,9 +82,9 @@ Transistors & Other Devices|How many terminals does a bipolar transistor have?|3
 Transistors & Other Devices|Which region of a transistor is thin and lightly doped?|Base|Collector|Emitter|Gate|Most of the carriers pass through it to the collector.
 Transistors & Other Devices|A transistor has a collector current of 5 mA and a base current of 0.05 mA. Find the current gain.|100|10|0.01|5.05|β = Ic ÷ Ib = 5 ÷ 0.05.
 Transistors & Other Devices|What are the terminals of a field effect transistor called?|Gate, source and drain|Emitter, base and collector|Anode, cathode and gate|Input, output and earth|The gate voltage controls the current.
-Transistors & Other Devices|Which device is a controlled rectifier with a gate?|Thyristor (SCR)|LED|Thermistor|Capacitor|Once it is switched on, it stays on until the current falls very low.
+Transistors & Other Devices|Which device is a controlled rectifier with a gate?|Thyristor (SCR)|Light emitting diode|Thermistor|Capacitor|Once it is switched on, it stays on until the current falls very low.
 Transistors & Other Devices|The resistance of an NTC thermistor ______ when it gets hot.|falls|rises|stays the same|becomes infinite|It is used to sense temperature.
-Transistors & Other Devices|Many components made on one small chip form ______.|an integrated circuit|a transformer|a relay|a loudspeaker|Integrated circuits are small, cheap and reliable.
+Transistors & Other Devices|Many components made on one small chip form ______.|an integrated circuit|a step-up transformer|a relay|a loudspeaker|Integrated circuits are small, cheap and reliable.
 Amplifiers|Which transistor circuit is most used for voltage amplification?|Common emitter|Common base|Common collector|Common source only|It gives both current gain and voltage gain.
 Amplifiers|An amplifier has an input of 10 mV and an output of 2 V. What is its voltage gain?|200|20|0.005|2,000|2,000 mV ÷ 10 mV = 200.
 Amplifiers|Which class of amplifier conducts for the whole input cycle?|Class A|Class B|Class C|Class AB|It has low distortion but low efficiency.
@@ -94,8 +94,8 @@ Amplifiers|Which amplifier uses two transistors that each handle half of the cyc
 Power Supply|What is the correct order of the stages in a d.c. power supply?|Transformer, rectifier, filter, regulator|Regulator, filter, rectifier, transformer|Filter, transformer, regulator, rectifier|Rectifier, transformer, regulator, filter|The mains is stepped down first, then changed to d.c. and smoothed.
 Power Supply|The small a.c. left on a d.c. output is called ______.|ripple|bias|gain|noise figure|A larger filter capacitor makes it smaller.
 Power Supply|A half-wave rectifier uses how many diodes?|1|2|4|3|It passes only one half of each cycle.
-Power Supply|What does a voltage regulator do?|Keeps the output voltage steady|Raises the frequency|Stores charge|Changes d.c. to a.c.|The output stays steady when the load or mains changes.
-Oscillators & Multivibrators|What does an oscillator produce?|An a.c. signal without an input signal|A d.c. voltage from light|A sound from heat only|A mechanical force|It needs only a d.c. supply.
+Power Supply|What does a voltage regulator do?|Keeps the output voltage steady|Raises the frequency of the supply|Stores charge|Changes d.c. to a.c.|The output stays steady when the load or mains changes.
+Oscillators & Multivibrators|What does an oscillator produce?|An a.c. signal without an input signal|A d.c. voltage when light falls on it|A sound from heat only|A mechanical force|It needs only a d.c. supply.
 Oscillators & Multivibrators|Which type of feedback does an oscillator need?|Positive|Negative|None|Thermal|The signal fed back must be in phase with the input.
 Oscillators & Multivibrators|Which oscillator uses a tapped inductor?|Hartley|Colpitts|Phase-shift|Crystal|The Colpitts uses two capacitors as the divider.
 Oscillators & Multivibrators|Which multivibrator has no stable state?|Astable|Monostable|Bistable|Flip-flop|It keeps changing state and gives a square wave.
@@ -109,7 +109,7 @@ Digital Basics|What is the output of a NOR gate when both inputs are 0?|1|0|2|10
 Digital Basics|Which memory can be read but not normally written to by the user?|ROM|RAM|Cache|Register|RAM loses its contents when the power is off.
 Communication Systems|Putting a signal onto a high-frequency carrier wave is ______.|modulation|demodulation|rectification|amplification|Demodulation, or detection, gets the signal back at the receiver.
 Communication Systems|Which part of a radio receiver chooses the wanted station?|Tuned circuit|Loudspeaker|Power supply|Volume control|It has an inductor and a variable capacitor.
-Communication Systems|What is the usual intermediate frequency of an AM superheterodyne receiver?|About 455 kHz|50 Hz|10.7 MHz|88 MHz|10.7 MHz is used in FM receivers.
+Communication Systems|What is the usual intermediate frequency of an AM superheterodyne receiver?|About 455 kHz|About 50 Hz|10.7 MHz|88 MHz|10.7 MHz is used in FM receivers.
 Communication Systems|What carries signals through an optical fibre?|Light|Sound|Water|Electrons in copper|Fibres carry much data with little loss.
 Communication Systems|Why are high-frequency carriers needed for radio?|Aerials can be short and signals travel far|They make sound louder|They use no power|They remove the need for a receiver|An aerial for sound frequencies would have to be many kilometres long.
 Transducers & Control|Which device changes sound to an electrical signal?|Microphone|Loudspeaker|Lamp|Relay|A loudspeaker does the opposite.

@@ -99,7 +99,7 @@ Literary Terms|“He passed away” instead of “he died” is an example of __
 Literary Terms|A long speech by one character alone on stage, speaking his or her thoughts, is ______.|a soliloquy|a dialogue|a prologue|a chorus|In a soliloquy the character speaks to himself or herself.
 Literary Terms|A play that ends sadly, often with the death of the main character, is ______.|a tragedy|a comedy|a farce|a fable|A tragedy shows the downfall of the main character.
 Essay Writing|Where does the writer’s address go in a formal letter?|At the top right|At the bottom left|Under the signature|In the first paragraph|The writer’s address and the date come at the top right.
-Essay Writing|Which is NOT allowed in a formal letter?|Slang and short forms|A heading|A signature|The date|A formal letter uses complete and polite English.
+Essay Writing|Which is NOT allowed in a formal letter?|Slang and short forms|The address of the writer|A signature|The date|A formal letter uses complete and polite English.
 Essay Writing|Which ending suits an informal letter to a friend?|Yours sincerely, with your first name|Yours faithfully, with your full name|Your obedient servant|Signed, the Secretary|An informal letter ends in a friendly way, usually with the first name only.
 Essay Writing|In a debate, the main aim of the speaker is to ______.|persuade the audience|tell a funny story|describe a place|report an accident|The speaker argues for or against the motion with strong points.
 Essay Writing|A good paragraph is built around ______.|one main idea|many unrelated ideas|a list of names|a single word|The topic sentence gives the main idea and the other sentences support it.
@@ -109,7 +109,7 @@ Comprehension|Read: “Kojo slammed the door, threw his bag on the floor and ref
 Comprehension|In “Because of the heavy rain, the match was cancelled”, the phrase “Because of the heavy rain” tells us ______.|why the match was cancelled|when the match was played|who cancelled the match|where the match was held|It is an adverbial phrase of reason.
 Comprehension|In “What he said surprised everyone”, the words “What he said” are ______.|a noun clause, subject of “surprised”|an adjectival clause describing “everyone”|an adverbial clause of time|a prepositional phrase|The clause does the work of a noun and is the subject of the verb.
 Comprehension|Read: “The committee turned down the request.” Which word can replace “turned down”?|rejected|accepted|lowered|delayed|To turn down a request is to reject it.
-Summary|What should you do first when answering a summary question?|Read the passage and the question carefully|Copy the first paragraph|Count the lines in the passage|Give your own opinion|You must know what is asked before you look for the points.
+Summary|What should you do first when answering a summary question?|Read the passage and the question carefully|Copy the first paragraph into your answer|Count the lines in the passage|Give your own opinion|You must know what is asked before you look for the points.
 Summary|Copying whole sentences from the passage in a summary answer will ______.|lose you marks|earn extra marks|make it shorter|show good spelling|Examiners want the points in your own words.
 Summary|Which is the best summary of “Kofi sells yams, plantain, cassava and cocoyam”?|Kofi sells foodstuffs|Kofi sells yams|Kofi is a farmer|Kofi likes cassava|One general word replaces the list.
 #techdraw
@@ -146,15 +146,15 @@ Nutrients|Which is the best source of iron?|Liver|Oranges|Sugar|Margarine|Liver 
 Nutrients|Which vitamin helps the body to absorb iron?|Vitamin C|Vitamin D|Vitamin K|Vitamin E|Eating fruit with a meal helps the body to use iron from plant foods.
 Cooking & Preservation|Which method cooks food in water at boiling point?|Boiling|Poaching|Grilling|Roasting|Water boils at 100 °C. Poaching uses water just below that point.
 Cooking & Preservation|Cooking food under or over direct, glowing heat is ______.|grilling|steaming|braising|poaching|Grilling, or broiling, suits tender foods such as fish and chops.
-Cooking & Preservation|Which raising agent gives off carbon dioxide when it is wet and heated?|Baking powder|Cornflour|Salt|Gelatine|It contains an acid and an alkali that react when wet.
+Cooking & Preservation|Which raising agent gives off carbon dioxide when it is wet and heated?|Baking powder|Cornflour paste|Salt|Gelatine|It contains an acid and an alkali that react when wet.
 Cooking & Preservation|Smoking preserves fish partly because it ______.|dries the fish|adds water|adds sugar|cools the fish|Heat removes water, and the smoke also slows down germs.
 Food Commodities|Which part of the egg contains most of the fat?|Yolk|White|Shell|Air space|The yolk has the fat, iron and fat-soluble vitamins.
 Food Commodities|Gari is made from ______.|cassava|maize|yam|millet|Cassava is grated, fermented, pressed and roasted to make gari.
 Food Commodities|Which flour is best for making bread?|Strong wheat flour|Cassava flour|Rice flour|Cornflour|Strong wheat flour has much gluten, which holds the gas and lets bread rise.
-Food Commodities|Tough cuts of meat are best cooked by ______.|slow, moist cooking|quick frying|grilling|toasting|Long, moist cooking softens the tough tissue.
+Food Commodities|Tough cuts of meat are best cooked by ______.|slow, moist cooking|quick, dry frying|grilling|toasting|Long, moist cooking softens the tough tissue.
 Kitchen & Equipment|Which is a labour-saving kitchen device?|Electric blender|Wooden ladle|Clay bowl|Kitchen towel|It does the grinding or mixing with little effort.
 Kitchen & Equipment|How should an electrical appliance be cleaned?|Switch it off and unplug it first|Wash it while it is running|Put all of it in water|Clean it with wet hands|Water and electricity together can cause electric shock.
-Kitchen & Equipment|Which material is best for saucepan handles?|Wood or plastic|Copper|Aluminium|Iron|Wood and plastic do not let heat pass easily, so the handle stays cool.
+Kitchen & Equipment|Which material is best for saucepan handles?|Wood or plastic|Copper or steel|Aluminium|Iron|Wood and plastic do not let heat pass easily, so the handle stays cool.
 Meals & Hygiene|A lunch taken from home to school or work is a ______ meal.|packed|buffet|formal|set|A packed meal should be balanced, easy to carry and easy to eat.
 Meals & Hygiene|Which person needs extra iron and folic acid?|A pregnant woman|An old man|A toddler boy|An office clerk|They help to make blood and support the growing baby.
 Meals & Hygiene|A service where guests help themselves from a table is ______.|buffet|silver service|room service|tray service|Guests walk to the table and choose what they want.
@@ -162,7 +162,7 @@ Beverages & Special Dishes|Which is a local Ghanaian drink made from dried hibis
 Beverages & Special Dishes|Pito is brewed mainly from ______.|guinea corn|cassava|rice|cocoa|Pito is brewed from malted guinea corn (sorghum) or millet.
 Beverages & Special Dishes|Which food is suitable for a person recovering from illness?|Light soup with soft fish|Deep-fried pork|Very spicy fried yam|Rich fruit cake|Food for the sick should be light, nourishing and easy to digest.
 Food Business|Buying food in large amounts at a lower price is ______ buying.|bulk|impulse|credit|retail|Bulk buying saves money if the food can be stored well.
-Food Business|A record that lists ingredients, amounts and method so that a dish is always the same is a ______.|standard recipe|menu card|stock card|receipt|It keeps quality, portions and cost the same each time.
+Food Business|A record that lists ingredients, amounts and method so that a dish is always the same is a ______.|standard recipe|weekly menu card|stock card|receipt|It keeps quality, portions and cost the same each time.
 #geography
 Physical Geography|Which type of rock is formed from layers of deposited material?|Sedimentary|Igneous|Metamorphic|Volcanic|Sand, mud and shells settle in layers and are pressed into rock.
 Physical Geography|What causes the seasons?|Revolution of the tilted earth round the sun|Rotation of the earth on its axis|Movement of the moon|Ocean currents|The tilt of the earth makes different places face the sun more at different times of the year.
@@ -204,7 +204,7 @@ History of Islam|In which year C.E. did the Hijrah take place?|622|610|632|570|T
 History of Islam|Which uncle cared for the Prophet (S.A.W.) after his grandfather died?|Abu Talib|Abu Lahab|Hamza|Abbas|Abu Talib raised him and protected him from the Quraysh.
 History of Islam|Who was the mother of the Prophet (S.A.W.)?|Aminah|Khadijah|Halimah|Fatimah|Halimah was his foster mother.
 Moral Lessons|Which quality does Islam teach a trader to show?|Honesty in weights and measures|Hiding faults in goods|Raising prices in hard times|Swearing false oaths|The Qur’an warns people who cheat in measure.
-Moral Lessons|What does taqwa mean?|Being mindful of Allah|Being wealthy|Travelling|Speaking loudly|Taqwa leads a Muslim to obey Allah and avoid sin.
+Moral Lessons|What does taqwa mean?|Being mindful of Allah|Being wealthy and famous|Travelling|Speaking loudly|Taqwa leads a Muslim to obey Allah and avoid sin.
 Moral Lessons|Which of these is forbidden to Muslims?|Drinking alcohol|Drinking milk|Eating fish|Eating dates|The Qur’an forbids intoxicants.
 Moral Lessons|In Islam, a trust given to someone to keep is called ______.|amanah|ghibah|riba|nifaq|A Muslim must keep and return what is entrusted to him or her.
 Family & Law|What must both the man and the woman give for a Muslim marriage to be valid?|Their consent|A large party|A house|A job|Marriage is a contract, so both sides must agree.
@@ -226,7 +226,7 @@ Animals|Which feed is mainly a source of protein for poultry?|Fish meal|Maize|Ca
 Animals|Which internal parasite lives in the gut of livestock?|Tapeworm|Tick|Louse|Mite|Ticks, lice and mites live on the outside of the body.
 Farm Business|Which is a variable cost on a farm?|Fertiliser|Rent on land|Farm buildings|Loan interest|The amount of fertiliser bought changes with the size of the crop.
 Farm Business|A farm’s profit is found by ______.|subtracting costs from income|adding costs to income|multiplying costs by income|dividing costs by land|Profit = total income − total cost.
-Farm Business|Storing grain in a silo helps the farmer to ______.|sell later at a better price|use more land|plant faster|get rain|Prices often rise some months after harvest.
+Farm Business|Storing grain in a silo helps the farmer to ______.|sell later at a better price|use more land for planting|plant faster|get rain|Prices often rise some months after harvest.
 Farm Basics|Which factor of production includes the soil, rivers and forests?|Land|Labour|Capital|Entrepreneurship|Land covers all natural resources used in farming.
 Farm Basics|Farming that combines crops and animals on one farm is ______.|mixed farming|mixed cropping|monocropping|pastoral farming|The animals give manure and the crops give feed.
 Farm Machinery|Which implement breaks large lumps of soil after ploughing?|Harrow|Planter|Sprayer|Trailer|Harrowing gives a fine, level seedbed.
@@ -261,15 +261,15 @@ People & Marketing|A test of a new product in a small area before full launch is
 People & Marketing|A list of the duties of a job is a job ______.|description|specification|rotation|enlargement|A job specification lists the qualities needed in the worker.
 #history
 African History & Pre-history|Which kingdom lay to the south of Ancient Egypt along the Nile?|Nubia|Mali|Carthage|Benin|Nubia, also called Kush, traded and fought with Egypt.
-African History & Pre-history|Which is a primary source of history?|A letter written at the time|A modern textbook|An encyclopaedia|A history film|A primary source comes from the time being studied.
-African History & Pre-history|The use of iron tools helped early people to ______.|clear forests and farm more land|write books|sail to Europe|stop trading|Iron axes and hoes were stronger than stone tools.
-Early States|Which state was the great southern rival of Asante on the coast?|The Fante states|Songhai|Kanem-Bornu|Mossi|The Fante controlled much of the coastal trade with Europeans.
+African History & Pre-history|Which is a primary source of history?|A letter written at the time|A modern history textbook|An encyclopaedia|A history film|A primary source comes from the time being studied.
+African History & Pre-history|The use of iron tools helped early people to ______.|clear forests and farm more land|write books and keep daily records|sail to Europe|stop trading|Iron axes and hoes were stronger than stone tools.
+Early States|Which state was the great southern rival of Asante on the coast?|The Fante states|The Songhai Empire|Kanem-Bornu|Mossi|The Fante controlled much of the coastal trade with Europeans.
 Early States|Which adviser, a priest, is linked with the Golden Stool?|Okomfo Anokye|Tetteh Quarshie|Askia Muhammad|Sundiata Keita|Tradition says he brought the stool down for Osei Tutu.
 Peopling of Ghana|Which state is regarded as one of the Mole-Dagbani states?|Mamprugu|Denkyira|Akwamu|Anlo|Others include Dagbon and Nanumba.
 Peopling of Ghana|The Ga people live mainly around ______.|Accra|Kumasi|Tamale|Wa|The Ga live on the Accra plains along the coast.
 Contact with Europe|The trade that linked Europe, Africa and the Americas is called the ______ trade.|triangular|Trans-Saharan|silent|legitimate|Goods, enslaved Africans and raw materials moved along its three sides.
 Contact with Europe|Which castle was the seat of British administration on the Gold Coast before Accra?|Cape Coast Castle|Elmina Castle|Fort St Anthony|Christiansborg Castle|The capital was moved from Cape Coast to Accra in 1877.
-Contact with Europe|Which country sold its Gold Coast forts to Britain in 1872?|The Netherlands|Portugal|Sweden|France|The Dutch transfer included Elmina, which Asante claimed.
+Contact with Europe|Which country sold its Gold Coast forts to Britain in 1872?|The Netherlands|The Portuguese kingdom|Sweden|France|The Dutch transfer included Elmina, which Asante claimed.
 Colonial Ghana|Which crop became the main export of the Gold Coast in the early 1900s?|Cocoa|Cotton|Rubber|Groundnut|By 1911 the Gold Coast was the world’s leading cocoa producer.
 Colonial Ghana|Soldiers from the Gold Coast fought in which country during the Second World War?|Burma|Brazil|Canada|Japan|Many served in the Burma campaign against Japanese forces.
 Road to Independence|Which party did Kwame Nkrumah form in June 1949?|Convention People’s Party|National Liberation Movement|Progress Party|United Party|He left the UGCC and formed the CPP.
@@ -278,12 +278,12 @@ Road to Independence|Ghana became a republic on ______.|1 July 1960|6 March 1957
 Post-Independence Ghana|Who was Prime Minister in the Second Republic?|K. A. Busia|Hilla Limann|J. A. Ankrah|F. W. K. Akuffo|His Progress Party won the 1969 election.
 Ghana in the World|In which year was ECOWAS formed?|1975|1957|1963|1983|It was formed by the Treaty of Lagos.
 #living
-Home & Family|What does motivation do in home management?|Encourages members to work towards goals|Increases the rent|Reduces family size|Replaces planning|Motivated members help to carry out the family plan willingly.
+Home & Family|What does motivation do in home management?|Encourages members to work towards goals|Increases the rent that members have to pay|Reduces family size|Replaces planning|Motivated members help to carry out the family plan willingly.
 Home & Family|Which of these is a community resource?|Public library|Family car|Personal skill|Mother’s salary|Community resources are shared by everyone in the area.
-Housing & Safety|Which should be used on an electrical fire after switching off the power?|Dry powder extinguisher|Bucket of water|Wet towel|Petrol|Water conducts electricity and can cause shock.
-Housing & Safety|What is the best way to deal with kitchen waste?|Put it in a covered bin and empty it daily|Leave it in an open basket|Throw it in the gutter|Keep it under the bed|Covering waste keeps away flies, rats and bad smells.
+Housing & Safety|Which should be used on an electrical fire after switching off the power?|Dry powder extinguisher|A bucket of cold water|Wet towel|Petrol|Water conducts electricity and can cause shock.
+Housing & Safety|What is the best way to deal with kitchen waste?|Put it in a covered bin and empty it daily|Leave it in an open basket near the door|Throw it in the gutter|Keep it under the bed|Covering waste keeps away flies, rats and bad smells.
 Child & Consumer|Which vaccine is given to babies at birth to protect against tuberculosis?|BCG|Measles vaccine|Tetanus toxoid|Yellow fever vaccine|BCG is given soon after birth in Ghana.
-Child & Consumer|A young child who cries when the mother leaves is showing ______.|separation anxiety|jealousy|greed|stealing|This is a normal stage in a baby’s growth.
+Child & Consumer|A young child who cries when the mother leaves is showing ______.|separation anxiety|sibling jealousy|greed|stealing|This is a normal stage in a baby’s growth.
 Child & Consumer|What should a consumer always ask for after paying?|A receipt|A loan|A gift|A catalogue|A receipt is proof of purchase if there is a complaint.
 Family Relationships|A family made up of parents and their children only is ______.|nuclear|extended|single-parent|polygamous|An extended family includes grandparents, uncles, aunts and cousins.
 Family Relationships|When the last child leaves home, the family enters the ______ stage.|contracting|beginning|expanding|courtship|The family becomes smaller as children leave.

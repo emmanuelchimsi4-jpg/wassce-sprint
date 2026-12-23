@@ -4,7 +4,7 @@ Vocation & Artists|What does a portraitist mainly draw or paint?|People|Building
 Vocation & Artists|Which Ghanaian artist is known for the sculptures and murals that promoted Ghanaian culture and for the book “Ghana’s Heritage of Culture”?|Kofi Antubam|Picasso|Yaa Asantewaa|Ephraim Amu|He also worked on state regalia after independence.
 Vocation & Artists|Which is an economic importance of picture making?|It gives jobs and income|It stops rain|It reduces population|It increases imports|Artists sell paintings, signs, illustrations and murals.
 Design & Composition|The arrangement of parts in a picture to form a pleasing whole is ______.|composition|collage|texture|priming|A good composition has unity, balance and a point of interest.
-Design & Composition|The part of a picture that attracts the eye first is the ______.|centre of interest|background|margin|horizon|It is also called the focal point.
+Design & Composition|The part of a picture that attracts the eye first is the ______.|centre of interest|empty background|margin|horizon|It is also called the focal point.
 Design & Composition|Which principle makes all parts of a picture look as if they belong together?|Unity|Contrast|Scale|Tension|Repeated colours and shapes help to give unity.
 Design & Composition|The empty area around objects in a picture is called ______ space.|negative|positive|actual|deep|The objects themselves are the positive space.
 Design & Composition|A picture of fruits and pots arranged on a table is ______.|a still life|a landscape|a seascape|a portrait|The objects do not move.
@@ -13,9 +13,9 @@ Drawing & Perspective|Which pencil gives the darkest and softest line?|6B|2H|HB|
 Drawing & Perspective|The point where parallel lines seem to meet is the ______ point.|vanishing|focal|plotting|starting|It lies on the horizon line.
 Drawing & Perspective|The horizon line is always at the ______ of the viewer.|eye level|feet|left side|back|If you sit down, the horizon line drops too.
 Drawing & Perspective|How do distant objects look in aerial perspective?|Paler and less clear|Darker and sharper|Bigger|Upside down|Air and dust make distant things look faint and bluish.
-Drawing & Perspective|Drawing part of an object shorter because it points towards the viewer is ______.|foreshortening|hatching|cropping|tracing|An arm pointing at you looks short.
-Drawing & Perspective|Shading with sets of lines that cross each other is ______.|cross-hatching|stippling|smudging|glazing|Stippling uses dots.
-Drawing & Perspective|A picture made to explain a story or text is ______.|an illustration|a monument|a relief|a mould|It is used in books, posters and newspapers.
+Drawing & Perspective|Drawing part of an object shorter because it points towards the viewer is ______.|foreshortening|cross-hatching|cropping|tracing|An arm pointing at you looks short.
+Drawing & Perspective|Shading with sets of lines that cross each other is ______.|cross-hatching|dot stippling|smudging|glazing|Stippling uses dots.
+Drawing & Perspective|A picture made to explain a story or text is ______.|an illustration|a public monument|a relief|a mould|It is used in books, posters and newspapers.
 Drawing & Perspective|What keeps charcoal and pastel drawings from smudging?|Fixative|Turpentine|Gesso|Linseed oil|It is sprayed lightly on the finished work.
 Colour|Which are the three primary colours of paint?|Red, yellow and blue|Green, orange and violet|Black, white and grey|Red, green and brown|They cannot be made by mixing other paints.
 Colour|What colour is made by mixing blue and yellow?|Green|Orange|Violet|Brown|Red and yellow give orange, and red and blue give violet.
@@ -23,19 +23,19 @@ Colour|Colours opposite each other on the colour wheel are ______.|complementary
 Colour|Adding white to a colour gives ______.|a tint|a shade|a tone|a hue|Adding black gives a shade.
 Colour|A picture made with tints and shades of one colour is ______.|monochromatic|polychromatic|complementary|triadic|“Mono” means one.
 Colour|Which colours are warm?|Red, orange and yellow|Blue, green and violet|Black and white|Grey and blue|Warm colours seem to come forward and cool colours seem to go back.
-Colour|What does gold or yellow usually stand for in Ghanaian culture?|Wealth and royalty|Danger|Mourning|Poverty|Red and black are used for grief and mourning.
+Colour|What does gold or yellow usually stand for in Ghanaian culture?|Wealth and royalty|Danger and mourning|Mourning|Poverty|Red and black are used for grief and mourning.
 Painting|Which paint is mixed with linseed oil and dries slowly?|Oil paint|Poster colour|Acrylic|Watercolour|Its slow drying gives time to blend colours.
 Painting|Which paint is water-based but waterproof when dry?|Acrylic|Watercolour|Poster colour|Pastel|Wash the brushes before the paint dries.
-Painting|What is used to clean brushes after oil painting?|Turpentine or white spirit|Cold water only|Glue|Fixative|Wash with soap and water afterwards.
+Painting|What is used to clean brushes after oil painting?|Turpentine or white spirit|Cold water and salt|Glue|Fixative|Wash with soap and water afterwards.
 Painting|Which paint uses egg yolk as a binder?|Tempera|Oil|Enamel|Emulsion|It dries quickly.
 Painting|Applying thick paint so that it stands out from the surface is ______.|impasto|wash|scumble|sfumato|It is often put on with a palette knife.
 Painting|A thin, transparent layer of watercolour spread over paper is ______.|a wash|an impasto|a glaze firing|a primer|The white of the paper shines through.
-Painting|Why is a canvas primed before oil painting?|To seal it so the oil does not sink in|To make it smell good|To make it shorter|To colour the frame|It also protects the cloth from rotting.
+Painting|Why is a canvas primed before oil painting?|To seal it so the oil does not sink in|To make it smell good while you are painting|To make it shorter|To colour the frame|It also protects the cloth from rotting.
 Printmaking|In relief printing, which part of the block prints?|The raised part|The cut-away part|The back|The edge only|Lino and wood block prints are examples.
 Printmaking|Which type of print holds ink in lines cut below the surface?|Intaglio|Relief|Stencil|Lithography|Etching and engraving are examples.
 Printmaking|Which process pushes ink through a mesh?|Serigraphy|Etching|Woodcut|Marquetry|It is also called silk-screen printing.
 Printmaking|Making pictures by burning marks on wood or leather is ______.|pyrography|serigraphy|photography|calligraphy|A hot metal point is used.
-Printmaking|Why must letters be reversed on a relief block?|The print comes out as a mirror image|To save ink|The ink is thick|The paper is wet|The block faces down on the paper.
+Printmaking|Why must letters be reversed on a relief block?|The print comes out as a mirror image|To save ink on the first few prints|The ink is thick|The paper is wet|The block faces down on the paper.
 Collage, Mosaic & Marquetry|A picture made by pasting paper, cloth and other materials on a surface is ______.|a collage|a fresco|an etching|a mobile|The word comes from the French word for “to glue”.
 Collage, Mosaic & Marquetry|A picture made from small pieces of stone, glass or tile is ______.|a mosaic|a montage|a batik|a frieze|The small pieces are called tesserae.
 Collage, Mosaic & Marquetry|A picture made by fitting thin pieces of coloured wood veneer together is ______.|marquetry|mosaic|appliqué|pyrography|The natural colours of the wood give the design.
@@ -47,39 +47,39 @@ Murals & Body Art|A long, narrow band of decoration on a wall is ______.|a friez
 Murals & Body Art|Which town in northern Ghana is famous for painted houses?|Sirigu|Tema|Elmina|Ho|The women decorate the walls with patterns.
 Murals & Body Art|Which Ghanaian custom of the Krobo uses beads and body decoration for girls?|Dipo|Homowo|Aboakyer|Damba|It marks the passage from girlhood to womanhood.
 Murals & Body Art|Making permanent marks by cutting the skin is ______.|scarification|coiffure|tattooing with ink|costume|Coiffure is the art of hairdressing.
-History of Painting|Where are the earliest paintings found?|In caves and on rocks|On canvas|In books|On glass|Lascaux in France and Altamira in Spain are examples.
-History of Painting|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Van Gogh|Picasso|He was a Renaissance artist.
+History of Painting|Where are the earliest paintings found?|In caves and on rocks|On canvas in museums|In books|On glass|Lascaux in France and Altamira in Spain are examples.
+History of Painting|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo Buonarroti|Van Gogh|Picasso|He was a Renaissance artist.
 History of Painting|Which movement tried to show the effect of light with quick strokes of colour?|Impressionism|Cubism|Surrealism|Gothic art|Claude Monet was a leader.
 History of Painting|Which movement was started by Picasso and Braque?|Cubism|Impressionism|Baroque|Pop art|Objects are broken into geometric shapes. African sculpture influenced it.
 History of Painting|Which movement paints dreams and the unconscious mind?|Surrealism|Realism|Pointillism|Classicism|Salvador Dalí was a surrealist.
-Digital Painting|Which device lets an artist draw on a computer with a pen?|Graphics tablet|Printer|Speaker|Scanner|It senses the position and pressure of the pen.
-Digital Painting|What is the advantage of layers in painting software?|Parts can be changed separately|The file has no size|The screen is brighter|It prints faster|One layer can be edited without spoiling the others.
+Digital Painting|Which device lets an artist draw on a computer with a pen?|Graphics tablet|Laser printer|Speaker|Scanner|It senses the position and pressure of the pen.
+Digital Painting|What is the advantage of layers in painting software?|Parts can be changed separately|The file takes up no space at all|The screen is brighter|It prints faster|One layer can be edited without spoiling the others.
 Digital Painting|Which software is mainly used for painting and editing photos?|Adobe Photoshop|Microsoft Excel|Windows Media Player|Google Chrome|CorelDRAW is mainly for vector drawing.
-Exhibition & Business|What is a portfolio?|A collection of an artist’s best works|A type of brush|A picture frame|A tax form|It shows the artist’s skill to clients and schools.
-Exhibition & Business|An exhibition of works by one artist is ______ exhibition.|a solo (one-man)|a group|a trade|a permanent|A group exhibition shows works by several artists.
+Exhibition & Business|What is a portfolio?|A collection of an artist’s best works|A type of flat brush for oil paint|A picture frame|A tax form|It shows the artist’s skill to clients and schools.
+Exhibition & Business|An exhibition of works by one artist is ______ exhibition.|a solo (one-man)|a group (joint)|a trade|a permanent|A group exhibition shows works by several artists.
 Exhibition & Business|Materials cost GH₵80, labour GH₵100 and overheads GH₵20. What is the price with 25% profit?|GH₵250|GH₵225|GH₵200|GH₵50|Cost is 200, and 200 + 25% of 200 = 250.
 #textiles
-Introduction & Careers|What are textiles?|Fibres, yarns and fabrics and things made from them|Only printed cloth|Only sewn dresses|Paper and card|The word also covers non-woven fabrics.
+Introduction & Careers|What are textiles?|Fibres, yarns and fabrics and things made from them|Only printed cloth that is sold in the market|Only sewn dresses|Paper and card|The word also covers non-woven fabrics.
 Introduction & Careers|Which town is well known for Asante kente weaving?|Bonwire|Pankrono|Ahwiaa|Kurofofrom|Ahwiaa is known for wood carving and Pankrono for pottery.
 Introduction & Careers|Which town is well known for making adinkra cloth?|Ntonso|Agbozume|Bolgatanga|Daboya|Agbozume is known for Ewe kente and Daboya for the northern smock cloth.
-Introduction & Careers|Which is a career in textiles?|Fabric designer|Plumber|Potter|Mason|Others are weaver, dyer, printer and teacher.
-Introduction & Careers|What is the northern smock called in Ghana?|Fugu (batakari)|Kaba|Agbada|Kente|It is sewn from strips of woven cotton.
+Introduction & Careers|Which is a career in textiles?|Fabric designer|Water plumber|Potter|Mason|Others are weaver, dyer, printer and teacher.
+Introduction & Careers|What is the northern smock called in Ghana?|Fugu (batakari)|Kaba and slit|Agbada|Kente|It is sewn from strips of woven cotton.
 Fibres|Which of these is a natural cellulose fibre?|Cotton|Wool|Nylon|Silk|Wool and silk are protein fibres. Nylon is synthetic.
 Fibres|Which fibre comes from the stem of a plant?|Flax|Cotton|Wool|Silk|Linen is made from flax. Such fibres are called bast fibres.
 Fibres|Which fibre is a continuous natural filament?|Silk|Cotton|Wool|Jute|The silkworm makes it as one long thread for its cocoon.
 Fibres|What smell does burning wool give?|Burning hair|Burning paper|Celery|Petrol|Cotton smells like burning paper.
-Fibres|Which fibre is regenerated from wood pulp?|Viscose rayon|Polyester|Nylon|Acrylic|It is man-made from a natural material.
+Fibres|Which fibre is regenerated from wood pulp?|Viscose rayon|Polyester or nylon|Nylon|Acrylic|It is man-made from a natural material.
 Fibres|Removing seeds from cotton is called ______.|ginning|carding|retting|scouring|Retting rots the stem of flax to free the fibres.
 Fibres|Which is a good property of cotton for hot weather?|It absorbs sweat|It does not take in water|It melts easily|It is always shiny|This makes it cool to wear.
 Fibres|Short fibres such as cotton and wool are called ______ fibres.|staple|filament|mineral|metallic|Long, continuous fibres are filaments.
 Yarns|Twisting fibres together to form yarn is ______.|spinning|weaving|knitting|felting|The twist holds the fibres together.
-Yarns|What does carding do?|Opens and straightens fibres|Dyes the yarn|Presses the cloth|Winds the bobbin|It also removes dirt.
+Yarns|What does carding do?|Opens and straightens fibres|Dyes and dries the yarn|Presses the cloth|Winds the bobbin|It also removes dirt.
 Yarns|Two single yarns twisted together make a ______ yarn.|two-ply|single|filament|core|Plying makes the yarn stronger and more even.
 Yarns|The two directions of twist in yarn are ______.|S and Z|A and B|X and Y|U and V|The letters show the slope of the twist.
 Yarns|What is the effect of more twist, up to a point?|The yarn becomes stronger|The yarn becomes weaker|The yarn becomes longer|The colour changes|Too much twist makes it curl and break.
-Yarns|What is the main reason for blending polyester with cotton?|To combine the good qualities of both|To make it heavier|To make it rot|To add seeds|Cotton gives comfort, and polyester gives strength and easy care.
+Yarns|What is the main reason for blending polyester with cotton?|To combine the good qualities of both|To make the cloth heavier and rougher|To make it rot|To add seeds|Cotton gives comfort, and polyester gives strength and easy care.
 Yarns|Which local tool is used for hand spinning?|Spindle|Shuttle|Heddle|Reed|It is a stick with a weight called a whorl.
-Yarns|A yarn with loops, knots or thick places for effect is ______ yarn.|a fancy (novelty)|a plain|a sewing|a single|Bouclé and slub yarns are examples.
+Yarns|A yarn with loops, knots or thick places for effect is ______ yarn.|a fancy (novelty)|a plain (simple)|a sewing|a single|Bouclé and slub yarns are examples.
 Weave Design|Which threads run along the length of a cloth?|Warp|Weft|Selvedge only|Picks|The weft goes across.
 Weave Design|Which is the simplest weave, with one over and one under?|Plain weave|Twill|Satin|Pile|Each weft thread goes over one warp and under the next.
 Weave Design|Which weave shows diagonal lines?|Twill|Plain|Satin|Basket|Denim is a twill.
@@ -89,7 +89,7 @@ Weave Design|What is the smallest number of ends in a regular satin weave?|5|2|3
 Weave Design|Hopsack or basket weave is a variation of which weave?|Plain|Twill|Satin|Pile|Two or more threads are used together.
 Looms & Weaving|Which part of the loom carries the weft through the shed?|Shuttle|Reed|Heddle|Cloth beam|The bobbin or pirn of weft is inside it.
 Looms & Weaving|The opening between raised and lowered warp yarns is ______.|the shed|the selvedge|the reed|the sley|The shuttle passes through it.
-Looms & Weaving|Which part beats the weft into place?|Reed (beater)|Heddle|Treadle|Warp beam|It also spaces the warp yarns.
+Looms & Weaving|Which part beats the weft into place?|Reed (beater)|Heddle (harness)|Treadle|Warp beam|It also spaces the warp yarns.
 Looms & Weaving|What is the correct order of the primary motions of a loom?|Shedding, picking, beating-up|Picking, beating-up, shedding|Beating-up, shedding, picking|Let-off, take-up, picking|Letting off and taking up are secondary motions.
 Looms & Weaving|Passing the warp yarns through the eyes of the heddles is ______.|heddling|reeding|beaming|warping|Passing them through the dents of the reed is reeding.
 Looms & Weaving|Who traditionally weaves kente on the narrow loom?|Men|Children only|Hunters|Fishermen|The strips are then sewn together to make a wide cloth.
@@ -104,24 +104,24 @@ Dyeing|What is used as the resist in batik?|Wax|Salt|Alum|Soap|The cracks in the
 Dyeing|How is wax removed after batik dyeing?|By boiling in hot water|By freezing|By brushing with oil|By sunlight only|The melted wax floats and can be collected.
 Dyeing|Which dye is popular for local tie-dye with hydrosulphite and caustic soda?|Vat dye|Food colour|Poster colour|Acid ink|Wear gloves, because caustic soda burns the skin.
 Dyeing|Which natural dye gives blue?|Indigo|Kola|Camwood|Turmeric|Kola gives brown, camwood red and turmeric yellow.
-Printing|Which tool is used to stamp adinkra symbols?|A carved calabash stamp|A metal roller|A photo screen|A brush only|The dye is made from the bark of the badie tree.
+Printing|Which tool is used to stamp adinkra symbols?|A carved calabash stamp|A smooth metal roller|A photo screen|A brush only|The dye is made from the bark of the badie tree.
 Printing|Which tool pushes paste through the screen?|Squeegee|Shuttle|Spindle|Reed|It is a rubber blade in a handle.
 Printing|Printing that removes colour from dyed cloth is ______ printing.|discharge|direct|resist|transfer|The paste has a bleaching agent.
-Printing|Which printing method is fastest for long lengths of cloth in a factory?|Rotary or roller printing|Block printing|Stencil by hand|Adinkra stamping|The design is on a turning cylinder.
+Printing|Which printing method is fastest for long lengths of cloth in a factory?|Rotary or roller printing|Hand block or lino printing|Stencil by hand|Adinkra stamping|The design is on a turning cylinder.
 Printing|Why is printed cloth steamed or ironed after drying?|To fix the colour|To shorten it|To add wax|To remove the warp|Fixing stops the colour from washing out.
 Finishing & Care|Passing cloth between heavy hot rollers to make it smooth is ______.|calendering|scouring|carding|singeing|It is a mechanical finish.
 Finishing & Care|Treating cotton with caustic soda to make it stronger and shinier is ______.|mercerising|sanforising|bleaching|napping|Sanforising is a finish that controls shrinkage.
 Finishing & Care|Burning off loose fibres from the surface of cloth is ______.|singeing|sizing|milling|tentering|The cloth passes quickly over a flame.
-Finishing & Care|Why should silk be washed gently in cool water?|Heat and rubbing damage it|It needs starch|It has no colour|It is a mineral|Protein fibres are weak when wet and hate strong alkali.
+Finishing & Care|Why should silk be washed gently in cool water?|Heat and rubbing damage it|It needs starch each time|It has no colour|It is a mineral|Protein fibres are weak when wet and hate strong alkali.
 Textile Calculations & Business|A cloth needs 240 warp yarns, each 5 m long. What length of yarn is needed?|1,200 m|245 m|48 m|12,000 m|240 × 5 = 1,200 m.
 Textile Calculations & Business|A fabric has 20 ends per cm and is 90 cm wide. How many warp ends are needed?|1,800|110|4.5|180|20 × 90 = 1,800.
 Textile Calculations & Business|Yarn costs GH₵60 a kg. What is the cost of 2.5 kg?|GH₵150|GH₵24|GH₵62.50|GH₵120|60 × 2.5 = 150.
-Textile Calculations & Business|What should be worn when mixing dyes?|Gloves, apron and nose mask|Sandals only|Woollen gloves|Nothing special|Many dyes and chemicals harm the skin and lungs.
+Textile Calculations & Business|What should be worn when mixing dyes?|Gloves, apron and nose mask|Sandals and short sleeves|Woollen gloves|Nothing special|Many dyes and chemicals harm the skin and lungs.
 #ceramics
-Scope & Pottery in Ghana|What are ceramics?|Things made from clay and hardened by heat|Things carved from wood|Things woven from cane|Things cast in plastic|Pots, tiles, bricks and basins are examples.
+Scope & Pottery in Ghana|What are ceramics?|Things made from clay and hardened by heat|Things carved from wood and then polished|Things woven from cane|Things cast in plastic|Pots, tiles, bricks and basins are examples.
 Scope & Pottery in Ghana|Which town in Ashanti is known for pottery?|Pankrono|Bonwire|Ntonso|Ahwiaa|Vume in the Volta Region is another pottery centre.
 Scope & Pottery in Ghana|Which is an industrial ceramic product?|Sanitary ware|Basket|Leather bag|Smock|Wash basins, toilets, tiles and insulators are examples.
-Scope & Pottery in Ghana|Why does water stay cool in an unglazed earthen pot?|Water seeps out and evaporates|The clay makes ice|The pot is black|Air cannot enter|Evaporation takes heat from the water.
+Scope & Pottery in Ghana|Why does water stay cool in an unglazed earthen pot?|Water seeps out and evaporates|The clay turns the water into ice|The pot is black|Air cannot enter|Evaporation takes heat from the water.
 Scope & Pottery in Ghana|Which is a career in ceramics?|Potter|Weaver|Tanner|Printer|Others are brick maker, tile designer and ceramic teacher.
 Clay & Raw Materials|What rock mineral does clay mainly come from?|Feldspar|Limestone|Coal|Salt|Feldspar in granite breaks down slowly by weathering.
 Clay & Raw Materials|Clay found at the place where it was formed is ______ clay.|primary|secondary|ball|alluvial|Kaolin is a primary clay. It is pure and white but not very plastic.
@@ -131,47 +131,47 @@ Clay & Raw Materials|What is another name for kaolin?|China clay|Fireclay|Ball c
 Clay & Raw Materials|What is grog?|Crushed fired clay|Liquid clay|A kind of glaze|A wooden tool|It reduces shrinkage and cracking and helps thick work to dry.
 Clay & Raw Materials|A clay bar is 10 cm long when wet and 9 cm when dry. What is the percentage shrinkage?|10%|1%|9%|90%|(10 − 9) ÷ 10 × 100 = 10%.
 Clay & Raw Materials|Liquid clay is called ______.|slip|grog|glaze|frit|It is used for casting, joining and decorating.
-Clay & Raw Materials|Why is clay wedged or kneaded?|To remove air and make it even|To dry it|To colour it|To fire it|Air pockets spoil throwing and can cause faults.
+Clay & Raw Materials|Why is clay wedged or kneaded?|To remove air and make it even|To dry it and make it crack|To colour it|To fire it|Air pockets spoil throwing and can cause faults.
 Tools & Equipment|Which tool cuts a pot from the wheel or slices clay?|Cutting wire|Callipers|Sponge|Rolling pin|It is a thin wire with a handle at each end.
 Tools & Equipment|Which machine mixes clay and pushes out air?|Pug mill|Ball mill|Kiln|Jigger|A de-airing pug mill also has a vacuum pump.
-Tools & Equipment|What does a ball mill do?|Grinds glaze materials|Fires pots|Shapes plates|Dries clay|Hard balls turn inside a drum and crush the material.
+Tools & Equipment|What does a ball mill do?|Grinds glaze materials|Fires pots at high heat|Shapes plates|Dries clay|Hard balls turn inside a drum and crush the material.
 Tools & Equipment|Which tool smooths and shapes the curved surface of a pot?|Kidney|Sieve|Banding wheel|Kiln shelf|It is shaped like a kidney and is made of rubber, metal or wood.
-Tools & Equipment|What are pyrometric cones used for?|To show when the kiln reaches the right heat|To support shelves|To stir slip|To cut clay|They bend at a known heat treatment.
+Tools & Equipment|What are pyrometric cones used for?|To show when the kiln reaches the right heat|To support the shelves and hold up the pots|To stir slip|To cut clay|They bend at a known heat treatment.
 Tools & Equipment|What mixes dry clay with water to make slip?|Blunger|Calliper|Throwing wheel|Pyrometer|It is a tank with turning paddles.
 Forming Methods|Making a pot by pressing the thumb into a ball of clay is ______.|pinching|coiling|throwing|casting|It is the simplest hand method.
 Forming Methods|Building a pot from long rolls of clay is ______.|coiling|slab work|jiggering|extruding|The rolls are joined and smoothed.
-Forming Methods|Which method is best for making a box shape?|Slab building|Throwing|Pinching|Jolleying|Flat sheets are cut and joined.
+Forming Methods|Which method is best for making a box shape?|Slab building|Throwing on a wheel|Pinching|Jolleying|Flat sheets are cut and joined.
 Forming Methods|Placing clay at the exact middle of the wheel is ______.|centring|opening|collaring|turning|A pot that is not centred will wobble.
-Forming Methods|What is turning (trimming)?|Cutting extra clay from a leather-hard pot|Mixing clay|Firing a pot|Pouring slip|It is used to shape the foot ring.
-Forming Methods|What are slip casting moulds made of?|Plaster of Paris|Steel|Glass|Rubber|The plaster absorbs water from the slip, so a wall of clay forms.
-Forming Methods|How should two leather-hard clay parts be joined?|Score both, apply slip and press|Use nails|Press them dry|Use paper glue|Scoring makes the surfaces grip.
+Forming Methods|What is turning (trimming)?|Cutting extra clay from a leather-hard pot|Mixing dry clay with water in a large tank|Firing a pot|Pouring slip|It is used to shape the foot ring.
+Forming Methods|What are slip casting moulds made of?|Plaster of Paris|Stainless steel|Glass|Rubber|The plaster absorbs water from the slip, so a wall of clay forms.
+Forming Methods|How should two leather-hard clay parts be joined?|Score both, apply slip and press|Press them dry and use nails|Press them dry|Use paper glue|Scoring makes the surfaces grip.
 Forming Methods|Pushing clay through a shaped opening is ______.|extrusion|casting|carving|sprigging|Pipes and hollow bricks are made this way.
 Decoration|Scratching through a layer of coloured slip to show the clay below is ______.|sgraffito|sprigging|inlay|burnishing|The word is Italian for “scratched”.
-Decoration|Squeezing slip from a bulb to draw raised lines is ______.|slip trailing|stamping|incising|marbling|It is like icing a cake.
+Decoration|Squeezing slip from a bulb to draw raised lines is ______.|slip trailing|stamping or incising|incising|marbling|It is like icing a cake.
 Decoration|Adding small moulded clay shapes to a pot is ______.|sprigging|sgraffito|piercing|combing|Slip is used to stick them on.
 Decoration|Rubbing leather-hard clay with a smooth stone to make it shine is ______.|burnishing|embossing|glazing|spraying|It also makes the pot less porous.
 Decoration|Filling cut lines with clay of another colour is ______.|inlaying|slip trailing|dipping|sprigging|The surface is scraped level afterwards.
 Decoration|Cutting lines into the surface of clay is ______.|incising|embossing|sprigging|spraying|A pointed tool is used.
 Drying & Firing|At which stage is clay stiff but still damp enough to carve and join?|Leather-hard|Bone-dry|Slip|Bisque|Clay that has lost all its free water is bone-dry.
-Drying & Firing|Why should pots dry slowly?|To prevent warping and cracking|To make them heavier|To add colour|To kill insects|Thin and thick parts should shrink together.
-Drying & Firing|The first firing, without glaze, is ______ firing.|bisque (biscuit)|glost|raku|salt|It makes the pot hard but porous, ready for glaze.
+Drying & Firing|Why should pots dry slowly?|To prevent warping and cracking|To make them heavier and darker|To add colour|To kill insects|Thin and thick parts should shrink together.
+Drying & Firing|The first firing, without glaze, is ______ firing.|bisque (biscuit)|glost (glaze)|raku|salt|It makes the pot hard but porous, ready for glaze.
 Drying & Firing|The firing that melts the glaze is ______ firing.|glost|bisque|open|smoke|Glazed pots must not touch each other.
-Drying & Firing|Why may a pot burst in the early part of firing?|Water in the clay turns to steam|It has too much glaze|The kiln is cold|The clay is too old|Heat slowly at first and make sure the pots are dry.
+Drying & Firing|Why may a pot burst in the early part of firing?|Water in the clay turns to steam|It has too much glaze on the outside|The kiln is cold|The clay is too old|Heat slowly at first and make sure the pots are dry.
 Drying & Firing|Which firing method is traditional in Ghanaian villages?|Open firing|Electric kiln|Tunnel kiln|Gas kiln|Pots are covered with wood, grass or dung and burnt in the open.
 Drying & Firing|What is an advantage of a kiln over open firing?|Heat can be controlled|It needs no fuel|It is smaller than a pot|It needs no skill|It reaches higher temperatures and fewer pots break.
 Drying & Firing|Which ware is fired highest and is non-porous and translucent?|Porcelain|Earthenware|Terracotta|Raku|It is fired at about 1,300 °C or more.
-Glazes|What is glaze?|A thin layer of glass on the pot|Wet clay|Oil paint|Wax polish|It makes the pot smooth, watertight and easy to clean.
+Glazes|What is glaze?|A thin layer of glass on the pot|Wet clay that is used as glue|Oil paint|Wax polish|It makes the pot smooth, watertight and easy to clean.
 Glazes|Which material is the glass former in a glaze?|Silica|Alumina|Iron oxide|Water|A flux lowers its melting point and alumina stops it from running.
 Glazes|Which oxide gives a blue glaze?|Cobalt oxide|Iron oxide|Tin oxide|Manganese dioxide|Iron gives browns, copper gives green and tin gives white.
 Glazes|Which is a method of applying glaze?|Dipping|Wedging|Coiling|Turning|Pouring, brushing and spraying are others.
 Glazes|Fine cracks in a glaze are called ______.|crazing|crawling|bloating|warping|The glaze shrinks more than the clay body on cooling.
 Glazes|A glaze that pulls away and leaves bare patches shows ______.|crawling|crazing|blistering|pinholing|Dust or oil on the bisque is a common cause.
-Studio Safety & Environment|Why should dry clay dust not be breathed in?|Silica dust damages the lungs|It makes you sleep|It stains teeth|It causes hunger|Clean with a wet mop and wear a nose mask.
+Studio Safety & Environment|Why should dry clay dust not be breathed in?|Silica dust damages the lungs|It makes the wheel turn too slowly|It stains teeth|It causes hunger|Clean with a wet mop and wear a nose mask.
 Studio Safety & Environment|Which glaze material is poisonous and unsafe for food pots?|Lead|Silica|Kaolin|Water|Use lead-free glazes.
 Studio Safety & Environment|What should be done with a clay pit after digging?|Fill it and plant trees|Leave it open|Pour oil in it|Use it as a well at once|Open pits collect water and breed mosquitoes.
 Business & Exhibition|Which factor matters most in choosing a site for a pottery?|Nearness to clay|Nearness to the airport|A cold climate|A football field|Clay is heavy and costly to carry.
 Business & Exhibition|A potter fires 200 pots and 10 break. What percentage is lost?|5%|10%|20%|2%|10 ÷ 200 × 100 = 5%.
-Business & Exhibition|How should pots be packed for transport?|Wrapped with padding in strong boxes|Loose in a sack|Stacked while wet|In thin paper only|Straw, paper or foam absorbs shock.
+Business & Exhibition|How should pots be packed for transport?|Wrapped with padding in strong boxes|Loose in a sack with the heavy ones on top|Stacked while wet|In thin paper only|Straw, paper or foam absorbs shock.
 #sculpture
 Scope & History|What is sculpture?|Three-dimensional art|Flat drawing on paper|Weaving of cloth|Written poetry|It has length, width and depth.
 Scope & History|Which sculpture can be viewed from all sides?|Sculpture in the round|Sculpture in low relief|High relief|Intaglio|Relief is attached to a background.

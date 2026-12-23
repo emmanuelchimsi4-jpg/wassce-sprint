@@ -21,18 +21,18 @@ Old Testament|Which prophet told David, “You are the man”?|Nathan|Amos|Isaia
 Old Testament|Who led the rebuilding of the walls of Jerusalem?|Nehemiah|Ezra|Joshua|Solomon|He was cupbearer to the Persian king.
 Old Testament|Which king carried out religious reforms after the Book of the Law was found?|Josiah|Ahab|Jeroboam|Saul|The book was found in the temple (2 Kings 22).
 Old Testament|Which prophet’s marriage showed God’s love for unfaithful Israel?|Hosea|Amos|Jeremiah|Jonah|He was told to take back his wife, Gomer.
-Old Testament|Who were thrown into the blazing furnace?|Shadrach, Meshach and Abednego|Peter, James and John|Hophni and Phinehas|Paul and Silas|They refused to worship the golden image (Daniel 3).
+Old Testament|Who were thrown into the blazing furnace?|Shadrach, Meshach and Abednego|Peter, James and John the son of Zebedee|Hophni and Phinehas|Paul and Silas|They refused to worship the golden image (Daniel 3).
 New Testament|In which river was Jesus baptised?|Jordan|Nile|Euphrates|Tigris|John the Baptist baptised him there.
 New Testament|How many times was Jesus tempted by the devil in the wilderness, in Matthew’s account?|3|2|7|40|He had fasted for forty days (Matthew 4).
-New Testament|Which disciple betrayed Jesus?|Judas Iscariot|Peter|Thomas|Andrew|He received thirty pieces of silver.
+New Testament|Which disciple betrayed Jesus?|Judas Iscariot|Simon Peter|Thomas|Andrew|He received thirty pieces of silver.
 New Testament|Who carried the cross for Jesus on the way to Golgotha?|Simon of Cyrene|Joseph of Arimathea|Nicodemus|Barabbas|The soldiers forced him to carry it.
-New Testament|Who asked Pilate for the body of Jesus?|Joseph of Arimathea|Nicodemus|Simon Peter|John Mark|He laid the body in a tomb.
+New Testament|Who asked Pilate for the body of Jesus?|Joseph of Arimathea|Nicodemus the Pharisee|Simon Peter|John Mark|He laid the body in a tomb.
 New Testament|Which Roman officer was the first Gentile to receive the Holy Spirit through Peter’s preaching?|Cornelius|Festus|Felix|Julius|Peter visited his house in Caesarea (Acts 10).
 #irs
 Qur’an & Hadith|Which surah is recommended for recitation on Fridays?|Al-Kahf|Al-Fil|Al-Masad|Al-Asr|It includes the story of the people of the cave.
 Qur’an & Hadith|Which two books of Hadith are called the Sahihayn?|Al-Bukhari and Muslim|Tirmidhi and Ibn Majah|Abu Dawud and An-Nasa’i|Malik and Ahmad|They are regarded as the most reliable collections.
 Qur’an & Hadith|Surahs revealed before the Hijrah are described as ______.|Meccan|Medinan|Qudsi|Mutawatir|They mostly teach belief in one God and the Hereafter.
-Qur’an & Hadith|What is a Hadith Qudsi?|Meaning from Allah in the Prophet’s words|A verse of the Qur’an|A false report|A saying of a Caliph|It is not part of the Qur’an.
+Qur’an & Hadith|What is a Hadith Qudsi?|Meaning from Allah in the Prophet’s words|A verse of the Qur’an revealed in Madinah|A false report|A saying of a Caliph|It is not part of the Qur’an.
 Worship|How many articles of faith (Iman) are there?|6|5|4|7|Belief in Allah, angels, books, prophets, the Last Day and divine decree.
 Worship|Which act breaks the fast in Ramadan?|Eating on purpose|Sleeping|Bathing|Reciting the Qur’an|Eating by mistake does not break it.
 Worship|Walking seven times round the Ka’bah is called ______.|tawaf|sa’i|wuquf|ihram|Sa’i is walking between Safa and Marwah.
@@ -45,7 +45,7 @@ History of Islam|Which treaty was made between the Muslims and the Quraysh in 6 
 #government
 Concepts|Accepting a government as rightful is called ______.|legitimacy|coercion|anarchy|propaganda|It can come from elections, tradition or good performance.
 Concepts|The ability to make others do what you want is ______.|power|equality|liberty|consent|Authority is power that is accepted as lawful.
-Concepts|Which is NOT an essential feature of a state?|A single religion|Territory|Population|Government|Sovereignty is the fourth essential feature.
+Concepts|Which is NOT an essential feature of a state?|A single religion|A defined territory|Population|Government|Sovereignty is the fourth essential feature.
 Concepts|Rule by a king or queen is called ______.|monarchy|theocracy|democracy|plutocracy|A constitutional monarch has limited powers.
 Systems|A loose union in which member states keep most of their power is a ______.|confederation|federation|unitary state|colony|Members may usually leave the union.
 Systems|In which system does the president serve as both head of state and head of government?|Presidential|Parliamentary|Monarchical|Federal only|Ghana’s president holds both positions.
@@ -53,7 +53,7 @@ Systems|Voting in which voters choose without anyone else knowing is by ______.|
 Systems|The principle that ministers support cabinet decisions in public is ______.|collective responsibility|judicial review|separation of powers|decentralisation|A minister who disagrees strongly should resign.
 Political Parties & Groups|A government formed by two or more parties is a ______ government.|coalition|minority|military|caretaker|It happens when no party has enough seats alone.
 Political Parties & Groups|Which is a method used by pressure groups?|Lobbying|Dissolving Parliament|Passing laws|Appointing judges|They also use petitions, strikes and the media.
-Public Administration|What is the main work of the civil service?|To carry out government policy|To make laws|To judge disputes|To contest elections|It also advises ministers.
+Public Administration|What is the main work of the civil service?|To carry out government policy|To make laws for the country|To judge disputes|To contest elections|It also advises ministers.
 Public Administration|Which body in Ghana promotes the right to know and educates citizens about the Constitution?|NCCE|SSNIT|ECG|COCOBOD|NCCE is the National Commission for Civic Education.
 Citizenship|Holding the citizenship of two countries at once is ______ citizenship.|dual|honorary|natural|associate|Ghana’s law allows it, with limits on some public offices.
 Pre-Colonial & Colonial Rule|Which Gold Coast constitution first introduced elected African members to the Legislative Council, in 1925?|Guggisberg Constitution|Burns Constitution|Clifford Constitution|Coussey Constitution|Three municipal members were elected.
@@ -76,21 +76,21 @@ Poetry & Prose|The writer’s attitude to the subject is the ______.|tone|settin
 #busmgt
 Management|Setting out the authority and duties of each position in a chart gives an ______ chart.|organisation|appraisal|attendance|output|It shows who reports to whom.
 Management|A plan that covers several years and the whole business is a ______ plan.|strategic|daily|standing|single-use|It is made by top management.
-Management|Which level of management supervises workers directly?|First-line (supervisory)|Top|Middle|Board|Supervisors and foremen are at this level.
+Management|Which level of management supervises workers directly?|First-line (supervisory)|Top management (directors)|Middle|Board|Supervisors and foremen are at this level.
 Management|Written communication within an organisation is often sent as a ______.|memo|handshake|gesture|billboard|Letters are used for people outside.
 Ownership|What is the minimum number of persons needed to form a partnership?|2|1|5|20|One person alone is a sole proprietor.
-Ownership|Which feature belongs to a limited liability company?|Continuity after an owner’s death|Unlimited liability|One owner only|No registration|The company is a separate legal person.
-Ownership|The document that controls the internal running of a company under many company laws is its ______.|constitution or regulations|invoice|balance sheet|payroll|It sets out the rules on meetings, shares and directors.
+Ownership|Which feature belongs to a limited liability company?|Continuity after an owner’s death|Unlimited liability of all the owners|One owner only|No registration|The company is a separate legal person.
+Ownership|The document that controls the internal running of a company under many company laws is its ______.|constitution or regulations|invoices and delivery notes|balance sheet|payroll|It sets out the rules on meetings, shares and directors.
 People & Marketing|Removing workers because there is no longer work for them is ______.|redundancy|promotion|induction|transfer|They may be entitled to compensation.
 People & Marketing|Which theory says that managers see workers as lazy or as willing to work?|Theory X and Theory Y|Maslow’s hierarchy|Break-even theory|Pareto’s law|It was put forward by Douglas McGregor.
 People & Marketing|Setting a low price at first to win customers quickly is ______ pricing.|penetration|skimming|premium|cost-plus|Skimming starts with a high price.
-People & Marketing|The path goods follow from producer to consumer is the ______.|channel of distribution|product mix|assembly line|chain of command|It may include wholesalers and retailers.
+People & Marketing|The path goods follow from producer to consumer is the ______.|channel of distribution|product mix of the company|assembly line|chain of command|It may include wholesalers and retailers.
 People & Marketing|Giving a product a name and design that sets it apart is ______.|branding|grading|costing|storing|It helps customers to recognise and trust it.
 Entrepreneurship|Before starting a business, finding out whether it can succeed is a ______ study.|feasibility|time|motion|case|It looks at the market, costs and likely profit.
 Finance|Something of value given to a bank as security for a loan is ______.|collateral|interest|dividend|premium|The bank can sell it if the loan is not repaid.
 #agric
 Soil & Crops|Which crop is a cereal?|Millet|Groundnut|Cassava|Okra|Maize, rice and sorghum are also cereals.
-Soil & Crops|Which part of the yam is planted?|Seed yam (tuber sett)|Leaf|Flower|Bark|It carries buds that grow into new vines.
+Soil & Crops|Which part of the yam is planted?|Seed yam (tuber sett)|Leaf stalk or flower|Flower|Bark|It carries buds that grow into new vines.
 Soil & Crops|A vertical section of the soil showing its layers is a soil ______.|profile|texture|structure|catena|The layers are called horizons.
 Soil & Crops|The washing down of nutrients beyond the reach of roots is ______.|leaching|mulching|tillage|liming|It is common where rainfall is heavy.
 Soil & Crops|Joining the shoot of one plant to the root part of another is ______.|grafting|layering|thinning|pricking out|It is used for mango and citrus.
@@ -129,7 +129,7 @@ Geometry|The curve traced by the end of a string unwound from a circle is an ___
 Geometry|A curve in which each point is equally distant from a fixed point and a fixed line is a ______.|parabola|circle|hyperbola|spiral|The point is the focus and the line is the directrix.
 Geometry|The sum of the interior angles of a quadrilateral is ______.|360°|180°|540°|270°|It can be split into two triangles.
 Views|In oblique drawing, which face is drawn in its true shape?|The front face|The top face|The side face|None|The other faces recede, often at 45°.
-Views|The line where two solids meet is called the ______.|line of intersection|centre line|ground line|locus|It must be found before their developments are drawn.
+Views|The line where two solids meet is called the ______.|line of intersection|centre line of the solid|ground line|locus|It must be found before their developments are drawn.
 Views|Which solid has a development made of a rectangle and two circles?|Cylinder|Cone|Cube|Square pyramid|The circles are the top and the base.
 Views|In third-angle projection, the plan is drawn ______ the front elevation.|above|below|behind|inside|In first-angle projection it is below.
 Building Drawing|Which drawing shows the outside front of a house?|Front elevation|Floor plan|Foundation plan|Site section|It shows doors, windows and the roof as seen from the front.

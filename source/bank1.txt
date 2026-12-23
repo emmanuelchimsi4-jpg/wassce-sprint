@@ -8,14 +8,14 @@ Our Nation|Which body conducts public elections in Ghana?|Electoral Commission|C
 Our Nation|The supreme law of Ghana is the ______.|Constitution|Criminal Code|Act of Parliament|Standing Orders|Any law that disagrees with the Constitution is void.
 Adolescence|Adolescence is the period between ______.|childhood and adulthood|birth and childhood|adulthood and old age|infancy and childhood|It is the stage when a child grows into an adult.
 Adolescence|Which of these is a responsible way for an adolescent to deal with peer pressure?|Saying no and explaining why|Doing what the group does|Leaving school|Hiding it from everyone|Assertiveness helps a young person refuse harmful requests.
-Adolescence|Chastity among the youth mainly means ______.|avoiding sex before marriage|avoiding friends|marrying early|living alone|Chastity helps prevent teenage pregnancy and sexually transmitted infections.
+Adolescence|Chastity among the youth mainly means ______.|avoiding sex before marriage|avoiding all friends of the same sex|marrying early|living alone|Chastity helps prevent teenage pregnancy and sexually transmitted infections.
 Marriage & Family|A family made up of father, mother and their children only is called ______.|a nuclear family|an extended family|a clan|a lineage|An extended family also includes grandparents, uncles, aunts and cousins.
 Marriage & Family|Marriage between one man and one woman is called ______.|monogamy|polygamy|polyandry|endogamy|Mono means one.
 Marriage & Family|Marriage under which a man may lawfully have more than one wife in Ghana is ______.|customary marriage|ordinance marriage|court marriage|church marriage under ordinance|Marriage under the Ordinance is strictly monogamous.
 Culture & Socialisation|The first agent of socialisation for most children is the ______.|family|school|mass media|workplace|A child first learns language, values and behaviour at home.
 Culture & Socialisation|Which of these is an example of material culture?|Kente cloth|Language|Belief in ancestors|Greetings|Material culture is what we can see and touch.
 Environment|The cutting down of trees without replacing them is called ______.|deforestation|afforestation|irrigation|desalination|Afforestation is the planting of trees.
-Environment|In Ghana, “galamsey” refers to ______.|illegal small-scale gold mining|bush burning|sand winning|illegal fishing|Galamsey pollutes rivers and destroys farmland.
+Environment|In Ghana, “galamsey” refers to ______.|illegal small-scale gold mining|burning the bush to clear farmland|sand winning|illegal fishing|Galamsey pollutes rivers and destroys farmland.
 Environment|Which practice helps to prevent soil erosion?|Planting cover crops|Overgrazing|Bush burning|Removing all grass|Roots hold the soil and leaves reduce the force of rain.
 Economy & Work|A person who starts a business and takes its risks is called ______.|an entrepreneur|an employee|a consumer|a civil servant|Entrepreneurs combine resources and accept the chance of loss.
 Economy & Work|Which sector of the economy does farming belong to?|Primary|Secondary|Tertiary|Quaternary|The primary sector takes products directly from nature.
@@ -47,14 +47,14 @@ Ecology|Which bacteria change nitrates in the soil to nitrogen gas?|Denitrifying
 #chemistry
 Atomic Structure|What is the electronic configuration of chlorine (atomic number 17)?|2, 8, 7|2, 8, 8|2, 7, 8|8, 8, 1|The shells fill as 2, then 8, then the remaining 7.
 Atomic Structure|Which sub-shell can hold a maximum of 6 electrons?|p|s|d|f|s holds 2, p holds 6, d holds 10 and f holds 14.
-Periodic Table|Elements in the same group of the periodic table have the same number of ______.|valence electrons|neutrons|shells|protons|This is why they have similar chemical properties.
+Periodic Table|Elements in the same group of the periodic table have the same number of ______.|valence electrons|neutrons in the nucleus|shells|protons|This is why they have similar chemical properties.
 Periodic Table|Across a period from left to right, atomic radius generally ______.|decreases|increases|stays the same|doubles|The nuclear charge increases and pulls the electrons closer.
 Periodic Table|Which group contains the noble gases?|Group 18 (0)|Group 1|Group 2|Group 17 (VII)|They have full outer shells and are very unreactive.
 Bonding|What type of bond is formed when atoms share electrons?|Covalent|Ionic|Metallic|Electrovalent|Sharing gives a covalent bond. Transfer gives an ionic bond.
 Bonding|What is the shape of the methane molecule, CH₄?|Tetrahedral|Linear|Trigonal planar|Pyramidal|Four bonding pairs repel each other equally, giving 109.5°.
 Acids & Salts|What is the pH of a neutral solution at 25 °C?|7|0|1|14|Below 7 is acidic and above 7 is basic.
 Acids & Salts|Which of these is a strong acid?|HCl|CH₃COOH|H₂CO₃|H₃PO₄|HCl ionises completely in water.
-Acids & Salts|Dilute acid added to a carbonate gives off ______.|carbon dioxide|hydrogen|oxygen|chlorine|The products are a salt, water and carbon dioxide.
+Acids & Salts|Dilute acid added to a carbonate gives off ______.|carbon dioxide|hydrogen chloride|oxygen|chlorine|The products are a salt, water and carbon dioxide.
 Redox & Electrolysis|Oxidation is the ______ of electrons.|loss|gain|sharing|movement to the nucleus|Remember OIL RIG: Oxidation Is Loss, Reduction Is Gain.
 Redox & Electrolysis|What is the oxidation number of manganese in KMnO₄?|+7|+2|+4|+6|+1 + Mn + 4(−2) = 0, so Mn = +7.
 Redox & Electrolysis|During electrolysis, reduction takes place at the ______.|cathode|anode|electrolyte|salt bridge|Positive ions gain electrons at the cathode.
@@ -81,7 +81,7 @@ Modern Physics|Which radiation is stopped by a sheet of paper?|Alpha|Beta|Gamma|
 Modern Physics|A radioactive sample has a half-life of 5 days. What fraction is left after 15 days?|1/8|1/3|1/6|1/16|15 days is 3 half-lives: 1/2 × 1/2 × 1/2 = 1/8.
 Modern Physics|The release of electrons from a metal when light shines on it is the ______ effect.|photoelectric|thermionic|Doppler|greenhouse|It shows that light behaves as particles called photons.
 #emaths
-Algebra & Functions|A function f is one-to-one if ______.|different inputs always give different outputs|every output is zero|it has no inputs|f(x) = f(−x) for all x|A one-to-one function has an inverse on its range.
+Algebra & Functions|A function f is one-to-one if ______.|different inputs always give different outputs|every input gives the output zero|it has no inputs|f(x) = f(−x) for all x|A one-to-one function has an inverse on its range.
 Algebra & Functions|If f(x) = 2x + 3, find f⁻¹(x).|(x − 3)/2|(x + 3)/2|2x − 3|3 − 2x|Let y = 2x + 3. Then x = (y − 3)/2.
 Trigonometry|sin²θ + cos²θ is equal to ______.|1|0|tan²θ|2|This identity is true for every angle.
 Trigonometry|What is the value of sin 30°?|1/2|√3/2|1/√2|1|cos 60° is also 1/2.

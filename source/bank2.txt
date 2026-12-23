@@ -40,7 +40,7 @@ People & Marketing|The four Ps of marketing are product, price, place and ______
 People & Marketing|Which of these is a legally binding agreement?|Contract|Proposal|Advertisement|Memo|It needs offer, acceptance, consideration and the intention to be bound.
 People & Marketing|In insurance, the regular payment made by the insured is the ______.|premium|claim|indemnity|policy|The policy is the document that contains the contract.
 #economics
-Basic Concepts|The next best alternative given up when a choice is made is the ______.|opportunity cost|money cost|sunk cost|fixed cost|Because of scarcity, every choice has an opportunity cost.
+Basic Concepts|The next best alternative given up when a choice is made is the ______.|opportunity cost|total money cost|sunk cost|fixed cost|Because of scarcity, every choice has an opportunity cost.
 Basic Concepts|The basic economic problem is ______.|scarcity|inflation|taxation|poverty|Wants are unlimited but resources are limited.
 Basic Concepts|The reward for land as a factor of production is ______.|rent|wages|interest|profit|Labour earns wages, capital earns interest and the entrepreneur earns profit.
 Basic Concepts|An economy in which the state owns the main resources and decides what to produce is ______.|a command economy|a free market economy|a mixed economy|a subsistence economy|Ghana has a mixed economy.
@@ -104,7 +104,7 @@ Figures of Speech|“Bitter sweet” is an example of ______.|oxymoron|litotes|h
 Figures of Speech|“He passed away” used for “he died” is ______.|euphemism|sarcasm|hyperbole|metonymy|A euphemism is a gentle way of saying something unpleasant.
 Drama|A speech by a character alone on stage, sharing private thoughts, is a ______.|soliloquy|dialogue|prologue|chorus|An aside is a short remark that other characters do not hear.
 Drama|A play that ends in the downfall of the main character is a ______.|tragedy|comedy|farce|pantomime|The hero often falls through a personal weakness.
-Drama|When the audience knows something a character does not, it is called ______.|dramatic irony|catharsis|climax|flashback|It creates suspense or humour.
+Drama|When the audience knows something a character does not, it is called ______.|dramatic irony|tragic catharsis|climax|flashback|It creates suspense or humour.
 Drama|The point of highest tension in a story or play is the ______.|climax|exposition|resolution|prologue|After it the conflict begins to be settled.
 Poetry & Prose|A poem of fourteen lines is a ______.|sonnet|ballad|ode|limerick|The Shakespearean form has three quatrains and a couplet.
 Poetry & Prose|A poem that mourns a dead person is ______.|an elegy|an epic|a lyric|a ballad|An epic is a long poem about a hero.
@@ -117,7 +117,7 @@ Old Testament|Where did Moses receive the Ten Commandments?|Mount Sinai|Mount Ca
 Old Testament|Who was the first king of Israel?|Saul|David|Solomon|Samuel|Samuel the prophet anointed him.
 Old Testament|What did Solomon ask God for?|Wisdom|Wealth|Long life|Victory in war|He asked for an understanding heart to govern the people (1 Kings 3).
 Old Testament|Who challenged the prophets of Baal on Mount Carmel?|Elijah|Elisha|Amos|Hosea|Fire came down and burnt his sacrifice (1 Kings 18).
-New Testament|Who baptised Jesus?|John the Baptist|Peter|Andrew|James|The baptism took place in the River Jordan.
+New Testament|Who baptised Jesus?|John the Baptist|Simon the Zealot|Andrew|James|The baptism took place in the River Jordan.
 New Testament|In which town was Jesus born?|Bethlehem|Nazareth|Jerusalem|Capernaum|He grew up in Nazareth.
 New Testament|What was the first miracle of Jesus in John’s Gospel?|Turning water into wine|Feeding five thousand|Raising Lazarus|Walking on water|It took place at a wedding in Cana (John 2).
 New Testament|On the road to which city was Saul converted?|Damascus|Antioch|Rome|Ephesus|A light from heaven shone around him (Acts 9).
@@ -143,7 +143,7 @@ Home & Family|What is the last step of the management process?|Evaluating|Planni
 Home & Family|A plan for spending the family income is a ______.|budget|receipt|loan|voucher|It helps the family live within its income.
 Home & Family|A strong influence on the choices a family makes is its ______.|values|neighbours’ pets|house number|postal address|Values are what the family believes is important.
 Child & Consumer|Exclusive breastfeeding is recommended for the first ______ of life.|six months|two months|twelve months|three weeks|This is the advice of the World Health Organization.
-Child & Consumer|A consumer who buys expired food should first ______.|return it to the seller with the receipt|eat it quickly|give it to a neighbour|repackage it|The receipt is proof that you bought it.
+Child & Consumer|A consumer who buys expired food should first ______.|return it to the seller with the receipt|eat it quickly before it gets worse|give it to a neighbour|repackage it|The receipt is proof that you bought it.
 Child & Consumer|Which body in Ghana checks the safety of food and drugs?|Food and Drugs Authority|Electoral Commission|Bank of Ghana|Ghana Highway Authority|Look for the FDA registration number on packaged food.
 Child & Consumer|Buying goods and paying a little at a time, while using them, is ______.|hire purchase|barter|cash purchase|auction|The total paid is usually higher than the cash price.
 #foods
@@ -154,7 +154,7 @@ Nutrients|Which disease is caused by a severe lack of protein in young children?
 Cooking & Preservation|Cooking food in hot fat is called ______.|frying|steaming|poaching|baking|Steaming uses the steam from boiling water.
 Cooking & Preservation|Which cooking method saves the most vitamin C in vegetables?|Steaming|Long boiling|Deep frying|Stewing for hours|Vitamin C dissolves in water and is destroyed by long heating.
 Cooking & Preservation|What makes bread dough rise?|Yeast|Salt|Sugar only|Margarine|Yeast ferments sugar and gives off carbon dioxide.
-Cooking & Preservation|Freezing preserves food because it ______.|stops germs from growing|kills all germs|removes all water|adds acid|Germs can grow again when the food thaws.
+Cooking & Preservation|Freezing preserves food because it ______.|stops germs from growing|kills all the germs in it|removes all water|adds acid|Germs can grow again when the food thaws.
 Cooking & Preservation|Koobi and momoni are fish preserved mainly with ______.|salt|sugar|vinegar|ice|Salt draws out water so that germs cannot grow well.
 #gka
 Elements & Principles|Which of these are the primary colours in painting?|Red, yellow and blue|Red, green and orange|Blue, green and violet|Black, white and grey|They cannot be made by mixing other paints.

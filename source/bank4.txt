@@ -12,7 +12,7 @@ Economy & Work|Buying Ghana-made goods mainly helps to ______.|create jobs at ho
 Economy & Work|SSNIT in Ghana is mainly responsible for ______.|pensions for workers|collecting taxes|electricity supply|registering voters|It is the Social Security and National Insurance Trust.
 Population|The average number of people living in one square kilometre is called population ______.|density|growth|structure|distribution|Density = number of people ÷ land area.
 Conflict & Peace|Settling a dispute with the help of a neutral person who does not impose a decision is ______.|mediation|arbitration|litigation|retaliation|An arbitrator gives a decision. A mediator helps both sides to agree.
-Conflict & Peace|Which of these is a common cause of conflict between communities in Ghana?|Disputes over land and chieftaincy|Trade fairs|Inter-school sports|Festivals held together|Clear boundaries and agreed rules of succession help to prevent them.
+Conflict & Peace|Which of these is a common cause of conflict between communities in Ghana?|Disputes over land and chieftaincy|Trade fairs and football matches|Inter-school sports|Festivals held together|Clear boundaries and agreed rules of succession help to prevent them.
 #accounting
 Basics|Which concept says a business is expected to continue for the foreseeable future?|Going concern|Business entity|Money measurement|Materiality|This is why assets are not shown at their forced-sale value.
 Basics|Recording expected losses but not expected profits follows the ______ concept.|prudence|consistency|entity|duality|A provision for doubtful debts is an example.
@@ -30,11 +30,11 @@ Final Accounts|A company’s profit shared among its shareholders is called ____
 #costing
 Cost Terms|Prime cost plus production overhead equals ______.|production cost|selling price|total cost of sales|contribution|Administration and selling costs are added later.
 Cost Terms|Selling price less variable cost is called ______.|contribution|net profit|prime cost|overhead|Contribution pays the fixed cost first, and the rest is profit.
-Cost Terms|A cost that is partly fixed and partly variable is ______.|semi-variable|direct|sunk|standard|A phone bill with a fixed charge and a charge per call is an example.
+Cost Terms|A cost that is partly fixed and partly variable is ______.|semi-variable|a fully direct cost|sunk|standard|A phone bill with a fixed charge and a charge per call is an example.
 Cost Terms|A cost already spent that cannot be recovered is ______ cost.|a sunk|an opportunity|a marginal|a future|It should be ignored when making new decisions.
 Materials & Labour|Which method issues the latest materials received first?|LIFO|FIFO|AVCO|Specific price|LIFO means Last In, First Out.
 Materials & Labour|The stock level at which a new order should be placed is the ______ level.|re-order|maximum|minimum|average|It allows for the stock used while waiting for delivery.
-Materials & Labour|The order size that gives the lowest total of ordering and holding costs is the ______.|economic order quantity|maximum stock|bin card balance|buffer stock|It is shortened to EOQ.
+Materials & Labour|The order size that gives the lowest total of ordering and holding costs is the ______.|economic order quantity|maximum stock level|bin card balance|buffer stock|It is shortened to EOQ.
 Materials & Labour|Time for which workers are paid but do no work is ______.|idle time|overtime|piece time|set-up time|Power cuts and machine breakdowns can cause it.
 Materials & Labour|Which record is kept in the store and shows quantities only?|Bin card|Stores ledger|Invoice|Payroll|The stores ledger shows quantities and values.
 Methods|Which costing method suits a transport company?|Service costing|Process costing|Batch costing|Job costing|Its cost unit can be the passenger-kilometre.
@@ -51,11 +51,11 @@ Ownership|The right to use another firm’s name and system for a fee is a _____
 People & Marketing|Training given to a new worker to introduce the business is ______.|induction|promotion|retrenchment|appraisal|It is also called orientation.
 People & Marketing|Dividing a market into groups with similar needs is market ______.|segmentation|penetration|skimming|research|Age, income and location can be used.
 People & Marketing|In which stage of the product life cycle do sales fall steadily?|Decline|Introduction|Growth|Maturity|The four stages are introduction, growth, maturity and decline.
-People & Marketing|The insurance principle that requires full disclosure of facts is ______.|utmost good faith|indemnity|subrogation|contribution|Hiding a fact can make the policy void.
+People & Marketing|The insurance principle that requires full disclosure of facts is ______.|utmost good faith|contribution and average|subrogation|contribution|Hiding a fact can make the policy void.
 People & Marketing|Buying in large quantities and selling to retailers is done by ______.|a wholesaler|a consumer|a broker|a manufacturer only|Wholesalers break bulk for retailers.
 #economics
 Basic Concepts|Which branch of economics studies the economy as a whole?|Macroeconomics|Microeconomics|Econometrics|Welfare economics|Microeconomics studies single consumers, firms and markets.
-Basic Concepts|A production possibility curve shows ______.|the best combinations of two goods an economy can make|the demand for two goods|the prices of two goods|the income of two people|A point inside the curve means that resources are not fully used.
+Basic Concepts|A production possibility curve shows ______.|the best combinations of two goods an economy can make|the quantity of one good that consumers will demand|the prices of two goods|the income of two people|A point inside the curve means that resources are not fully used.
 Basic Concepts|The satisfaction a person gets from consuming a good is called ______.|utility|demand|value added|supply|Extra satisfaction from one more unit is marginal utility.
 Demand & Supply|When demand rises and supply stays the same, the equilibrium price ______.|rises|falls|does not change|becomes zero|More buyers compete for the same quantity.
 Demand & Supply|Cars and petrol are examples of ______ goods.|complementary|substitute|inferior|giffen|They are used together.
@@ -71,7 +71,7 @@ Money & Trade|Unemployment caused by a fall in total demand in a recession is __
 #government
 Concepts|The supreme power of a state to rule itself is called ______.|sovereignty|legitimacy|nationality|suffrage|Other states should not control its affairs.
 Concepts|Government of the people, by the people and for the people describes ______.|democracy|autocracy|theocracy|aristocracy|The words were used by Abraham Lincoln.
-Concepts|Laws made by a body to which Parliament has given power are ______.|delegated legislation|private bills|decrees|conventions|Bye-laws of District Assemblies are examples.
+Concepts|Laws made by a body to which Parliament has given power are ______.|delegated legislation|private members’ bills|decrees|conventions|Bye-laws of District Assemblies are examples.
 Systems|A legislature with two houses is described as ______.|bicameral|unicameral|federal|unitary|Ghana’s Parliament is unicameral.
 Systems|A constitution that is hard to change is described as ______.|rigid|flexible|unwritten|federal|It needs a special procedure to amend it.
 Systems|The system in which each arm of government limits the others is called ______.|checks and balances|collective responsibility|indirect rule|devolution|For example, courts can strike down a law that breaks the constitution.
@@ -81,8 +81,8 @@ Ghana’s Politics|What is the highest court in Ghana?|Supreme Court|High Court|
 Ghana’s Politics|Ghana became a republic with Kwame Nkrumah as President in ______.|1960|1957|1964|1966|Ghana became a republic on 1 July 1960.
 Ghana’s Politics|Who was Prime Minister in Ghana’s Second Republic?|K. A. Busia|Hilla Limann|Kwame Nkrumah|J. J. Rawlings|The Second Republic lasted from 1969 to 1972.
 Ghana’s Politics|Who heads a District Assembly’s executive in Ghana?|District Chief Executive|Member of Parliament|Paramount chief|Regional Minister|The DCE is nominated by the President and approved by the Assembly.
-World Bodies|What is the main judicial organ of the United Nations?|International Court of Justice|Security Council|General Assembly|UNESCO|It sits at The Hague.
-World Bodies|The Non-Aligned Movement was formed by states that did not want to ______.|join either Cold War bloc|trade with Africa|join the UN|hold elections|Nkrumah was one of its founders.
+World Bodies|What is the main judicial organ of the United Nations?|International Court of Justice|United Nations Security Council|General Assembly|UNESCO|It sits at The Hague.
+World Bodies|The Non-Aligned Movement was formed by states that did not want to ______.|join either Cold War bloc|trade with any country in Africa|join the UN|hold elections|Nkrumah was one of its founders.
 #geography
 Physical Geography|What causes day and night?|Rotation of the earth|Revolution of the earth|Tilt of the moon|Movement of the sun|The earth rotates on its axis once in about 24 hours.
 Physical Geography|A bow-shaped lake cut off from a meandering river is ______.|an oxbow lake|a crater lake|a lagoon|a rift lake|It forms when a river cuts through the neck of a meander.
@@ -119,7 +119,7 @@ Figures of Speech|A statement that seems to contradict itself but holds a truth 
 Figures of Speech|A reference to a well-known person, event or book is ______.|an allusion|an illusion|an analogy|a euphemism|Calling someone “a Solomon” refers to his wisdom.
 Figures of Speech|A play on words with more than one meaning is a ______.|pun|proverb|paradox|parody|It is often used for humour.
 Drama|A character’s short remark meant for the audience only is ______.|an aside|a monologue|an epilogue|an interlude|The other characters on stage do not hear it.
-Drama|Instructions in a play about movement, setting and tone are ______.|stage directions|acts|dialogues|scenes|They are often printed in italics or brackets.
+Drama|Instructions in a play about movement, setting and tone are ______.|stage directions|acts and scenes|dialogues|scenes|They are often printed in italics or brackets.
 Drama|The weakness that leads to the hero’s downfall is the ______.|tragic flaw|comic relief|deus ex machina|foil|It is also called hamartia.
 Drama|A humorous scene in a serious play is used for ______.|comic relief|catharsis|foreshadowing|exposition|It eases the tension for a while.
 Poetry & Prose|A group of lines in a poem is called a ______.|stanza|chapter|scene|paragraph|It is separated from the next group by a space.
@@ -158,7 +158,7 @@ History of Islam|Under which Caliph was the Qur’an copied and sent to the prov
 #agric
 Soil & Crops|Which nutrients does an NPK fertiliser supply?|Nitrogen, phosphorus and potassium|Nitrogen, phosphorus and calcium|Sodium, phosphorus and potassium|Nickel, potash and copper|K is the symbol for potassium.
 Soil & Crops|Which type of soil erosion forms deep channels?|Gully erosion|Sheet erosion|Splash erosion|Wind erosion|Sheet erosion removes a thin even layer.
-Soil & Crops|Cassava is usually planted by using ______.|stem cuttings|seeds|suckers|bulbs|Plantain is planted by suckers.
+Soil & Crops|Cassava is usually planted by using ______.|stem cuttings|dried seeds|suckers|bulbs|Plantain is planted by suckers.
 Soil & Crops|Black pod is a disease of ______.|cocoa|maize|cassava|tomato|It is caused by a fungus-like organism and is common in wet weather.
 Soil & Crops|Growing two or more crops on the same land at the same time is ______.|mixed cropping|mixed farming|crop rotation|monoculture|Mixed farming is growing crops and keeping animals.
 Soil & Crops|Moving seedlings from the nursery to the field is called ______.|transplanting|thinning|broadcasting|hardening off|It is best done in the evening or on a cloudy day.
@@ -191,7 +191,7 @@ Home & Family|A written plan of what to do and when to do it is a ______.|time p
 Home & Family|Making a task easier so that it saves time and energy is called work ______.|simplification|division|evaluation|rotation|Arranging tools close to where they are used is one way.
 Home & Family|The best way to put out burning cooking oil is to ______.|cover it with a lid|pour water on it|blow on it|carry it outside|Water makes burning oil splash and spread. Turn off the heat if it is safe to do so.
 Home & Family|Which part of the house is used for preparing food?|Kitchen|Bedroom|Living room|Store room|It should be clean, well lit and airy.
-Child & Consumer|Weaning is the gradual introduction of ______.|other foods besides milk|school work|adult clothes|medicine|It normally begins at about six months.
+Child & Consumer|Weaning is the gradual introduction of ______.|other foods besides milk|school work and home chores|adult clothes|medicine|It normally begins at about six months.
 Child & Consumer|Care given to a woman during pregnancy is called ______ care.|antenatal|postnatal|paediatric|geriatric|Postnatal care is given after the birth.
 Child & Consumer|Children aged about 1 to 3 years are called ______.|toddlers|adolescents|neonates|teenagers|A neonate is a baby in the first month of life.
 Child & Consumer|Which of these is a right of the consumer?|The right to be informed|The right to take goods without paying|The right to fix all prices|The right to refuse to queue|Consumers should be told the contents, price and expiry date.
@@ -204,16 +204,16 @@ Nutrients|What does roughage (fibre) help to prevent?|Constipation|Night blindne
 Nutrients|Which of these vitamins is fat-soluble?|Vitamin A|Vitamin C|Vitamin B1|Vitamin B2|Vitamins A, D, E and K dissolve in fat.
 Cooking & Preservation|Cooking in dry heat in an oven is called ______.|baking|boiling|stewing|steaming|Bread and cakes are cooked this way.
 Cooking & Preservation|Heating milk to kill harmful germs and then cooling it quickly is ______.|pasteurisation|fermentation|dehydration|homogenisation|The process is named after Louis Pasteur.
-Cooking & Preservation|Raw meat should be kept away from cooked food to prevent ______.|cross-contamination|evaporation|dehydration|browning|Germs can pass from raw food to food that is ready to eat.
+Cooking & Preservation|Raw meat should be kept away from cooked food to prevent ______.|cross-contamination|water evaporation|dehydration|browning|Germs can pass from raw food to food that is ready to eat.
 Cooking & Preservation|Kenkey gets its sour taste from ______.|fermentation|frying|freezing|smoking|Bacteria in the maize dough make acid.
 Cooking & Preservation|Drying preserves food because it removes the ______ that germs need.|water|air|light|salt|Dried pepper, fish and maize keep for a long time.
 #gka
-Elements & Principles|Two colours opposite each other on the colour wheel are ______.|complementary|analogous|primary|neutral|Red and green are an example.
+Elements & Principles|Two colours opposite each other on the colour wheel are ______.|complementary|analogous colours|primary|neutral|Red and green are an example.
 Elements & Principles|The surface quality of an object, felt or seen, is its ______.|texture|tone|shape|line|It can be rough, smooth, soft or hard.
 Elements & Principles|Repeating shapes or lines at intervals in a design creates ______.|rhythm|contrast|scale|perspective|Rhythm gives a feeling of movement.
 Elements & Principles|Drawing objects smaller as they get farther away shows ______.|perspective|harmony|pattern|symmetry|It gives depth to a flat picture.
 Ghanaian Art|The Adinkra symbol “Sankofa” teaches people to ______.|learn from the past|fear God|work alone|respect strangers only|It means “go back and get it”.
-Ghanaian Art|Sirigu in northern Ghana is known for ______.|wall painting and pottery|kente weaving|goldsmithing|canoe carving|Women decorate the walls of their houses with patterns.
+Ghanaian Art|Sirigu in northern Ghana is known for ______.|wall painting and pottery|kente and smock weaving|goldsmithing|canoe carving|Women decorate the walls of their houses with patterns.
 Ghanaian Art|Ahwiaa in Ashanti is well known for ______.|wood carving|beads|leatherwork|smock weaving|Stools and Akua’ba dolls are carved there.
 Ghanaian Art|The smock (fugu) is a traditional dress mainly from ______ Ghana.|northern|coastal|western|eastern|It is sewn from strips of handwoven cotton.
 Materials & Art History|Baked clay without glaze is called ______.|terracotta|porcelain|plaster|bronze|The Nok culture of Nigeria is famous for terracotta heads.

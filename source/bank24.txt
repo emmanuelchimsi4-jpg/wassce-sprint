@@ -4,7 +4,7 @@ Letters & Vowels|Which mark gives the short sound “a”?|fatha|kasra|damma|suk
 Letters & Vowels|Which mark shows that a letter has no vowel?|sukun|shadda|fatha|tanwin|For example, the {نْ} in {مِنْ}.
 Letters & Vowels|What does a shadda show?|The letter is doubled|The letter is silent|The word is plural|The vowel is long|For example: {مُدَرِّس} mudarris, a teacher.
 Letters & Vowels|Which are the three long vowel letters?|{ا و ي}|{ب ت ث}|{د ذ ر}|{س ش ص}|They make the sounds aa, uu and ii.
-Letters & Vowels|What is tanwin?|An “n” sound at the end of an indefinite noun|A long vowel|A doubled letter|A silent letter|For example: {كِتَابٌ} kitabun, a book.
+Letters & Vowels|What is tanwin?|An “n” sound at the end of an indefinite noun|A long vowel at the beginning of a verb|A doubled letter|A silent letter|For example: {كِتَابٌ} kitabun, a book.
 Letters & Vowels|In {الشَّمْسُ}, the lam of al- is not pronounced. What is {ش} called?|A sun letter|A moon letter|A weak letter|A vowel letter|We say ash-shams. The sun letter is doubled instead.
 Letters & Vowels|Which word begins with a moon letter after al-?|{القَمَر}|{الشَّمْس}|{النَّهْر}|{الرَّجُل}|The lam is pronounced: al-qamar.
 Letters & Vowels|Which letter does NOT join to the letter after it?|{د}|{ب}|{س}|{م}|Six letters do not join to the next one: {ا د ذ ر ز و}.
@@ -25,7 +25,7 @@ Definite Nouns, Idafa & Adjectives|What does {كِتَابُ الطَّالِب�
 Definite Nouns, Idafa & Adjectives|In idafa, the second noun is always|genitive|nominative|accusative|without a vowel|In {بَابُ البَيْتِ}, the word {البَيْتِ} takes kasra.
 Definite Nouns, Idafa & Adjectives|Which is correct for “the door of the house”?|{بَابُ البَيْتِ}|{البَابُ البَيْتِ}|{بَابٌ البَيْتِ}|{البَابُ بَيْتٌ}|The first noun has no {ال} and no tanwin.
 Definite Nouns, Idafa & Adjectives|An Arabic adjective comes|after the noun|before the noun|at the start of the sentence|before the verb|{بَيْتٌ كَبِيرٌ} is a big house.
-Definite Nouns, Idafa & Adjectives|An adjective agrees with its noun in|gender, number, case and definiteness|gender only|number only|case only|All four must match.
+Definite Nouns, Idafa & Adjectives|An adjective agrees with its noun in|gender, number, case and definiteness|gender only, never in number or case|number only|case only|All four must match.
 Definite Nouns, Idafa & Adjectives|Which is correct for “a new school”?|{مَدْرَسَةٌ جَدِيدَةٌ}|{مَدْرَسَةٌ جَدِيدٌ}|{جَدِيدَةٌ مَدْرَسَةٌ}|{مَدْرَسَةٌ الجَدِيدَةُ}|The noun is feminine and indefinite, so the adjective is too.
 Definite Nouns, Idafa & Adjectives|What does {البَيْتُ الكَبِيرُ} mean?|the big house|the house is big|a big house|houses are big|Both words have {ال}. “The house is big” is {البَيْتُ كَبِيرٌ}.
 Definite Nouns, Idafa & Adjectives|Which adjective completes {كُتُبٌ ______} (new books)?|{جَدِيدَةٌ}|{جَدِيدُونَ}|{جَدِيدٌ}|{جَدِيدَانِ}|Plurals of things are treated as feminine singular.
@@ -71,12 +71,12 @@ Particles & Negation|Which is “Do not write!”?|{لَا تَكْتُبْ}|{ل
 Particles & Negation|How is {مَا ذَهَبَ} translated?|he did not go|he will not go|what is gone?|do not go|{مَا} makes a perfect verb negative.
 Particles & Negation|After {أَنْ}, the imperfect verb takes|fatha|sukun|damma|kasra|{أُرِيدُ أَنْ أَذْهَبَ}: I want to go.
 Particles & Negation|Which particle puts the imperfect verb in the jussive?|{لَمْ}|{لَنْ}|{كَيْ}|{أَنْ}|The other three make it subjunctive.
-Particles & Negation|What does the conjunction {ثُمَّ} mean?|then, after some time|or|but|and at once|{فَـ} means and then at once. {أَوْ} is or.
+Particles & Negation|What does the conjunction {ثُمَّ} mean?|then, after some time|or, when there is a choice|but|and at once|{فَـ} means and then at once. {أَوْ} is or.
 Particles & Negation|Which particle begins a yes or no question?|{هَلْ}|{مَنْ}|{أَيْنَ}|{مَتَى}|{مَنْ} is who, {أَيْنَ} is where and {مَتَى} is when.
 Derived Words|What is the active participle of {كَتَبَ}?|{كَاتِبٌ}|{مَكْتُوبٌ}|{كِتَابَةٌ}|{مَكْتَبٌ}|It names the doer: writer.
 Derived Words|What is the passive participle of {كَتَبَ}?|{مَكْتُوبٌ}|{كَاتِبٌ}|{كُتُبٌ}|{مَكْتَبَةٌ}|It means written.
 Derived Words|What is the verbal noun (masdar) of {كَتَبَ}?|{كِتَابَةٌ}|{كَاتِبٌ}|{مَكْتُوبٌ}|{كُتِبَ}|It means writing.
-Derived Words|What does {مَكْتَبٌ} mean?|office or desk|writer|letter|book|It is a noun of place: a place for writing.
+Derived Words|What does {مَكْتَبٌ} mean?|office or desk|writer or author|letter|book|It is a noun of place: a place for writing.
 Derived Words|What is the elative of {كَبِيرٌ} (big)?|{أَكْبَرُ}|{كِبَارٌ}|{كَبِيرَةٌ}|{مُكَبِّرٌ}|{أَكْبَرُ مِنْ} means bigger than.
 Derived Words|Which means “Ali is taller than Umar”?|{عَلِيٌّ أَطْوَلُ مِنْ عُمَرَ}|{عَلِيٌّ طَوِيلٌ عُمَرَ}|{عَلِيٌّ طَوِيلٌ مَعَ عُمَرَ}|{عُمَرُ أَطْوَلُ مِنْ عَلِيٍّ}|Use the pattern {أَفْعَلُ} with {مِنْ}.
 Derived Words|What are the root letters of {مَدْرَسَة}?|{د ر س}|{م د ر}|{ر س ة}|{م ر س}|The root has to do with studying: {دَرَسَ}, he studied.
@@ -106,23 +106,23 @@ Comprehension|{فَاطِمَةُ تُسَاعِدُ أُمَّهَا فِي ا�
 Comprehension|{الزِّرَاعَةُ مُهِمَّةٌ فِي غَانَا. يَزْرَعُ الفَلَّاحُونَ الكَاكَاوَ وَالذُّرَةَ.}⏎What is the passage about?|Farming in Ghana|Schools in Ghana|Trade in Egypt|A journey|{الزِّرَاعَة} is farming.
 Comprehension|{الزِّرَاعَةُ مُهِمَّةٌ فِي غَانَا. يَزْرَعُ الفَلَّاحُونَ الكَاكَاوَ وَالذُّرَةَ.}⏎Which crops are named?|Cocoa and maize|Rice and yam|Dates and wheat|Cotton and cocoa|{الذُّرَة} is maize.
 Literature|What is the period before Islam called in Arabic literature?|Jahili|Abbasid|Umayyad|Modern|It is known for the great odes, the Mu‘allaqat.
-Literature|What are the Mu‘allaqat?|Famous long poems from before Islam|Chapters of the Qur’an|Letters of the caliphs|Modern short stories|Imru’ al-Qays and Zuhayr are among their poets.
-Literature|Which poet is known for wise sayings about peace and life in his Mu‘allaqa?|Zuhayr ibn Abi Sulma|Ahmad Shawqi|Al-Farazdaq|Hafiz Ibrahim|He praised two men who made peace after a long war.
+Literature|What are the Mu‘allaqat?|Famous long poems from before Islam|Short chapters of the Holy Qur’an|Letters of the caliphs|Modern short stories|Imru’ al-Qays and Zuhayr are among their poets.
+Literature|Which poet is known for wise sayings about peace and life in his Mu‘allaqa?|Zuhayr ibn Abi Sulma|Ahmad Shawqi of Egypt|Al-Farazdaq|Hafiz Ibrahim|He praised two men who made peace after a long war.
 Literature|For whom did Al-Khansa write her famous elegies?|Her brother Sakhr|Her teacher|A king of Persia|Her horse|She is the best-known woman poet of early Arabic. She later became a Muslim.
-Literature|Who is called “the poet of the Prophet”?|Hassan ibn Thabit|Al-Mutanabbi|Zuhayr|Al-Jahiz|He defended the Prophet and Islam with his poems.
-Literature|Which speech is Al-Hajjaj ibn Yusuf famous for?|His harsh speech to the people of Kufa|A speech on farming|A wedding speech|A speech on grammar|He was the Umayyad governor of Iraq.
+Literature|Who is called “the poet of the Prophet”?|Hassan ibn Thabit|Abu al-Tayyib al-Mutanabbi|Zuhayr|Al-Jahiz|He defended the Prophet and Islam with his poems.
+Literature|Which speech is Al-Hajjaj ibn Yusuf famous for?|His harsh speech to the people of Kufa|A long speech on how to grow dates|A wedding speech|A speech on grammar|He was the Umayyad governor of Iraq.
 Literature|Al-Farazdaq, Jarir and Al-Akhtal were poets of which period?|Umayyad|Jahili|Abbasid|Modern|Al-Farazdaq and Jarir attacked each other in verse for many years.
 Literature|Which book of animal stories did Ibn al-Muqaffa‘ translate into Arabic?|Kalila wa Dimna|The Book of Misers|Al-‘Abarat|The Prophet|The animals teach lessons about rulers and friends.
 Literature|Who wrote “The Book of Misers” (Al-Bukhala)?|Al-Jahiz|Ibn Khaldun|Al-Khansa|Hassan ibn Thabit|He was a great prose writer of the Abbasid period.
 Literature|Who is called “the Prince of Poets”?|Ahmad Shawqi|Hafiz Ibrahim|Al-Mutanabbi|Mikhail Naimy|Hafiz Ibrahim is called “the Poet of the Nile”. Both were Egyptians.
-Literature|What is Mustafa Lutfi al-Manfaluti known for?|Essays and stories such as An-Nazarat and Al-‘Abarat|The Mu‘allaqat|War speeches|A dictionary|He was an Egyptian prose writer.
+Literature|What is Mustafa Lutfi al-Manfaluti known for?|Essays and stories such as An-Nazarat and Al-‘Abarat|Long war poems of the Jahili period, such as the Mu‘allaqat|War speeches|A dictionary|He was an Egyptian prose writer.
 Literature|Mikhail Naimy belonged to a group of Arab writers who lived in|America|Ghana|Spain|India|It is called the Mahjar (emigrant) literature. Khalil Gibran was in it too.
-Literature|Abdullahi ibn Fodio, who wrote Tazyin al-Waraqat, came from which land?|Hausaland, in today’s Nigeria|Egypt|Morocco|Iraq|He was the brother of Uthman dan Fodio.
-Literature|How did Arabic first spread in West Africa?|Through trade and Islamic teachers|Through radio|Through European schools|Through sports|Timbuktu became a great centre of learning.
+Literature|Abdullahi ibn Fodio, who wrote Tazyin al-Waraqat, came from which land?|Hausaland, in today’s Nigeria|Andalusia, in today’s Spain|Morocco|Iraq|He was the brother of Uthman dan Fodio.
+Literature|How did Arabic first spread in West Africa?|Through trade and Islamic teachers|Through radio and newspapers|Through European schools|Through sports|Timbuktu became a great centre of learning.
 Composition|How does a letter to a friend begin in Arabic?|{صَدِيقِي العَزِيزَ}|{المُدِيرَ المُحْتَرَمَ}|{وَالسَّلَامُ}|{المُخْلِصُ}|It means my dear friend.
-Composition|Which greeting comes after the salutation in most letters?|{السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ}|{مَعَ السَّلَامَةِ}|{تُصْبِحُ عَلَى خَيْرٍ}|{مَبْرُوكٌ}|Peace be upon you, and the mercy of God.
+Composition|Which greeting comes after the salutation in most letters?|{السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ}|{مَعَ السَّلَامَةِ وَإِلَى اللِّقَاءِ}|{تُصْبِحُ عَلَى خَيْرٍ}|{مَبْرُوكٌ}|Peace be upon you, and the mercy of God.
 Composition|Which word is used before your name at the end of a formal letter?|{المُخْلِصُ}|{العَزِيزُ}|{التَّارِيخُ}|{المَوْضُوعُ}|It means the sincere one: yours sincerely.
 Composition|Which phrase means “firstly”?|{أَوَّلًا}|{أَخِيرًا}|{ثَانِيًا}|{لِذَلِكَ}|{ثَانِيًا} is secondly, {أَخِيرًا} is finally and {لِذَلِكَ} is therefore.
 Composition|What is the best plan for an essay?|Introduction, body and conclusion|Body only|A list of words|Conclusion, then introduction|In Arabic: {المُقَدِّمَة}, {العَرْض} and {الخَاتِمَة}.
 Composition|Which essay needs reasons for and against?|Argumentative|Narrative|Descriptive|Dialogue|For example: city life is better than village life.
-Composition|What should you check last in your composition?|Verb agreement, case endings and spelling|The colour of the ink|The number of the page only|The name of the school|Check hamza, ta marbuta and the dots too.
+Composition|What should you check last in your composition?|Verb agreement, case endings and spelling|The colour of the ink and the size of the page|The number of the page only|The name of the school|Check hamza, ta marbuta and the dots too.

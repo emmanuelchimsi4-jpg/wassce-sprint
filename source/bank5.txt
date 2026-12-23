@@ -6,9 +6,9 @@ Transport|Which chamber of the heart pumps blood to the whole body?|Left ventric
 Nutrition|What colour does Benedict’s solution turn when heated with plenty of glucose?|Brick red|Blue-black|Purple|Colourless|This is the test for reducing sugars.
 Nutrition|Which mineral is needed to make haemoglobin?|Iron|Iodine|Sodium|Fluorine|Liver, beans and dark green leaves supply iron.
 Nutrition|Plants take in carbon dioxide for photosynthesis mainly through the ______.|stomata|root hairs|bark|petals|Stomata are tiny pores, mostly on the lower side of leaves.
-Respiration|Which gas do we breathe out more of than we breathe in?|Carbon dioxide|Oxygen|Nitrogen|Argon|It is a waste product of respiration.
+Respiration|Which gas do we breathe out more of than we breathe in?|Carbon dioxide|Oxygen and nitrogen|Nitrogen|Argon|It is a waste product of respiration.
 Respiration|What happens to the diaphragm when we breathe in?|It contracts and flattens|It relaxes and rises|It stops moving|It becomes thinner and rises|This makes the chest larger, so air enters the lungs.
-Respiration|Yeast respiring without oxygen produces alcohol and ______.|carbon dioxide|oxygen|hydrogen|nitrogen|This is fermentation, used in baking and brewing.
+Respiration|Yeast respiring without oxygen produces alcohol and ______.|carbon dioxide|pure oxygen gas|hydrogen|nitrogen|This is fermentation, used in baking and brewing.
 Respiration|What builds up in the muscles during very hard exercise without enough oxygen?|Lactic acid|Ethanol|Glucose|Starch|It can cause tiredness in the muscles.
 Health & Disease|Which of these protects a child against measles?|Vaccination|Antibiotics|Vitamin tablets|Deworming|A vaccine prepares the body to fight the disease.
 Health & Disease|HIV mainly attacks the body’s ______.|immune system|digestive system|skeleton|excretory system|It destroys the white blood cells that fight infection.
@@ -41,14 +41,14 @@ Electricity|A circuit with a gap in it, so that no current flows, is ______ circ
 #living
 Home & Family|What is the first step in the management process?|Planning|Organising|Implementing|Evaluating|You must decide on goals before you act.
 Home & Family|Something a family wants to achieve is called a ______.|goal|resource|standard|decision|Goals can be short-term or long-term.
-Home & Family|Choosing one course of action from several is ______.|decision making|budgeting|delegating|evaluating|A good decision compares the possible results first.
+Home & Family|Choosing one course of action from several is ______.|decision making|budget planning|delegating|evaluating|A good decision compares the possible results first.
 Home & Family|Income received in goods or services and not in cash is ______ income.|real|money|gross|net|Food from the family’s own farm is an example.
 Home & Family|Money kept for future use is called ______.|savings|debt|expenditure|credit|It helps a family to meet emergencies.
 Home & Family|Which of these is a fixed expense for a family?|Monthly rent|Clothing|Entertainment|Gifts|A fixed expense is the same amount each time.
 Housing & Safety|Which is most important when choosing a house for health?|Good ventilation|A bright gate|A large signboard|Expensive curtains|Fresh air reduces damp and the spread of disease.
-Housing & Safety|Where should medicines be kept in the home?|In a locked cupboard out of children’s reach|On the kitchen table|Beside the child’s bed|On the floor|Children may mistake medicines for sweets.
-Housing & Safety|What should you do first for a small burn from a hot pot?|Cool it under running water|Put butter on it|Burst the blister|Cover it with sand|Cool it for about 20 minutes. A large or deep burn needs medical help at once.
-Housing & Safety|A chemical used to kill germs on floors and toilets is ______.|a disinfectant|a perfume|a polish|a starch|Always follow the directions on the label.
+Housing & Safety|Where should medicines be kept in the home?|In a locked cupboard out of children’s reach|On the kitchen table where all can see them|Beside the child’s bed|On the floor|Children may mistake medicines for sweets.
+Housing & Safety|What should you do first for a small burn from a hot pot?|Cool it under running water|Put butter or toothpaste on it|Burst the blister|Cover it with sand|Cool it for about 20 minutes. A large or deep burn needs medical help at once.
+Housing & Safety|A chemical used to kill germs on floors and toilets is ______.|a disinfectant|a sweet perfume|a polish|a starch|Always follow the directions on the label.
 Child & Consumer|What is the first thick yellowish breast milk called?|Colostrum|Formula|Cream|Whey|It protects the baby against infection.
 Child & Consumer|What helps a child’s physical growth most?|A balanced diet|Many toys|Late nights|Long punishments|Sleep, play and health care are also needed.
 Child & Consumer|A written promise by a maker to repair or replace a faulty product is ______.|a guarantee|an invoice|a cheque|an advertisement|Keep it with the receipt.
@@ -60,9 +60,9 @@ Nutrients|A lack of vitamin B1 (thiamine) causes ______.|beriberi|rickets|goitre
 Nutrients|Eating beans with rice gives a better mix of ______.|amino acids|vitamins A and D|fats|sugars|Each food supplies amino acids that the other is short of.
 Meals & Hygiene|A meal that contains all the nutrients in the right amounts is ______.|balanced|heavy|light|festive|It should suit the age, work and health of the person.
 Meals & Hygiene|A vegetarian who eats no animal food at all is a ______.|vegan|lacto-vegetarian|lacto-ovo-vegetarian|pescatarian|A lacto-vegetarian takes milk but not meat or eggs.
-Meals & Hygiene|What should a food handler do first before cooking?|Wash the hands with soap|Taste the food|Put on perfume|Light the stove|Clean hands stop germs from reaching the food.
+Meals & Hygiene|What should a food handler do first before cooking?|Wash the hands with soap|Taste the food with a spoon|Put on perfume|Light the stove|Clean hands stop germs from reaching the food.
 Meals & Hygiene|A list of dishes to be served at a meal is a ______.|menu|recipe|course|buffet|A recipe gives the ingredients and the method.
-Meals & Hygiene|Which chopping board practice is safest?|One for raw meat and another for vegetables|One board for everything|Wiping with a dry cloth only|Cutting meat first, then salad|Separate boards stop germs from raw meat reaching other foods.
+Meals & Hygiene|Which chopping board practice is safest?|One for raw meat and another for vegetables|One board for everything, wiped with a dry cloth|Wiping with a dry cloth only|Cutting meat first, then salad|Separate boards stop germs from raw meat reaching other foods.
 Meals & Hygiene|A small dish served first to stimulate the appetite is ______.|a starter|a dessert|a main course|a beverage|It is also called an appetiser.
 Cooking & Preservation|Cooking food slowly in a little liquid in a covered pan is ______.|stewing|roasting|grilling|deep frying|The liquid is served with the food.
 Cooking & Preservation|What happens to starch when it is heated with water?|It gelatinises|It evaporates|It turns to fat|It coagulates|The grains swell and burst, and the mixture thickens.
@@ -78,8 +78,8 @@ Elements & Principles|The use of light and dark areas to show form in a drawing 
 Ghanaian Art|Which Ghanaian town is known for Adinkra cloth printing?|Ntonso|Sirigu|Ahwiaa|Krobo Odumase|Ntonso is in the Ashanti Region.
 Ghanaian Art|The Krobo people are well known for making ______.|glass beads|smocks|canoes|kente|Many are made from crushed recycled glass.
 Ghanaian Art|The Akua’ba doll is linked with ______.|fertility|war|harvest|death|Women hoping for a child traditionally carried it.
-Ghanaian Art|What does gold in kente traditionally stand for?|Wealth and royalty|Mourning|Growth|Peace only|Green is linked with growth and black with maturity.
-Ghanaian Art|A linguist staff (okyeame poma) is carried by ______.|a chief’s spokesperson|a hunter|a drummer|a market queen|Its carved top often shows a proverb.
+Ghanaian Art|What does gold in kente traditionally stand for?|Wealth and royalty|Mourning and loss|Growth|Peace only|Green is linked with growth and black with maturity.
+Ghanaian Art|A linguist staff (okyeame poma) is carried by ______.|a chief’s spokesperson|a hunter in the forest|a drummer|a market queen|Its carved top often shows a proverb.
 Materials & Art History|Decorating a surface with small coloured pieces of stone or glass is ______.|mosaic|fresco|collage|batik|The pieces are set in cement or plaster.
 Materials & Art History|Painting on wet plaster is called ______.|fresco|mosaic|gouache|pastel|The colour becomes part of the wall as it dries.
 Materials & Art History|The earliest known paintings were mostly made on ______.|cave walls|canvas|paper|glass|Early people painted animals and hunting scenes.

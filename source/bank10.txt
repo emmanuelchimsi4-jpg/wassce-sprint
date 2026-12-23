@@ -1,15 +1,15 @@
 #costing
 Cost Terms|Production cost plus administration, selling and distribution costs equals ______.|total cost|prime cost|gross profit|sales|Total cost covers making the goods and running and selling them.
 Cost Terms|Which of these is a direct material for a carpenter making tables?|Wood|Machine oil|Cleaning rags|Sandpaper used in the whole shop|Wood becomes part of the table and can be traced to it.
-Cost Terms|What is a cost centre?|A place or person to which costs are charged|A shop that sells goods|A bank that lends money|A list of prices|Costs are collected for each department, machine or person.
+Cost Terms|What is a cost centre?|A place or person to which costs are charged|A shop where finished goods are sold|A bank that lends money|A list of prices|Costs are collected for each department, machine or person.
 Cost Terms|The benefit lost by choosing one option instead of the next best one is ______ cost.|opportunity|sunk|prime|direct|It is what you give up when you make a choice.
 Cost Terms|Factory rent is GH₵6,000 a month. If output doubles, the fixed cost per unit will ______.|fall by half|double|stay the same|rise by half|The same rent is spread over twice as many units.
 Materials & Labour|Which document is sent to a supplier to buy materials?|Purchase order|Stores requisition|Goods received note|Bin card|The purchase order tells the supplier what is wanted, how much and at what price.
 Materials & Labour|Which document is prepared when goods arrive from a supplier?|Goods received note|Purchase requisition|Job card|Payslip|It records the quantity and condition of the goods that came.
-Materials & Labour|Counting stock regularly through the year instead of once at the end is ______.|perpetual (continuous) stock taking|annual stock taking|idle time|job evaluation|It finds losses early and does not stop work.
+Materials & Labour|Counting stock regularly through the year instead of once at the end is ______.|perpetual (continuous) stock taking|taking stock on the last day of the year only|idle time|job evaluation|It finds losses early and does not stop work.
 Materials & Labour|A worker earns GH₵10 an hour for 40 hours. Overtime is paid at time and a half. What is the pay for 44 hours?|GH₵460|GH₵440|GH₵400|GH₵480|40 × 10 = 400, and 4 × 15 = 60. Total = 460.
 Materials & Labour|A worker is paid GH₵3 for each shirt and makes 50 shirts. What are the earnings?|GH₵150|GH₵53|GH₵47|GH₵300|Piece-rate pay = 50 × 3 = GH₵150.
-Materials & Labour|Which is a likely cause of high labour turnover?|Poor working conditions|Good pay|Fair treatment|Regular training|Workers leave when pay or conditions are poor.
+Materials & Labour|Which is a likely cause of high labour turnover?|Poor working conditions|Good pay and safe working conditions|Fair treatment|Regular training|Workers leave when pay or conditions are poor.
 Materials & Labour|Re-order level = maximum usage × ______.|maximum lead time|minimum usage|average stock|order cost|This makes sure stock does not run out while waiting for delivery.
 Methods|Which costing method suits a building contractor on a long project?|Contract costing|Process costing|Service costing|Batch costing|Each large site project is treated as a separate contract.
 Methods|A bakery makes 500 loaves together at one time. Which costing method suits it?|Batch costing|Contract costing|Service costing|Absorption costing|The cost of the batch is divided by the number of units in it.
@@ -30,19 +30,19 @@ Budgeting|Which budget shows expected receipts and payments of money?|Cash budge
 Budgeting|Sales are 800 units, opening stock is 100 and closing stock is to be 150. How many units must be produced?|850|750|1,050|950|800 + 150 − 100 = 850.
 Budgeting|Starting each new budget from nothing and justifying every item is ______ budgeting.|zero-based|flexible|master|incremental|Incremental budgeting only adds to last year’s figures.
 Standard Costing|Standard price is GH₵5 a kilo, actual price is GH₵6 and 100 kilos were bought. The price variance is ______.|GH₵100 adverse|GH₵100 favourable|GH₵500 adverse|GH₵600 favourable|(5 − 6) × 100 = −100. More was paid than planned.
-Standard Costing|A labour efficiency variance arises when ______.|time taken differs from standard time|wage rates change|materials cost more|sales fall|It compares the hours used with the hours allowed.
+Standard Costing|A labour efficiency variance arises when ______.|time taken differs from standard time|the wage rate differs from the standard rate|materials cost more|sales fall|It compares the hours used with the hours allowed.
 Standard Costing|A variance is favourable when actual cost is ______ standard cost.|less than|more than|equal to|twice|Spending less than planned is good for profit.
-Cost Book-keeping|Direct materials issued to production are debited to the ______ account.|work-in-progress|sales|cash|wages|The cost of unfinished goods is collected in work-in-progress.
+Cost Book-keeping|Direct materials issued to production are debited to the ______ account.|work-in-progress|sales and debtors|cash|wages|The cost of unfinished goods is collected in work-in-progress.
 Cost Book-keeping|Completed goods are transferred from work-in-progress to ______.|finished goods|raw materials|creditors|overheads|Later, goods sold move to cost of sales.
 #ict
 Computer Basics|Which of these is an output device?|Monitor|Keyboard|Mouse|Microphone|Output devices show or give out results from the computer.
-Computer Basics|Which part of the CPU does calculations and comparisons?|Arithmetic and Logic Unit|Control Unit|Hard disk|Cache|The Control Unit directs the work of the other parts.
+Computer Basics|Which part of the CPU does calculations and comparisons?|Arithmetic and Logic Unit|Control and Memory Unit|Hard disk|Cache|The Control Unit directs the work of the other parts.
 Computer Basics|Which memory keeps the instructions needed to start a computer?|ROM|RAM|Cache|Flash drive|ROM keeps its contents when the power is off.
 Computer Basics|Which storage unit is the largest?|Terabyte|Gigabyte|Megabyte|Kilobyte|1 TB is about 1,000 GB.
 Computer Basics|Which generation of computers used vacuum tubes?|First|Second|Third|Fourth|Transistors came in the second generation and microprocessors in the fourth.
 Computer Basics|Which printer uses a beam of light and toner?|Laser printer|Dot matrix printer|Inkjet printer|Plotter|Toner powder is melted onto the paper by heat.
-Computer Basics|What does a UPS do?|Gives power for a short time when the lights go off|Prints documents|Connects to the internet|Cools the processor|It lets the user save work and shut down safely.
-Computer Basics|A healthy posture at the computer needs ______.|a straight back and feet flat on the floor|a bent neck|a dark room|the screen touching the face|Good posture prevents back, neck and wrist pain.
+Computer Basics|What does a UPS do?|Gives power for a short time when the lights go off|Prints documents when the main printer is out of paper|Connects to the internet|Cools the processor|It lets the user save work and shut down safely.
+Computer Basics|A healthy posture at the computer needs ______.|a straight back and feet flat on the floor|a bent neck and the screen very close|a dark room|the screen touching the face|Good posture prevents back, neck and wrist pain.
 Software|Which of these is application software?|Word processor|Operating system|Device driver|BIOS|Application software helps the user to do a particular job.
 Software|Which key combination undoes the last action in Windows?|Ctrl + Z|Ctrl + P|Ctrl + S|Ctrl + V|Ctrl + P prints, Ctrl + S saves and Ctrl + V pastes.
 Software|In a spreadsheet, =SUM(A1:A4) adds how many cells?|4|2|1|5|The range A1:A4 covers A1, A2, A3 and A4.
@@ -54,7 +54,7 @@ Software|Which file extension is used for a picture?|.jpg|.docx|.mp3|.exe|.docx 
 Internet & Networks|Which of these is a web browser?|Mozilla Firefox|Microsoft Excel|Windows 11|Adobe Photoshop|A browser opens web pages.
 Internet & Networks|What does HTTP stand for?|HyperText Transfer Protocol|High Text Transfer Program|Hyper Terminal Tool Protocol|Home Text Transfer Page|It is the set of rules for sending web pages.
 Internet & Networks|A network that covers a country or the world is a ______.|WAN|LAN|PAN|CAN|WAN means Wide Area Network. The internet is the largest one.
-Internet & Networks|What does a firewall do?|Blocks unwanted access to a network|Cools the computer|Increases storage|Prints web pages|It checks traffic going in and out of the network.
+Internet & Networks|What does a firewall do?|Blocks unwanted access to a network|Cools the computer when it gets hot|Increases storage|Prints web pages|It checks traffic going in and out of the network.
 Internet & Networks|In an e-mail, which field hides the addresses of people copied?|Bcc|Cc|To|Subject|Bcc means blind carbon copy.
 Internet & Networks|Which is the strongest password?|T7#mango!Rk2|password|12345678|kofi|A strong password is long and mixes letters, numbers and symbols.
 Internet & Networks|Which HTML tag shows the largest heading?|<h1>|<h6>|<p>|<br>|Heading sizes go from h1, the largest, to h6, the smallest.
@@ -76,7 +76,7 @@ Elements & Principles|The empty area around the main object in a picture is ____
 Elements & Principles|The difference between light and dark, or big and small, in a design is ______.|contrast|harmony|proportion|rhythm|Contrast makes parts of a design stand out.
 Elements & Principles|The size of one part compared with another part is ______.|proportion|texture|colour|line|Correct proportion makes a drawing of a person look natural.
 Elements & Principles|Horizontal lines in a picture usually give a feeling of ______.|calm and rest|anger|fast movement|fear|Diagonal lines suggest movement and action.
-Ghanaian Art|The Adinkra symbol “Dwennimmen” (ram’s horns) stands for ______.|strength with humility|wealth|love|time|A ram fights hard but can also be humble.
+Ghanaian Art|The Adinkra symbol “Dwennimmen” (ram’s horns) stands for ______.|strength with humility|wealth without wisdom|love|time|A ram fights hard but can also be humble.
 Ghanaian Art|Which Adinkra symbol stands for wisdom and is shown as a knot?|Nyansapo|Gye Nyame|Sankofa|Aya|Nyansapo means the wisdom knot.
 Ghanaian Art|Which Ewe town is well known for kente weaving?|Agotime-Kpetoe|Ahwiaa|Bolgatanga|Ntonso|Agotime-Kpetoe in the Volta Region holds a kente festival.
 Ghanaian Art|Bolgatanga is well known for making ______.|straw baskets|gold weights|kente cloth|canoes|Bolga baskets are woven from straw and exported.
@@ -96,11 +96,11 @@ Art Appreciation|Studying how the parts of a work of art are arranged is ______.
 Art Appreciation|Giving reasons why a work of art is successful or not is ______.|judgement|description|sketching|framing|A judgement must be supported with reasons.
 Art Appreciation|A painting of a person’s face is a ______.|portrait|landscape|still life|seascape|A still life shows objects such as fruits and pots.
 Art Appreciation|A work of art that does not try to look like real things is ______.|abstract|realistic|a portrait|a still life|It uses shapes, colours and lines for their own effect.
-Art & Entrepreneurship|What should an artist do first before pricing a work?|Work out the cost of materials and time|Copy another artist’s price|Give it away|Hide the work|The price must cover the costs and leave a profit.
+Art & Entrepreneurship|What should an artist do first before pricing a work?|Work out the cost of materials and time|Copy the price of another artist’s work|Give it away|Hide the work|The price must cover the costs and leave a profit.
 Art & Entrepreneurship|Which law protects an artist’s work from being copied without permission?|Copyright|Tariff|Tenancy|Insurance|Copyright gives the creator control over how the work is used.
 Art & Entrepreneurship|Which is a good way to advertise art products?|Showing them online and at fairs|Keeping them in a box|Selling only at night|Refusing to talk to buyers|More people will see and buy the products.
 #social
-Our Nation|What does the red colour in Ghana’s flag stand for?|Those who died for independence|Mineral wealth|Forests and farms|The sea|Red honours the people who died in the struggle for freedom.
+Our Nation|What does the red colour in Ghana’s flag stand for?|Those who died for independence|The gold and minerals of the country|Forests and farms|The sea|Red honours the people who died in the struggle for freedom.
 Our Nation|What does the black star in Ghana’s flag stand for?|African freedom|Rich minerals|Thick forests|Peace with neighbours|It is the lodestar of African freedom.
 Our Nation|Who designed the national flag of Ghana?|Theodosia Okoh|Philip Gbeho|Yaa Asantewaa|Amon Kotei|Amon Kotei designed the coat of arms.
 Our Nation|Which arm of government carries out laws?|Executive|Legislature|Judiciary|Electoral Commission|The President and ministers form the executive.
@@ -108,12 +108,12 @@ Our Nation|Who presides over sittings of Parliament?|The Speaker|The Chief Justi
 Our Nation|How many terms can a President of Ghana serve under the 1992 Constitution?|Two|One|Three|No limit|Each term is four years.
 Adolescence|Which change happens to girls at puberty?|Menstruation begins|The voice breaks|A beard grows|Height stops at once|Menstruation is a sign that the body can now bear children.
 Adolescence|Pressure from friends to behave in a certain way is ______.|peer pressure|self-control|discipline|counselling|It can be good or bad, so choose friends carefully.
-Adolescence|Which is a likely effect of teenage pregnancy?|Dropping out of school|Higher marks|Better health|More savings|It can also bring health risks and money problems.
+Adolescence|Which is a likely effect of teenage pregnancy?|Dropping out of school|Higher marks in examinations|Better health|More savings|It can also bring health risks and money problems.
 Adolescence|Which is the best way for a young person to manage strong emotions?|Talk to a trusted adult|Take drugs|Fight others|Stay away from everyone|Sharing problems helps a person to find safe solutions.
 Marriage & Family|Marriage between one woman and two or more men is ______.|polyandry|polygyny|monogamy|endogamy|Polygyny is one man married to two or more women.
 Marriage & Family|Which marriage in Ghana allows only one wife by law?|Marriage under the Ordinance|Customary marriage|Islamic marriage|Any registered marriage|It is monogamous, and marrying another person at the same time is an offence.
-Marriage & Family|Which is the best foundation for a happy marriage?|Trust and good communication|Expensive wedding|Many arguments|Hiding problems|Couples who talk openly can solve problems together.
-Marriage & Family|Which law in Ghana shares the property of a person who dies without a will?|Intestate Succession Law|Hire Purchase Act|Land Title Law|Companies Act|PNDC Law 111 of 1985 protects the spouse and children.
+Marriage & Family|Which is the best foundation for a happy marriage?|Trust and good communication|An expensive wedding and many guests|Many arguments|Hiding problems|Couples who talk openly can solve problems together.
+Marriage & Family|Which law in Ghana shares the property of a person who dies without a will?|Intestate Succession Law|Hire Purchase and Sales Act|Land Title Law|Companies Act|PNDC Law 111 of 1985 protects the spouse and children.
 Culture & Socialisation|Learning the values and behaviour of one’s society is ______.|socialisation|migration|urbanisation|litigation|It starts at home and goes on through life.
 Culture & Socialisation|Which festival is celebrated by the Ga people?|Homowo|Aboakyer|Damba|Hogbetsotso|Aboakyer is for Winneba, Damba for the north and Hogbetsotso for the Anlo.
 Culture & Socialisation|Which is an example of non-material culture?|Language|Pottery|Drums|Clothing|Non-material culture cannot be touched. It includes beliefs and language.
@@ -121,14 +121,14 @@ Environment|Which is a harmful effect of galamsey?|Polluted rivers|Cleaner water
 Environment|Which human activity adds most to flooding in towns?|Building on waterways|Planting trees|Cleaning gutters|Collecting rainwater|Water cannot flow away when its path is blocked.
 Environment|Which body is responsible for protecting the environment in Ghana?|Environmental Protection Authority|Electoral Commission|Ghana Cocoa Board|National Lottery Authority|The EPA was formerly called the Environmental Protection Agency.
 Economy & Work|Which sector does banking belong to?|Tertiary|Primary|Secondary|Extractive|The tertiary sector provides services.
-Economy & Work|Saving regularly in a bank helps a person mainly to ______.|have money for future needs|avoid working|spend more today|pay no taxes|Savings can be used for emergencies or to start a business.
-Economy & Work|Which attitude to work slows development?|Lateness and absenteeism|Honesty|Punctuality|Team spirit|Lost working hours reduce output.
+Economy & Work|Saving regularly in a bank helps a person mainly to ______.|have money for future needs|avoid working in old age|spend more today|pay no taxes|Savings can be used for emergencies or to start a business.
+Economy & Work|Which attitude to work slows development?|Lateness and absenteeism|Honesty and punctuality|Punctuality|Team spirit|Lost working hours reduce output.
 Population|The number of live births per 1,000 people in a year is the ______.|birth rate|death rate|population density|census|It helps government to plan schools and clinics.
-Population|A likely effect of rapid population growth is ______.|pressure on schools and hospitals|fewer people|less need for houses|empty classrooms|Services must grow as fast as the population.
+Population|A likely effect of rapid population growth is ______.|pressure on schools and hospitals|fewer people looking for jobs and houses|less need for houses|empty classrooms|Services must grow as fast as the population.
 Population|People who depend on workers for their needs are called ______.|dependants|employers|voters|migrants|They are mainly children and old people.
 Conflict & Peace|Which is the best result of a dispute settled by negotiation?|Both sides agree on a solution|One side is destroyed|The dispute is hidden|The police arrest everybody|In negotiation, the two sides talk and give up something.
 Conflict & Peace|A neutral person hears both sides and gives a decision they must accept. This is ______.|arbitration|mediation|negotiation|avoidance|A mediator only helps the sides to agree and does not decide for them.
-Education & Social Change|Learning a trade from a master craftsman outside school is ______ education.|informal or apprenticeship|formal|tertiary|distance|Skills are passed on through practice at work.
+Education & Social Change|Learning a trade from a master craftsman outside school is ______ education.|informal or apprenticeship|formal, in a university|tertiary|distance|Skills are passed on through practice at work.
 Education & Social Change|Which is a benefit of education to a nation?|Skilled workers|More diseases|Higher crime|Fewer jobs|Educated people work better and make informed choices.
 Leadership & Followership|A leader who takes decisions together with the people is ______.|democratic|autocratic|corrupt|absent|People support decisions that they helped to make.
 Leadership & Followership|Using a public office for private gain is ______.|corruption|accountability|patriotism|tolerance|It takes away money meant for roads, schools and hospitals.
@@ -136,18 +136,18 @@ Ghana & the World|In which city are the headquarters of the African Union?|Addis
 Ghana & the World|Which is a benefit of Ghana’s membership of ECOWAS?|Travel to member states without a visa|Free cars|No need for a police service|A single president|Citizens of member states can move more freely in the region.
 Ghana & the World|Which United Nations agency works mainly for children?|UNICEF|WHO|FAO|ILO|WHO is for health, FAO for food and ILO for labour.
 Youth & National Development|Which is a good way to reduce youth unemployment?|Teaching practical and business skills|Closing training centres|Stopping young people from farming|Raising the cost of schooling|Skills help young people to find or create jobs.
-Science & Technology|Which is a way that technology has improved farming?|Tractors and improved seeds|More bush burning|Use of only hoes|Less storage|Machines save time, and better seeds give higher yields.
+Science & Technology|Which is a way that technology has improved farming?|Tractors and improved seeds|More bush burning and hand tools|Use of only hoes|Less storage|Machines save time, and better seeds give higher yields.
 Resources & Development|Which of these is a renewable resource?|Forest|Gold|Crude oil|Bauxite|Trees can grow again if they are managed well.
 Resources & Development|The skills, knowledge and energy of the people are ______ resources.|human|mineral|water|land|Human resources are needed to turn natural resources into wealth.
 #science
-Cells|Which cell structure controls what enters and leaves the cell?|Cell membrane|Cell wall|Vacuole|Ribosome|The membrane is selectively permeable.
+Cells|Which cell structure controls what enters and leaves the cell?|Cell membrane|Cell wall or vacuole|Vacuole|Ribosome|The membrane is selectively permeable.
 Transport|Which blood vessels carry blood away from the heart?|Arteries|Veins|Capillaries|Valves|Veins bring blood back to the heart.
 Transport|Which part of the blood helps it to clot?|Platelets|Plasma|Red blood cells|Haemoglobin|Clotting stops bleeding and keeps germs out.
 Transport|Which plant tissue carries food made in the leaves?|Phloem|Xylem|Epidermis|Cortex|Xylem carries water, and phloem carries food.
 Transport|A person of blood group O can normally give blood to ______.|all ABO groups|group O only|group AB only|group A only|Group O red cells have no A or B antigens. Rhesus type must also match.
 Nutrition|Where is most digested food absorbed into the blood?|Small intestine|Stomach|Large intestine|Mouth|Tiny villi give the small intestine a large surface.
 Respiration|In which part of the lungs does gas exchange take place?|Alveoli|Trachea|Bronchi|Larynx|Alveoli have thin walls and many blood capillaries.
-Skeletal System|What type of joint is found at the shoulder?|Ball and socket|Hinge|Pivot|Fixed|It allows movement in many directions.
+Skeletal System|What type of joint is found at the shoulder?|Ball and socket|Hinge joint|Pivot|Fixed|It allows movement in many directions.
 Skeletal System|What tissue joins one bone to another bone?|Ligament|Tendon|Cartilage|Nerve|Tendons join muscles to bones.
 Excretion|What is the tiny filtering unit of the kidney called?|Nephron|Neuron|Alveolus|Villus|Each kidney has about a million nephrons.
 Nervous System|Which part of the brain controls balance?|Cerebellum|Cerebrum|Medulla|Spinal cord|The medulla controls breathing and heartbeat.
@@ -156,23 +156,23 @@ Reproduction|Pollination by insects is helped by flowers that have ______.|brigh
 Reproduction|Which three conditions do seeds need to germinate?|Water, oxygen and warmth|Soil, light and salt|Light, manure and wind|Sand, cold and water|Most seeds can germinate without soil or light.
 Genetics|The physical appearance of an organism is its ______.|phenotype|genotype|gene|chromosome|The genotype is the set of genes it carries.
 Genetics|How many chromosomes are in a normal human body cell?|46|23|44|48|They are in 23 pairs, one of each pair from each parent.
-Health & Disease|Tuberculosis is spread mainly through ______.|the air when an infected person coughs|mosquito bites|dirty water|shaking hands only|The germs are carried in tiny droplets.
+Health & Disease|Tuberculosis is spread mainly through ______.|the air when an infected person coughs|bites from infected female mosquitoes|dirty water|shaking hands only|The germs are carried in tiny droplets.
 Health & Disease|Which of these diseases is caused by bacteria?|Cholera|Malaria|Measles|Influenza|Malaria is caused by a parasite. Measles and influenza are caused by viruses.
 Ecology|Several food chains joined together form a ______.|food web|pyramid|habitat|population|Most animals eat more than one kind of food.
 Ecology|All the living things in an area and their non-living surroundings make up ______.|an ecosystem|a species|a population|a niche|Plants, animals, water, air and soil act on one another.
-Matter|What happens to the temperature of pure ice while it is melting?|It stays the same|It rises|It falls|It doubles|The heat is used to separate the particles.
+Matter|What happens to the temperature of pure ice while it is melting?|It stays the same|It rises slowly to 10 °C|It falls|It doubles|The heat is used to separate the particles.
 Matter|Which method separates two liquids with different boiling points?|Distillation|Filtration|Decanting|Using a magnet|The liquid with the lower boiling point turns to vapour first.
 Atoms & Elements|What is the maximum number of electrons in the first shell of an atom?|2|8|1|18|The shells fill as 2, 8, 8 for the first 20 elements.
 Atoms & Elements|A bond formed when atoms share electrons is ______.|covalent|ionic|metallic|magnetic|Water has covalent bonds.
 Acids & Bases|What is the pH of a neutral solution?|7|0|14|1|Below 7 is acidic and above 7 is alkaline.
-Acids & Bases|How can permanent hardness be removed from water?|Adding washing soda|Boiling|Filtering|Freezing|Boiling removes only temporary hardness.
+Acids & Bases|How can permanent hardness be removed from water?|Adding washing soda|Boiling and filtering|Filtering|Freezing|Boiling removes only temporary hardness.
 Gases|How is oxygen usually collected in the laboratory?|Over water|In an open dish|Through a filter paper|By freezing|Oxygen is only slightly soluble in water.
 Metals & Alloys|Coating iron with zinc to stop rusting is ______.|galvanising|smelting|welding|annealing|Zinc protects the iron from air and water.
 Metals & Alloys|Bronze is an alloy of copper and ______.|tin|zinc|carbon|lead|Brass is copper and zinc.
 Organic Compounds|The reaction of a fat or oil with an alkali to make soap is ______.|saponification|fermentation|polymerisation|neutral hydrolysis|Local soap makers use palm oil and caustic soda or potash.
 Rocks & Earth Movements|Molten rock that reaches the earth’s surface is called ______.|lava|magma|granite|ash|It is called magma while it is still underground.
 Measurement|What is the SI unit of temperature?|Kelvin|Degree Celsius|Joule|Calorie|0 °C is about 273 K.
-Forces & Motion|What does a car’s seat belt protect the passenger against?|Inertia when the car stops suddenly|Friction of the tyres|Gravity of the moon|Air pressure|The body tends to keep moving forward.
+Forces & Motion|What does a car’s seat belt protect the passenger against?|Inertia when the car stops suddenly|Friction between the tyres and the road|Gravity of the moon|Air pressure|The body tends to keep moving forward.
 Forces & Motion|A wheelbarrow is a second class lever because the ______ is between the other two.|load|effort|fulcrum|handle|The wheel is the fulcrum and the effort is at the handles.
 Energy|What type of energy does a moving car have?|Kinetic|Potential|Chemical only|Nuclear|Kinetic energy is the energy of motion.
 Energy|Heat moves through water mainly by ______.|convection|radiation|conduction|reflection|Warm water rises and cooler water takes its place.
@@ -180,8 +180,8 @@ Light & Sound|The image in a plane mirror is ______.|virtual and the same size|r
 Light & Sound|Short-sightedness is corrected with a ______ lens.|concave|convex|plane|magnifying|A concave lens spreads the light before it enters the eye.
 Electricity|What is the unit of electrical resistance?|Ohm|Volt|Ampere|Watt|Resistance = voltage ÷ current.
 Electricity|What happens to the other bulbs in a series circuit if one bulb burns out?|They all go off|They get brighter|Nothing changes|Only one goes off|There is only one path for the current.
-Electronics|What does a diode do?|Lets current flow in one direction only|Stores charge|Measures voltage|Makes sound|Diodes change alternating current into direct current.
-Atmosphere & Climate|Which gases are mainly linked with acid rain?|Sulphur dioxide and nitrogen oxides|Oxygen and argon|Hydrogen and helium|Nitrogen and neon|They dissolve in rain water to form acids.
+Electronics|What does a diode do?|Lets current flow in one direction only|Stores electric charge until it is needed|Measures voltage|Makes sound|Diodes change alternating current into direct current.
+Atmosphere & Climate|Which gases are mainly linked with acid rain?|Sulphur dioxide and nitrogen oxides|Oxygen, nitrogen and argon gases|Hydrogen and helium|Nitrogen and neon|They dissolve in rain water to form acids.
 Nuclear Energy|Splitting a heavy nucleus into smaller ones to release energy is ______.|nuclear fission|nuclear fusion|electrolysis|evaporation|Fusion joins light nuclei, as in the sun.
-Safety in the Community|What is the first thing to do for a person whose skin is splashed with acid?|Wash with plenty of running water|Rub it with oil|Cover it with cloth|Put more acid on it|Running water removes the acid. Then get medical help.
+Safety in the Community|What is the first thing to do for a person whose skin is splashed with acid?|Wash with plenty of running water|Rub the place with cooking oil|Cover it with cloth|Put more acid on it|Running water removes the acid. Then get medical help.
 Agriculture|Which farm practice helps to control weeds and keep water in the soil?|Mulching|Overgrazing|Bush burning|Continuous ploughing|A cover of dry leaves blocks light and slows evaporation.

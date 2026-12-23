@@ -67,7 +67,7 @@ Negation, Questions & Adverbs|Make it negative: Il mange toujours à midi.|Il ne
 Negation, Questions & Adverbs|Make it negative: J’ai vu quelque chose.|Je n’ai rien vu.|Je n’ai vu rien.|Je n’ai vu personne.|Je n’ai jamais.|Rien goes between avoir and the participle.
 Negation, Questions & Adverbs|Complete: Elle ne travaille ______ ici. (no longer)|plus|pas|rien|que|Ne … plus means no longer.
 Negation, Questions & Adverbs|What does “Je n’ai que dix cedis” mean?|I have only ten cedis.|I do not have ten cedis.|I have more than ten cedis.|I never have ten cedis.|Ne … que means only.
-Negation, Questions & Adverbs|Which question asks for a reason?|Pourquoi es-tu en retard ?|Quand arrives-tu ?|Où habites-tu ?|Comment vas-tu ?|Pourquoi means why.
+Negation, Questions & Adverbs|Which question asks for a reason?|Pourquoi es-tu en retard ?|Quand est-ce que tu arrives ?|Où habites-tu ?|Comment vas-tu ?|Pourquoi means why.
 Negation, Questions & Adverbs|Put the question in the formal form: Il parle français.|Parle-t-il français ?|Parle il français ?|Il parle-t français ?|Parle-il français ?|Put -t- between two vowels when you invert.
 Negation, Questions & Adverbs|Find the question: “J’habite à Tamale.”|Où habites-tu ?|Quand habites-tu ?|Qui habites-tu ?|Combien habites-tu ?|The answer gives a place.
 Negation, Questions & Adverbs|Someone says: “Tu n’aimes pas le riz ?” You do like it. What do you answer?|Si, je l’aime.|Oui, je l’aime.|Non, je l’aime.|Moi non plus.|Si is used to say yes to a negative question.
@@ -97,7 +97,7 @@ Comprehension|Read: « Madame Mensah vend des légumes au marché. » Quel est s
 Comprehension|Read: « Le téléphone portable est utile, mais il est dangereux au volant. Beaucoup d’accidents arrivent parce que les chauffeurs téléphonent en conduisant. » What is the writer’s warning?|Do not use a phone while driving.|Do not buy a phone.|Phones are never useful.|Only drivers need phones.|“Au volant” means at the wheel.
 Comprehension|Read: « Beaucoup d’accidents arrivent parce que les chauffeurs téléphonent en conduisant. » What does “en conduisant” mean?|while driving|by walking|before parking|after sleeping|En + the -ant form means while or by doing.
 Comprehension|Read: « Afi voulait devenir pilote. Ses amis se moquaient d’elle, mais son père l’a encouragée. Aujourd’hui, elle travaille pour une grande compagnie aérienne. » Qui a aidé Afi ?|Son père|Ses amis|Son professeur|Sa mère|“Son père l’a encouragée.”
-Comprehension|Read: « Afi voulait devenir pilote. Ses amis se moquaient d’elle, mais son père l’a encouragée. Aujourd’hui, elle travaille pour une grande compagnie aérienne. » What lesson does the story teach?|Work for your dream even if others laugh.|Friends are always right.|Flying is dangerous.|Fathers should choose jobs.|She kept on and succeeded.
+Comprehension|Read: « Afi voulait devenir pilote. Ses amis se moquaient d’elle, mais son père l’a encouragée. Aujourd’hui, elle travaille pour une grande compagnie aérienne. » What lesson does the story teach?|Work for your dream even if others laugh.|Always listen to friends who laugh at you.|Flying is dangerous.|Fathers should choose jobs.|She kept on and succeeded.
 Comprehension|Read: « La forêt nous donne du bois, des fruits et des médicaments. Si nous coupons tous les arbres, la pluie deviendra rare. » What will happen if all trees are cut?|Rain will become rare.|There will be more fruit.|Medicine will be cheaper.|Rivers will rise.|“La pluie deviendra rare.”
 Comprehension|Read: « La cérémonie devait commencer à neuf heures, mais le ministre est arrivé avec deux heures de retard. » À quelle heure le ministre est-il arrivé ?|À onze heures|À neuf heures|À sept heures|À deux heures|Nine o’clock plus two hours late is eleven.
 Vocabulary & Themes|Where do you go to borrow books?|à la bibliothèque|à la librairie|à la papeterie|à la boulangerie|A librairie is a bookshop, where you buy books.
@@ -116,16 +116,16 @@ Vocabulary & Themes|Which season is dry and dusty in West Africa?|l’harmattan|
 Idioms & Speech Acts|What does “avoir faim” mean?|to be hungry|to be thirsty|to be afraid|to be right|Avoir soif is to be thirsty, avoir peur to be afraid and avoir raison to be right.
 Idioms & Speech Acts|Complete: J’ai ______ de toi. (I need you)|besoin|envie|honte|tort|Avoir besoin de means to need.
 Idioms & Speech Acts|What does “Il pleut des cordes” mean?|It is raining heavily.|It is very hot.|The rope is wet.|The rain has stopped.|It is like the English “raining cats and dogs”.
-Idioms & Speech Acts|What does “Petit à petit, l’oiseau fait son nid” teach?|Patience and steady work bring success.|Birds are lazy.|Small birds cannot fly.|Build a house quickly.|Its meaning is that little by little, things get done.
+Idioms & Speech Acts|What does “Petit à petit, l’oiseau fait son nid” teach?|Patience and steady work bring success.|Birds are lazy when it is very cold.|Small birds cannot fly.|Build a house quickly.|Its meaning is that little by little, things get done.
 Idioms & Speech Acts|What does “coûter les yeux de la tête” mean?|to be very expensive|to have eye trouble|to look carefully|to be free|It is like “to cost an arm and a leg”.
 Idioms & Speech Acts|Which expression shows regret?|Je suis désolé.|Félicitations !|À bientôt !|Bon appétit !|Je regrette and excusez-moi are similar.
 Idioms & Speech Acts|Your friend has passed the examination. What do you say?|Félicitations !|Bon courage !|Quel dommage !|Bonne nuit !|Quel dommage means what a pity.
 Idioms & Speech Acts|Someone says “Merci beaucoup.” What is a polite reply?|Je vous en prie.|S’il vous plaît.|Pardon.|À vos souhaits.|De rien is less formal.
 Idioms & Speech Acts|Which expression shows agreement?|D’accord.|Pas question.|Jamais de la vie.|Ça m’est égal.|Ça m’est égal means I do not mind.
-Idioms & Speech Acts|In “Il est fort comme un lion”, which figure of speech is used?|a simile (comparaison)|a metaphor|a hyperbole|a proverb|It compares with “comme”.
+Idioms & Speech Acts|In “Il est fort comme un lion”, which figure of speech is used?|a simile (comparaison)|a metaphor (métaphore)|a hyperbole|a proverb|It compares with “comme”.
 Letter & Essay Writing|Which opening suits a letter to a friend?|Cher Kofi,|Monsieur le Directeur,|Messieurs,|À qui de droit,|Use Chère for a girl or woman.
-Letter & Essay Writing|Which opening suits a letter to the head of your school?|Monsieur le Directeur,|Salut !|Mon cher ami,|Coucou,|Write Madame la Directrice for a woman.
-Letter & Essay Writing|Which closing suits a formal letter?|Veuillez agréer, Monsieur, l’expression de mes sentiments distingués.|Gros bisous.|À plus !|Ton ami.|Grosses bises and amitiés are for friends and family.
+Letter & Essay Writing|Which opening suits a letter to the head of your school?|Monsieur le Directeur,|Salut, mon vieux !|Mon cher ami,|Coucou,|Write Madame la Directrice for a woman.
+Letter & Essay Writing|Which closing suits a formal letter?|Veuillez agréer, Monsieur, l’expression de mes sentiments distingués.|Gros bisous à toute la famille et à très bientôt, mon cher ami !|À plus !|Ton ami.|Grosses bises and amitiés are for friends and family.
 Letter & Essay Writing|How should the date be written in a French letter?|Accra, le 5 mai 2026|Accra, 5th May 2026|Mai 5, 2026|Le 5 Mai, 2026, Accra|Months take a small letter, and le comes before the number.
 Letter & Essay Writing|Which pronoun should you use when you write to a person you do not know?|vous|tu|on|toi|Do not mix tu and vous in the same letter.
 Letter & Essay Writing|Which word introduces the last point of an essay?|enfin|d’abord|ensuite|par exemple|D’abord is first and ensuite is next.

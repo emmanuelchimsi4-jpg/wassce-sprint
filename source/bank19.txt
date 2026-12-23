@@ -3,7 +3,7 @@ Notation & Rhythm|How many lines does the staff have?|5|4|6|7|It has five lines 
 Notation & Rhythm|What is another name for the treble clef?|G clef|F clef|C clef|Alto clef|It curls round the second line, which is G.
 Notation & Rhythm|Which notes are in the spaces of the treble staff, from the bottom?|F A C E|E G B D|G B D F|A C E G|The lines are E G B D F.
 Notation & Rhythm|How many crotchets equal one semibreve?|4|2|8|1|A semibreve is also called a whole note.
-Notation & Rhythm|What does a dot after a note do?|Adds half of its value|Doubles it|Halves it|Makes it silent|A dotted minim lasts for three crotchet beats.
+Notation & Rhythm|What does a dot after a note do?|Adds half of its value|Doubles its full value|Halves it|Makes it silent|A dotted minim lasts for three crotchet beats.
 Notation & Rhythm|How many quavers equal a dotted crotchet?|3|2|4|6|A crotchet is two quavers, and the dot adds one more.
 Notation & Rhythm|A curved line joining two notes of the same pitch is ______.|a tie|a slur|a bar line|a pause|A slur joins notes of different pitch to be played smoothly.
 Notation & Rhythm|Three notes played in the time of two of the same kind are ______.|a triplet|a duplet|a chord|a trill|A small 3 is written over them.
@@ -16,7 +16,7 @@ Scales & Keys|Which note is raised in the harmonic minor scale?|The seventh|The 
 Scales & Keys|A scale made up entirely of semitones is ______.|chromatic|pentatonic|whole-tone|major|It has twelve different notes.
 Scales & Keys|How many different notes does a pentatonic scale have?|5|6|7|8|It is common in the music of northern Ghana. A hexatonic scale has six.
 Scales & Keys|What is the fifth degree of a scale called?|Dominant|Tonic|Mediant|Supertonic|The fourth is the subdominant.
-Time Signatures|What does the top number of a simple time signature show?|The number of beats in a bar|The speed|The key|The loudness|The lower number shows the kind of beat.
+Time Signatures|What does the top number of a simple time signature show?|The number of beats in a bar|The speed of the music in a bar|The key|The loudness|The lower number shows the kind of beat.
 Time Signatures|Which time signature is simple triple?|3/4|6/8|4/4|2/4|It is used for the waltz.
 Time Signatures|Which is a compound duple time?|6/8|3/4|2/4|4/4|It has two dotted crotchet beats in a bar.
 Time Signatures|How many quavers are in a bar of 6/8?|6|8|3|4|They are grouped in threes.
@@ -30,50 +30,50 @@ Intervals & Transposition|A tune in C major is moved up a major second. What is 
 Terms & Signs|What does “allegro” mean?|Fast and lively|Slow|Very soft|Gradually louder|Adagio means slow, and andante means at a walking pace.
 Terms & Signs|What does “crescendo” mean?|Gradually getting louder|Gradually getting softer|Getting faster|Getting slower|Diminuendo is the opposite.
 Terms & Signs|What does the sign “pp” mean?|Very soft|Soft|Very loud|Fairly loud|It is short for pianissimo.
-Terms & Signs|What does “rallentando” tell a performer to do?|Slow down gradually|Speed up|Play loudly|Repeat|Accelerando means get faster gradually.
-Terms & Signs|What does “D.C. al Fine” mean?|Go back to the start and end at Fine|Stop at once|Play twice as fast|Repeat the last bar|Da capo means from the beginning.
-Terms & Signs|A dot above or below a note means ______.|play it short and detached|hold it longer|play it louder|play it softly|It is called staccato. Legato means smoothly.
+Terms & Signs|What does “rallentando” tell a performer to do?|Slow down gradually|Speed up suddenly|Play loudly|Repeat|Accelerando means get faster gradually.
+Terms & Signs|What does “D.C. al Fine” mean?|Go back to the start and end at Fine|Stop at once and rest for one bar|Play twice as fast|Repeat the last bar|Da capo means from the beginning.
+Terms & Signs|A dot above or below a note means ______.|play it short and detached|hold it longer than its value|play it louder|play it softly|It is called staccato. Legato means smoothly.
 Harmony|Which notes form the tonic triad of C major?|C E G|C F A|D F A|G B D|A triad has a root, a third and a fifth.
 Harmony|Which chords make a perfect cadence?|V – I|IV – I|I – V|V – VI|It sounds like a full stop.
 Harmony|Which cadence is IV – I?|Plagal|Perfect|Interrupted|Imperfect|It is called the “Amen” cadence.
 Harmony|Which cadence ends on chord V?|Imperfect|Perfect|Plagal|Interrupted|It sounds unfinished, like a comma.
 Harmony|A chord with its third in the bass is in ______.|first inversion|root position|second inversion|open position|With the fifth in the bass, it is in second inversion.
 Harmony|What are the four voices of a choir from high to low?|Soprano, alto, tenor, bass|Alto, soprano, bass, tenor|Tenor, bass, alto, soprano|Bass, tenor, soprano, alto|They are shortened to SATB.
-Harmony|Which should be avoided between two parts in four-part harmony?|Consecutive fifths and octaves|Contrary motion|Stepwise movement|Common notes|They weaken the independence of the parts.
+Harmony|Which should be avoided between two parts in four-part harmony?|Consecutive fifths and octaves|Contrary motion between parts|Stepwise movement|Common notes|They weaken the independence of the parts.
 Harmony|Changing from one key to another within a piece is ______.|modulation|transposition|repetition|cadence|The dominant is the most common new key.
 Form & Texture|A piece in A B A form is ______.|ternary|binary|rondo|strophic|The first section returns at the end.
 Form & Texture|A piece in A B A C A form is ______.|rondo|ternary|binary|theme and variations|The main theme keeps coming back.
 Form & Texture|Using the same music for every verse is ______ form.|strophic|through-composed|sonata|fugal|Most hymns are strophic.
 Form & Texture|One melody with no accompaniment is ______ texture.|monophonic|homophonic|polyphonic|heterophonic|Homophony is melody with chords, and polyphony has several independent parts.
 Form & Texture|A piece in which voices enter one after another with the same theme is ______.|a fugue|a march|a waltz|a minuet|Bach is famous for fugues.
-Traditional African Music|A soloist sings and a group answers. What is this called?|Call and response|Canon|Recitative|Counterpoint|It is the most common form in African songs.
+Traditional African Music|A soloist sings and a group answers. What is this called?|Call and response|Theme and canon|Recitative|Counterpoint|It is the most common form in African songs.
 Traditional African Music|Which dance is known among the Ewe as a recreational dance?|Agbadza|Adowa|Damba|Kpanlogo|Adowa is Akan, Damba is Dagomba and Kpanlogo is Ga.
 Traditional African Music|Which dance is performed mainly at Akan funerals and festivals with graceful hand movements?|Adowa|Bamaya|Borborbor|Gahu|The hands and feet express messages.
 Traditional African Music|Which music and dance belongs to the royal courts of Asante?|Kete|Kpanlogo|Bawa|Gome|It is played for chiefs and on state occasions.
-Traditional African Music|What is a dirge?|A song of mourning|A war song|A lullaby|A work song|It praises the dead and consoles the family.
+Traditional African Music|What is a dirge?|A song of mourning|A song of war or victory|A lullaby|A work song|It praises the dead and consoles the family.
 Traditional African Music|The use of several different rhythms at the same time is ______.|polyrhythm|monophony|unison|rubato|It is a main feature of African drumming.
 Traditional African Music|Which instrument usually keeps the time-line in an African ensemble?|Bell|Flute|Master drum|Horn|All the players relate their rhythms to it.
 Musical Instruments|Drums with skins are classified as ______.|membranophones|idiophones|chordophones|aerophones|The stretched skin makes the sound.
 Musical Instruments|The gyil (xylophone) of the Dagaaba is ______.|an idiophone|a chordophone|an aerophone|a membranophone|The body of the instrument itself makes the sound.
-Musical Instruments|The atenteben is ______.|a bamboo flute|a drum|a bell|a fiddle|Ephraim Amu made it popular in schools.
+Musical Instruments|The atenteben is ______.|a bamboo flute|a small drum|a bell|a fiddle|Ephraim Amu made it popular in schools.
 Musical Instruments|Which pair of Akan drums can “talk”?|Atumpan|Bongo|Timpani|Congas|One is male (low) and the other is female (high).
 Musical Instruments|Which instrument is a chordophone?|Seperewa|Dawuro|Gyil|Fontomfrom|It is the Akan harp-lute. Chordophones have strings.
 Musical Instruments|Which instrument belongs to the woodwind family?|Clarinet|Trumpet|Violin|Trombone|Trumpet and trombone are brass, and the violin is a string instrument.
 Ghanaian Musicians|Who composed “Yen Ara Asaase Ni”?|Ephraim Amu|E. T. Mensah|Philip Gbeho|J. H. K. Nketia|It is a patriotic song.
 Ghanaian Musicians|Who composed the music of Ghana’s National Anthem?|Philip Gbeho|Ephraim Amu|C. K. Mann|Koo Nimo|The words have been changed since 1957.
 Ghanaian Musicians|Who is known as the “King of Highlife”?|E. T. Mensah|Reggie Rockstone|Kakraba Lobi|Osei Bonsu|He led the Tempos band.
-Ghanaian Musicians|Who was the great scholar of African music from Mampong, Ashanti?|J. H. Kwabena Nketia|Nana Ampadu|A. B. Crentsil|Otto Boateng|He wrote “The Music of Africa”.
-Ghanaian Musicians|What was Kakraba Lobi famous for playing?|Xylophone (gyil)|Trumpet|Guitar|Piano|He took the instrument to concert halls across the world.
-Ghanaian Musicians|Who is known as the originator of hiplife?|Reggie Rockstone|Kwame Gyasi|E. K. Nyame|Ephraim Amu|Hiplife mixes hip-hop with highlife and local languages.
+Ghanaian Musicians|Who was the great scholar of African music from Mampong, Ashanti?|J. H. Kwabena Nketia|Nana Kwame Ampadu|A. B. Crentsil|Otto Boateng|He wrote “The Music of Africa”.
+Ghanaian Musicians|What was Kakraba Lobi famous for playing?|Xylophone (gyil)|Trumpet (brass)|Guitar|Piano|He took the instrument to concert halls across the world.
+Ghanaian Musicians|Who is known as the originator of hiplife?|Reggie Rockstone|Nana Kwame Ampadu|E. K. Nyame|Ephraim Amu|Hiplife mixes hip-hop with highlife and local languages.
 Western Music History|Which is the correct order of periods?|Baroque, Classical, Romantic, Twentieth century|Classical, Baroque, Romantic, Twentieth century|Romantic, Classical, Baroque, Twentieth century|Baroque, Romantic, Classical, Twentieth century|The Medieval and Renaissance periods came before the Baroque.
 Western Music History|To which period do Bach and Handel belong?|Baroque|Classical|Romantic|Medieval|Handel wrote “Messiah”.
 Western Music History|Which two composers belong to the Classical period?|Haydn and Mozart|Bach and Handel|Chopin and Liszt|Debussy and Bartók|Beethoven links the Classical and Romantic periods.
-Western Music History|What is an opera?|A play set to music with acting and costumes|A piece for solo piano|A church hymn|A dance for two|An oratorio is usually on a sacred story and has no acting.
+Western Music History|What is an opera?|A play set to music with acting and costumes|A long piece for solo piano without words|A church hymn|A dance for two|An oratorio is usually on a sacred story and has no acting.
 Western Music History|How many movements does a Classical symphony usually have?|4|2|3|6|It is written for an orchestra.
 Popular & Diaspora Music|Which music from Black Americans is known for improvisation and swing?|Jazz|Waltz|Opera|March|Louis Armstrong and Duke Ellington were leaders.
 Popular & Diaspora Music|From which country did reggae come?|Jamaica|Brazil|Cuba|Nigeria|Bob Marley made it popular worldwide.
 Popular & Diaspora Music|Who created Afrobeat?|Fela Kuti|E. T. Mensah|Bob Marley|Youssou N’Dour|He mixed highlife, jazz, funk and Yoruba music.
-Popular & Diaspora Music|What are Negro spirituals?|Religious songs of enslaved Africans in America|Dance songs of Ghana|Songs of European kings|Modern pop songs|They grew into gospel music.
+Popular & Diaspora Music|What are Negro spirituals?|Religious songs of enslaved Africans in America|Dance songs played at weddings in northern Ghana|Songs of European kings|Modern pop songs|They grew into gospel music.
 #watr
 Nature & Study|What is West African Traditional Religion?|The indigenous religion handed down by the ancestors of West Africans|A religion brought to West Africa by traders and teachers from Europe|A branch of Islam|A political party|It is lived out in daily life and passed on mostly by word of mouth.
 Nature & Study|Which belief is central to West African Traditional Religion?|Belief in a Supreme Being|Belief in one written book|Belief in no God|Belief in a founder|Belief in divinities, ancestors and mystical powers is also important.
@@ -137,8 +137,8 @@ Contemporary Society|How do sacred groves help the environment?|They protect tre
 Contemporary Society|Which is a peaceful way of settling conflict in traditional society?|Mediation by elders|Fighting|Burning houses|Spreading rumours|Elders listen to both sides and reconcile them.
 Contemporary Society|How does the religion help tourism?|Visitors come for festivals and sacred places|Visitors stay away during festivals and rites|It stops travel|It bans visitors|This brings jobs and income.
 #clerical
-The Office|What is an office?|A place where clerical and administrative work is done|A place for growing crops|A place for repairs only|A shop for food|Information is received, recorded, processed, stored and given out there.
-The Office|Which department recruits and trains staff?|Personnel (human resource)|Purchasing|Sales|Accounts|It also keeps staff records.
+The Office|What is an office?|A place where clerical and administrative work is done|A place where goods are made with heavy machines|A place for repairs only|A shop for food|Information is received, recorded, processed, stored and given out there.
+The Office|Which department recruits and trains staff?|Personnel (human resource)|Purchasing (buying)|Sales|Accounts|It also keeps staff records.
 The Office|Who receives visitors to an organisation?|Receptionist|Storekeeper|Messenger|Accountant|The person should be polite, neat and well informed.
 The Office|What is an open office?|A large room shared by many workers|A room for one person|An office with no roof|An office that never closes|It saves space and makes supervision easy.
 The Office|Which is a disadvantage of an open office?|Noise and lack of privacy|High cost of walls|Poor supervision|Little space for staff|A closed office is better for private work.
@@ -146,7 +146,7 @@ The Office|Who sends letters and files from one office to another?|Messenger|Aud
 Organisation|The number of workers one manager can control well is the ______.|span of control|unity of command|chain of offices|delegation|If it is too wide, supervision becomes weak.
 Organisation|Which principle says a worker should take orders from only one boss?|Unity of command|Span of control|Esprit de corps|Division of work|It prevents confusion.
 Organisation|Giving part of your authority to a junior is ______.|delegation|promotion|supervision|dismissal|The senior remains accountable for the result.
-Organisation|What does an organisation chart show?|Positions and lines of authority|Daily sales|The price list|Office rent|It is also called an organogram.
+Organisation|What does an organisation chart show?|Positions and lines of authority|Daily sales and profits|The price list|Office rent|It is also called an organogram.
 Organisation|What does “esprit de corps” mean?|Team spirit|Strict orders|Equal pay|Body language|Workers who are united do better work.
 Organisation|In which structure does authority flow straight from top to bottom?|Line|Matrix|Functional|Committee|It is simple and suits small firms.
 Business Documents|Which document asks a seller about goods and prices?|Letter of enquiry|Invoice|Receipt|Statement of account|It is the first step in buying.
@@ -154,7 +154,7 @@ Business Documents|Which document gives the price and terms in reply to an enqui
 Business Documents|Which document lists goods sold on credit with their prices and total?|Invoice|Waybill|Receipt|Cheque|It is sent by the seller to the buyer.
 Business Documents|Which document is sent when the buyer has been overcharged?|Credit note|Debit note|Order|Quotation|A debit note is used when the buyer was undercharged.
 Business Documents|Which document goes with the goods and is signed by the buyer?|Delivery note|Statement of account|Pro-forma invoice|Letter of enquiry|It proves that the goods were received.
-Business Documents|Which document shows all transactions of a customer for a month and the balance owed?|Statement of account|Invoice|Receipt|Requisition|It reminds the customer to pay.
+Business Documents|Which document shows all transactions of a customer for a month and the balance owed?|Statement of account|Credit note or receipt|Receipt|Requisition|It reminds the customer to pay.
 Business Documents|Which document proves that payment has been made?|Receipt|Order|Invoice|Catalogue|It should show the date, amount and signature.
 Payments & Wages|What is petty cash used for?|Small daily expenses|Paying salaries|Buying land|Paying company tax|Examples are stamps, transport and tea.
 Payments & Wages|In the imprest system with a float of GH₵200, GH₵145 is spent. How much is given to restore it?|GH₵145|GH₵55|GH₵200|GH₵345|The amount spent is refunded so that the float is GH₵200 again.
@@ -167,18 +167,18 @@ Banking|Which bank issues Ghana’s currency?|Bank of Ghana|GCB Bank|A rural ban
 Banking|Which account uses cheques and can have an overdraft?|Current account|Savings account|Fixed deposit|Susu account|A fixed deposit earns more interest but is locked for a time.
 Banking|Who are the three parties to a cheque?|Drawer, drawee and payee|Buyer, seller and agent|Clerk, manager and auditor|Lender, saver and guarantor|The drawer writes it, the drawee is the bank and the payee is paid.
 Banking|What is the effect of crossing a cheque?|It must be paid into a bank account|It can be cashed at the counter by anyone|It is cancelled|It doubles in value|Crossing makes it safer.
-Banking|Which is a reason for dishonouring a cheque?|Not enough money in the account|It is written in ink|It has a date|The payee has a name|Others are a wrong signature, an old date or different amounts in words and figures.
+Banking|Which is a reason for dishonouring a cheque?|Not enough money in the account|It is written with blue ink|It has a date|The payee has a name|Others are a wrong signature, an old date or different amounts in words and figures.
 Banking|After how many months is a cheque normally stale?|6|1|2|24|The bank will not pay it.
-Stock Control|What is a stores requisition?|A form asking for items from the store|A list of customers|A bank slip|A delivery van|It is signed by an authorised person.
+Stock Control|What is a stores requisition?|A form asking for items from the store|A list of the customers who owe money|A bank slip|A delivery van|It is signed by an authorised person.
 Stock Control|What is the lowest quantity of stock allowed before there is risk of running out?|Minimum stock|Maximum stock|Opening stock|Dead stock|The re-order level is set above it.
 Stock Control|Counting the stock and comparing it with the records is ______.|stocktaking|ordering|valuing|requisitioning|It helps to find theft, waste and mistakes.
 Stock Control|A store opens with 80 reams, receives 50 and issues 65. How many are left?|65|195|35|95|80 + 50 − 65 = 65.
 Stock Control|Issuing the oldest stock first is ______.|FIFO|LIFO|AVCO|VAT|It means first in, first out, and it prevents spoilage.
 Office Machines & Computers|Which machine cuts secret papers to pieces?|Shredder|Guillotine|Franking machine|Laminator|A guillotine trims paper neatly.
-Office Machines & Computers|Which machine prints postage on envelopes?|Franking machine|Photocopier|Scanner|Collator|It saves the time of sticking stamps.
+Office Machines & Computers|Which machine prints postage on envelopes?|Franking machine|Photocopying machine|Scanner|Collator|It saves the time of sticking stamps.
 Office Machines & Computers|Which machine puts pages in the correct order?|Collator|Perforator|Risograph|Calculator|It is useful for making booklets.
-Office Machines & Computers|Which machine is cheapest for printing hundreds of copies of one page?|Risograph (duplicator)|Inkjet printer|Typewriter|Scanner|It makes a master and prints very fast.
-Office Machines & Computers|What should be considered before buying an office machine?|Cost, use and availability of repairs|The colour only|The owner’s age|The size of the envelope|Training of staff is also important.
+Office Machines & Computers|Which machine is cheapest for printing hundreds of copies of one page?|Risograph (duplicator)|Colour inkjet printer|Typewriter|Scanner|It makes a master and prints very fast.
+Office Machines & Computers|What should be considered before buying an office machine?|Cost, use and availability of repairs|The colour and shape of the machine|The owner’s age|The size of the envelope|Training of staff is also important.
 Office Machines & Computers|A private network used only within an organisation is ______.|an intranet|the internet|a website|a browser|Staff use it to share information safely.
 Communication & Mail|Which is an example of non-verbal communication?|A smile|A telephone call|A memo|An e-mail|Gestures, dress and facial expression send messages.
 Communication & Mail|Communication between people at the same level is ______.|horizontal|vertical|diagonal|downward|Vertical communication is between seniors and juniors.
@@ -186,9 +186,9 @@ Communication & Mail|Which is used for written messages within an organisation?|
 Communication & Mail|Which salutation goes with “Yours faithfully”?|Dear Sir or Madam|Dear Mr Mensah|Dear Ama|Hello|“Yours sincerely” goes with a name.
 Communication & Mail|What is stamped on incoming letters after they are opened?|The date received|The price|The writer’s age|A crossing|They are then recorded in the incoming mail register.
 Communication & Mail|What should be done with a letter marked “Confidential”?|Give it unopened to the person named|Read it aloud|Put it on the notice board|Throw it away|It may have private information.
-Communication & Mail|What does “Enc.” at the end of a letter mean?|Something is enclosed|The end|Encourage|Encrypted|Check that the document is really in the envelope.
-Meetings|What is an agenda?|A list of items to be discussed at a meeting|A record of what was said|A list of absent members|A vote|It is usually sent with the notice.
-Meetings|What are minutes?|The written record of a meeting|The time spent|The list of topics|The invitation|They are read and signed at the next meeting.
+Communication & Mail|What does “Enc.” at the end of a letter mean?|Something is enclosed|The letter ends here|Encourage|Encrypted|Check that the document is really in the envelope.
+Meetings|What is an agenda?|A list of items to be discussed at a meeting|A record of what was said at a meeting|A list of absent members|A vote|It is usually sent with the notice.
+Meetings|What are minutes?|The written record of a meeting|The time spent at a meeting|The list of topics|The invitation|They are read and signed at the next meeting.
 Meetings|The least number of members needed for a meeting to be valid is ______.|a quorum|a majority vote|a motion|a proxy|Without it, decisions are not valid.
 Meetings|Who controls a meeting?|Chairperson|Secretary|Treasurer|Usher|He or she opens it, keeps order and gives the casting vote.
 Meetings|A person who votes for an absent member is ______.|a proxy|a teller|a seconder|a co-opted member|The absent member must give written authority.
@@ -196,15 +196,15 @@ Meetings|What does A.O.B. mean on an agenda?|Any other business|All office boys|
 Filing & Reference|Arranging files by names of towns or regions is ______ filing.|geographical|alphabetical|numerical|chronological|Chronological filing is by date.
 Filing & Reference|Which should be filed first in alphabetical order?|Addo, K.|Adjei, B.|Adu, A.|Agyeman, C.|Compare letter by letter: Add, Adj, Adu, Agy.
 Filing & Reference|A note in one file that points to another file is ______.|a cross-reference|an index tab|a waybill|a guide card only|It is used when papers could be looked for under two names.
-Filing & Reference|What is put in place of a file that has been borrowed?|An out card (absent card)|A new file|A receipt|A memo|It shows who has the file and when it was taken.
+Filing & Reference|What is put in place of a file that has been borrowed?|An out card (absent card)|A new file with no name|A receipt|A memo|It shows who has the file and when it was taken.
 Filing & Reference|Which reference book gives the meaning and spelling of words?|Dictionary|Atlas|Almanac|Gazette|An encyclopaedia gives information on many subjects.
-Filing & Reference|What is Hansard?|The official report of debates in Parliament|A map book|A price list|A telephone directory|Government notices appear in the Gazette.
+Filing & Reference|What is Hansard?|The official report of debates in Parliament|The list of all voters in the country|A price list|A telephone directory|Government notices appear in the Gazette.
 Post & Courier Services|Which postal service gives proof of posting and extra care for valuable items?|Registered mail|Ordinary mail|Business reply|Poste restante|The receiver signs for it.
 Post & Courier Services|Which service keeps letters at the post office until the person comes for them?|Poste restante|Express mail|Airmail|Recorded delivery|It is useful for travellers with no fixed address.
 Post & Courier Services|Which is a courier service?|DHL|SSNIT|VAT|GBC|FedEx and EMS are others.
-Post & Courier Services|With a business reply service, who pays the postage?|The firm that receives the reply|The customer|The post office|The messenger|It encourages customers to answer.
-People, Safety & Work|Which is a hazard in an office?|Trailing electric cables|Good lighting|Closed drawers|A clean floor|People can trip over them.
+Post & Courier Services|With a business reply service, who pays the postage?|The firm that receives the reply|The customer who posts the reply|The post office|The messenger|It encourages customers to answer.
+People, Safety & Work|Which is a hazard in an office?|Trailing electric cables|Good lighting and air|Closed drawers|A clean floor|People can trip over them.
 People, Safety & Work|What should be done first if an office machine gives off smoke?|Switch off the power|Pour water on it|Open the machine|Keep working|Then report it and use the correct extinguisher if needed.
 People, Safety & Work|What does CV stand for?|Curriculum vitae|Company voucher|Certified vacancy|Current value|It gives your education, experience and referees.
 People, Safety & Work|Which is good conduct at a job interview?|Arriving early and dressing neatly|Chewing gum|Speaking badly of a former boss|Answering a phone call|Find out about the organisation before you go.
-People, Safety & Work|Which is a quality of a successful entrepreneur?|Willing to take reasonable risks|Afraid of change|Careless with money|Easily discouraged|Others are hard work, creativity and planning.
+People, Safety & Work|Which is a quality of a successful entrepreneur?|Willing to take reasonable risks|Afraid of any change or new idea|Careless with money|Easily discouraged|Others are hard work, creativity and planning.

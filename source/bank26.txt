@@ -11,25 +11,25 @@ Finishing & Lettering|How can a plaster cast be made to look like bronze?|By pai
 Safety & Studio|What protects your feet when you move heavy blocks of wood or stone?|Strong covered shoes|Light open slippers|Wet socks|Bare feet|Lift with your legs and ask for help with heavy blocks.
 Appreciation & Business|Which question belongs to the “judge” stage of art criticism?|Is the work successful, and why?|What do I see?|How are the parts arranged?|What does it mean?|Give reasons from the work itself.
 #graphic
-Scope & Careers|What does a layout artist do?|Arranges text and pictures on a page|Sells paper|Repairs printers|Writes the news|Good layout guides the eye of the reader.
-Scope & Careers|What is outdoor advertising?|Adverts such as billboards and banners|Adverts in a novel|Adverts on radio only|Letters to customers|The words must be few and large.
+Scope & Careers|What does a layout artist do?|Arranges text and pictures on a page|Sells paper and ink to printers|Repairs printers|Writes the news|Good layout guides the eye of the reader.
+Scope & Careers|What is outdoor advertising?|Adverts such as billboards and banners|Adverts printed inside a novel|Adverts on radio only|Letters to customers|The words must be few and large.
 Tools & Materials|What is a T-square used for?|Drawing horizontal lines|Cutting curves|Mixing paint|Measuring angles of 37°|It slides along the edge of the drawing board.
-Tools & Materials|Which tool draws neat circles?|A pair of compasses|A T-square|A set square|A craft knife|Templates may also be used.
+Tools & Materials|Which tool draws neat circles?|A pair of compasses|A T-square and a ruler|A set square|A craft knife|Templates may also be used.
 Drawing & Illustration|What is a cartoon strip?|A story told in a row of drawings|A photograph of a building|A map of a town|A single letter|Speech balloons show what the characters say.
-Drawing & Illustration|What does a pictogram do?|Shows an idea with a simple picture|Gives a long explanation|Lists prices|Shows a real photograph|Toilet and no-smoking signs are examples.
+Drawing & Illustration|What does a pictogram do?|Shows an idea with a simple picture|Gives a long explanation in words|Lists prices|Shows a real photograph|Toilet and no-smoking signs are examples.
 Computer Graphics|Which file type keeps a transparent background?|PNG|JPEG|MP3|DOCX|JPEG fills the background with a colour.
 Computer Graphics|What is the usual resolution for good quality printing?|300 dpi|72 dpi|10 dpi|3,000 dpi|72 dpi is often enough for a screen.
-Business & Exhibition|What does copyright protect?|A designer’s original work|The price of paper|The colour red|A printing machine|Others may not copy it without permission.
-Business & Exhibition|What is a design brief?|A statement of what the client wants|A short poster|A bill for payment|A list of colours|It gives the purpose, audience, size, budget and date.
+Business & Exhibition|What does copyright protect?|A designer’s original work|The price of paper and ink|The colour red|A printing machine|Others may not copy it without permission.
+Business & Exhibition|What is a design brief?|A statement of what the client wants|A short poster for the client’s wall|A bill for payment|A list of colours|It gives the purpose, audience, size, budget and date.
 Printing Processes|In which printing method does the ink pass from a plate to a rubber blanket and then to paper?|Offset lithography|Lino printing|Screen printing|Potato printing|It is used for books, magazines and newspapers.
 #ceramics
-Scope & Pottery in Ghana|What is a grinding pot (asanka) used for in the home?|Grinding pepper and vegetables|Storing petrol|Carrying letters|Washing clothes|The ridges inside help to grind the food.
+Scope & Pottery in Ghana|What is a grinding pot (asanka) used for in the home?|Grinding pepper and vegetables|Storing petrol and kerosene|Carrying letters|Washing clothes|The ridges inside help to grind the food.
 Scope & Pottery in Ghana|Who mainly makes pots in traditional Ghanaian society?|Women|Soldiers|Chiefs|Fishermen|Vume, Pankrono and Sirigu are well-known pottery towns.
 Tools & Equipment|What is a kiln?|An oven for firing clay|A wheel for shaping pots|A brush for glaze|A type of clay|It may use wood, gas, oil or electricity.
-Tools & Equipment|What is a potter’s rib used for?|Smoothing and shaping the wall of a pot|Cutting glass|Weighing clay|Measuring heat|It may be made of wood, metal or plastic.
+Tools & Equipment|What is a potter’s rib used for?|Smoothing and shaping the wall of a pot|Cutting glass and measuring the kiln|Weighing clay|Measuring heat|It may be made of wood, metal or plastic.
 Decoration|What is underglaze decoration?|Colour put on the pot before the clear glaze|Colour put on after the glaze firing|Decoration under the foot of the pot only|Carving after firing|The glaze protects the colour.
 Glazes|What is the work of a flux in a glaze?|It lowers the melting temperature|It gives a red colour|It makes the pot heavier|It stops the clay from drying|Feldspar and borax are examples of fluxes.
-Glazes|Why must the foot of a pot be free from glaze before firing?|So that it does not stick to the kiln shelf|So that it looks bigger|So that water can enter|So that the glaze turns blue|Wax may be used to keep glaze off the foot.
+Glazes|Why must the foot of a pot be free from glaze before firing?|So that it does not stick to the kiln shelf|So that the pot looks bigger and shines more|So that water can enter|So that the glaze turns blue|Wax may be used to keep glaze off the foot.
 Studio Safety & Environment|How should a pottery studio floor be cleaned?|With a wet mop|With a dry broom|With petrol|With sandpaper|Wet cleaning keeps clay dust out of the air.
 Studio Safety & Environment|When is it safe to open a kiln after firing?|When it has cooled well|As soon as the heat is off|While it is red hot|After one minute|Opening it early can crack the ware and burn you.
 Business & Exhibition|A cup costs GH₵8 to make and is sold for GH₵12. What is the profit on 50 cups?|GH₵200|GH₵400|GH₵600|GH₵100|12 − 8 = 4. 4 × 50 = 200.
@@ -62,40 +62,40 @@ Business & Sustainability|Why is recycling gold good for the country?|Less land 
 Measuring Instruments|How is an ammeter connected in a circuit?|In series|In parallel|Across the supply|To earth only|It has a very low resistance.
 Measuring Instruments|How is a voltmeter connected?|In parallel with the component|In series with the component|Between two switches|To the neutral only|It has a very high resistance.
 Transformers|What kind of transformer raises the voltage?|Step-up|Step-down|Isolating|Current|It has more turns on the secondary than on the primary.
-Transformers|Why is electricity sent over long distances at high voltage?|The current is small, so less power is lost as heat|High voltage is safer to touch|It makes the wires heavier|It raises the frequency|Power lost = I²R.
+Transformers|Why is electricity sent over long distances at high voltage?|The current is small, so less power is lost as heat|High voltage is safer to touch when it is in the open air|It makes the wires heavier|It raises the frequency|Power lost = I²R.
 Electrical Machines|What does an electric motor do?|Changes electrical energy to mechanical energy|Changes mechanical energy to electrical energy|Stores electric charge|Changes a.c. to d.c.|A generator does the opposite.
 Semiconductors & Logic|Which gate gives 1 when at least one input is 1?|OR|AND|NOT|NAND|OR gives 0 only when all inputs are 0.
-Semiconductors & Logic|What is a diode?|A device that lets current pass in one direction only|A device that stores charge|A device that raises voltage|A type of fuse|It is used to change a.c. to d.c.
+Semiconductors & Logic|What is a diode?|A device that lets current pass in one direction only|A device that stores charge and gives it back slowly|A device that raises voltage|A type of fuse|It is used to change a.c. to d.c.
 Communication|What does a microphone do?|Changes sound to electrical signals|Changes electrical signals to sound|Raises the voltage of the mains|Stores music|A loudspeaker does the opposite.
-Communication|What is an aerial (antenna) used for?|Sending and receiving radio waves|Storing electricity|Measuring current|Cooling a transmitter|It links the radio to the waves in the air.
+Communication|What is an aerial (antenna) used for?|Sending and receiving radio waves|Storing electricity for the night|Measuring current|Cooling a transmitter|It links the radio to the waves in the air.
 Magnetism & Capacitors|What happens when like poles of two magnets are brought together?|They repel|They attract|Nothing|They melt|Unlike poles attract.
 Direct Current Circuits|Resistors of 4 Ω and 12 Ω are connected in parallel. What is the total resistance?|3 Ω|16 Ω|8 Ω|48 Ω|(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3.
 Direct Current Circuits|A lamp takes 0.5 A from a 240 V supply. What is its power?|120 W|480 W|240 W|60 W|P = IV = 0.5 × 240.
 #crop
-Factors in Crop Production|What is photoperiodism?|The response of plants to the length of day|Growth towards water|The loss of water from leaves|The time of harvest|Some plants flower only when the days are short.
-Factors in Crop Production|What is the main work of nitrogen in crops?|Leaf growth and green colour|Root growth only|Making seeds hard|Killing weeds|Too little nitrogen makes older leaves yellow.
-Breeding & Planting Materials|What is selection in crop breeding?|Choosing the best plants to give seed for the next season|Planting every seed|Mixing two fertilizers|Burning weak plants|It improves the crop little by little.
-Breeding & Planting Materials|What is a hybrid?|The offspring of two different varieties|A seed with no shell|A plant without roots|A type of fertilizer|Hybrid maize often gives a high yield, but new seed should be bought each season.
+Factors in Crop Production|What is photoperiodism?|The response of plants to the length of day|The growth of roots towards water|The loss of water from leaves|The time of harvest|Some plants flower only when the days are short.
+Factors in Crop Production|What is the main work of nitrogen in crops?|Leaf growth and green colour|Hard and woody seeds|Making seeds hard|Killing weeds|Too little nitrogen makes older leaves yellow.
+Breeding & Planting Materials|What is selection in crop breeding?|Choosing the best plants to give seed for the next season|Planting every seed from the last harvest without checking|Mixing two fertilizers|Burning weak plants|It improves the crop little by little.
+Breeding & Planting Materials|What is a hybrid?|The offspring of two different varieties|A seed that has lost its outer shell|A plant without roots|A type of fertilizer|Hybrid maize often gives a high yield, but new seed should be bought each season.
 Roots & Tubers|About how many months after planting are many cassava varieties ready?|9 to 12|1 to 2|3 to 4|30 to 36|Early varieties may be ready sooner.
 Roots & Tubers|What is gari made from?|Cassava|Yam|Cocoyam|Sweet potato|Cassava is peeled, grated, fermented, pressed, sieved and roasted.
 Industrial Crops|Which part of the kenaf plant gives fibre?|The stem|The root|The flower|The seed coat|The fibre is used for sacks and ropes.
 Industrial Crops|Which tree gives latex?|Rubber|Cocoa|Cashew|Mango|Latex is collected by tapping the bark.
-Pests, Diseases & Weeds|What is a weed?|A plant growing where it is not wanted|Any small plant|A diseased crop|A plant without flowers|Weeds compete with crops for water, light, space and nutrients.
+Pests, Diseases & Weeds|What is a weed?|A plant growing where it is not wanted|A crop plant that has been attacked by a disease|A diseased crop|A plant without flowers|Weeds compete with crops for water, light, space and nutrients.
 Pests, Diseases & Weeds|Which crop pest eats maize leaves deep in the funnel of the young plant?|Fall armyworm|Cotton stainer|Bean weevil|Mealybug|Look for holes and wet droppings in the funnel, and act early.
-Harvesting & Marketing|What are the marketing channels of farm produce?|The paths from the farmer to the consumer|The rivers near a farm|The rows between crops|The radio stations|Wholesalers, retailers and direct sale are part of them.
+Harvesting & Marketing|What are the marketing channels of farm produce?|The paths from the farmer to the consumer|The rivers that carry water to the farm|The rows between crops|The radio stations|Wholesalers, retailers and direct sale are part of them.
 Harvesting & Marketing|Why should tomatoes be packed in shallow boxes?|To reduce crushing and bruising|To make them ripen faster|To save labels|To keep them wet|Deep loads crush the fruits at the bottom.
 #textiles
-Introduction & Careers|What does an adinkra cloth usually carry?|Stamped symbols with meanings|Pictures of machines|Only stripes|Glass beads|It was first worn mainly for funerals.
+Introduction & Careers|What does an adinkra cloth usually carry?|Stamped symbols with meanings|Woven pictures of machines|Only stripes|Glass beads|It was first worn mainly for funerals.
 Introduction & Careers|Which town in the Volta Region is known for Ewe kente (kete)?|Agotime Kpetoe|Obuasi|Bolgatanga|Sekondi|Agbozume is another Ewe weaving town.
 Fibres|Which fibre burns, melts and forms a hard bead?|Nylon|Cotton|Wool|Linen|This is typical of synthetic fibres.
-Yarns|What is the difference between a filament yarn and a spun yarn?|Filament yarn is long and smooth; spun yarn is made of short fibres|Filament yarn is always cotton|Spun yarn has no twist|There is no difference|Silk is a filament. Cotton is spun.
+Yarns|What is the difference between a filament yarn and a spun yarn?|Filament yarn is long and smooth; spun yarn is made of short fibres|Filament yarn is made of short fibres; spun yarn is one long fibre|Spun yarn has no twist|There is no difference|Silk is a filament. Cotton is spun.
 Other Fabrics|Which fabric is made by looping one yarn with a hook?|Crochet|Felt|Satin|Denim|Knitting uses two needles.
-Other Fabrics|How is bark cloth (kyenkyen) made?|By beating the inner bark of a tree|By weaving wool|By melting plastic|By knitting straw|It was worn in Ghana before woven cloth was common.
-Printing|What is block printing?|Stamping a design with a carved block|Painting with wax|Weaving a pattern|Dyeing the whole cloth|The block may be wood, lino or foam.
+Other Fabrics|How is bark cloth (kyenkyen) made?|By beating the inner bark of a tree|By weaving wool on a narrow loom|By melting plastic|By knitting straw|It was worn in Ghana before woven cloth was common.
+Printing|What is block printing?|Stamping a design with a carved block|Painting hot wax on with a brush|Weaving a pattern|Dyeing the whole cloth|The block may be wood, lino or foam.
 Finishing & Care|What does starching do to cotton cloth?|Makes it stiff and smooth|Makes it stretch|Removes the colour|Makes it waterproof|It is washed out in the next wash.
-Finishing & Care|What is preshrinking (sanforising) for?|To stop cloth shrinking later in washing|To add colour|To make holes|To thin the yarn|It is done in the factory before the cloth is sold.
+Finishing & Care|What is preshrinking (sanforising) for?|To stop cloth shrinking later in washing|To add colour that does not wash out|To make holes|To thin the yarn|It is done in the factory before the cloth is sold.
 Textile Calculations & Business|A tie-dye maker buys cloth for GH₵90 and dyes for GH₵30 and sells the finished cloth for GH₵180. What is the profit?|GH₵60|GH₵90|GH₵150|GH₵120|90 + 30 = 120. 180 − 120 = 60.
-Weave Design|What is a repeat in weave design?|The smallest unit that is copied over the whole cloth|A mistake in the warp|The edge of the cloth|The width of the loom|It is drawn on point paper.
+Weave Design|What is a repeat in weave design?|The smallest unit that is copied over the whole cloth|A mistake in the warp that shows across the cloth|The edge of the cloth|The width of the loom|It is drawn on point paper.
 #leather
 Scope & Uses|What are the traditional leather sandals worn by chiefs called?|Ahenema|Batakari|Asanka|Fontomfrom|They are black or decorated and have a special shape.
 Scope & Uses|How does leatherwork help the economy?|It creates jobs and earns foreign exchange|It makes the country import more shoes|It reduces trade|It stops farming|It also uses hides that would be wasted.
@@ -111,33 +111,33 @@ Business & Exhibition|A cobbler makes 8 pairs of sandals from leather that costs
 #electron
 Circuit Analysis|What is the total voltage of three 1.5 V cells in parallel?|1.5 V|4.5 V|3 V|0.5 V|Cells in parallel keep the same voltage but last longer.
 Circuit Analysis|A 12 V battery drives 2 A through a resistor. What is the resistance?|6 Ω|24 Ω|14 Ω|10 Ω|R = V ÷ I = 12 ÷ 2.
-Electron Emission & Instruments|What is secondary emission?|Electrons knocked out of a surface by other electrons|Electrons released by light|Electrons released by heat|Electrons stored in a coil|The electrons that hit the surface have high energy.
-Electron Emission & Instruments|What does the timebase of an oscilloscope control?|How fast the spot moves across the screen|The brightness|The height of the wave|The colour of the screen|It is used to measure the period of a wave.
+Electron Emission & Instruments|What is secondary emission?|Electrons knocked out of a surface by other electrons|Electrons released when light falls on a surface|Electrons released by heat|Electrons stored in a coil|The electrons that hit the surface have high energy.
+Electron Emission & Instruments|What does the timebase of an oscilloscope control?|How fast the spot moves across the screen|How bright the spot is on the screen|The height of the wave|The colour of the screen|It is used to measure the period of a wave.
 Power Supply|What does a transformer do in a radio power supply?|Reduces the mains voltage|Changes a.c. to d.c.|Removes ripple|Stores energy for a week|The rectifier then changes a.c. to d.c.
 Power Supply|How many diodes conduct at one time in a bridge rectifier?|2|1|4|3|The other two conduct in the next half cycle.
 Oscillators & Multivibrators|Which multivibrator gives one pulse for each trigger?|Monostable|Astable|Bistable|Tristable|It has one stable state and is used for timers.
-Oscillators & Multivibrators|Which component gives an oscillator a very steady frequency?|Quartz crystal|Fuse|Switch|Lamp|Crystal oscillators are used in clocks and computers.
-Communication Systems|What is demodulation?|Getting the signal back from the carrier|Adding a carrier wave|Raising the power|Cutting the aerial|It is also called detection.
-Communication Systems|What does a satellite dish do?|Collects weak microwave signals and focuses them|Makes electricity from the sun|Stores television programmes|Cools the receiver|The signals meet at the feed in front of the dish.
+Oscillators & Multivibrators|Which component gives an oscillator a very steady frequency?|Quartz crystal|Glass fuse|Switch|Lamp|Crystal oscillators are used in clocks and computers.
+Communication Systems|What is demodulation?|Getting the signal back from the carrier|Adding a carrier wave to the signal|Raising the power|Cutting the aerial|It is also called detection.
+Communication Systems|What does a satellite dish do?|Collects weak microwave signals and focuses them|Makes electricity from sunlight and stores it|Stores television programmes|Cools the receiver|The signals meet at the feed in front of the dish.
 Transducers & Control|Which transducer measures temperature?|Thermocouple|Loudspeaker|Relay|Motor|It gives a small voltage that changes with heat.
 Transducers & Control|Give an example of an open-loop system.|A fan that runs until someone turns it off|A fridge with a thermostat|An iron with a thermostat|An air conditioner that senses the room|There is no feedback in an open loop.
 #auto
 Workshop Safety & Tools|Where should oily rags be kept in a workshop?|In a closed metal bin|On the floor|Beside the welding set|In the pocket|They can catch fire by themselves.
-Vehicle Layout|What is the chassis?|The frame that carries the parts of the vehicle|The seat of the driver|The fuel pipe|The windscreen|In many cars the body and frame are one unit.
+Vehicle Layout|What is the chassis?|The frame that carries the parts of the vehicle|The metal cover that protects the engine|The fuel pipe|The windscreen|In many cars the body and frame are one unit.
 Vehicle Layout|What does RWD mean?|Rear-wheel drive|Right-wheel drive|Road-wheel drum|Reverse warning device|The engine power goes to the back wheels.
 Lubrication & Cooling|What is the work of the water pump?|To move coolant round the engine|To add water to the fuel|To wash the car|To cool the battery|It is often driven by a belt.
-Lubrication & Cooling|How do you check the engine oil level?|With the dipstick, with the car on level ground and the engine off|With a hydrometer|By tasting it|By looking at the exhaust|The mark should be between MIN and MAX.
+Lubrication & Cooling|How do you check the engine oil level?|With the dipstick, with the car on level ground and the engine off|By opening the radiator cap while the engine is hot and running|By tasting it|By looking at the exhaust|The mark should be between MIN and MAX.
 Transmission|Which transmission needs no clutch pedal?|Automatic|Manual|Chain|Hand crank|A torque converter does the work of the clutch in many automatic cars.
-Transmission|What is a gear ratio of 3 : 1?|The input turns 3 times for each turn of the output|The output turns 3 times as fast|The car has 3 gears|The engine has 3 cylinders|It gives more turning force and less speed.
-Wheels, Steering & Suspension|What does power steering do?|Makes the steering wheel easier to turn|Makes the engine faster|Stops the car|Balances the wheels|It uses hydraulic or electric help.
+Transmission|What is a gear ratio of 3 : 1?|The input turns 3 times for each turn of the output|The output turns 3 times for each turn of the input|The car has 3 gears|The engine has 3 cylinders|It gives more turning force and less speed.
+Wheels, Steering & Suspension|What does power steering do?|Makes the steering wheel easier to turn|Makes the engine run at a higher speed|Stops the car|Balances the wheels|It uses hydraulic or electric help.
 Wheels, Steering & Suspension|Why is a tyre rotated from one wheel position to another?|So that the tyres wear evenly|To change the colour|To make the car lower|To save brake fluid|Follow the plan in the car’s handbook.
-Brakes|What does ABS help to prevent?|The wheels locking when you brake hard|The engine overheating|The battery going flat|The lights failing|ABS means anti-lock braking system.
-Brakes|What is a likely cause of a spongy brake pedal?|Air in the hydraulic system|Too much fuel|A flat battery|A dirty windscreen|Bleeding the brakes removes the air.
-Electrical & Electronics|What does the starter motor do?|Turns the engine to start it|Charges the battery|Pumps the fuel|Moves the wipers|It turns the flywheel through a small gear.
+Brakes|What does ABS help to prevent?|The wheels locking when you brake hard|The engine getting too hot on a hill|The battery going flat|The lights failing|ABS means anti-lock braking system.
+Brakes|What is a likely cause of a spongy brake pedal?|Air in the hydraulic system|Too much fuel in the tank|A flat battery|A dirty windscreen|Bleeding the brakes removes the air.
+Electrical & Electronics|What does the starter motor do?|Turns the engine to start it|Charges the battery at night|Pumps the fuel|Moves the wipers|It turns the flywheel through a small gear.
 #picture
 Vocation & Artists|Which Ghanaian painter is known for scenes of markets and drummers made with a palette knife and thick paint?|Ablade Glover|Philip Gbeho|Ephraim Amu|Kofi Annan|He founded the Artists Alliance Gallery in Accra.
-Vocation & Artists|What is the job of an art teacher?|To help learners build skills and understand art|To sell paint only|To guard a gallery|To print money|Teaching is one of the main art careers.
-Design & Composition|What is rhythm in a picture?|Repeated shapes or lines that lead the eye|The size of the paper|A single dot|The name of the artist|It gives a feeling of movement.
+Vocation & Artists|What is the job of an art teacher?|To help learners build skills and understand art|To sell paint, brushes and paper to schools|To guard a gallery|To print money|Teaching is one of the main art careers.
+Design & Composition|What is rhythm in a picture?|Repeated shapes or lines that lead the eye|The size and thickness of the paper|A single dot|The name of the artist|It gives a feeling of movement.
 Drawing & Perspective|How many vanishing points are used when you draw the corner of a building at eye level?|Two|None|One|Five|One point is used when you face the front of an object.
 Drawing & Perspective|What is a silhouette?|A dark, filled outline of an object|A very bright painting|A drawing with many colours|A type of brush|It shows shape without inside details.
 Printmaking|What is a monoprint?|A print that can be made only once|A print in one colour|A print on metal|A print with one hundred copies|The painted plate loses its design after one print.
@@ -145,33 +145,33 @@ Printmaking|What does 5/20 written under a print mean?|It is the fifth print out
 History of Painting|Which people of old made tomb paintings with the head from the side and the eye from the front?|Egyptians|Romans|Dutch|Chinese|They showed each part from its clearest view.
 History of Painting|Which style of painting uses many small dots of pure colour?|Pointillism|Cubism|Realism|Fresco|Georges Seurat is the best-known painter of this style.
 Digital Painting|What does “undo” do in a painting program?|Removes the last action|Prints the picture|Closes the program|Adds a new layer|It lets you correct mistakes at once.
-Digital Painting|Why should you save a digital painting often?|So that work is not lost if the power goes off|To change the colours|To make the file smaller|To clean the screen|Keep a second copy too.
+Digital Painting|Why should you save a digital painting often?|So that work is not lost if the power goes off|To make the colours brighter each time you open it|To make the file smaller|To clean the screen|Keep a second copy too.
 Exhibition & Business|What should be written on the label of a painting in an exhibition?|Title, artist, medium, size and year|Only the price|The names of the visitors|The name of the frame maker|Place the label where it does not cover the work.
 #geography
 Maps & Weather|Which instrument measures rainfall?|Rain gauge|Barometer|Anemometer|Hygrometer|It should stand in the open, away from trees and buildings.
 Maps & Weather|Which clouds bring heavy rain and thunder?|Cumulonimbus|Cirrus|Stratus|Cirrostratus|They are tall, dark clouds.
-Physical Geography|What is a waterfall?|A steep drop in the course of a river|A lake made by a dam|The mouth of a river|A type of rain|It often forms where hard rock lies over soft rock.
-Physical Geography|What is longshore drift?|The movement of sand along the coast by waves|The flow of a river to the sea|The rising of the tide|The melting of ice|It can build spits and bars.
+Physical Geography|What is a waterfall?|A steep drop in the course of a river|A wide lake made by a dam on a river|The mouth of a river|A type of rain|It often forms where hard rock lies over soft rock.
+Physical Geography|What is longshore drift?|The movement of sand along the coast by waves|The flow of a river into the sea at low tide|The rising of the tide|The melting of ice|It can build spits and bars.
 Physical Geography|Where do most volcanoes and earthquakes happen?|Along the edges of the earth’s plates|In the middle of oceans only|At the poles only|In deserts only|Plates move apart, together or past each other.
 Statistical Geography|What is the mean of 20 mm, 40 mm and 90 mm of rain?|50 mm|40 mm|150 mm|45 mm|20 + 40 + 90 = 150. 150 ÷ 3 = 50.
-Statistical Geography|Which graph shows both rainfall and temperature for a place?|Climate graph|Pie chart|Flow map|Dot map|Bars show rainfall and a line shows temperature.
+Statistical Geography|Which graph shows both rainfall and temperature for a place?|Climate graph|Scatter diagram|Flow map|Dot map|Bars show rainfall and a line shows temperature.
 Surveying & GIS|What is a back bearing of 060°?|240°|120°|300°|030°|Add 180° when the bearing is less than 180°.
-Surveying & GIS|What is the use of a benchmark in surveying?|A point of known height used to find other heights|The tallest building|The end of a road|A seat for the surveyor|Levelling starts from it.
-Human & Economic Geography|What is a primate city?|A city much larger than any other in the country|A city with many monkeys|A very old village|A city on a hill|Accra is far larger than most towns in Ghana.
+Surveying & GIS|What is the use of a benchmark in surveying?|A point of known height used to find other heights|The top of the tallest building in the town|The end of a road|A seat for the surveyor|Levelling starts from it.
+Human & Economic Geography|What is a primate city?|A city much larger than any other in the country|A small city built only for government offices|A very old village|A city on a hill|Accra is far larger than most towns in Ghana.
 Human & Economic Geography|Which is a push factor in migration?|Lack of jobs|Good schools|Better hospitals|High wages|Push factors make people leave. Pull factors attract them.
 Ghana & Africa|What is the name of the highest mountain in Ghana?|Afadja|Kilimanjaro|Kenya|Cameroon|It is in the Volta Region, near the border with Togo.
 Ghana & Africa|How many administrative regions has Ghana had since 2019?|16|10|12|18|Six new regions were created after the 2018 referendum.
 #wood
-Workshop Safety|Why should you not wear a tie or loose sleeves near a machine?|They can be pulled into the moving parts|They get dusty|They are too hot|They hide the wood|Tie back long hair too.
-Workshop Safety|What should you do when a tool handle is loose or cracked?|Stop using it and repair or replace it|Use it gently|Hide it|Wet it with water|The head can fly off and hurt someone.
-Machines & Turning|What is a drill press (pillar drill) used for?|Making accurate holes|Planing boards|Sanding curves|Sawing logs|Hold the work with a clamp or vice.
-Manufactured Boards|What is hardboard made from?|Wood fibres pressed with heat|Whole planks|Leaves|Cement and sand|One side is usually smooth.
-Manufactured Boards|What is an advantage of plywood over solid wood?|It does not split or warp easily|It never burns|It has no weight|It needs no glue|The grain of the layers crosses, so it is strong both ways.
+Workshop Safety|Why should you not wear a tie or loose sleeves near a machine?|They can be pulled into the moving parts|They make the machine turn more slowly|They are too hot|They hide the wood|Tie back long hair too.
+Workshop Safety|What should you do when a tool handle is loose or cracked?|Stop using it and repair or replace it|Use it gently until the job is finished|Hide it|Wet it with water|The head can fly off and hurt someone.
+Machines & Turning|What is a drill press (pillar drill) used for?|Making accurate holes|Planing wide boards|Sanding curves|Sawing logs|Hold the work with a clamp or vice.
+Manufactured Boards|What is hardboard made from?|Wood fibres pressed with heat|Whole planks nailed together|Leaves|Cement and sand|One side is usually smooth.
+Manufactured Boards|What is an advantage of plywood over solid wood?|It does not split or warp easily|It never burns or gets wet|It has no weight|It needs no glue|The grain of the layers crosses, so it is strong both ways.
 Non-wood Materials|Which screw head fits level with the surface of the wood?|Countersunk|Round|Hexagon|Coach bolt|Drill a cone-shaped hole for the head.
 Finishing|What is the correct order of finishing?|Sand, fill, seal, apply the finish|Varnish, sand, saw, plane|Fill, polish, sand, cut|Paint, plane, glue, sand|Remove the dust before each coat.
-Finishing|What is wood stain used for?|Changing the colour of wood|Joining boards|Killing the grain|Making wood softer|It does not protect the wood, so add a clear finish.
-Shaping & Upholstery|What is veneering?|Gluing a thin sheet of fine wood on a cheaper one|Cutting wood into cubes|Bending iron|Filling nail holes|It gives a beautiful surface at a lower cost.
+Finishing|What is wood stain used for?|Changing the colour of wood|Joining two wide boards|Killing the grain|Making wood softer|It does not protect the wood, so add a clear finish.
+Shaping & Upholstery|What is veneering?|Gluing a thin sheet of fine wood on a cheaper one|Cutting thick wood into small equal cubes|Bending iron|Filling nail holes|It gives a beautiful surface at a lower cost.
 Shaping & Upholstery|Which tool shapes curved edges on wood?|Spokeshave|Try square|Mallet|Marking knife|It works like a small plane with two handles.
 Design & Costing|A table needs GH₵180 of wood, GH₵40 of fittings and GH₵100 of labour. What is the price with 25% profit?|GH₵400|GH₵320|GH₵345|GH₵380|180 + 40 + 100 = 320. 25% of 320 = 80. 320 + 80 = 400.
-Design & Costing|What does a scale of 1 : 10 mean on a drawing?|1 cm on paper stands for 10 cm on the real object|The drawing is 10 times bigger|There are 10 parts|The work takes 10 days|A side of 80 cm is drawn as 8 cm.
-Hand Tools|What is a marking knife used for?|Scoring a thin line across the grain before cutting|Opening paint|Removing nails|Mixing glue|It gives a cleaner line than a pencil.
+Design & Costing|What does a scale of 1 : 10 mean on a drawing?|1 cm on paper stands for 10 cm on the real object|The drawing is 10 times bigger than the real object|There are 10 parts|The work takes 10 days|A side of 80 cm is drawn as 8 cm.
+Hand Tools|What is a marking knife used for?|Scoring a thin line across the grain before cutting|Opening tins of paint and scraping off old glue|Removing nails|Mixing glue|It gives a cleaner line than a pencil.

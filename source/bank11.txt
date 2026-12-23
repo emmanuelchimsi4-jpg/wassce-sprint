@@ -23,7 +23,7 @@ Gravitational Field|What force keeps the planets moving round the sun?|Gravitati
 Electricity & Magnetism|A current of 2 A flows through a 6 Ω resistor. What is the potential difference?|12 V|3 V|8 V|4 V|V = IR = 2 × 6.
 Electricity & Magnetism|A bulb is marked 60 W, 240 V. What current does it take?|0.25 A|4 A|180 A|2.5 A|I = P ÷ V = 60 ÷ 240.
 Electricity & Magnetism|A voltmeter is connected in ______ with the component being measured.|parallel|series|line with the battery only|a short circuit|A voltmeter has a very high resistance and is connected across the component.
-Electricity & Magnetism|What is the best way to demagnetise a bar magnet?|Heating it strongly or using a decreasing a.c. coil|Painting it|Cooling it gently|Keeping it with a keeper|Heating or a changing field mixes up the magnetic domains.
+Electricity & Magnetism|What is the best way to demagnetise a bar magnet?|Heating it strongly or using a decreasing a.c. coil|Painting it and leaving it to point north for one day|Cooling it gently|Keeping it with a keeper|Heating or a changing field mixes up the magnetic domains.
 Electricity & Magnetism|A transformer has 100 turns on the primary and 500 on the secondary. If the input is 20 V, the output is ______.|100 V|4 V|520 V|25 V|Vs ÷ 20 = 500 ÷ 100, so Vs = 100 V.
 Electricity & Magnetism|Electric power is sent over long distances at high voltage to ______.|reduce power loss|increase the current|make the cables heavier|slow down the electrons|High voltage means low current, so less heat is lost in the cables.
 Electronics|Which of these is a semiconductor?|Silicon|Copper|Rubber|Silver|Its conductivity lies between that of conductors and insulators.
@@ -35,11 +35,11 @@ Modern Physics|When a nucleus emits an alpha particle, its mass number ______.|g
 Modern Physics|Which equation links mass and energy?|E = mc²|F = ma|V = IR|v = fλ|It was given by Albert Einstein.
 Modern Physics|X-rays are produced when fast electrons ______.|hit a metal target|pass through water|slow down in air|enter a magnet|Some of the kinetic energy of the electrons becomes X-rays.
 Practical Physics|Which instrument measures the diameter of a thin wire most accurately?|Micrometer screw gauge|Metre rule|Vernier calipers|Measuring tape|It reads to 0.01 mm.
-Practical Physics|In a pendulum experiment, why are 20 swings timed instead of one?|To reduce the error in the period|To make the bob heavier|To increase gravity|To shorten the string|The error in starting and stopping the clock is shared by 20 swings.
-Practical Physics|If length L is plotted on the x-axis and T² on the y-axis for a pendulum, the graph is ______.|a straight line through the origin|a circle|a horizontal line|a curve that falls|T² is directly proportional to L.
+Practical Physics|In a pendulum experiment, why are 20 swings timed instead of one?|To reduce the error in the period|To make the bob swing with a larger angle|To increase gravity|To shorten the string|The error in starting and stopping the clock is shared by 20 swings.
+Practical Physics|If length L is plotted on the x-axis and T² on the y-axis for a pendulum, the graph is ______.|a straight line through the origin|a curve that never touches the axes|a horizontal line|a curve that falls|T² is directly proportional to L.
 #biology
 Cells|Which organelle releases energy from food in aerobic respiration?|Mitochondrion|Ribosome|Vacuole|Golgi body|Active cells such as muscle cells have many mitochondria.
-Cells|Which structure is found in plant cells but not in animal cells?|Cellulose cell wall|Nucleus|Mitochondrion|Cytoplasm|Plant cells also have chloroplasts and a large vacuole.
+Cells|Which structure is found in plant cells but not in animal cells?|Cellulose cell wall|Nucleus and cell membrane|Mitochondrion|Cytoplasm|Plant cells also have chloroplasts and a large vacuole.
 Cells|Movement of substances against a concentration gradient using energy is ______.|active transport|diffusion|osmosis|transpiration|Root hairs take in some mineral salts this way.
 Cells|In which stage of mitosis do chromosomes line up at the middle of the cell?|Metaphase|Prophase|Anaphase|Telophase|They separate in anaphase.
 Classification|Which is the smallest unit of classification?|Species|Genus|Family|Kingdom|Members of a species can breed to give fertile young.
@@ -58,7 +58,7 @@ Plants|Which plant hormone causes the bending of a shoot towards light?|Auxin|In
 Plants|In a leaf, most photosynthesis takes place in the ______.|palisade mesophyll|lower epidermis|xylem|cuticle|Its cells are full of chloroplasts and lie near the upper surface.
 Plants|Which type of fruit is a mango?|Drupe|Berry|Legume|Capsule|A drupe has a hard, stony inner layer round the seed.
 Microorganisms & Health|Which disease is caused by a virus?|AIDS|Cholera|Tuberculosis|Typhoid|AIDS is caused by HIV. The others are caused by bacteria.
-Microorganisms & Health|What does a vaccine do?|Makes the body produce antibodies|Kills all germs in food|Lowers body temperature|Feeds the blood cells|The body is then ready to fight the real germ.
+Microorganisms & Health|What does a vaccine do?|Makes the body produce antibodies|Kills all the germs in our food|Lowers body temperature|Feeds the blood cells|The body is then ready to fight the real germ.
 Microorganisms & Health|Which insect spreads sleeping sickness?|Tsetse fly|Housefly|Mosquito|Blackfly|The blackfly spreads river blindness.
 Microorganisms & Health|Bilharzia parasites pass part of their life cycle in ______.|water snails|mosquitoes|dogs|houseflies|Removing the snails helps to control the disease.
 Ecology|Which is a producer?|Grass|Goat|Lion|Mushroom|Producers make their own food by photosynthesis.
@@ -85,7 +85,7 @@ Books of Account|Which book records both cash and bank transactions?|Cash book|S
 Books of Account|Goods bought for cash are entered as ______.|debit purchases, credit cash|debit cash, credit purchases|debit sales, credit cash|debit cash, credit sales|Purchases increase and cash decreases.
 Books of Account|Moving money from the cash till to the bank is a ______ entry.|contra|suspense|closing|correction|Both sides of the entry are in the same cash book.
 Books of Account|Omitting a transaction completely from the books is an error of ______.|omission|commission|principle|reversal|The trial balance will still agree.
-Books of Account|An invoice for GH₵540 is entered as GH₵450 in both accounts. This is an error of ______.|original entry|principle|omission|reversal|The wrong amount was used from the start, so both sides are wrong.
+Books of Account|An invoice for GH₵540 is entered as GH₵450 in both accounts. This is an error of ______.|original entry|complete principle|omission|reversal|The wrong amount was used from the start, so both sides are wrong.
 Books of Account|Bank charges appear in the bank statement but not in the cash book. The cash book should be ______.|credited|debited|left alone|closed|The charges reduce the bank balance.
 Final Accounts|Opening stock + purchases − closing stock = ______.|cost of sales|gross profit|net profit|turnover|Cost of sales is taken from sales to find gross profit.
 Final Accounts|Sales are GH₵50,000 and cost of sales is GH₵30,000. What is the gross profit?|GH₵20,000|GH₵80,000|GH₵30,000|GH₵15,000|50,000 − 30,000.
@@ -101,7 +101,7 @@ Incomplete Records|Debtors: opening GH₵2,000, closing GH₵3,000, cash receive
 Incomplete Records|Cost is GH₵100 and mark-up is 25%. What is the selling price?|GH₵125|GH₵75|GH₵133|GH₵150|Mark-up is worked on cost: 100 + 25.
 Incomplete Records|Selling price is GH₵200 and margin is 20%. What is the cost?|GH₵160|GH₵240|GH₵180|GH₵40|Margin is worked on sales: 200 − 40.
 Manufacturing Accounts|Which of these is a factory overhead?|Factory rent|Raw materials used|Salesmen’s commission|Wages of machine operators|Raw materials and operators’ wages are direct costs. Commission is a selling cost.
-Manufacturing Accounts|Carriage inwards on raw materials is ______.|added to the cost of raw materials|a selling expense|deducted from wages|shown as income|It is part of the cost of getting the materials.
+Manufacturing Accounts|Carriage inwards on raw materials is ______.|added to the cost of raw materials|shown as a selling and distribution expense|deducted from wages|shown as income|It is part of the cost of getting the materials.
 Partnership Accounts|Interest charged on partners’ drawings is ______ the partnership’s divisible profit.|added to|deducted from|left out of|half of|It is paid by the partners to the firm.
 Partnership Accounts|When a partnership closes, losses and gains on assets are found in the ______ account.|realisation|appropriation|suspense|imprest|Each partner then shares the profit or loss on realisation.
 Partnership Accounts|A partner’s share of profit is normally credited to the ______ account.|current|purchases|cash|goodwill|Capital accounts are often kept fixed.
@@ -110,24 +110,24 @@ Company Accounts|Shares given free to existing shareholders from reserves are __
 Company Accounts|Profit kept in a company and not shared as dividend is ______.|retained earnings|share premium|a debenture|goodwill|It is used to help the company grow.
 Departmental & Branch Accounts|Advertising cost is best shared among departments by ______.|sales|floor area|number of windows|number of workers|Departments that sell more gain more from advertising.
 Departmental & Branch Accounts|Goods on the way from head office to a branch at the year end are goods in ______.|transit|suspense|dispute|reserve|They are included in stock.
-Departmental & Branch Accounts|Lighting is best shared among departments by ______.|floor area or number of lights|value of purchases|number of customers|sales returns|It should follow how much light each department uses.
+Departmental & Branch Accounts|Lighting is best shared among departments by ______.|floor area or number of lights|the value of goods that each one buys|number of customers|sales returns|It should follow how much light each department uses.
 Public Sector Accounting|Government accounts have traditionally been kept mainly on which basis, before moving to accruals?|Cash basis|Fair value basis|Barter basis|Replacement cost basis|Cash accounting records money only when it is received or paid.
 Public Sector Accounting|A plan of government income and spending for a year is the national ______.|budget|audit|ledger|warrant|It is presented to Parliament.
 Public Sector Accounting|Which committee of Parliament examines the Auditor-General’s reports?|Public Accounts Committee|Appointments Committee|Privileges Committee|Business Committee|It asks public officers to explain how money was used.
 Value Added Tax|VAT paid by a business on its purchases is called ______.|input tax|output tax|income tax|excise duty|It is taken from output tax to find the amount to pay.
-Value Added Tax|If input tax is more than output tax, the business has ______.|a VAT credit or refund due|a bad debt|a trading loss|a bank overdraft|It paid more VAT than it collected.
+Value Added Tax|If input tax is more than output tax, the business has ______.|a VAT credit or refund due|a bad debt to be written off|a trading loss|a bank overdraft|It paid more VAT than it collected.
 Value Added Tax|Who finally bears the burden of VAT?|The final consumer|The manufacturer|The wholesaler|The government|Businesses collect the tax, but the consumer pays it in the price.
 #economics
 Basic Concepts|Which are the four factors of production?|Land, labour, capital and entrepreneurship|Money, banks, shops and tax|Price, place, product and promotion|Rent, wages, food and water|Their rewards are rent, wages, interest and profit.
 Basic Concepts|The reward for capital is ______.|interest|wages|rent|profit|Wages are for labour, rent for land and profit for the entrepreneur.
 Basic Concepts|An economy with both private and state ownership is a ______ economy.|mixed|command|traditional|closed|Ghana has a mixed economy.
 Basic Concepts|A point inside a production possibility curve shows ______.|unused resources|full employment|economic growth|an impossible output|More could be produced with the same resources.
-Demand & Supply|A movement along a demand curve is caused by a change in ______.|the price of the good|income|taste|population|The other factors shift the whole curve.
+Demand & Supply|A movement along a demand curve is caused by a change in ______.|the price of the good|the income of the buyer|taste|population|The other factors shift the whole curve.
 Demand & Supply|Price rises by 10% and quantity demanded falls by 5%. Price elasticity of demand is ______.|0.5|2|5|50|5 ÷ 10 = 0.5, so demand is inelastic.
 Demand & Supply|Which good is likely to have inelastic demand?|Salt|Holiday trips|Gold rings|Restaurant meals|It is a necessity, takes little income and has no close substitute.
 Demand & Supply|Good weather for cocoa farming will shift the supply curve of cocoa ______.|to the right|to the left|to the vertical axis|nowhere|More is supplied at each price.
 Demand & Supply|Mutton and sheepskin are in ______ supply.|joint|competitive|fixed|composite|Producing one also produces the other.
-Consumer Behaviour|The curve showing combinations of two goods that give equal satisfaction is ______.|an indifference curve|a demand curve|a cost curve|a Lorenz curve|The consumer is indifferent among all points on it.
+Consumer Behaviour|The curve showing combinations of two goods that give equal satisfaction is ______.|an indifference curve|a market demand curve|a cost curve|a Lorenz curve|The consumer is indifferent among all points on it.
 Consumer Behaviour|The difference between what a consumer is willing to pay and what is paid is consumer’s ______.|surplus|equilibrium|budget|sovereignty|If you would pay GH₵10 but pay GH₵7, the surplus is GH₵3.
 Consumer Behaviour|The extra satisfaction from one more unit of a good is ______ utility.|marginal|total|average|zero|Marginal means one more.
 Production & Markets|Total cost is GH₵500 for 100 units. What is the average cost?|GH₵5|GH₵50|GH₵600|GH₵0.20|500 ÷ 100.
@@ -139,10 +139,10 @@ Business Organisations|Two firms at the same stage of making the same product jo
 Business Organisations|Which is a main advantage of a sole proprietor?|Quick decisions|Unlimited capital|Limited liability|Shared losses|There is no need to ask partners or a board.
 Business Organisations|Which of these can a public limited company sell to raise capital?|Shares|Taxes|Currency|Import licences|Buyers of the shares become part owners.
 Population & Labour|The movement of workers from one job to another kind of job is ______ mobility.|occupational|geographical|seasonal|natural|Geographical mobility is moving from place to place.
-Population & Labour|Birth rate minus death rate gives the rate of ______.|natural increase|migration|dependency|employment|Net migration is added to find total growth.
+Population & Labour|Birth rate minus death rate gives the rate of ______.|natural increase|net migration|dependency|employment|Net migration is added to find total growth.
 Population & Labour|An ageing population is likely to lead to ______.|higher spending on pensions|more primary schools|a larger share of children|a falling dependency burden|There are fewer workers for each retired person.
 Population & Labour|Farm workers who have no work in the dry season suffer ______ unemployment.|seasonal|structural|frictional|cyclical|Their work depends on the time of year.
-Agriculture & Industry|The setting up of many firms of the same industry in one area is ______.|localisation of industry|privatisation|devaluation|diversification|It can bring skilled labour and shared services.
+Agriculture & Industry|The setting up of many firms of the same industry in one area is ______.|localisation of industry|privatisation of state industry|devaluation|diversification|It can bring skilled labour and shared services.
 Agriculture & Industry|Which policy helps to keep farmers’ incomes steady?|Guaranteed minimum price|High taxes on fertiliser|Removing storage|Banning exports|Farmers know the lowest price they will receive.
 Agriculture & Industry|Making at home goods that were formerly imported is import ______.|substitution|duty|quota|dumping|It saves foreign exchange and creates jobs.
 National Income|GDP minus depreciation gives ______.|net domestic product|gross national product|personal income|disposable income|Depreciation is the wearing out of capital goods.
@@ -151,7 +151,7 @@ National Income|Income left after paying direct tax is ______ income.|disposable
 National Income|National income that has been adjusted for price changes is ______.|real national income|nominal national income|money supply|gross profit|It shows the true change in output.
 Money & Trade|Exchanging goods directly for goods is called ______.|barter|credit|dumping|hoarding|Its main problem is the need for a double coincidence of wants.
 Money & Trade|Which is a function of a commercial bank?|Accepting deposits|Issuing currency|Setting taxes|Making laws|Only the central bank issues currency.
-Money & Trade|Central bank purchase or sale of government securities is ______.|open market operations|fiscal policy|dumping|devaluation|It changes the amount of money in the economy.
+Money & Trade|Central bank purchase or sale of government securities is ______.|open market operations|a change in government taxes|dumping|devaluation|It changes the amount of money in the economy.
 Money & Trade|When a government spends more than it receives, there is a budget ______.|deficit|surplus|balance|dividend|The gap is often filled by borrowing.
 Money & Trade|Exports are GH₵600 million and imports are GH₵800 million. The balance of trade is ______.|a deficit of GH₵200 million|a surplus of GH₵200 million|a deficit of GH₵1,400 million|balanced|600 − 800 = −200.
 Economic Development|Which is a good measure of economic development?|Human Development Index|Number of banknotes|Size of the army|Land area|It combines health, education and income.
@@ -159,15 +159,15 @@ Economic Development|A group of countries with no tariffs among members and one 
 Economic Development|Which regional body does Ghana belong to?|ECOWAS|SADC|European Union|ASEAN|ECOWAS promotes trade among West African states.
 #crs
 Old Testament|How many days did God use to create the world, according to Genesis 1?|Six|Seven|Forty|Three|God rested on the seventh day.
-Old Testament|From where did God call Moses in Exodus 3?|A burning bush|A cloud|A boat|A well|The bush was on fire but was not burnt up.
-Old Testament|Which plague made Pharaoh finally let Israel go?|Death of the firstborn|Frogs|Locusts|Darkness|It was the tenth plague, on the night of the Passover.
+Old Testament|From where did God call Moses in Exodus 3?|A burning bush|A pillar of cloud|A boat|A well|The bush was on fire but was not burnt up.
+Old Testament|Which plague made Pharaoh finally let Israel go?|Death of the firstborn|Swarms of frogs and flies|Locusts|Darkness|It was the tenth plague, on the night of the Passover.
 Old Testament|What did the Israelites eat in the wilderness?|Manna and quails|Bread and honey|Fish and rice|Figs and wine|God gave them manna in the morning and quails in the evening.
 Old Testament|Which city’s walls fell after the Israelites marched round it?|Jericho|Ai|Jerusalem|Samaria|They marched for seven days and shouted on the seventh.
 Old Testament|Who was the priest who brought up Samuel at Shiloh?|Eli|Aaron|Zadok|Abiathar|Samuel first thought that Eli was calling him.
-Old Testament|Why did God reject Saul as king?|He disobeyed God’s command|He was too old|He lost his crown|He built no palace|He spared Agag and the best animals of the Amalekites.
+Old Testament|Why did God reject Saul as king?|He disobeyed God’s command|He was too old to lead the army|He lost his crown|He built no palace|He spared Agag and the best animals of the Amalekites.
 Old Testament|Who was David’s close friend, the son of Saul?|Jonathan|Joab|Absalom|Abner|Jonathan warned David of Saul’s plan to kill him.
 Old Testament|Which son of David rebelled against him?|Absalom|Solomon|Jonathan|Joab|He was caught by his hair in a tree and killed.
-Old Testament|Why did the kingdom of Israel divide after Solomon?|Rehoboam refused to reduce the burdens|There was a great flood|The temple was burnt|David returned|The northern tribes chose Jeroboam as king.
+Old Testament|Why did the kingdom of Israel divide after Solomon?|Rehoboam refused to reduce the burdens|A great flood destroyed the northern towns|The temple was burnt|David returned|The northern tribes chose Jeroboam as king.
 Old Testament|Who took over as prophet after Elijah?|Elisha|Amos|Isaiah|Samuel|He received a double share of Elijah’s spirit.
 Old Testament|Which Syrian commander was healed of leprosy in the Jordan?|Naaman|Sisera|Uriah|Haman|Elisha told him to wash seven times.
 Old Testament|Who was thrown into the lions’ den?|Daniel|Jeremiah|Joseph|Ezra|He kept praying to God in spite of the king’s order.
@@ -180,15 +180,15 @@ New Testament|How many loaves and fish did Jesus use to feed the five thousand?|
 New Testament|Whom did Jesus raise from the dead after four days?|Lazarus|Stephen|Jairus|Bartimaeus|Lazarus was the brother of Martha and Mary.
 New Testament|Who came to Jesus by night and was told about being born again?|Nicodemus|Zacchaeus|Pilate|Caiaphas|He was a Pharisee and a leader of the Jews.
 New Testament|Which tax collector climbed a tree to see Jesus?|Zacchaeus|Matthew|Nicodemus|Simon|He promised to pay back four times what he had cheated.
-New Testament|In the parable of the sower, what does the seed stand for?|The word of God|Money|The devil|Good works|The different soils are the different ways people receive it.
+New Testament|In the parable of the sower, what does the seed stand for?|The word of God|The money of the farmer|The devil|Good works|The different soils are the different ways people receive it.
 New Testament|Which three disciples saw the Transfiguration?|Peter, James and John|Andrew, Philip and Thomas|Matthew, Mark and Luke|Peter, Judas and Simon|They saw Moses and Elijah talking with Jesus.
 New Testament|Which governor sentenced Jesus to be crucified?|Pontius Pilate|Herod the Great|Felix|Festus|He washed his hands to say that he was not guilty.
 New Testament|For how many days did Jesus appear to his disciples after the resurrection?|Forty|Seven|Three|Fifty|He was then taken up to heaven, as Acts 1 says.
-New Testament|Why were the seven men chosen in Acts 6?|To share food fairly among the widows|To guard the temple|To collect taxes|To write letters|Stephen and Philip were among the seven.
-New Testament|To whom did Philip explain the scriptures on the road to Gaza?|The Ethiopian eunuch|Cornelius|The jailer|Lydia|The man was reading from Isaiah and was baptised.
+New Testament|Why were the seven men chosen in Acts 6?|To share food fairly among the widows|To guard the temple during the night|To collect taxes|To write letters|Stephen and Philip were among the seven.
+New Testament|To whom did Philip explain the scriptures on the road to Gaza?|The Ethiopian eunuch|Cornelius the centurion|The jailer|Lydia|The man was reading from Isaiah and was baptised.
 New Testament|Where were the disciples first called Christians?|Antioch|Jerusalem|Rome|Corinth|This is recorded in Acts 11.
 New Testament|What happened when Paul and Silas sang in prison at Philippi?|An earthquake opened the doors|They were sent to Rome|The prison caught fire|The guards ran away|The jailer and his family then believed and were baptised.
-New Testament|What did the Council of Jerusalem discuss?|Whether Gentile Christians must be circumcised|Who should be high priest|How to rebuild the temple|The date of Easter|They decided not to put this burden on Gentile believers.
+New Testament|What did the Council of Jerusalem discuss?|Whether Gentile Christians must be circumcised|Whether the high priest should be a Roman citizen|How to rebuild the temple|The date of Easter|They decided not to put this burden on Gentile believers.
 Epistles|In Romans, Paul says that people are put right with God through ______.|faith|wealth|circumcision|birth|This teaching is called justification by faith.
 Epistles|According to Romans 6:23, the wages of sin is ______.|death|poverty|sickness|sorrow|The gift of God is eternal life in Christ.
 Epistles|In 1 Corinthians 13, which is the greatest of faith, hope and love?|Love|Faith|Hope|They are equal|Paul says that without love, other gifts are worth nothing.

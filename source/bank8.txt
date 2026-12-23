@@ -41,13 +41,13 @@ Same Meaning|Choose the word nearest in meaning to ASSIST.|help|prevent|insult|f
 Same Meaning|Choose the word nearest in meaning to CONCEITED.|vain|modest|kind|worried|A conceited person is too proud of themselves.
 Same Meaning|Choose the word nearest in meaning to ADEQUATE.|sufficient|scarce|extra|useless|Adequate means enough for the purpose.
 Same Meaning|Choose the word nearest in meaning to PERILOUS.|dangerous|pleasant|lengthy|secret|Peril means danger.
-Idioms|“He has a finger in every pie.” This means that he ______.|is involved in many things|likes to cook|steals food|is very greedy|It is used of someone who takes part in many activities.
+Idioms|“He has a finger in every pie.” This means that he ______.|is involved in many things|enjoys cooking for his friends|steals food|is very greedy|It is used of someone who takes part in many activities.
 Idioms|“She spilled the beans.” This means that she ______.|revealed a secret|wasted food|cooked badly|cleaned the kitchen|To spill the beans is to tell what should have been kept secret.
 Idioms|“The debate ended in a stalemate.” This means that ______.|neither side won|everyone was angry|the hall was closed|the visitors won|A stalemate is a position in which nobody can win.
 Idioms|“He burnt his fingers in that business.” This means that he ______.|suffered a loss|had an accident|became rich|worked very hard|To burn one’s fingers is to suffer because of a risky action.
 Idioms|“They are at loggerheads.” This means that they are ______.|quarrelling|cutting wood|working together|travelling|To be at loggerheads is to disagree strongly.
-Idioms|“You must pull up your socks.” This means that you must ______.|improve your effort|dress neatly|run faster|stay at home|It is said to someone whose work is not good enough.
-Idioms|“The new teacher is a wet blanket.” This means that the teacher ______.|spoils other people’s fun|is always sick|is very kind|sweats a lot|A wet blanket discourages others from enjoying themselves.
+Idioms|“You must pull up your socks.” This means that you must ______.|improve your effort|dress more neatly|run faster|stay at home|It is said to someone whose work is not good enough.
+Idioms|“The new teacher is a wet blanket.” This means that the teacher ______.|spoils other people’s fun|is always sick and absent|is very kind|sweats a lot|A wet blanket discourages others from enjoying themselves.
 Spelling|Choose the correctly spelt word.|beginning|begining|beggining|beginnig|The n is doubled before -ing.
 Spelling|Choose the correctly spelt word.|environment|enviroment|environmant|envirnment|There is an n before -ment.
 Spelling|Choose the correctly spelt word.|committee|comittee|commitee|committe|Committee has double m, double t and double e.

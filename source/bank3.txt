@@ -72,14 +72,14 @@ Nutrition|Which vitamin does the skin make in sunlight?|Vitamin D|Vitamin A|Vita
 Nutrition|Which enzyme in saliva acts on starch?|Amylase|Pepsin|Lipase|Trypsin|Salivary amylase (ptyalin) changes starch to maltose.
 Nutrition|Bile is produced by the ______.|liver|pancreas|stomach|gall bladder|The gall bladder only stores it. Bile breaks fat into small drops.
 Nutrition|How many incisors does an adult human normally have?|8|4|12|16|There are four in each jaw, used for cutting food.
-Health & Disease|Which of these diseases can be inherited?|Sickle cell disease|Cholera|Tuberculosis|Malaria|It is passed from parents to children through genes.
+Health & Disease|Which of these diseases can be inherited?|Sickle cell disease|Tuberculosis (TB)|Tuberculosis|Malaria|It is passed from parents to children through genes.
 Health & Disease|Which of these diseases is caused by a virus?|Measles|Cholera|Tuberculosis|Typhoid fever|The other three are caused by bacteria.
 Health & Disease|Bilharzia is linked with contact with ______.|infested fresh water|dirty needles|undercooked pork|dusty air|The parasite lives in water snails and enters through the skin.
-Reproduction|Where does fertilisation normally take place in a woman?|Fallopian tube|Uterus|Vagina|Ovary|The fertilised egg then moves to the uterus.
+Reproduction|Where does fertilisation normally take place in a woman?|Fallopian tube|Neck of the uterus|Vagina|Ovary|The fertilised egg then moves to the uterus.
 Reproduction|About how long does human pregnancy last?|40 weeks|20 weeks|30 weeks|52 weeks|This is counted from the first day of the last menstrual period.
 Reproduction|Which part of a flower develops into the fruit?|Ovary|Stigma|Petal|Anther|The ovules inside it become the seeds.
 Ecology|Where do the plants in a food chain get their energy from?|The sun|The soil|Water|Animals|Producers use sunlight to make food.
-Ecology|Which gas is the main cause of global warming from human activity?|Carbon dioxide|Oxygen|Nitrogen|Argon|Burning fuel and cutting forests increase it.
+Ecology|Which gas is the main cause of global warming from human activity?|Carbon dioxide|Oxygen from plants|Nitrogen|Argon|Burning fuel and cutting forests increase it.
 Ecology|The place where an organism lives is its ______.|habitat|niche|community|population|The niche is the role it plays there.
 Agriculture|Which of these is an organic fertiliser?|Poultry manure|Urea|NPK 15-15-15|Sulphate of ammonia|Organic fertilisers come from plants and animals.
 Agriculture|Which livestock is kept in a pigsty?|Pigs|Goats|Rabbits|Fowls|Rabbits are kept in hutches and fowls in coops.
@@ -109,7 +109,7 @@ Electricity|Which of these is a good conductor of electricity?|Copper|Rubber|Pla
 Electricity|What is the colour of the earth wire in a three-pin plug?|Green and yellow|Brown|Blue|Red and black|Brown is live and blue is neutral.
 Electricity|Two like poles of magnets brought together will ______.|repel|attract|lose their magnetism|have no effect|Like poles repel and unlike poles attract.
 #biology
-Cells|Which structure controls what enters and leaves a cell?|Cell membrane|Cell wall|Nucleus|Cytoplasm|The membrane is selectively permeable. The cell wall lets most things through.
+Cells|Which structure controls what enters and leaves a cell?|Cell membrane|Cell wall or vacuole|Nucleus|Cytoplasm|The membrane is selectively permeable. The cell wall lets most things through.
 Cells|In which organelle does photosynthesis take place?|Chloroplast|Mitochondrion|Ribosome|Golgi body|It contains chlorophyll.
 Cells|How many chromosomes are in a normal human body cell?|46|23|44|48|They form 23 pairs. Gametes have 23 chromosomes.
 Classification|Which of these is a vertebrate?|Frog|Cockroach|Snail|Earthworm|Vertebrates have a backbone.
@@ -118,7 +118,7 @@ Classification|To which class do bats belong?|Mammalia|Aves|Reptilia|Amphibia|Ba
 Human Biology|Which blood vessels have valves along their length?|Veins|Arteries|Capillaries|Arterioles|Valves stop blood at low pressure from flowing backwards.
 Human Biology|Where does gas exchange take place in the lungs?|Alveoli|Trachea|Bronchi|Larynx|Alveoli have thin moist walls and a rich blood supply.
 Human Biology|Which part of the eye controls the amount of light that enters?|Iris|Retina|Cornea|Lens|It changes the size of the pupil.
-Human Biology|Which type of joint is found at the shoulder?|Ball and socket|Hinge|Pivot|Gliding|It allows movement in many directions. The elbow is a hinge joint.
+Human Biology|Which type of joint is found at the shoulder?|Ball and socket|Hinge joint|Pivot|Gliding|It allows movement in many directions. The elbow is a hinge joint.
 Human Biology|Which hormone prepares the body for “fight or flight”?|Adrenaline|Insulin|Oestrogen|Thyroxine|It comes from the adrenal glands.
 Plants|Through which tissue is manufactured food carried in plants?|Phloem|Xylem|Cambium|Cortex|This movement is called translocation.
 Plants|Which conditions are needed for most seeds to germinate?|Water, oxygen and warmth|Light, soil and water|Soil, light and salt|Carbon dioxide and light|Most seeds do not need soil or light to germinate.
@@ -139,7 +139,7 @@ Periodic Table|Which of these elements is the most electronegative?|Fluorine|Oxy
 Periodic Table|Which of these is a transition metal?|Copper|Calcium|Sodium|Aluminium|Many transition metals form coloured compounds.
 Periodic Table|First ionisation energy generally ______ down a group.|decreases|increases|stays the same|doubles|The outer electron is farther from the nucleus.
 Bonding|Water has an unusually high boiling point because of ______.|hydrogen bonding|ionic bonding|metallic bonding|its low mass|Hydrogen bonds between the molecules need extra energy to break.
-Bonding|Which of these substances conducts electricity when molten?|Sodium chloride|Sugar|Candle wax|Sulphur|When it melts, its ions are free to move.
+Bonding|Which of these substances conducts electricity when molten?|Sodium chloride|Sugar (sucrose)|Candle wax|Sulphur|When it melts, its ions are free to move.
 Bonding|Which form of carbon conducts electricity?|Graphite|Diamond|Methane|Carbon dioxide|Graphite has free electrons between its layers.
 Acids & Salts|What is the conjugate base of HCl?|Cl⁻|H⁺|H₂Cl⁺|OH⁻|A conjugate base is what is left after an acid gives away a proton.
 Acids & Salts|Which indicator is pink in a strongly basic solution and colourless in acid?|Phenolphthalein|Methyl orange|Litmus|Bromothymol blue|Methyl orange is red in acid and yellow in base.
@@ -158,9 +158,9 @@ Organic Chemistry|Making soap by heating fat or oil with an alkali is called ___
 #physics
 Mechanics|What is the SI unit of power?|Watt|Joule|Newton|Pascal|1 watt is 1 joule per second.
 Mechanics|A body moving in a circle at constant speed has an acceleration directed ______.|towards the centre|away from the centre|along the tangent|upwards|This is centripetal acceleration.
-Mechanics|In a perfectly elastic collision, what is conserved?|Momentum and kinetic energy|Momentum only|Kinetic energy only|Neither|In an inelastic collision only momentum is conserved.
+Mechanics|In a perfectly elastic collision, what is conserved?|Momentum and kinetic energy|Kinetic energy but not momentum|Kinetic energy only|Neither|In an inelastic collision only momentum is conserved.
 Mechanics|At what angle of projection is the range greatest on level ground?|45°|30°|60°|90°|The range depends on sin 2θ, which is greatest when θ = 45°.
-Mechanics|The moment of a force is force multiplied by ______.|perpendicular distance from the pivot|time|velocity|mass|Its unit is the newton metre.
+Mechanics|The moment of a force is force multiplied by ______.|perpendicular distance from the pivot|the time for which the force acts|velocity|mass|Its unit is the newton metre.
 Mechanics|The tendency of a body to stay at rest or keep moving is ______.|inertia|friction|momentum|impulse|Newton’s first law is also called the law of inertia.
 Matter & Heat|The heat needed to change 1 kg of a solid to liquid with no temperature change is its specific latent heat of ______.|fusion|vaporisation|expansion|combustion|Vaporisation is the change from liquid to gas.
 Matter & Heat|Which surface is the best absorber of radiant heat?|Dull black|Shiny white|Shiny silver|Polished copper|Dull black surfaces are also the best emitters.
@@ -172,9 +172,9 @@ Waves & Optics|Which electromagnetic wave has the shortest wavelength?|Gamma ray
 Waves & Optics|The spreading of waves round the edge of an obstacle is ______.|diffraction|refraction|reflection|polarisation|It is greatest when the gap is about the size of the wavelength.
 Waves & Optics|The apparent change in frequency when a source of sound moves is the ______ effect.|Doppler|photoelectric|Hall|Compton|A siren sounds higher as it comes towards you.
 Electricity & Magnetism|Two 6 Ω resistors are connected in parallel. What is the total resistance?|3 Ω|12 Ω|6 Ω|36 Ω|1/R = 1/6 + 1/6 = 2/6, so R = 3 Ω.
-Electricity & Magnetism|What does a diode do?|Lets current flow in one direction|Stores charge|Increases voltage|Measures current|It is used in rectifiers to change a.c. to d.c.
+Electricity & Magnetism|What does a diode do?|Lets current flow in one direction|Stores electric charge for later use|Increases voltage|Measures current|It is used in rectifiers to change a.c. to d.c.
 Electricity & Magnetism|The direction of an induced current always opposes the change that causes it. This is ______ law.|Lenz’s|Ohm’s|Coulomb’s|Boyle’s|It follows from the conservation of energy.
-Electricity & Magnetism|Electrical energy used at home is charged in ______.|kilowatt-hours|volts|amperes|ohms|1 kWh is the energy used by 1 kW in 1 hour.
+Electricity & Magnetism|Electrical energy used at home is charged in ______.|kilowatt-hours|amperes (amps)|amperes|ohms|1 kWh is the energy used by 1 kW in 1 hour.
 Modern Physics|Which particle has no charge?|Neutron|Proton|Electron|Alpha particle|The alpha particle has a charge of +2.
 Modern Physics|The splitting of a heavy nucleus into lighter ones is nuclear ______.|fission|fusion|decay|diffusion|Fusion joins light nuclei and happens in the sun.
 Modern Physics|When a nucleus emits a beta (β⁻) particle, its atomic number ______.|goes up by 1|goes down by 1|goes down by 2|stays the same|A neutron changes to a proton and an electron.

@@ -9,7 +9,7 @@ Sounds & Alphabet|The letters “hy” in hyɛ sound most like|sh in “shoe”|
 Sounds & Alphabet|Which word begins with a consonant written with two letters?|dwa|da|di|dua|dw is one sound written with two letters. Dwa means market.
 Sounds & Alphabet|Which of these is a nasal consonant?|m|k|s|t|In m and n, the air comes out through the nose.
 Sounds & Alphabet|Which organ is lowered to let air through the nose for a nasal sound?|The soft palate|The lower lip|The upper teeth|The tip of the tongue|The soft palate is also called the velum.
-Vowel Harmony, Tone & Syllables|What is vowel harmony?|Vowels in a word come from the same set|Every word has two vowels|Vowels are always long|Two vowels join into one|One set is said with the root of the tongue pushed forward. The other set is not.
+Vowel Harmony, Tone & Syllables|What is vowel harmony?|Vowels in a word come from the same set|Every word must have exactly two vowels|Vowels are always long|Two vowels join into one|One set is said with the root of the tongue pushed forward. The other set is not.
 Vowel Harmony, Tone & Syllables|Papa can mean father, good or fan. What shows the difference in speech?|Tone|Spelling|Punctuation|Stress on the last letter|Twi is a tone language, so the pitch can change the meaning.
 Vowel Harmony, Tone & Syllables|What are the two basic tones in Twi?|High and low|Long and short|Strong and weak|Open and closed|Each syllable carries a tone.
 Vowel Harmony, Tone & Syllables|How many syllables are in the word aba (seed)?|2|1|3|4|a-ba. The first syllable is V and the second is CV.
@@ -45,7 +45,7 @@ Verbs, Tense & Aspect|What is the meaning of “Ɔbaeɛ”?|He or she came.|He o
 Verbs, Tense & Aspect|Which prefix marks the progressive?|re-|bɛ-|a-|n-|For example: Merekɔ, I am going.
 Verbs, Tense & Aspect|What is the tense of the verb in “Ama tɔɔ ntoma”?|Past|Future|Perfect|Progressive|Before an object, the last sound of the verb is doubled: tɔ becomes tɔɔ.
 Verbs, Tense & Aspect|“Me + bɛkɔ” is written as|mɛkɔ|mekɔ|makɔ|merekɔ|Mɛkɔ means I will go.
-Verbs, Tense & Aspect|What does “Merebɛkɔ” mean?|I am about to go.|I went.|I have gone.|I do not go.|re- and bɛ- together show the near future.
+Verbs, Tense & Aspect|What does “Merebɛkɔ” mean?|I am about to go.|I went there yesterday.|I have gone.|I do not go.|re- and bɛ- together show the near future.
 Verbs, Tense & Aspect|Which is a command to more than one person?|Montena ase!|Tena ase!|Ɔtena ase.|Yɛtena ase.|Mon- is used for a command to many people: Sit down!
 Verbs, Tense & Aspect|What is the command form of ba (come)?|Bra!|Ba o!|Reba!|Aba!|Ba is irregular. Its command is bra.
 Verbs, Tense & Aspect|“Ɔkɔ sukuu dabiara” (He goes to school every day) shows|a habit|a finished action|an action in the future|a command|The plain verb is used for habits.
@@ -59,8 +59,8 @@ Negation|What does “Ɔmmaeɛ” mean?|He has not come.|He will come.|He is com
 Negation|Which is the negative of “Bu” (break)?|mmu|nbu|nnu|mbuo|b becomes m after the prefix m-.
 Negation|Which prefix is used before the verb fa (take)?|m-|n-|a-|ɔ-|Mfa! means do not take it!
 Negation|What does “Nkɔ!” mean?|Do not go!|Go!|Let us go!|He is going!|The prefix n- makes the command negative.
-Sentences & Clauses|Which sentence has a transitive verb?|Esi noaa aduane.|Esi daeɛ.|Esi sereeɛ.|Esi baeɛ.|Noaa (cooked) has an object: aduane (food).
-Sentences & Clauses|“Kofi tɔɔ paanoo diiɛ” (Kofi bought bread and ate it) has|a serial verb construction|a passive verb|a relative clause|a question|Two verbs share one subject with no joining word.
+Sentences & Clauses|Which sentence has a transitive verb?|Esi noaa aduane.|Esi daa anadwo.|Esi sereeɛ.|Esi baeɛ.|Noaa (cooked) has an object: aduane (food).
+Sentences & Clauses|“Kofi tɔɔ paanoo diiɛ” (Kofi bought bread and ate it) has|a serial verb construction|a passive verb with no subject|a relative clause|a question|Two verbs share one subject with no joining word.
 Sentences & Clauses|Complete: Sɛ osuo tɔ ____, mɛtena fie. (If it rains, I will stay home.)|a|no|na|sɛ|“Sɛ … a” means if.
 Sentences & Clauses|What does “Abɔfra a ɔbaeɛ no yɛ me nua” mean?|The child who came is my sibling.|The child came to my sibling.|My sibling saw the child.|If the child comes, call my sibling.|“a … no” marks a relative clause.
 Sentences & Clauses|In “Kofi na ɔbaeɛ”, what does na do?|It puts focus on Kofi.|It makes the sentence negative.|It shows the future.|It joins two names.|It means: It was Kofi who came.
@@ -78,7 +78,7 @@ Word Formation|What does the ending -foɔ usually show?|Many people|One thing|A 
 Word Formation|The noun owuo (death) comes from which verb?|wu|wo|we|ware|Wu is to die. Wo is to give birth.
 Vocabulary|What is “nsuo”?|water|fire|salt|wind|Ogya is fire, nkyene is salt and mframa is wind.
 Vocabulary|Which word means “hand”?|nsa|nan|ani|aso|Nan is leg, ani is eye and aso is ear.
-Vocabulary|Who is “ɔyarefoɔ”?|A sick person|A driver|A trader|A singer|Yareɛ is sickness.
+Vocabulary|Who is “ɔyarefoɔ”?|A sick person|A lorry driver|A trader|A singer|Yareɛ is sickness.
 Vocabulary|Which word means hospital?|ayaresabea|sukuu|asɔredan|dwam|It is the place where sickness is treated.
 Vocabulary|Which day is Yawoada?|Thursday|Tuesday|Friday|Wednesday|Boys born on Thursday are called Yaw.
 Vocabulary|Which day comes after Benada?|Wukuada|Dwoada|Fiada|Kwasiada|Benada is Tuesday and Wukuada is Wednesday.
@@ -107,7 +107,7 @@ Comprehension|“Kofi yɛ okuani. Ɔdua bankye ne borɔdeɛ. Afe yi osuo antɔ, 
 Comprehension|“Kofi yɛ okuani. Ɔdua bankye ne borɔdeɛ. Afe yi osuo antɔ, enti nnuane no anyɛ yie.” What does Kofi grow?|Cassava and plantain|Yam and maize|Rice and beans|Cocoa and coffee|Bankye is cassava and borɔdeɛ is plantain.
 Comprehension|“Abena maame yare. Ɛnnora ɔkɔɔ ayaresabea. Seesei ne ho atɔ no.” How is Abena’s mother now?|She is better.|She is worse.|She has died.|She is travelling.|Ne ho atɔ no means she has recovered.
 Comprehension|“Abena maame yare. Ɛnnora ɔkɔɔ ayaresabea. Seesei ne ho atɔ no.” When did she go to hospital?|Yesterday|Today|Tomorrow|Last year|Ɛnnora is yesterday.
-Comprehension|What should you read first in a comprehension test?|The whole passage, to get the main idea|Only the first word|Only the last question|The marks alone|Then read the questions, and read the passage again for details.
+Comprehension|What should you read first in a comprehension test?|The whole passage, to get the main idea|Only the first word of every sentence|Only the last question|The marks alone|Then read the questions, and read the passage again for details.
 Idioms & Proverbs|What does “Ne bo afu” mean?|He is angry.|He is hungry.|He is rich.|He is asleep.|Abufuo is anger.
 Idioms & Proverbs|What does “M’ani agye” mean?|I am happy.|I am tired.|I am blind.|I am afraid.|Anigyeɛ is happiness.
 Idioms & Proverbs|What does “N’ani awu” mean?|She is ashamed.|She is dead.|She is asleep.|She is proud.|Aniwuo is shame.
@@ -117,37 +117,37 @@ Idioms & Proverbs|“Ti korɔ nkɔ agyina” teaches us to|seek advice from othe
 Idioms & Proverbs|“Obi nkyerɛ abɔfra Nyame” means that|even a child knows that God exists|children should not pray|only elders know God|children must go to school|No one points out God to a child.
 Idioms & Proverbs|“Anomaa antu a, ɔbua da” encourages|hard work|patience with birds|early sleep|kindness to animals|If a bird does not fly, it sleeps hungry.
 Idioms & Proverbs|“Ahwene pa nkasa” means that|good people do not boast|beads are costly|silence is always bad|women like beads|Good beads do not make noise.
-Idioms & Proverbs|“Nsateaa nyinaa nnyɛ pɛ” means that|people are not all the same|fingers can break|all work is equal|children are weak|All fingers are not equal, but each one is useful.
+Idioms & Proverbs|“Nsateaa nyinaa nnyɛ pɛ” means that|people are not all the same|fingers can break easily|all work is equal|children are weak|All fingers are not equal, but each one is useful.
 Idioms & Proverbs|“Obi nnim a, obi kyerɛ” is about|sharing knowledge|keeping quiet|punishing mistakes|choosing a chief|If one person does not know, another teaches.
 Oral & Written Literature|What is oral literature?|Literature passed on by word of mouth|Literature found only in books|Letters to the newspaper|School textbooks|Folktales, proverbs, songs and dirges are examples.
 Oral & Written Literature|What are folktales called in Asante Twi?|anansesɛm|abakɔsɛm|nsɛmmisa|amannebɔ|They are named after Ananse. Abakɔsɛm is history.
 Oral & Written Literature|Who is the wife of Ananse in the folktales?|Ɔkɔnnɔre Yaa|Yaa Asantewaa|Abrewa Tia|Nana Afia|Ntikuma is his son.
 Oral & Written Literature|What is a dirge?|A poem or song of mourning|A song for a baby|A song for hunters|A praise song for a winner|Women often perform dirges at funerals.
 Oral & Written Literature|Which instrument is best known for sending messages in Akan drum language?|atumpan|bell|flute|rattle|The atumpan is a pair of drums that copies the tones of speech.
-Oral & Written Literature|What is libation?|Pouring drink with prayer to God and the ancestors|A dance for chiefs|A story about animals|A song for work|It calls on God, the earth and the ancestors.
+Oral & Written Literature|What is libation?|Pouring drink with prayer to God and the ancestors|A dance for chiefs at the end of a festival|A story about animals|A song for work|It calls on God, the earth and the ancestors.
 Oral & Written Literature|What is the main purpose of a cradle song?|To calm a baby|To praise a chief|To call people to war|To mourn the dead|Cradle songs are also called lullabies.
 Oral & Written Literature|“Kofi yɛ gyata” (Kofi is a lion) is an example of|metaphor|simile|irony|alliteration|One thing is called another. “Kofi te sɛ gyata” is a simile.
-Oral & Written Literature|“Owuo bɛbɔɔ me pono mu” (Death came and knocked on my door) is|personification|simile|rhyme|irony|Death is given the action of a person.
+Oral & Written Literature|“Owuo bɛbɔɔ me pono mu” (Death came and knocked on my door) is|personification|simile (te sɛ)|rhyme|irony|Death is given the action of a person.
 Oral & Written Literature|Which form of literature is written to be acted?|Drama|Prose|Essay|Biography|Drama has dialogue, acts and scenes.
 Oral & Written Literature|A story about how the world or a people began is a|myth|riddle|lullaby|proverb|A legend is about a hero or an event of the past.
 Birth, Puberty & Marriage|What name is given to a boy born on Friday?|Kofi|Kwame|Yaw|Kwaku|A girl born on Friday is Afia or Afua.
 Birth, Puberty & Marriage|What name is given to a girl born on Sunday?|Akosua|Adwoa|Abena|Ama|A boy born on Sunday is Kwasi.
 Birth, Puberty & Marriage|Which name pair is for Wednesday?|Kwaku and Akua|Kwabena and Abena|Kwadwo and Adwoa|Yaw and Yaa|Wukuada is Wednesday.
 Birth, Puberty & Marriage|On which day is an Akan child traditionally named?|The eighth day|The third day|The fortieth day|The day of birth|The child is kept indoors until then.
-Birth, Puberty & Marriage|Why is a drop of water and a drop of drink put on the baby’s tongue?|To teach the child to tell the truth|To make the child sleep|To cure sickness|To show wealth|If it is water, say it is water. If it is drink, say it is drink.
+Birth, Puberty & Marriage|Why is a drop of water and a drop of drink put on the baby’s tongue?|To teach the child to tell the truth|To help the child to sleep at night|To cure sickness|To show wealth|If it is water, say it is water. If it is drink, say it is drink.
 Birth, Puberty & Marriage|What is a person’s day name called?|kradin|abusuadin|ntam|abodin|It is linked to the kra, or soul.
 Birth, Puberty & Marriage|What are puberty rites for girls called among the Asante?|bragorɔ|ayie|adwira|afahyɛ|They show that the girl is now a woman.
-Birth, Puberty & Marriage|What is the “tiri nsa”?|The drink that seals a customary marriage|The drink for a new chief|The water for a baby|The drink at a funeral|The man’s family gives it to the woman’s family.
-Birth, Puberty & Marriage|Why do both families make enquiries before marriage?|To know the character and health of the other family|To choose the food|To buy land|To name the children|They look for things like serious sickness, crime and quarrels.
+Birth, Puberty & Marriage|What is the “tiri nsa”?|The drink that seals a customary marriage|The drink poured when a new chief dies|The water for a baby|The drink at a funeral|The man’s family gives it to the woman’s family.
+Birth, Puberty & Marriage|Why do both families make enquiries before marriage?|To know the character and health of the other family|To choose the food and the music for the wedding day|To buy land|To name the children|They look for things like serious sickness, crime and quarrels.
 Birth, Puberty & Marriage|What are twins called in Akan?|Ata|Mensa|Badu|Anane|Mensa is a third-born boy, Anane a fourth-born and Badu a tenth-born.
 Funerals & Inheritance|What is a funeral called in Twi?|ayie|awareɛ|dwa|afahyɛ|Awareɛ is marriage.
 Funerals & Inheritance|Which colours are mainly worn at an Akan funeral?|Black and red|Blue and yellow|White and gold|Green and pink|White may be worn for a very old person or for thanksgiving.
-Funerals & Inheritance|What is “nsawa”?|A donation at a funeral|A type of coffin|A mourning cloth|A widow’s food|It helps the family to pay the cost of the funeral.
+Funerals & Inheritance|What is “nsawa”?|A donation at a funeral|A type of coffin cloth|A mourning cloth|A widow’s food|It helps the family to pay the cost of the funeral.
 Funerals & Inheritance|Who leads the family at a funeral?|abusuapanin|ɔkyeame|Nifahene|ɔkɔmfoɔ|He is the head of the family.
 Funerals & Inheritance|How do the Akan traditionally inherit?|Through the mother’s line|Through the father’s line|Through the chief|By age only|This is matrilineal inheritance.
 Funerals & Inheritance|By Akan custom, who could inherit a man’s property?|His sister’s son|His own son|His wife’s brother|His father’s brother’s son|His brothers from the same mother come first, and then his sister’s son, wɔfaase.
-Funerals & Inheritance|What does PNDC Law 111 deal with?|Property of a person who dies without a will|Payment of bride price|Choosing a chief|Registration of births|It is the Intestate Succession Law of 1985.
-Funerals & Inheritance|Whom did PNDC Law 111 mainly protect?|The surviving spouse and children|The chief|The landlord|The neighbours|Before it, they could be left with nothing.
+Funerals & Inheritance|What does PNDC Law 111 deal with?|Property of a person who dies without a will|Payment of bride price to the wife’s family|Choosing a chief|Registration of births|It is the Intestate Succession Law of 1985.
+Funerals & Inheritance|Whom did PNDC Law 111 mainly protect?|The surviving spouse and children|The chief and his elders|The landlord|The neighbours|Before it, they could be left with nothing.
 Funerals & Inheritance|The word “adaduanan” refers to the|fortieth day|eighth day|first year|third day|Aduanan is forty.
 Funerals & Inheritance|“Odupɔn atutu” (a great tree has been uprooted) is a polite way to say that|a chief has died|a farm was destroyed|a child was born|a war has ended|One does not say directly that a chief is dead.
 Chieftaincy & Clans|How many main clans do the Akan have?|8|6|7|12|They include Ɔyokoɔ, Asona, Aduana, Bretuo, Agona, Asenie, Asakyiri and Ɛkoɔna.
@@ -160,18 +160,18 @@ Chieftaincy & Clans|Which chief leads the right wing?|Nifahene|Benkumhene|Gyaase
 Chieftaincy & Clans|Which chief is next in command to the paramount chief?|Krontihene|Odikro|Ankobeahene|Sanaahene|He takes charge when the chief is away.
 Chieftaincy & Clans|What is the symbol of a chief’s authority?|The stool|The drum|The cloth|The sandals|The stool is akonnwa. We say a chief is enstooled.
 Chieftaincy & Clans|What is the Golden Stool of the Asante called?|Sika Dwa Kofi|Sika Futuro|Akofena|Gye Nyame|It is believed to hold the soul of the Asante nation.
-Chieftaincy & Clans|What is Akwasidae?|A sacred Sunday for honouring the ancestors|A new yam market|A wedding day|A day for farming only|It comes every six weeks.
+Chieftaincy & Clans|What is Akwasidae?|A sacred Sunday for honouring the ancestors|A market day for selling new yams|A wedding day|A day for farming only|It comes every six weeks.
 Chieftaincy & Clans|Who is the head of a village?|Odikro|Ɔmanhene|Benkumhene|Ɔhemmaa|The ɔmanhene is a paramount chief.
 Letter & Essay Writing|How do you begin a letter to a friend called Ama?|M’adamfo Ama,|Owura,|Nana Hene,|Sir,|Adamfo is friend.
 Letter & Essay Writing|Which of these belongs in a formal letter but NOT in a friendly one?|The title of the letter|The date|The writer’s address|The body|A formal letter also has the address of the person who will receive it.
 Letter & Essay Writing|What should the first paragraph of an essay do?|Introduce the topic|Give the last point|Thank the examiner|List your marks|The introduction tells the reader what the essay is about.
 Letter & Essay Writing|An essay that tells a story is|narrative|argumentative|expository|formal|A descriptive essay paints a picture of a person, place or thing.
 Letter & Essay Writing|An essay on “How to prepare fufuo” is|expository|narrative|argumentative|a dialogue|It explains how something is done.
-Letter & Essay Writing|In a debate, what must you do besides giving your own points?|Answer the points of the other side|Tell a folktale|Write your address|Use only proverbs|This makes your argument stronger.
+Letter & Essay Writing|In a debate, what must you do besides giving your own points?|Answer the points of the other side|Tell a folktale and sing a song|Write your address|Use only proverbs|This makes your argument stronger.
 Letter & Essay Writing|Which word is best for “finally” in an essay?|awieeɛ no|deɛ ɛdi kan|ɛnnora|nanso|Deɛ ɛdi kan means first.
-Letter & Essay Writing|What is the main use of a proverb in an essay?|To support a point in a beautiful way|To fill the page|To replace the conclusion|To hide the meaning|Use only proverbs that fit the point.
+Letter & Essay Writing|What is the main use of a proverb in an essay?|To support a point in a beautiful way|To fill the page when you have no points|To replace the conclusion|To hide the meaning|Use only proverbs that fit the point.
 #english
-Parts of Speech & Sentences|What is a noun?|A word that names a person, place, thing or idea|A word that shows an action|A word that joins two sentences|A word that describes a verb|Examples: Ama, Kumasi, table, honesty.
+Parts of Speech & Sentences|What is a noun?|A word that names a person, place, thing or idea|A word that shows an action or a state of being|A word that joins two sentences|A word that describes a verb|Examples: Ama, Kumasi, table, honesty.
 Parts of Speech & Sentences|What is a verb?|A word that shows an action or a state|A word that names a person or thing|A word that describes a noun|A word used in place of a noun|Examples: run, write, is, seem.
 Parts of Speech & Sentences|What is an adjective?|A word that describes a noun|A word that shows an action|A word that joins clauses|A word that describes a verb|Examples: tall, honest, red. In “a tall boy”, tall describes boy.
 Parts of Speech & Sentences|What is an adverb?|A word that describes a verb, an adjective or another adverb|A word that names a person, a place or a thing|A word that takes the place of a noun|A word that joins nouns|Examples: quickly, very, often. In “She sings well”, well tells how she sings.
@@ -191,6 +191,6 @@ Parts of Speech & Sentences|In “She left when the bell rang”, the clause “
 Literary Terms|What is a metaphor?|Calling one thing another without “like” or “as”|Comparing two things with “like” or “as”|Giving human actions to a thing|Repeating the same first sound|Example: Life is a journey.
 Literary Terms|What is a simile?|Comparing two things with “like” or “as”|Calling one thing another without “like” or “as”|Giving human actions to a thing|A great exaggeration|Example: He is as brave as a lion.
 Literary Terms|What is personification?|Giving human actions or feelings to a thing|Comparing two things with “like”|Saying the opposite of what you mean|Using words that copy sounds|Example: The wind whispered.
-Literary Terms|What is a proverb?|A short, wise saying that teaches a lesson|A long story about animals|A song for the dead|A joke with a question|Example: Many hands make light work.
+Literary Terms|What is a proverb?|A short, wise saying that teaches a lesson|A long story in which animals act like people|A song for the dead|A joke with a question|Example: Many hands make light work.
 Oral English|What is a syllable?|A part of a word with one vowel sound|A word with no vowel|A pair of rhyming words|The loudest word in a sentence|Water has two syllables: wa-ter.
 Oral English|What is stress in a word?|Saying one syllable louder and stronger|Saying every syllable the same way|Leaving out the vowels|Raising the voice in a question|In TEAcher, the first syllable is stressed.

@@ -1,7 +1,7 @@
 #chemistry
 Atomic Structure|Which particle has almost no mass compared with a proton?|Electron|Neutron|Nucleus|Alpha particle|An electron’s mass is about 1/1840 of a proton’s mass.
 Atomic Structure|What is the maximum number of electrons in the third shell (n = 3)?|18|8|2|32|The maximum in a shell is 2n² = 2 × 9 = 18.
-Atomic Structure|Which instrument is used to find the masses and amounts of isotopes?|Mass spectrometer|Barometer|Colorimeter|pH meter|It separates ions according to their mass-to-charge ratio.
+Atomic Structure|Which instrument is used to find the masses and amounts of isotopes?|Mass spectrometer|Mercury barometer|Colorimeter|pH meter|It separates ions according to their mass-to-charge ratio.
 Atomic Structure|The rule that electrons fill orbitals of equal energy singly before pairing is ______.|Hund’s rule|Pauli’s principle|Boyle’s law|Hess’s law|Pauli’s principle says that two electrons in one orbital must have opposite spins.
 Atomic Structure|Chlorine has 75% of ³⁵Cl and 25% of ³⁷Cl. What is its relative atomic mass?|35.5|36.0|35.0|37.0|(0.75 × 35) + (0.25 × 37) = 26.25 + 9.25 = 35.5.
 Separation Techniques|Which method separates the dyes in black ink?|Paper chromatography|Simple distillation|Decantation|Sublimation|The dyes move up the paper at different speeds.
@@ -14,20 +14,20 @@ Periodic Table|Which is a typical property of transition metals?|They form colou
 Periodic Table|Which halogen is a liquid at room temperature?|Bromine|Chlorine|Iodine|Fluorine|Fluorine and chlorine are gases and iodine is a solid.
 Bonding|What is the shape of a carbon dioxide molecule?|Linear|Bent|Tetrahedral|Pyramidal|The two double bonds point in opposite directions.
 Bonding|What is the shape of an ammonia molecule?|Trigonal pyramidal|Linear|Tetrahedral|Trigonal planar|The lone pair on nitrogen pushes the three bonds down.
-Bonding|A bond in which both shared electrons come from one atom is ______.|a dative covalent bond|an ionic bond|a metallic bond|a hydrogen bond|It is also called a coordinate bond, as in NH₄⁺.
-Bonding|Metals conduct electricity because they have ______.|mobile (delocalised) electrons|free protons|fixed ions only|lone pairs|The outer electrons move freely among the metal ions.
+Bonding|A bond in which both shared electrons come from one atom is ______.|a dative covalent bond|a purely ionic bond|a metallic bond|a hydrogen bond|It is also called a coordinate bond, as in NH₄⁺.
+Bonding|Metals conduct electricity because they have ______.|mobile (delocalised) electrons|free protons in the nucleus|fixed ions only|lone pairs|The outer electrons move freely among the metal ions.
 Moles & Solutions|How many moles are in 8 g of sodium hydroxide, NaOH? (Na = 23, O = 16, H = 1)|0.2|5|0.4|2|Molar mass = 40 g, so 8 ÷ 40 = 0.2 mol.
 Moles & Solutions|What is the volume of 0.5 mol of a gas at s.t.p.? (Molar volume = 22.4 dm³)|11.2 dm³|22.4 dm³|44.8 dm³|5.6 dm³|0.5 × 22.4 = 11.2 dm³.
 Moles & Solutions|What is the concentration when 0.1 mol of solute is dissolved to make 250 cm³ of solution?|0.4 mol/dm³|0.025 mol/dm³|2.5 mol/dm³|0.1 mol/dm³|0.1 ÷ 0.25 dm³ = 0.4 mol/dm³.
 Moles & Solutions|What is the empirical formula of C₆H₁₂O₆?|CH₂O|C₆H₁₂O₆|CHO|C₂H₄O₂|Divide each number by 6 to get the simplest ratio.
-States of Matter|Graham’s law says that the rate of diffusion of a gas is inversely proportional to ______.|the square root of its density|its temperature|its volume|its colour|Lighter gases diffuse faster.
+States of Matter|Graham’s law says that the rate of diffusion of a gas is inversely proportional to ______.|the square root of its density|the cube of its absolute temperature|its volume|its colour|Lighter gases diffuse faster.
 States of Matter|Under which conditions does a real gas behave most like an ideal gas?|High temperature and low pressure|Low temperature and high pressure|Low temperature and low volume|High pressure only|The particles are then far apart and hardly attract one another.
 Energy Changes|What is the sign of ΔH for an exothermic reaction?|Negative|Positive|Zero|It has no sign|The products have less energy than the reactants.
 Energy Changes|Breaking a chemical bond ______ energy.|absorbs|releases|destroys|does not need|Energy is released when bonds are formed.
 Acids & Salts|What is the pH of 0.01 mol/dm³ HCl?|2|1|12|0.01|pH = −log 0.01 = 2.
 Acids & Salts|A solution that resists a change in pH when a little acid or base is added is ______.|a buffer|an indicator|a salt bridge|a catalyst|A weak acid with its salt is an example.
 Acids & Salts|Which salt solution is acidic?|Ammonium chloride|Sodium chloride|Sodium ethanoate|Potassium nitrate|It is the salt of a strong acid and a weak base.
-Rates & Equilibrium|What is needed for a collision between particles to cause a reaction?|Enough energy and the right direction|A large container|A bright colour|A low temperature|Such collisions are called effective collisions.
+Rates & Equilibrium|What is needed for a collision between particles to cause a reaction?|Enough energy and the right direction|A large container with a tight lid|A bright colour|A low temperature|Such collisions are called effective collisions.
 Rates & Equilibrium|N₂ + 3H₂ ⇌ 2NH₃. Raising the pressure will ______.|give more ammonia|give less ammonia|have no effect|stop the reaction|The side with fewer moles of gas is favoured: 4 moles become 2.
 Rates & Equilibrium|How does a catalyst affect the position of equilibrium?|It does not change it|It moves it to the right|It moves it to the left|It reverses it|It speeds up both directions equally.
 Redox & Electrolysis|What is formed at the cathode when copper(II) sulphate solution is electrolysed?|Copper|Oxygen|Sulphur|Hydrogen sulphide|Cu²⁺ ions gain electrons and are deposited.
@@ -36,7 +36,7 @@ Redox & Electrolysis|What is the oxidation number of any free element?|0|+1|−1
 Organic Chemistry|What is the general formula of the alkenes?|CₙH₂ₙ|CₙH₂ₙ₊₂|CₙH₂ₙ₋₂|CₙH₂ₙ₊₁OH|Alkenes have one carbon-carbon double bond.
 Organic Chemistry|What is the IUPAC name of CH₃COOH?|Ethanoic acid|Methanoic acid|Ethanol|Propanoic acid|It is the acid in vinegar.
 Organic Chemistry|What gas is made when calcium carbide reacts with water?|Ethyne|Ethene|Methane|Ethane|Ethyne is used in welding.
-Organic Chemistry|Ethanol is oxidised by excess acidified potassium dichromate(VI) to ______.|ethanoic acid|ethene|methane|ethane|The dichromate changes from orange to green.
+Organic Chemistry|Ethanol is oxidised by excess acidified potassium dichromate(VI) to ______.|ethanoic acid|ethene and water|methane|ethane|The dichromate changes from orange to green.
 Organic Chemistry|Breaking large alkane molecules into smaller ones is called ______.|cracking|polymerisation|esterification|hydration|Cracking gives more petrol and useful alkenes.
 Industry & Environment|Which process is used to make sulphuric acid?|Contact process|Haber process|Solvay process|Bayer process|The Haber process makes ammonia and the Bayer process purifies bauxite.
 Industry & Environment|Which gases damaged the ozone layer?|Chlorofluorocarbons (CFCs)|Noble gases|Water vapour and oxygen|Nitrogen and hydrogen|They were used in old fridges and sprays.
@@ -58,10 +58,10 @@ Systems|What is the main function of the judiciary?|To interpret the law|To make
 Systems|The power of a court to declare a law unconstitutional is ______.|judicial review|veto|prorogation|impeachment|It protects the constitution.
 Systems|The formal process of removing a president for serious wrongdoing is ______.|impeachment|adjournment|by-election|recall of parliament|It follows steps laid down in the constitution.
 Systems|In the first-past-the-post system, the winner is the candidate with ______.|the most votes|more than two-thirds of votes|the oldest party|the most money|More than half of the votes is not needed.
-Systems|Which electoral system shares seats according to each party’s share of votes?|Proportional representation|Simple majority|Second ballot|Appointment|A party with 30% of votes gets about 30% of seats.
+Systems|Which electoral system shares seats according to each party’s share of votes?|Proportional representation|Simple majority (first past the post)|Second ballot|Appointment|A party with 30% of votes gets about 30% of seats.
 Systems|An election in which the whole people vote on one important question is a ______.|referendum|primary|by-election|census|Voters usually answer yes or no.
 Political Parties & Groups|A system with two strong parties that take turns to rule is a ______ system.|two-party|one-party|zero-party|coalition|Smaller parties may exist but rarely win.
-Political Parties & Groups|Which is a pressure group in Ghana?|Ghana National Association of Teachers|Electoral Commission|Supreme Court|Parliament|GNAT speaks for the interests of teachers.
+Political Parties & Groups|Which is a pressure group in Ghana?|Ghana National Association of Teachers|The Electoral Commission of Ghana|Supreme Court|Parliament|GNAT speaks for the interests of teachers.
 Political Parties & Groups|The press is sometimes called the ______ estate of the realm.|fourth|first|second|third|It watches the other arms of government for the people.
 Political Parties & Groups|Party members choose their candidate for an election in a ______.|primary|referendum|cabinet meeting|census|The winner then stands for the party in the main election.
 Public Administration|Who is the political head of a ministry in Ghana?|The Minister|The Chief Director|The Auditor-General|The Speaker|The Chief Director is the head of the civil servants in the ministry.
@@ -76,7 +76,7 @@ Pre-Colonial & Colonial Rule|Which body advised the chief in the traditional Aka
 Pre-Colonial & Colonial Rule|Removing a chief from office is called ______.|destoolment|enstoolment|installation|nomination|In northern Ghana it is called deskinment.
 Pre-Colonial & Colonial Rule|Which group organised young men for defence and communal work among the Fante?|Asafo|Legon|Wesleyans|Sagrenti|Asafo companies also took part in choosing and removing chiefs.
 Pre-Colonial & Colonial Rule|The French policy that replaced assimilation was called ______.|association|indirect rule|apartheid|federation|It worked with African leaders but kept them under strict French control.
-Pre-Colonial & Colonial Rule|In a stateless (acephalous) society, there was no ______.|central ruler|family|farming|religion|Family heads, elders and priests kept order.
+Pre-Colonial & Colonial Rule|In a stateless (acephalous) society, there was no ______.|central ruler|extended family|farming|religion|Family heads, elders and priests kept order.
 Ghana’s Politics|Which constitution gave the Gold Coast its first African majority in the Legislative Council, in 1946?|Burns Constitution|Clifford Constitution|Guggisberg Constitution|Coussey Constitution|It is named after Governor Alan Burns.
 Ghana’s Politics|Which committee drew up the 1951 constitution after the 1948 riots?|Coussey Committee|Watson Committee|Lyttleton Committee|Berlin Committee|All its members were Africans, and Justice Coussey was the chairman.
 Ghana’s Politics|Which law of 1958 allowed detention without trial in Ghana?|Preventive Detention Act|Avoidance of Discrimination Act|Companies Act|Citizenship Act|It allowed people to be held for up to five years.
@@ -88,15 +88,15 @@ World Bodies|In which year was the United Nations formed?|1945|1919|1957|1963|It
 World Bodies|How many permanent members does the UN Security Council have?|5|15|10|4|China, France, Russia, the United Kingdom and the United States have the veto.
 World Bodies|The first Secretary-General of the UN from sub-Saharan Africa was ______.|Kofi Annan|Boutros Boutros-Ghali|Kwame Nkrumah|Nelson Mandela|Boutros-Ghali of Egypt was the first from the African continent.
 World Bodies|Which is an aim of the Commonwealth?|Cooperation among member states|One currency for all members|A single army|One president|Most members were once under British rule.
-World Bodies|What was ECOMOG?|The ECOWAS monitoring group that kept peace|A trade bank|A court in The Hague|A political party|It served in Liberia and Sierra Leone.
+World Bodies|What was ECOMOG?|The ECOWAS monitoring group that kept peace|A trade bank set up by the African Union|A court in The Hague|A political party|It served in Liberia and Sierra Leone.
 World Bodies|What mainly guides a country’s foreign policy?|Its national interest|The colour of its flag|Its sports teams|The size of its schools|Countries deal with others in ways that protect their own needs.
 #literature
 Figures of Speech|“The pen is mightier than the sword.” Here “pen” stands for writing. This is ______.|metonymy|simile|hyperbole|onomatopoeia|A thing closely linked with an idea is used in place of it.
 Figures of Speech|“Many hands make light work.” Using “hands” for people is ______.|synecdoche|irony|simile|paradox|A part is used to stand for the whole.
 Figures of Speech|“It was not a small problem,” meaning it was a big one, is ______.|litotes|hyperbole|metaphor|pun|Litotes makes a point by denying its opposite.
-Figures of Speech|“Did we not build this nation with our own hands?” asked for effect is ______.|a rhetorical question|an allusion|a refrain|an epilogue|No answer is expected.
+Figures of Speech|“Did we not build this nation with our own hands?” asked for effect is ______.|a rhetorical question|a biblical allusion|a refrain|an epilogue|No answer is expected.
 Figures of Speech|“I came to the farm, I came to the river, I came to the hill.” Repeating the opening words is ______.|anaphora|assonance|euphemism|antithesis|Anaphora repeats a word or phrase at the start of clauses.
-Figures of Speech|A roundabout way of saying something, using many words, is ______.|periphrasis (circumlocution)|litotes|ellipsis|caesura|“The house where the sick are cared for” for “hospital” is an example.
+Figures of Speech|A roundabout way of saying something, using many words, is ______.|periphrasis (circumlocution)|understatement (litotes)|ellipsis|caesura|“The house where the sick are cared for” for “hospital” is an example.
 Figures of Speech|Words that appeal to sight, sound, smell, taste or touch create ______.|imagery|plot|rhyme|dialogue|Imagery helps the reader to imagine the scene.
 Drama|A speech at the start of a play that introduces it is the ______.|prologue|epilogue|climax|aside|An epilogue comes at the end.
 Drama|A conversation between characters is called ______.|dialogue|monologue|narration|chorus|Plays are told mainly through dialogue.
@@ -116,14 +116,14 @@ Poetry & Prose|A stanza of eight lines is ______.|an octave|a sestet|a quatrain|
 Poetry & Prose|Unrhymed verse in iambic pentameter is ______.|blank verse|free verse|a couplet|prose|Shakespeare used it in many plays.
 Poetry & Prose|A pause in the middle of a line of poetry is called a ______.|caesura|refrain|stanza|metre|It is often marked with a comma or full stop.
 Poetry & Prose|A narrator who knows the thoughts of all the characters is ______.|omniscient|first person|unreliable|a minor character|Omniscient means all-knowing.
-Poetry & Prose|Hints of what will happen later in a story are called ______.|foreshadowing|flashback|suspense|setting|They prepare the reader for coming events.
+Poetry & Prose|Hints of what will happen later in a story are called ______.|foreshadowing|a flashback scene|suspense|setting|They prepare the reader for coming events.
 Poetry & Prose|The main idea or message in a work of literature is its ______.|theme|plot|setting|diction|A work may have more than one theme.
 Poetry & Prose|A character who changes and develops in a story is a ______ character.|round|flat|stock|minor|A flat character shows only one side and hardly changes.
 Poetry & Prose|A writer’s choice of words is called ______.|diction|plot|metre|theme|Diction helps to create tone and mood.
 Poetry & Prose|Writing that makes fun of people’s faults in order to correct them is ______.|satire|an elegy|an ode|a fable|It often uses irony and exaggeration.
 Poetry & Prose|A short story with animals as characters and a moral is a ______.|fable|novel|biography|sonnet|Ananse stories work in a similar way.
-Poetry & Prose|A person’s own story of his or her life is ______.|an autobiography|a biography|a fable|a novella|A biography is written by someone else.
-Unseen Prose & Poetry|“The moon combed the river’s hair.” Which device is used?|Personification|Simile|Litotes|Irony|The moon does a human action and the river has hair.
+Poetry & Prose|A person’s own story of his or her life is ______.|an autobiography|a biography by a friend|a fable|a novella|A biography is written by someone else.
+Unseen Prose & Poetry|“The moon combed the river’s hair.” Which device is used?|Personification|Simile and irony|Litotes|Irony|The moon does a human action and the river has hair.
 Unseen Prose & Poetry|“Ama’s laughter fell like rain on a tin roof.” What does the simile suggest?|It was loud and quick|It was silent|It was sad and slow|It was cold|Rain on a tin roof makes loud, fast sounds.
 Unseen Prose & Poetry|“Grandfather’s hands were maps of every farm he had cleared.” What does this suggest?|A long life of hard work|Skill at drawing|A love of travel|Poor health from birth|The lines on his hands tell the story of his work.
 Unseen Prose & Poetry|“No light, no song, no footstep on the stair.” The mood of this line is ______.|lonely|joyful|playful|proud|The repeated “no” shows that the place is empty.

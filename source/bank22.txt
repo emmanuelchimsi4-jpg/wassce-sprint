@@ -36,7 +36,7 @@ Verbs & Negation|What does “Yɛtɔɔ ekutu ndeda” mean?|We bought oranges ye
 Verbs & Negation|What does “Yenndzi paanoo” mean?|We do not eat bread.|We eat bread.|We ate bread.|We will buy bread.|nn- before dzi makes it negative.
 Verbs & Negation|What is the negative of “Monom nsu” (I drink water)?|Monnom nsu|Monom nsu na|Mbonom nsu|Moronom nsu|The nasal n is added before the verb.
 Verbs & Negation|“Oridzi edziban” means|He is eating food.|He has eaten food.|He will eat food.|He does not eat food.|ri- is used before dzi. ro- is used before kɔ.
-Verbs & Negation|Why is it “ri-” in oridzi but “ro-” in ɔrokɔ?|The prefix copies the kind of vowel in the verb|One is past and one is future|One is a question|One is for many people|This is vowel harmony.
+Verbs & Negation|Why is it “ri-” in oridzi but “ro-” in ɔrokɔ?|The prefix copies the kind of vowel in the verb|One prefix is past and the other one is future|One is a question|One is for many people|This is vowel harmony.
 Verbs & Negation|What is the command for “Come!” in Fante?|Bra!|Kɔ!|Tsie!|Gyaa!|Kɔ is go, tsie is listen and gyaa is stop.
 Verbs & Negation|What does “Tsena ase” tell a person to do?|Sit down|Stand up|Go away|Keep quiet|In Asante Twi it is Tena ase.
 Vocabulary|Which day is Dwowda?|Monday|Tuesday|Thursday|Sunday|Dwowda, Benada, Wukuda, Yawda, Fida, Memenda, Kwesida.
@@ -58,7 +58,7 @@ Translation|Translate: Yɛpɛ ekutu.|We like oranges.|We sell oranges.|They boug
 Translation|Translate: Thank you.|Medaase|Akwaaba|Mepa wo kyɛw|Agoo|Akwaaba is welcome, and mepa wo kyɛw is please.
 Translation|Translate: How are you?|Wo ho tse dɛn?|Wo dzin dze dɛn?|Erokɔ henfa?|Itse henfa?|A common answer is Mo ho yɛ, I am well.
 Translation|Translate: Minnyim.|I do not know.|I know.|I am not going.|I do not eat.|Nyim is to know. The added n makes it negative.
-Translation|“Agoo” is said when|a person wants to enter a house|a person is angry|a meal is finished|a funeral ends|The answer is “Amee”.
+Translation|“Agoo” is said when|a person wants to enter a house|a person is angry with a child|a meal is finished|a funeral ends|The answer is “Amee”.
 Translation|Translate: Fante is not difficult.|Mfantse nnyɛ dzen.|Mfantse yɛ dzen.|Mfantse yɛ dɛw.|Mennka Mfantse.|Dzen is hard or difficult. nnyɛ is “is not”.
 Comprehension|“Esi kɔ skuul wɔ Oguaa. Ɔpɛ akenkan. Ne maame yɛ kyerɛkyerɛnyi.” Where does Esi go to school?|Cape Coast|Elmina|Mankessim|Saltpond|Oguaa is the Fante name of Cape Coast.
 Comprehension|“Esi kɔ skuul wɔ Oguaa. Ɔpɛ akenkan. Ne maame yɛ kyerɛkyerɛnyi.” What does Esi like?|Reading|Dancing|Cooking|Football|Akenkan is reading.
@@ -69,18 +69,18 @@ Comprehension|“Ndɛ yɛ Kwesida. Ama nye ne maame rokɔ asɔr.” Where are th
 Comprehension|“Ndɛ yɛ Kwesida. Ama nye ne maame rokɔ asɔr.” Which day is it?|Sunday|Saturday|Friday|Monday|Kwesida is Sunday.
 Comprehension|If a question asks for the title of a passage, choose the one that|covers the whole passage|repeats the first word|is the longest|speaks of one small detail|The title gives the main idea.
 Proverbs & Idioms|“Obi nnkyerɛ abofra Nyame” means that|even a child knows that there is a God|children do not need parents|only a priest knows God|children should be silent|No one has to show God to a child.
-Proverbs & Idioms|“Tsir kor nnkɔ egyina” is used to advise a person to|ask others before deciding|work alone|travel by night|save money|One head does not hold a council.
+Proverbs & Idioms|“Tsir kor nnkɔ egyina” is used to advise a person to|ask others before deciding|work alone and keep it secret|travel by night|save money|One head does not hold a council.
 Proverbs & Idioms|“Ɔkɔtɔ nnwo anoma” (A crab does not give birth to a bird) means that|children behave like their parents|crabs hate birds|animals are wiser than people|every birth is a surprise|Like father, like son.
 Proverbs & Idioms|Why do elders speak in proverbs?|To give advice wisely and politely|To confuse everyone|To make the talk longer|To hide that they do not know|A proverb can correct a person without insulting him or her.
-Proverbs & Idioms|How should you explain a proverb in the exam?|Give the plain meaning, the lesson and when it is used|Only translate the words|Write another proverb|Draw a picture of it|All three parts earn marks.
-Proverbs & Idioms|What is an idiom?|A phrase whose meaning is different from its words|A song for the dead|A sentence with a verb|A word borrowed from English|You learn the meaning of the whole phrase.
+Proverbs & Idioms|How should you explain a proverb in the exam?|Give the plain meaning, the lesson and when it is used|Translate the words only and then write a different proverb|Write another proverb|Draw a picture of it|All three parts earn marks.
+Proverbs & Idioms|What is an idiom?|A phrase whose meaning is different from its words|A song that is sung only when a chief dies|A sentence with a verb|A word borrowed from English|You learn the meaning of the whole phrase.
 Proverbs & Idioms|A proverb about ants carrying a snake together would teach|unity|pride|laziness|fear|Many weak people can do a big thing together.
-Oral & Written Literature|What are “kodzi” in Fante?|Folktales told in the evening|Songs for war|Rules for spelling|Letters from a chief|Ananse is in many of them.
+Oral & Written Literature|What are “kodzi” in Fante?|Folktales told in the evening|Songs that soldiers sing at war|Rules for spelling|Letters from a chief|Ananse is in many of them.
 Oral & Written Literature|What does the audience do when a storyteller is telling a folktale?|They may break in with a song|They must sleep|They write it down|They leave one after another|The song is called mboguo. It keeps the people awake and joins them to the story.
-Oral & Written Literature|Which is a feature of a dirge?|It praises the dead person and the family|It makes people laugh|It teaches spelling|It calls people to the farm|It also calls the names of the ancestors.
-Oral & Written Literature|Songs sung by fishermen when pulling the net are|occupational songs|cradle songs|dirges|war songs|They help the men to pull together.
-Oral & Written Literature|“Adzewa” in Fanteland is|a women’s singing group linked with an asafo company|a type of canoe|a family head|a yam dish|They sing at festivals and funerals.
-Oral & Written Literature|What do you ask people to do in a riddle?|Find a hidden answer|Mourn the dead|Swear an oath|Pay a fine|Riddles sharpen the mind.
+Oral & Written Literature|Which is a feature of a dirge?|It praises the dead person and the family|It makes people laugh and dance all night|It teaches spelling|It calls people to the farm|It also calls the names of the ancestors.
+Oral & Written Literature|Songs sung by fishermen when pulling the net are|occupational songs|lullabies or cradle songs|dirges|war songs|They help the men to pull together.
+Oral & Written Literature|“Adzewa” in Fanteland is|a women’s singing group linked with an asafo company|a type of canoe used for catching herring at night|a family head|a yam dish|They sing at festivals and funerals.
+Oral & Written Literature|What do you ask people to do in a riddle?|Find a hidden answer|Mourn for a dead relative|Swear an oath|Pay a fine|Riddles sharpen the mind.
 Oral & Written Literature|The person who tells the story in a novel is the|narrator|audience|editor|hero|In first person, the narrator says “I”.
 Oral & Written Literature|What is the setting of a story?|The time and place|The main character|The lesson|The last chapter|The lesson or main idea is the theme.
 Oral & Written Literature|A conversation between characters in a play is|dialogue|stanza|chorus|prologue|A group of lines in a poem is a stanza.
@@ -92,20 +92,20 @@ Names, Puberty & Marriage|What is the Fante name for a boy born on Wednesday?|Kw
 Names, Puberty & Marriage|What name is given to a third-born boy?|Mensa|Manu|Anan|Badu|Manu is the second-born. Anan is the fourth and Badu is the tenth.
 Names, Puberty & Marriage|What is the younger of two twins called?|Kakra|Panyin|Piesie|Tawia|The elder is Panyin. Tawia is born after twins.
 Names, Puberty & Marriage|Who usually chooses the name of a Fante child?|The father|The chief|The midwife|The teacher|The child belongs to the mother’s clan, but the father gives the name.
-Names, Puberty & Marriage|Which is a good effect of puberty rites?|They teach girls about adult life and good behaviour|They stop girls from going to school|They make families poor|They replace marriage|Today some parts have changed because of school and religion.
-Names, Puberty & Marriage|What makes a customary marriage valid?|The gifts and drinks accepted by the woman’s family|A ring only|A church choir|A photograph|The marriage joins two families, not only two people.
+Names, Puberty & Marriage|Which is a good effect of puberty rites?|They teach girls about adult life and good behaviour|They stop girls from going to school and learning a trade|They make families poor|They replace marriage|Today some parts have changed because of school and religion.
+Names, Puberty & Marriage|What makes a customary marriage valid?|The gifts and drinks accepted by the woman’s family|A gold ring and a photograph in church|A church choir|A photograph|The marriage joins two families, not only two people.
 Names, Puberty & Marriage|Which of these is a common cause of divorce?|Unfaithfulness|Respect|Patience|Good communication|Others are cruelty, childlessness and lack of care.
 Funerals & Inheritance|What is the family or clan called in Fante?|ebusua|asafo|oman|asɔr|In Asante Twi it is abusua.
 Funerals & Inheritance|Who is the ebusuapanyin?|The head of the family|The head of an asafo company|The youngest child|The chief’s linguist|He settles quarrels and leads the family at funerals.
 Funerals & Inheritance|A Fante person belongs to the clan of his or her|mother|father|husband or wife|chief|The Fante are matrilineal, like other Akan people.
 Funerals & Inheritance|A Fante man traditionally joins the asafo company of his|father|mother|wife|uncle|He gets his clan from his mother and his asafo from his father.
-Funerals & Inheritance|What is one good reason for holding a funeral?|To give the dead a proper farewell|To show off wealth|To avoid work|To start quarrels|It also brings the family together and comforts them.
+Funerals & Inheritance|What is one good reason for holding a funeral?|To give the dead a proper farewell|To show the neighbours how rich we are|To avoid work|To start quarrels|It also brings the family together and comforts them.
 Funerals & Inheritance|What is one problem with modern funerals?|They cost too much|They are too quiet|Nobody attends|They are always in the morning|Families can fall into debt.
-Funerals & Inheritance|What does a will do?|It says who gets a person’s property after death|It names a new chief|It ends a marriage|It registers a birth|When there is no will, PNDC Law 111 is used.
+Funerals & Inheritance|What does a will do?|It says who gets a person’s property after death|It names the new chief after the old one dies|It ends a marriage|It registers a birth|When there is no will, PNDC Law 111 is used.
 Funerals & Inheritance|What is a widow?|A woman whose husband has died|A woman who never married|A man whose wife has died|A girl at puberty|A man whose wife has died is a widower.
 Chiefs, Clans & Asafo|Who were the three leaders of the Fante in their migration story?|Obrumankoma, Odapagyan and Oson|Osei Tutu, Anokye and Opoku Ware|Kwesi, Kojo and Kobina|Amu, Sey and Brew|Their names stand for the whale, the eagle and the elephant.
 Chiefs, Clans & Asafo|Where did the Fante first settle after leaving Techiman?|Mankessim|Kumasi|Accra|Axim|The name means a big town. They later spread along the coast.
-Chiefs, Clans & Asafo|What is Nananom Pow?|The sacred grove where the early leaders were buried|A fishing harbour|A type of drum|A Fante dish|It is near Mankessim.
+Chiefs, Clans & Asafo|What is Nananom Pow?|The sacred grove where the early leaders were buried|A fishing harbour where canoes are repaired|A type of drum|A Fante dish|It is near Mankessim.
 Chiefs, Clans & Asafo|How many clans do the Fante have?|7|8|5|12|They include Nsona, Anona, Twidan, Kona, Ntwea, Aburadze and Adwenadze.
 Chiefs, Clans & Asafo|What is the symbol of the Anona clan?|parrot|crow|leopard|buffalo|The symbol of the Nsona is the crow.
 Chiefs, Clans & Asafo|What is the symbol of the Twidan clan?|leopard|parrot|crow|dog|Its Asante name is Bretuo.
@@ -119,6 +119,6 @@ Chiefs, Clans & Asafo|What does the name of the Akwambo festival mean?|Path clea
 Letter & Essay Writing|What tone should you use in a letter to a friend?|Warm and simple|Official and cold|Angry|Like a news report|A formal letter must be polite and direct.
 Letter & Essay Writing|What is the right number of points for one paragraph?|One main point|Five main points|No point|All the points|Explain the point and give an example.
 Letter & Essay Writing|Which part of an article shows who wrote it?|The name of the writer|The title|The first line|The date of birth|An article has a title and the writer’s name.
-Letter & Essay Writing|How should a speech begin?|By greeting the people present|With your address|With a list of marks|With the conclusion|For example: the chairman, the head, teachers and students.
-Letter & Essay Writing|In a dialogue, how do you show who is speaking?|Write the speaker’s name, then a colon|Use a new page|Underline every word|Write in red|For example: Esi: Akwaaba.
-Letter & Essay Writing|What must you avoid when writing Fante for the exam?|Mixing in Asante Twi or English spelling|Using paragraphs|Writing a conclusion|Using full stops|Choose one dialect and keep to its spelling.
+Letter & Essay Writing|How should a speech begin?|By greeting the people present|By reading out your home address|With a list of marks|With the conclusion|For example: the chairman, the head, teachers and students.
+Letter & Essay Writing|In a dialogue, how do you show who is speaking?|Write the speaker’s name, then a colon|Start a new page for each speaker|Underline every word|Write in red|For example: Esi: Akwaaba.
+Letter & Essay Writing|What must you avoid when writing Fante for the exam?|Mixing in Asante Twi or English spelling|Using paragraphs and full stops in the essay|Writing a conclusion|Using full stops|Choose one dialect and keep to its spelling.
