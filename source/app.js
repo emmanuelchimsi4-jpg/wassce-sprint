@@ -134,9 +134,9 @@ const side=()=>!S.flat&&phone()&&innerHeight>innerWidth;
 // The size at which WAEC's page is laid out (w, h), its question column (x, cw) and where the question starts (top)
 function paperGeo(){
   const x=paperList(PP.s)[PP.i],up=phone()&&innerHeight>innerWidth;
-  if(x.old)return{w:816,h:2200,x:194,cw:625,top:PP.n?158:120,wide:true};
-  let w=fit(x.at(PP.n));if(!up&&w<700)w=1260;
-  return w<700?{w,h:3400,x:0,cw:w,top:PP.n?290:0,wide:w>540}:{w,h:3000,x:w>1200?245:w*.18-6,cw:Math.min(w,1200)*.79+8,top:PP.n?188:0,wide:true}}
+  if(x.old){const w=wide(x.at(PP.n));return{w,h:3000,x:194,cw:w<940?w-191:625,top:PP.n?158:120,wide:true}}
+  let w=fit(x.at(PP.n));if(!up&&w<1130)w=1260;
+  return w<700?{w,h:3400,x:0,cw:w,top:PP.n?290:0,wide:w>540}:{w,h:3000,x:w>1200?245:w*.18-6,cw:w>1200?985:w*.82+6,top:PP.n?188:0,wide:true}}
 const paperTurn=g=>g.wide&&PP.turn&&phone()&&innerHeight>innerWidth;
 const paperZoom=(g=paperGeo())=>PP.k*(paperTurn(g)?app.querySelector('.rbox')?.clientHeight||innerHeight-62:Math.min(innerWidth,g.w))/g.cw;
 const paperFull=()=>!paperList(PP.s)[PP.i].old&&innerWidth>=1260; // a big screen shows the page as it is
