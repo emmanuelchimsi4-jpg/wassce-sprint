@@ -174,9 +174,9 @@ Business & Exhibition|A potter fires 200 pots and 10 break. What percentage is l
 Business & Exhibition|How should pots be packed for transport?|Wrapped with padding in strong boxes|Loose in a sack|Stacked while wet|In thin paper only|Straw, paper or foam absorbs shock.
 #sculpture
 Scope & History|What is sculpture?|Three-dimensional art|Flat drawing on paper|Weaving of cloth|Written poetry|It has length, width and depth.
-Scope & History|Which sculpture can be viewed from all sides?|Sculpture in the round|Low relief|High relief|Intaglio|Relief is attached to a background.
+Scope & History|Which sculpture can be viewed from all sides?|Sculpture in the round|Sculpture in low relief|High relief|Intaglio|Relief is attached to a background.
 Scope & History|Which town in Ashanti is famous for wood carving?|Ahwiaa|Bonwire|Pankrono|Ntonso|Aburi in the Eastern Region is also known for carving.
-Scope & History|What is the Akuaba?|A wooden fertility doll of the Akan|A drum|A type of cloth|A brass weight|It has a large flat round head and a long ringed neck.
+Scope & History|What is the Akuaba?|A wooden fertility doll of the Akan|A brass weight for measuring gold dust|A type of cloth|A brass weight|It has a large flat round head and a long ringed neck.
 Scope & History|The Nok culture of Nigeria is known for ______ heads.|terracotta|marble|plastic|steel|They are among the oldest sculptures in West Africa.
 Scope & History|Which people are famous for bronze plaques and heads made for the Oba’s court?|Benin|Zulu|Masai|Berber|They used the lost-wax method.
 Scope & History|Who carved the statue of David in marble?|Michelangelo|Leonardo da Vinci|Picasso|Monet|He was a Renaissance sculptor.
@@ -185,101 +185,101 @@ Materials|Which of these is a hard stone for sculpture?|Granite|Soapstone|Chalk|
 Materials|What is plaster of Paris made from?|Gypsum|Limestone sand|Kaolin|Coal|Mixed with water, it sets quickly and gives off heat.
 Materials|Which wood is best for carving?|Close-grained and seasoned|Full of knots|Freshly cut and wet|Eaten by termites|It is less likely to split.
 Materials|Which material is mixed with fibreglass to make light, strong casts?|Resin|Water|Oil paint|Wax|A hardener makes the resin set. Use it with good ventilation.
-Materials|What is terracotta?|Fired earthenware clay|A kind of wood|A soft metal|Painted cement|It is usually brownish red.
+Materials|What is terracotta?|Fired earthenware clay|Carved and oiled soft wood|A soft metal|Painted cement|It is usually brownish red.
 Tools & Equipment|What is used to strike a wood chisel?|Mallet|Steel hammer|Spanner|File|A steel hammer would split the handle.
 Tools & Equipment|Which tool with a curved blade scoops wood?|Gouge|Flat chisel|Rasp|Saw|Flat chisels are for straight cuts.
 Tools & Equipment|Which local tool is used for rough shaping of wood?|Adze|Spatula|Calliper|Needle|It has a blade set across the handle.
-Tools & Equipment|What does a pair of callipers do?|Measures and compares thickness|Cuts wire|Mixes plaster|Heats metal|It helps to keep correct proportions.
-Tools & Equipment|How should carving tools be stored after use?|Clean, dry and lightly oiled|Wet in a bucket|In wet clay|On the floor|Oil prevents rust.
+Tools & Equipment|What does a pair of callipers do?|Measures and compares thickness|Cuts and bends thick wire|Mixes plaster|Heats metal|It helps to keep correct proportions.
+Tools & Equipment|How should carving tools be stored after use?|Clean, dry and lightly oiled|Wet, open and on the floor|In wet clay|On the floor|Oil prevents rust.
 Carving|Carving is called a subtractive method because ______.|material is removed|material is added|the work is joined|the work is poured|A mistake is hard to correct.
-Carving|What is the first stage of carving after choosing the wood?|Making a sketch or model|Polishing|Painting|Mounting|The design is then marked on the block.
-Carving|Removing large pieces to get the general shape is ______.|roughing out (blocking)|sanding|priming|casting|Details are carved later.
+Carving|What is the first stage of carving after choosing the wood?|Making a sketch or model|Sanding and polishing it|Painting|Mounting|The design is then marked on the block.
+Carving|Removing large pieces to get the general shape is ______.|roughing out (blocking)|sanding (smoothing)|priming|casting|Details are carved later.
 Carving|In which direction should wood be carved?|Along the grain|Always across the grain|Against the grain|Any direction|Cutting against the grain makes the wood tear.
 Carving|Carving in which figures rise only a little from the background is ______.|low relief|high relief|in the round|assemblage|It is also called bas-relief. A coin is an example.
 Carving|Shaping small pieces of wood with a knife is ______.|whittling|welding|modelling|chasing|It needs only a sharp knife.
 Modelling|Modelling is called an additive method because ______.|material is built up|material is cut away|it uses sums|it is painted|Soft materials such as clay and wax are used.
-Modelling|What is an armature?|A framework that supports the clay|A cutting tool|A type of mould|A glaze|It is made of wire, wood or metal rods.
-Modelling|Why is a large clay figure hollowed before firing?|To dry evenly and not burst|To save paint|To make it taller|To make it heavier|Thick clay holds water, which turns to steam.
+Modelling|What is an armature?|A framework that supports the clay|A sharp tool that cuts away the clay|A type of mould|A glaze|It is made of wire, wood or metal rods.
+Modelling|Why is a large clay figure hollowed before firing?|To dry evenly and not burst|To make it heavier and stronger|To make it taller|To make it heavier|Thick clay holds water, which turns to steam.
 Modelling|Which material stays soft and is good for small models?|Plasticine|Cement|Plaster|Marble|It has oil in it, so it does not dry.
 Modelling|Why is unfinished clay work covered with damp cloth or plastic?|To keep it workable|To colour it|To fire it|To make it smooth|Dry clay cracks and cannot be joined easily.
 Modelling|A portrait sculpture of the head and shoulders is ______.|a bust|a torso|a relief|a mask|A torso is the trunk without the head and limbs.
-Casting|What is a mould?|A hollow form that gives shape to a cast|The finished statue|A cutting tool|A stand|The negative shape makes the positive cast.
+Casting|What is a mould?|A hollow form that gives shape to a cast|A finished statue that is ready for sale|A cutting tool|A stand|The negative shape makes the positive cast.
 Casting|A mould that is broken to free a single cast is ______ mould.|a waste|a piece|a flexible|a press|A piece mould can be used many times.
-Casting|What is the traditional name of the method used for Asante brass gold-weights?|Lost-wax (cire perdue)|Sand blasting|Slip casting|Welding|The wax melts out and metal takes its place.
-Casting|What is applied inside a plaster mould before pouring plaster?|A release agent such as soap or oil|Glue|Paint|Sand|It stops the cast from sticking.
+Casting|What is the traditional name of the method used for Asante brass gold-weights?|Lost-wax (cire perdue)|Slip casting (pouring clay)|Slip casting|Welding|The wax melts out and metal takes its place.
+Casting|What is applied inside a plaster mould before pouring plaster?|A release agent such as soap or oil|A strong glue mixed with fine sand|Paint|Sand|It stops the cast from sticking.
 Casting|A part of a model that would trap the mould is ______.|an undercut|a seam|a runner|a vent|A piece mould or a rubber mould solves the problem.
-Casting|Why are air vents made in a mould for metal?|To let air and gas escape|To add colour|To cool the wax|To save metal|Trapped air leaves holes in the cast.
+Casting|Why are air vents made in a mould for metal?|To let air and gas escape|To cool the wax and add colour|To cool the wax|To save metal|Trapped air leaves holes in the cast.
 Construction & Assemblage|Joining different materials or found objects to make a sculpture is ______.|assemblage|carving|modelling|engraving|Scrap metal, wood and plastic can be used.
 Construction & Assemblage|Which process joins metals by melting them together?|Welding|Riveting|Gluing|Lacing|Wear a welding shield, gloves and an apron.
 Construction & Assemblage|A sculpture that hangs and moves with air is ______.|a mobile|a stabile|a bust|a plaque|Alexander Calder made it famous.
 Construction & Assemblage|Which Ghanaian-born artist makes huge hangings from bottle tops?|El Anatsui|Kofi Antubam|Oku Ampofo|Vincent Kofi|He joins the tops with copper wire.
 Finishing & Lettering|What is the thin green or brown layer on old bronze called?|Patina|Glaze|Primer|Slip|It can form naturally or be made with chemicals.
-Finishing & Lettering|Which order of sandpaper gives a smooth finish?|Coarse, then medium, then fine|Fine, then coarse|Only coarse|Medium, then coarse|Each grade removes the scratches of the one before.
-Finishing & Lettering|What protects carved wood from insects and moisture?|Varnish or preservative|Water|Salt solution|Chalk|It also brings out the grain.
+Finishing & Lettering|Which order of sandpaper gives a smooth finish?|Coarse, then medium, then fine|Fine, then medium, then coarse|Only coarse|Medium, then coarse|Each grade removes the scratches of the one before.
+Finishing & Lettering|What protects carved wood from insects and moisture?|Varnish or preservative|Salt water or wet clay|Salt solution|Chalk|It also brings out the grain.
 Finishing & Lettering|Words cut on a tombstone in memory of a person are called ______.|an epitaph|a label|a caption|a logo|Lettering may be cut in or raised.
 Safety & Studio|What should be worn when carving stone?|Goggles and dust mask|Slippers|A scarf only|Rubber apron only|Chips can hurt the eyes and dust harms the lungs.
-Safety & Studio|How should a sharp chisel be used?|With both hands behind the cutting edge|Towards the body|With one hand in front|In the dark|Clamp the work firmly.
+Safety & Studio|How should a sharp chisel be used?|With both hands behind the cutting edge|With one hand in front of the cutting edge|With one hand in front|In the dark|Clamp the work firmly.
 Safety & Studio|Why should plaster never be poured into a sink?|It sets and blocks the pipe|It is too light|It stains water blue|It attracts ants|Let it set in a bin.
 Appreciation & Business|What is the correct order when criticising a work of art?|Describe, analyse, interpret, judge|Judge, describe, analyse, interpret|Interpret, judge, describe, analyse|Analyse, judge, describe, interpret|Say what you see before you give an opinion.
-Appreciation & Business|What is a museum mainly for?|Collecting, keeping and showing important objects|Selling food|Making tools|Printing money|It also educates the public and helps research.
+Appreciation & Business|What is a museum mainly for?|Collecting, keeping and showing important objects|Making and selling tools to young artists|Making tools|Printing money|It also educates the public and helps research.
 Appreciation & Business|A carving costs GH₵300 to make and is sold for GH₵420. What is the profit percent?|40%|120%|28.6%|30%|120 ÷ 300 × 100 = 40%.
-Appreciation & Business|What does a label beside a sculpture in an exhibition usually give?|Title, artist, material and size|The visitor’s name|The weather|The bus fare|The date and price may also be given.
+Appreciation & Business|What does a label beside a sculpture in an exhibition usually give?|Title, artist, material and size|Name and address of the visitor|The weather|The bus fare|The date and price may also be given.
 #leather
-Scope & Uses|What is leather?|Animal hide or skin that has been tanned|Dried raw meat|Woven cloth|Plastic sheet|Tanning stops it from rotting.
-Scope & Uses|Which is a use of leather?|Making shoes and bags|Making glass|Making cement|Making bread|Belts, drums, saddles and hassocks are others.
+Scope & Uses|What is leather?|Animal hide or skin that has been tanned|Animal skin that is still raw and wet|Woven cloth|Plastic sheet|Tanning stops it from rotting.
+Scope & Uses|Which is a use of leather?|Making shoes and bags|Making glass and cement|Making cement|Making bread|Belts, drums, saddles and hassocks are others.
 Scope & Uses|Which city in northern Ghana is known for leatherwork?|Tamale|Takoradi|Cape Coast|Ho|Bolgatanga is also known for leather goods.
 Scope & Uses|Which is a career in leatherwork?|Tanner|Potter|Mason|Printer|Shoemaker, upholsterer and bag designer are others.
-Scope & Uses|What is a hassock (pouffe)?|A padded leather seat|A knife sheath|A leather hat|A drum|It is popular in northern Ghana.
+Scope & Uses|What is a hassock (pouffe)?|A padded leather seat|A leather cover for a knife|A leather hat|A drum|It is popular in northern Ghana.
 Hides, Skins & Structure|The covering of a large animal such as a cow is ______.|a hide|a skin|a kip|a fur|A skin comes from a small animal such as a goat or sheep.
 Hides, Skins & Structure|Which animal gives a skin, not a hide?|Goat|Cow|Horse|Buffalo|Goat skin is fine and strong.
-Hides, Skins & Structure|Which layer of the skin is made into leather?|Corium (dermis)|Epidermis|Flesh|Hair|It is made of collagen fibres.
+Hides, Skins & Structure|Which layer of the skin is made into leather?|Corium (dermis)|Epidermis (top layer)|Flesh|Hair|It is made of collagen fibres.
 Hides, Skins & Structure|The outer side of leather where the hair grew is the ______ side.|grain|flesh|split|edge|It is smooth and shows the pores.
 Hides, Skins & Structure|Which part of a hide gives the best and firmest leather?|Butt (back)|Belly|Neck folds|Legs|The belly is soft and stretches.
-Hides, Skins & Structure|Which is a fault that lowers the value of a hide?|Brand marks and cuts|Even thickness|Clean grain|Large size|Tick bites, scratches and rot are others.
+Hides, Skins & Structure|Which is a fault that lowers the value of a hide?|Brand marks and cuts|Even thickness and clean grain|Clean grain|Large size|Tick bites, scratches and rot are others.
 Hides, Skins & Structure|What is the main protein in hides and skins?|Collagen|Starch|Cellulose|Casein|Tannin joins with it to make leather.
-Tanning|Why are fresh hides salted or dried?|To stop decay before tanning|To add colour|To make them longer|To remove holes|This is called curing or preservation.
+Tanning|Why are fresh hides salted or dried?|To stop decay before tanning|To add colour before tanning|To make them longer|To remove holes|This is called curing or preservation.
 Tanning|Soaking hides in lime helps to ______.|loosen the hair|add colour|harden the edges|make them shine|The hair is then scraped off.
 Tanning|Scraping flesh and fat from the inner side is ______.|fleshing|liming|bating|pickling|It lets the tanning liquid enter easily.
 Tanning|What removes the lime from the skin?|Deliming|Curing|Dyeing|Skiving|Weak acids or ammonium salts are used.
-Tanning|What local material supplies tannin in northern Ghana?|Bagaruwa (acacia) pods|Shea butter|Cocoa pods|Cassava peel|Vegetable tanning uses tannin from bark, pods and leaves.
+Tanning|What local material supplies tannin in northern Ghana?|Bagaruwa (acacia) pods|Shea nuts and cocoa pods|Cocoa pods|Cassava peel|Vegetable tanning uses tannin from bark, pods and leaves.
 Tanning|Which salts are used in modern mineral tanning?|Chromium salts|Table salt|Copper sulphate|Potassium nitrate|Chrome tanning is faster, but the waste must be treated.
 Tanning|Which is true of vegetable-tanned leather?|It is good for tooling and carving|It is always blue|It takes one hour to make|It cannot be dyed|It is firm and takes a mark when damp.
 Tanning|What colour is leather just after chrome tanning?|Light blue|Red|Black|Yellow|It is called wet blue.
 Tanning|Which is the correct order?|Soaking, liming, unhairing, tanning|Tanning, liming, soaking, unhairing|Unhairing, tanning, soaking, liming|Liming, tanning, unhairing, soaking|Dyeing and oiling follow tanning.
 Tanning|Why is oil or fat added after tanning?|To make the leather soft|To remove the grain|To shrink it|To make it rot|The process is called fat-liquoring.
 Materials|Leather with a soft, fuzzy surface from the flesh side is ______.|suede|patent leather|rawhide|parchment|Nubuck is made by brushing the grain side.
-Materials|Leather with a hard, very shiny surface is ______.|patent leather|suede|chamois|rawhide|It has a coat of lacquer or plastic.
-Materials|Which adhesive is commonly used for joining leather?|Contact cement (rubber solution)|Flour paste only|Water|Candle wax|Coat both sides, let them get tacky and press.
+Materials|Leather with a hard, very shiny surface is ______.|patent leather|chamois leather|chamois|rawhide|It has a coat of lacquer or plastic.
+Materials|Which adhesive is commonly used for joining leather?|Contact cement (rubber solution)|Flour paste mixed with cold water|Water|Candle wax|Coat both sides, let them get tacky and press.
 Materials|What is thread rubbed with to make it strong and waterproof?|Beeswax|Salt|Chalk|Sugar|It also slides through the leather easily.
 Materials|A narrow strip of leather used for lacing is ______.|a thong|a welt|a gusset|a strap end|Thonging is joining leather with these strips.
-Materials|What is synthetic leather?|Man-made material that looks like leather|Leather from sheep|Untreated hide|Leather offcuts|It is cheaper but does not let air through easily.
+Materials|What is synthetic leather?|Man-made material that looks like leather|Soft leather made from the skin of sheep|Untreated hide|Leather offcuts|It is cheaper but does not let air through easily.
 Materials|Untanned hide that is dried hard is ______.|rawhide|suede|nubuck|kid|It is used for drum heads.
 Tools & Equipment|Which tool makes round holes of different sizes in leather?|Revolving punch|Bone folder|Edge beveller|Skiving knife|It has several tubes on a wheel.
-Tools & Equipment|Which tool marks evenly spaced stitch holes?|Pricking wheel or iron|Mallet|Creaser|Steel rule|The holes are then opened with an awl.
+Tools & Equipment|Which tool marks evenly spaced stitch holes?|Pricking wheel or iron|Steel rule and mallet|Creaser|Steel rule|The holes are then opened with an awl.
 Tools & Equipment|Which pointed tool makes holes for sewing?|Awl|Beveller|Swivel knife|Scissors|Push a cork on the point when you store it.
 Tools & Equipment|What is used to thin the edge of leather?|Skiving knife|Awl|Eyelet pliers|Thonging needle|Thin edges fold and join neatly.
 Tools & Equipment|Which tool cuts designs on the surface of damp leather?|Swivel knife|Round punch|Hammer|Pliers|It turns easily to follow curves.
-Tools & Equipment|What should be placed under leather when punching?|A wooden or rubber board|A glass sheet|A metal plate|Nothing|It protects the cutting edge and the table.
-Designing & Patterns|What is a template used for?|To cut the same shape correctly|To polish the leather|To hold dye|To punch holes|It is made of card.
-Designing & Patterns|Why are paper models made before cutting leather?|To find mistakes without wasting leather|To colour the leather|To soften it|To sell them|Leather is costly.
-Designing & Patterns|How should patterns be laid on leather?|Close together, avoiding faults|Far apart|On the belly only|On the holes|This reduces waste.
-Designing & Patterns|Where do designers get ideas from?|Nature, symbols and everyday objects|Only from other bags|From the tanner only|From the price list|Adinkra symbols are a rich source.
+Tools & Equipment|What should be placed under leather when punching?|A wooden or rubber board|A thick sheet of glass|A metal plate|Nothing|It protects the cutting edge and the table.
+Designing & Patterns|What is a template used for?|To cut the same shape correctly|To polish the leather evenly|To hold dye|To punch holes|It is made of card.
+Designing & Patterns|Why are paper models made before cutting leather?|To find mistakes without wasting leather|To colour the leather before it is cut|To soften it|To sell them|Leather is costly.
+Designing & Patterns|How should patterns be laid on leather?|Close together, avoiding faults|Far apart, over the holes|On the belly only|On the holes|This reduces waste.
+Designing & Patterns|Where do designers get ideas from?|Nature, symbols and everyday objects|Only from the bags of other designers|From the tanner only|From the price list|Adinkra symbols are a rich source.
 Construction|Thinning the edges before folding or joining is ______.|skiving|casing|dyeing|burnishing|The joint is then not bulky.
 Construction|Which hand stitch uses two needles and one thread?|Saddle stitch|Running stitch|Chain stitch|Tacking|If one thread breaks, the other holds.
-Construction|Joining leather with leather strips passed through holes is ______.|thonging (lacing)|skiving|riveting|embossing|It joins and decorates the edge.
+Construction|Joining leather with leather strips passed through holes is ______.|thonging (lacing)|skiving (thinning)|riveting|embossing|It joins and decorates the edge.
 Construction|What does a gusset do in a bag?|Gives it depth|Closes it|Colours it|Labels it|It is the piece between the front and back.
 Construction|Which fitting is hammered to join leather permanently?|Rivet|Zip|Button|Lace|Press studs can be opened.
-Decoration|Why is leather dampened (cased) before tooling?|So that it takes and keeps the impression|To clean it|To shrink it|To make it black|Vegetable-tanned leather works best.
+Decoration|Why is leather dampened (cased) before tooling?|So that it takes and keeps the impression|So that it shrinks and becomes much darker|To shrink it|To make it black|Vegetable-tanned leather works best.
 Decoration|Pressing a design so that it stands up from the surface is ______.|embossing|incising|dyeing|skiving|A mould or shaped tool pushes from behind.
 Decoration|Burning a design on leather with a hot point is ______.|pyrography|marbling|appliqué|weaving|It is also called scorching.
 Decoration|Sewing or gluing cut leather shapes on another piece is ______.|appliqué|stamping|openwork|batik|Contrasting colours look good.
-Decoration|Cutting out shapes and putting another colour behind is ______.|inlay or openwork|embossing|tooling|marbling|The colour behind shows through the holes.
+Decoration|Cutting out shapes and putting another colour behind is ______.|inlay or openwork|embossing or tooling|tooling|marbling|The colour behind shows through the holes.
 Decoration|Floating colours on a liquid and laying leather on them is ______.|marbling|stencilling|incising|beading|Each pattern is different.
 Finishing & Care|Rubbing damp edges until they are smooth and shiny is ______.|burnishing|skiving|punching|casing|A bone folder or edge slicker is used.
-Finishing & Care|How should wet leather shoes be dried?|Slowly in the shade|On a fire|In hot sun|In an oven|Strong heat makes leather stiff and cracked.
-Finishing & Care|Why is polish or cream put on leather?|To feed, protect and shine it|To make it heavier|To make it stretch|To cut it|Leather without oil dries and cracks.
-Finishing & Care|How should leather be stored?|Flat or rolled in a cool, dry place|Folded in water|In direct sun|On wet ground|Damp causes mould and folds leave marks.
+Finishing & Care|How should wet leather shoes be dried?|Slowly in the shade|Quickly over a fire|In hot sun|In an oven|Strong heat makes leather stiff and cracked.
+Finishing & Care|Why is polish or cream put on leather?|To feed, protect and shine it|To make it thinner and lighter|To make it stretch|To cut it|Leather without oil dries and cracks.
+Finishing & Care|How should leather be stored?|Flat or rolled in a cool, dry place|Folded tightly in a hot, damp room|In direct sun|On wet ground|Damp causes mould and folds leave marks.
 Business & Exhibition|Which is a direct cost of making a bag?|Leather|Rent|Electricity for the office|Advertising|Rent and advertising are overheads.
 Business & Exhibition|A bag costs GH₵120 to make. What is the price with a 50% profit?|GH₵180|GH₵170|GH₵60|GH₵240|120 + 60 = 180.
-Business & Exhibition|Why is good packaging important?|It protects the goods and attracts buyers|It hides faults|It adds weight|It removes the label|It also carries the maker’s name and information.
+Business & Exhibition|Why is good packaging important?|It protects the goods and attracts buyers|It hides the faults and adds to the weight|It adds weight|It removes the label|It also carries the maker’s name and information.
 Business & Exhibition|What should be done with waste from a tannery?|Treat it before disposal|Pour it into a stream|Burn plastic with it|Leave it in the open|Lime and chrome waste poison water and fish.

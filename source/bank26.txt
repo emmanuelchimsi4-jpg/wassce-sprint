@@ -1,14 +1,14 @@
 #sculpture
-Scope & History|What is a monument?|A structure built to remember a person or an event|A small clay model|A tool for carving|A type of wood|Examples in Accra are the Independence Arch and the statue of Kwame Nkrumah.
-Scope & History|Which career needs the skills of a sculptor?|Making statues and monuments|Baking bread|Repairing radios|Driving a lorry|Sculptors also make film props, trophies and moulds.
-Materials|Why is seasoned wood better than fresh wood for carving?|It is less likely to crack and warp|It is heavier|It has more water|It is softer than clay|Fresh wood shrinks as it dries.
+Scope & History|What is a monument?|A structure built to remember a person or an event|A small clay model made before a statue is carved|A tool for carving|A type of wood|Examples in Accra are the Independence Arch and the statue of Kwame Nkrumah.
+Scope & History|Which career needs the skills of a sculptor?|Making statues and monuments|Repairing radios and clocks|Repairing radios|Driving a lorry|Sculptors also make film props, trophies and moulds.
+Materials|Why is seasoned wood better than fresh wood for carving?|It is less likely to crack and warp|It is heavier and holds more water|It has more water|It is softer than clay|Fresh wood shrinks as it dries.
 Materials|Which metal is commonly melted and cast for statues?|Bronze|Mercury|Sodium|Lead only|Bronze is an alloy of copper and tin. It flows well and lasts long.
-Tools & Equipment|What are modelling tools with wire loops used for?|Removing clay from a figure|Polishing metal|Sawing wood|Mixing cement|They scoop out clay and shape hollow parts.
-Tools & Equipment|What is a point chisel used for in stone carving?|Removing large pieces roughly|Final polishing|Measuring the block|Drilling water holes|The claw chisel and flat chisel come after it.
+Tools & Equipment|What are modelling tools with wire loops used for?|Removing clay from a figure|Joining pieces of metal wire|Sawing wood|Mixing cement|They scoop out clay and shape hollow parts.
+Tools & Equipment|What is a point chisel used for in stone carving?|Removing large pieces roughly|Giving the final smooth polish|Measuring the block|Drilling water holes|The claw chisel and flat chisel come after it.
 Construction & Assemblage|Which material can be shaped over a wire frame to make a light sculpture?|Papier-mâché|Granite|Solid iron|Glass bottles|It is made from paper and paste.
 Construction & Assemblage|What is a kinetic sculpture?|A sculpture that moves|A sculpture made of ice|A sculpture on a coin|A sculpture under water|A mobile is one example.
-Finishing & Lettering|How can a plaster cast be made to look like bronze?|By painting it with suitable colours and rubbing on metallic powder|By soaking it in water|By burning it|By adding more plaster|This is called a simulated finish.
-Safety & Studio|What protects your feet when you move heavy blocks of wood or stone?|Strong covered shoes|Slippers|Wet socks|Bare feet|Lift with your legs and ask for help with heavy blocks.
+Finishing & Lettering|How can a plaster cast be made to look like bronze?|By painting it with suitable colours and rubbing on metallic powder|By soaking it in salt water for one week and drying it in the sun|By burning it|By adding more plaster|This is called a simulated finish.
+Safety & Studio|What protects your feet when you move heavy blocks of wood or stone?|Strong covered shoes|Light open slippers|Wet socks|Bare feet|Lift with your legs and ask for help with heavy blocks.
 Appreciation & Business|Which question belongs to the “judge” stage of art criticism?|Is the work successful, and why?|What do I see?|How are the parts arranged?|What does it mean?|Give reasons from the work itself.
 #graphic
 Scope & Careers|What does a layout artist do?|Arranges text and pictures on a page|Sells paper|Repairs printers|Writes the news|Good layout guides the eye of the reader.
@@ -35,29 +35,29 @@ Studio Safety & Environment|When is it safe to open a kiln after firing?|When it
 Business & Exhibition|A cup costs GH₵8 to make and is sold for GH₵12. What is the profit on 50 cups?|GH₵200|GH₵400|GH₵600|GH₵100|12 − 8 = 4. 4 × 50 = 200.
 Business & Exhibition|Which record shows the money coming in and going out of a pottery business?|Cash book|Glaze recipe|Kiln log|Visitors’ book|Good records show if the business makes a profit.
 #basketry
-Scope & Importance|What is the social importance of basketry?|It brings people together and keeps skills alive|It pollutes rivers|It replaces farming|It makes roads|People often weave in groups and teach the young.
+Scope & Importance|What is the social importance of basketry?|It brings people together and keeps skills alive|It takes young people away from the old skills|It replaces farming|It makes roads|People often weave in groups and teach the young.
 History & Centres|Why do weavers in the Upper East weave more in the dry season?|There is little farm work then|Baskets cannot be used in the rain|Straw grows only at that time|Schools are closed|Weaving gives them income between the farming seasons.
-Tools|What is a measuring tape used for in basketry?|Checking the size of the article and stakes|Pressing the weave|Making holes|Splitting cane|Equal stakes give a balanced shape.
+Tools|What is a measuring tape used for in basketry?|Checking the size of the article and stakes|Pressing the rows of weaving close together|Making holes|Splitting cane|Equal stakes give a balanced shape.
 Tools|Which tool drives nails into a cane chair frame?|Hammer|Bodkin|Rapping iron|Needle|Use nails of the right length so that they do not come through.
 Coiling, Plaiting & Macramé|Where do the reeds and rushes used for sleeping mats grow?|In wet, marshy places|On dry rock|In deep forest shade only|On mountain tops|The mats are made by plaiting or tying the reeds side by side.
-Coiling, Plaiting & Macramé|What is needed for coiling besides the core material?|A needle and stitching strip|A hammer and nails|A loom|A kiln|The strip binds each new row to the one before it.
-Design|What is proportion in a basket?|The size of the parts in relation to one another|The colour of the dye|The price of the basket|The smell of the straw|A very big handle on a small basket looks wrong.
-Design|Why should a designer think about the user of a basket?|To make it the right size, strength and shape|To make it more expensive|To use less water|To avoid colour|A shopping basket needs a strong, comfortable handle.
+Coiling, Plaiting & Macramé|What is needed for coiling besides the core material?|A needle and stitching strip|A hammer and strong nails|A loom|A kiln|The strip binds each new row to the one before it.
+Design|What is proportion in a basket?|The size of the parts in relation to one another|The number of colours that are used in one basket|The price of the basket|The smell of the straw|A very big handle on a small basket looks wrong.
+Design|Why should a designer think about the user of a basket?|To make it the right size, strength and shape|To make it as heavy and as costly as possible|To use less water|To avoid colour|A shopping basket needs a strong, comfortable handle.
 Sustainable Basketry|Why should young cane be left in the forest?|So that it can grow for the future|Because it is too heavy|Because it has no colour|So that animals can sleep on it|Cut only mature cane.
-Business & Exhibition|What is branding?|Giving a product a name and look that people know|Burning the basket|Selling at a loss|Hiding the price|A label with the maker’s name helps buyers to come back.
+Business & Exhibition|What is branding?|Giving a product a name and look that people know|Burning a mark into the straw before weaving|Selling at a loss|Hiding the price|A label with the maker’s name helps buyers to come back.
 Business & Exhibition|Twelve baskets are sold at GH₵45 each. What is the total sales?|GH₵540|GH₵450|GH₵57|GH₵495|12 × 45 = 540.
 #jewellery
-Scope & Importance|What is a brooch?|An ornament pinned to clothing|A ring for the toe|A band for the head|A chain for the waist|It has a pin at the back.
+Scope & Importance|What is a brooch?|An ornament pinned to clothing|A band worn round the head|A band for the head|A chain for the waist|It has a pin at the back.
 Gemstones & Other Materials|What is the usual colour of a ruby?|Red|Blue|Green|Yellow|A sapphire is usually blue.
-Making Processes|What is casting in jewellery?|Pouring melted metal into a mould|Beating metal flat|Joining with glue|Polishing with cloth|It is used for shapes that are hard to make from sheet.
-Making Processes|How is a chain made by hand?|By cutting wire into links and joining them|By pouring glass|By sawing a stone|By weaving straw|Each link is closed and soldered.
-Tools & Equipment|What are jewellers’ pliers used for?|Bending and holding wire and small parts|Weighing gold|Melting metal|Polishing stones|Round-nose pliers make loops.
-Tools & Equipment|What does a jeweller’s loupe do?|Makes small things look bigger|Cools hot metal|Measures weight|Cuts wire|It helps to check stones and hallmarks.
-Beads of Ghana|What do different beads show in Ghanaian culture?|Age, status, wealth and occasion|The time of day|The price of cocoa|The size of a town|Some old beads are passed down in families.
+Making Processes|What is casting in jewellery?|Pouring melted metal into a mould|Beating a metal sheet until it is thin|Joining with glue|Polishing with cloth|It is used for shapes that are hard to make from sheet.
+Making Processes|How is a chain made by hand?|By cutting wire into links and joining them|By sawing a stone into rings and gluing them|By sawing a stone|By weaving straw|Each link is closed and soldered.
+Tools & Equipment|What are jewellers’ pliers used for?|Bending and holding wire and small parts|Melting small pieces of gold and silver|Melting metal|Polishing stones|Round-nose pliers make loops.
+Tools & Equipment|What does a jeweller’s loupe do?|Makes small things look bigger|Cools metal that is too hot|Measures weight|Cuts wire|It helps to check stones and hallmarks.
+Beads of Ghana|What do different beads show in Ghanaian culture?|Age, status, wealth and occasion|The price of cocoa in that year|The price of cocoa|The size of a town|Some old beads are passed down in families.
 Beads of Ghana|In what are powder-glass beads fired?|Clay moulds|Plastic cups|Wooden boxes|Paper bags|The moulds are placed in a hot kiln.
 Workshop & Safety|When you dilute acid for pickling, what is the safe order?|Add acid to water|Add water to acid|Mix both quickly at once|Heat the acid first|Water poured into acid can boil and splash.
-Workshop & Safety|Why should long hair be tied back near a polishing machine?|It can be caught by the turning wheel|It makes the metal dull|It blocks the light|It cools the motor|Loose clothes and chains are dangerous too.
-Business & Sustainability|Why is recycling gold good for the country?|Less land and water is damaged by mining|Gold becomes worthless|It makes gold rust|It stops all trade|Old jewellery can be melted and used again without loss.
+Workshop & Safety|Why should long hair be tied back near a polishing machine?|It can be caught by the turning wheel|It makes the polished metal look dull|It blocks the light|It cools the motor|Loose clothes and chains are dangerous too.
+Business & Sustainability|Why is recycling gold good for the country?|Less land and water is damaged by mining|Miners can dig more pits near the rivers|It makes gold rust|It stops all trade|Old jewellery can be melted and used again without loss.
 #elec
 Measuring Instruments|How is an ammeter connected in a circuit?|In series|In parallel|Across the supply|To earth only|It has a very low resistance.
 Measuring Instruments|How is a voltmeter connected?|In parallel with the component|In series with the component|Between two switches|To the neutral only|It has a very high resistance.
@@ -98,15 +98,15 @@ Textile Calculations & Business|A tie-dye maker buys cloth for GH₵90 and dyes 
 Weave Design|What is a repeat in weave design?|The smallest unit that is copied over the whole cloth|A mistake in the warp|The edge of the cloth|The width of the loom|It is drawn on point paper.
 #leather
 Scope & Uses|What are the traditional leather sandals worn by chiefs called?|Ahenema|Batakari|Asanka|Fontomfrom|They are black or decorated and have a special shape.
-Scope & Uses|How does leatherwork help the economy?|It creates jobs and earns foreign exchange|It increases erosion|It reduces trade|It stops farming|It also uses hides that would be wasted.
-Materials|What is lining in a leather bag?|The material that covers the inside|The outer strap|The metal lock|The glue|It hides rough parts and makes the bag stronger.
-Tools & Equipment|What is a bone folder used for?|Creasing and smoothing folded edges|Cutting thick hide|Dyeing leather|Punching holes|It does not cut or mark the leather.
-Designing & Patterns|What allowance should be added to a pattern?|Seam and folding allowance|Price allowance|Colour allowance|Weight allowance|Without it, the finished article will be too small.
+Scope & Uses|How does leatherwork help the economy?|It creates jobs and earns foreign exchange|It makes the country import more shoes|It reduces trade|It stops farming|It also uses hides that would be wasted.
+Materials|What is lining in a leather bag?|The material that covers the inside|The metal lock that closes the front|The metal lock|The glue|It hides rough parts and makes the bag stronger.
+Tools & Equipment|What is a bone folder used for?|Creasing and smoothing folded edges|Cutting thick hide into straps|Dyeing leather|Punching holes|It does not cut or mark the leather.
+Designing & Patterns|What allowance should be added to a pattern?|Seam and folding allowance|Price and profit allowance|Colour allowance|Weight allowance|Without it, the finished article will be too small.
 Designing & Patterns|Which principle of design is seen when both sides of a wallet look equal?|Balance|Contrast|Movement|Emphasis|Equal sides give formal balance.
-Construction|What is lasting in shoemaking?|Pulling the upper over a foot-shaped form|Polishing the shoe|Cutting the sole|Selling the shoe|The form is called a last.
+Construction|What is lasting in shoemaking?|Pulling the upper over a foot-shaped form|Polishing the shoe until it shines|Cutting the sole|Selling the shoe|The form is called a last.
 Construction|Why should both surfaces be rough and clean before gluing?|So that the glue holds well|To make the leather thin|To save glue|To change the colour|Dust and shine weaken the joint.
-Finishing & Care|What removes mould from a leather bag?|Wiping with a clean, slightly damp cloth and drying in air|Boiling it|Soaking it in bleach|Leaving it in a closed plastic bag|Store it dry so that the mould does not return.
-Business & Exhibition|What should a price tag on a leather bag cover?|Cost of materials, labour, overheads and profit|Only the leather|Only the labour|Only the profit|Leaving out overheads leads to a loss.
+Finishing & Care|What removes mould from a leather bag?|Wiping with a clean, slightly damp cloth and drying in air|Boiling it for some minutes and drying it over a strong fire|Soaking it in bleach|Leaving it in a closed plastic bag|Store it dry so that the mould does not return.
+Business & Exhibition|What should a price tag on a leather bag cover?|Cost of materials, labour, overheads and profit|Only the leather and the thread that were used|Only the labour|Only the profit|Leaving out overheads leads to a loss.
 Business & Exhibition|A cobbler makes 8 pairs of sandals from leather that costs GH₵240. What is the leather cost of one pair?|GH₵30|GH₵24|GH₵40|GH₵48|240 ÷ 8 = 30.
 #electron
 Circuit Analysis|What is the total voltage of three 1.5 V cells in parallel?|1.5 V|4.5 V|3 V|0.5 V|Cells in parallel keep the same voltage but last longer.

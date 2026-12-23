@@ -16,7 +16,7 @@ function pParse(t){
   const E=()=>{let v=T();while(e[i]==='+'||e[i]==='-')v=e[i++]==='+'?pAdd(v,T()):pAdd(v,T(),-1);return v},
     T=()=>{let v=U();for(;;){if(e[i]==='*'){i++;v=pMul(v,U())}else if(e[i]==='/'){i++;const d=U();if(pDeg(d)||!d[''])throw 0;v=pMul(v,{'':fDiv([1,1],d[''])})}else if(i<e.length&&/[a-z(\d]/.test(e[i]))v=pMul(v,W());else return v}},
     U=()=>{if(e[i]==='-'){i++;return pMul({'':[-1,1]},U())}if(e[i]==='+'){i++;return U()}return W()},
-    W=()=>{let b=A();if(e[i]==='^'){i++;const m=e.slice(i).match(/^\(?(\d)\)?/);if(!m||+m[1]>4)throw 0;i+=m[0].length;let r={'':[1,1]};for(let k=0;k<+m[1];k++)r=pMul(r,b);return r}return b},
+    W=()=>{let b=A();if(e[i]==='^'){i++;const m=e.slice(i).match(/^(?:\((\d)\)|(\d))/),pn=m&&+(m[1]??m[2]);if(!m||pn>4)throw 0;i+=m[0].length;let r={'':[1,1]};for(let k=0;k<pn;k++)r=pMul(r,b);return r}return b},
     A=()=>{if(e[i]==='('){i++;const v=E();if(e[i++]!==')')throw 0;return v}
       const m=e.slice(i).match(/^\d+(\.\d+)?/);if(m){i+=m[0].length;const d=(m[1]||'.').length-1;const n=Math.round(+m[0]*10**d);return n?{'':fr(n,10**d)}:{}}
       if(/[a-z]/.test(e[i]||''))return{[e[i++]]:[1,1]};throw 0};

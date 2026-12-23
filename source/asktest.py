@@ -48,6 +48,19 @@ find the lcm of 12 and 18=>36
 5 - 2x < 11=>x > −3
 what are quadratic equations=>Quadratic
 what is a hybrid=>offspring
+log2 8=>3
+solve log2 (x + 3) = 4=>x = 13
+log 4 + log 25=>2
+what is a logarithm=>
+sin 150=>1/2
+solve 2 sin x = 1=>30° or 150°
+if sin θ = 3/5 find cos θ and tan θ=>4/5
+find the hypotenuse if opposite is 3 and adjacent is 4=>5
+what is the hypotenuse=>longest side
+2^(x+1) = 16=>x = 3
+8^(2/3)=>4
+in a right angled triangle the hypotenuse is 10 cm and one angle is 30 degrees. find the opposite side=>opposite = 5
+what is upwelling=>nutrients
 find the mean of 4, 6 and 11=>= 7
 median of 9 2 5 4=>4.5
 mode of 2,2,3,5=>Mode = 2
