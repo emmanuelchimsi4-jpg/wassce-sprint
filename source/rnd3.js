@@ -1,4 +1,4 @@
-const fs=require('fs');const T=eval("(()=>{"+['solver.js','solver2.js','solver3.js'].map(x=>fs.readFileSync(x,'utf8')).join('\n')+";return {f:t=>mathsPlus(t)||mathsMore(t)||mathsAnswer(t),gParse,gD,gI,gVal,gS}})()"),f=T.f;
+const fs=require('fs');const T=eval("(()=>{"+['solver.js','solver2.js','solver3.js','solver4.js'].map(x=>fs.readFileSync(x,'utf8')).join('\n')+";return {f:t=>mathsPlus(t)||mathsFour(t)||mathsMore(t)||mathsAnswer(t),gParse,gD,gI,gVal,gS}})()"),f=T.f;
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),P=a=>a[R(0,a.length-1)];let bad=0,n=0,nul={};const no=(k,q,o,w)=>{if(!o){nul[k]=nul[k]||[0,q];nul[k][0]++;return}if(bad++<12)console.log('BAD',k,q,o,w)};
 const V=s=>{s=s.replace(/−/g,'-').replace(/,/g,'').replace(/[()]/g,'');const m=s.match(/^(-?[\d.]+)(?:\/(\d+))?/);return m?m[1]/(m[2]||1):NaN},mx=s=>s.match(/⟦([^⟦⟧]+)⟧[^⟦⟧]*$/)[1].split(';').map(r=>r.split(' | ').map(V)),near=(a,b,e=1e-6)=>Math.abs(a-b)<=e*Math.max(1,Math.abs(b));
 const m2=()=>[[R(-9,9),R(-9,9)],[R(-9,9),R(-9,9)]],S=M=>'['+M.map(r=>r.join(' ')).join('; ')+']',eqM=(A,B)=>A.length===B.length&&A.every((r,i)=>r.every((x,j)=>near(x,B[i][j])));

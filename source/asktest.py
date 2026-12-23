@@ -14,6 +14,20 @@ find the 10th term of 3, 7, 11, 15, ...=>39
 find the mean of 4, 7, 9 and 12=>8
 what is differentiation=>
 what is a bearing=>
+convert 1101two to base ten=>13
+write 45000 in standard form=>4.5 × 104
+y varies inversely as x. if y = 12 when x = 5 find y when x = 4=>y = 15
+find the gradient of the line joining (4, -1) and (6, -3)=>Gradient = −1
+simplify √50 + √18=>8√2
+a current of 2 A flows through a 6 ohm resistor. find the voltage=>12 V
+a stone is dropped from a height of 45 m. how long does it take to reach the ground=>3 s
+how many moles are in 8 g of NaOH=>0.2 mol
+find the ph of 0.01 M HCl=>pH = 2
+what is the difference between speed and velocity=>direction
+what is ohms law=>
+what is a mole in chemistry=>
+state the law of conservation of energy=>
+what is density=>
 what is a verb in english=>shows an action
 how do i form plurals in twi=>Nouns & Plurals
 what is photosinthesis=>photosynthesis

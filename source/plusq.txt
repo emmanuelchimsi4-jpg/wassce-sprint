@@ -1,0 +1,111 @@
+How many moles are in 117 g of NaCl? [Molar mass = 58.5 g/mol]
+Two perpendicular forces of 5 N and 12 N act at a point. Find the resultant.
+convert 1101two to base ten
+convert 45 to base two
+change 234 in base 5 to base 8
+1011_2 + 110_2
+101two x 11two
+find x if 23_x = 15_10
+if 132x = 42 ten find x
+convert 129 from base 8 to base ten
+write 45000 in standard form
+express 0.00056 in standard form
+evaluate (3 x 10^4) x (4 x 10^5) in standard form
+round 3.14159 to 3 significant figures
+round 0.004567 to 2 significant figures
+12345 to 2 significant figures
+round 2.675 to 2 decimal places
+y varies directly as the square of x. when x = 3, y = 18. find y when x = 5
+y varies inversely as the square root of x and y = 6 when x = 4. find x when y = 3
+z varies directly as x and inversely as y. if z = 6 when x = 4 and y = 2, find z when x = 9 and y = 3
+p varies jointly as q and r. p = 24 when q = 2 and r = 3. find p when q = 5 and r = 4
+y is partly constant and partly varies as x
+gradient of the line 2y = 3x + 4
+find the equation of the line passing through (1,2) and (3,8)
+find the equation of a line with gradient 3 passing through (1, 2)
+find the equation of the line parallel to y = 2x + 1 through (0, 5)
+find the equation of the line perpendicular to 2x + 3y = 6 passing through the point (4, 1)
+find the midpoint of (2, 4) and (6, 10)
+distance between A(1, 2) and B(4, 6)
+find the distance between the points (0,0) and (2, 3)
+if f(x) = 2x + 1 and g(x) = x^2 find g(f(3))
+f(x)=2x+1, g(x)=x-3 find fg(x)
+find the inverse of f(x) = (2x - 1)/3
+find the remainder when x^3 - 2x^2 + 5 is divided by x - 2
+if a = 3i + 4j and b = i - 2j find a + 2b
+find the angle between the vectors 3i + 4j and 5i + 12j
+find the magnitude of 3i - 4j
+rotate the point (3, 2) through 90° clockwise about the origin. find the image
+8C3
+7P2
+evaluate 5!
+in how many ways can the letters of the word MISSISSIPPI be arranged
+in how many ways can 3 boys be selected from 8 boys
+a committee of 3 men and 2 women is to be chosen from 6 men and 5 women. how many ways
+simplify √50 + √18
+simplify √12 x √3
+rationalise 2/(3+√5)
+simplify (2+√3)(2-√3)
+√2 + √3
+find the size of each interior angle of a regular octagon
+each interior angle of a regular polygon is 150°. how many sides
+Find the force needed to give a 5 kg mass an acceleration of 3 m/s²
+a force of 20N moves a box 5m. find the work done
+A car accelerates from 10 m/s to 30 m/s in 5 seconds. find the acceleration and distance
+a car moving at 20 m/s is brought to rest in 4 s. find the retardation
+a stone is dropped from a height of 45 m. how long does it take to reach the ground
+a ball is thrown vertically upwards with a velocity of 20 m/s. find the maximum height reached
+find the kinetic energy of a 1000 kg car moving at 72 km/h
+a boy of mass 50 kg climbs stairs of height 6 m in 10 s. find his power
+find the potential energy of a 2 kg stone at a height of 10 m
+find the pressure at a depth of 5 m in water of density 1000 kg/m3
+find the pressure at a depth of 5 m in water of density 1000 kg/m³
+a current of 500 mA flows through a 12 ohm resistor. find the voltage
+how much charge flows when a current of 2 A flows for 5 minutes
+find the resistance of a 60 W lamp on a 240 V supply
+three resistors 2Ω, 3Ω and 6Ω are connected in parallel. find the effective resistance
+A 2 Ω and a 3 Ω resistor are in parallel and this is in series with 4 Ω. find the total resistance
+calculate the heat needed to raise 2 kg of water from 20°C to 70°C
+heat required to melt 0.5 kg of ice. latent heat = 336000 J/kg
+a spring has constant 200 N/m. find the extension when a force of 10 N is applied
+an object is placed 30 cm from a converging lens of focal length 20 cm. find the position of the image
+radio wave has frequency 100 MHz and speed 3 x 10^8 m/s. find its wavelength
+a machine has mechanical advantage 4 and velocity ratio 5. find its efficiency
+a radioactive substance has a half-life of 8 days. how much of 64 g remains after 24 days
+molar mass of H2SO4
+what is the molar mass of Ca(OH)2
+find the percentage by mass of nitrogen in NH4NO3
+how many moles are there in 20g of calcium carbonate
+how many moles are in 11.2 dm³ of oxygen at stp
+mass of 0.5 mol of naoh
+4 g of NaOH is dissolved in 250 cm³ of solution. find the concentration in mol/dm³
+how many molecules are in 2 moles of water
+what volume does 8.8 g of CO2 occupy at s.t.p
+what mass of NaOH is needed to prepare 500 cm³ of 0.2 mol/dm³ solution
+50 cm³ of 2 mol/dm³ HCl is diluted to 200 cm³. find the new concentration
+find the pH of 0.001 M H2SO4
+ph of 0.01 M naoh
+a gas occupies 300 cm³ at 27°C. what is its volume at 127°C at constant pressure
+electronic configuration of calcium atomic number 20
+what mass of CO2 is produced when 10 g of CaCO3 decomposes
+2 cars of mass 5 kg and 3 kg collide
+the density of gold
+what is force
+what is 5 newtons
+who won in 1992 with 58% of votes
+the 1957 independence
+a man of mass 70 kg is 2 m tall. find his weight
+a train 200 m long moves at 20 m/s. how long does it take to cross a bridge 300 m long
+a car travels 100 m in 5 s then 200 m in 10 s. find average speed
+what is the power of the president
+5 kg of rice cost 60 cedis
+vitamin C 5 g
+how many protons are in sodium with mass number 23 and 12 neutrons
+A car accelerates from 10 m/s to 30 m/s in 5 seconds. find the acceleration and distance
+a 60 W lamp works on 240 V. find the current and resistance
+find the pressure at a depth of 5 m in water of density 1000 kg/m3
+convert 129 from base 8 to base ten
+if a = 3i + 4j and b = i - 2j find a + 2b
+a car moving at 20 m/s is brought to rest in 4 s. find the retardation
+how many molecules are in 2 moles of water
+a car starts from rest and accelerates at 3 m/s2 for 4 s. find the final velocity and the distance covered
