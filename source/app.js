@@ -128,29 +128,40 @@ function checkView(){
 }
 
 /* ---------- past paper reader ---------- */
-let PP={s:'',i:0,n:1,z:0};
-const side=()=>!S.flat&&innerWidth<700&&innerHeight>innerWidth;
+let PP={s:'',i:0,n:1,k:1};
+const phone=()=>Math.min(innerWidth,innerHeight)<600;
+const side=()=>!S.flat&&phone()&&innerHeight>innerWidth;
+// The size at which WAEC's page is laid out (w, h), its question column (x, cw) and where the question starts (top)
+function paperGeo(){
+  const x=paperList(PP.s)[PP.i],up=phone()&&innerHeight>innerWidth;
+  if(x.old)return{w:816,h:2200,x:194,cw:625,top:PP.n?158:120,wide:true};
+  let w=fit(x.at(PP.n));if(!up&&w<700)w=1260;
+  return w<700?{w,h:3400,x:0,cw:w,top:PP.n?290:0,wide:w>540}:{w,h:3000,x:w>1200?245:w*.18-6,cw:Math.min(w,1200)*.79+8,top:PP.n?188:0,wide:true}}
+const paperTurn=g=>g.wide&&PP.turn&&phone()&&innerHeight>innerWidth;
+const paperZoom=(g=paperGeo())=>PP.k*(paperTurn(g)?app.querySelector('.rbox')?.clientHeight||innerHeight-62:Math.min(innerWidth,g.w))/g.cw;
+const paperFull=()=>!paperList(PP.s)[PP.i].old&&innerWidth>=1260; // a big screen shows the page as it is
+function paperSize(z){const g=paperGeo(),t=paperTurn(g),b=app.querySelector('.rbox'),f=b.querySelector('iframe');if(!f||paperFull())return;
+  z=z||paperZoom(g);const d=f.parentNode,H=g.h*z;d.style.cssText=t?`width:${H}px;height:${g.w*z}px`:`width:${Math.max(b.clientWidth,g.w*z)}px;height:${H}px`;
+  f.style.cssText=`width:${g.w}px;height:${g.h}px;transform:${t?`translateX(${H}px) rotate(90deg) `:''}scale(${z})`}
 function paperView(){
-  const x=paperList(PP.s)[PP.i],w=innerWidth,z=paperZoom(),H=2200*z,W=816*z,turn=x.old&&PP.turn;
-  // The whole WAEC page is there: it opens scrolled to the question, and the student can scroll back up to WAEC's heading and menu.
-  const fr=(st)=>`<iframe title="WAEC ${SUBJ[PP.s]} ${x.year}" src="${x.at(PP.n)}" sandbox="allow-scripts allow-same-origin allow-popups" style="${st}"></iframe>`;
+  const x=paperList(PP.s)[PP.i],g=paperGeo(),t=paperTurn(g),up=phone()&&innerHeight>innerWidth,q=x.qs,nx=q[q.indexOf(PP.n)+1];
+  // The whole WAEC page is there: it opens scrolled to the question, and the student can scroll back to WAEC's heading and menu.
+  const fr=`<iframe title="WAEC ${SUBJ[PP.s]} ${x.year}" src="${x.at(PP.n)}" sandbox="allow-scripts allow-same-origin allow-popups" ${paperFull()?'style="width:100%;height:100%"':''}></iframe>`;
   const box=navigator.onLine===false?'<p class="msg">You are offline. Past papers come from WAEC’s website, so turn on your data and open this year again.</p>'
-    :'<p class="msg">Opening the paper from WAEC’s website…</p>'+(turn?`<div style="width:${H}px;height:${Math.max(W,1)}px">${fr(`width:816px;height:2200px;transform:translateX(${H}px) rotate(90deg) scale(${z})`)}</div>`
-    :x.old?`<div style="width:${Math.max(w,W)}px;height:${H}px">${fr(`width:816px;height:2200px;transform:scale(${z})`)}</div>`
-    :w<700?`<div style="height:3000px">${fr('width:100%;height:3000px')}</div>`:fr('width:100%;height:100%'));
-  return`<div class="reader"><div class="rtop"><button class="sec" data-pp="back" aria-label="Back to ${SUBJ[PP.s]}">Back</button><b>${SUBJ[PP.s]} ${x.year}</b><a class="b sec" target="_blank" rel="noopener" href="${x.at(PP.n)}">WAEC site</a></div>
-    ${x.n?`<div class="qs" role="group" aria-label="Questions">${Array.from({length:x.n},(_,k)=>`<button data-pp="${k+1}" ${PP.n===k+1?'aria-current="true"':''}>${k+1}</button>`).join('')}<button data-pp="0" ${PP.n===0?'aria-current="true"':''}>Comments</button></div>`:'<p class="qs soft">Use the numbers on WAEC’s page to move between questions.</p>'}
-    <div class="rbox ${x.old||w<700?'wide':''}" tabindex="0">${box}</div>
-    <div class="rfoot"><span>© WAEC${x.old&&w<700?(PP.turn?'. Hold your phone sideways.':'. Small? Tap Turn.'):''}</span>${x.old?`<button class="sec" data-pp="out" aria-label="Smaller">−</button><button class="sec" data-pp="in" aria-label="Bigger">+</button><button class="sec" data-pp="turn" aria-pressed="${!!PP.turn}">${PP.turn?'Upright':'Turn'}</button>`:''}${x.n&&PP.n<x.n?'<button class="pri" data-pp="next">Next</button>':''}</div></div>`;
+    :'<p class="msg">Opening the paper from WAEC’s website…</p>'+(paperFull()?fr:`<div>${fr}</div>`);
+  const back=`<button class="sec" data-pp="back" aria-label="Back to ${SUBJ[PP.s]}">Back</button>`;
+  return`<div class="reader ${t?'turned':''}">${t?'':`<div class="rtop">${back}<b>${SUBJ[PP.s]} ${x.year}</b><a class="b sec" target="_blank" rel="noopener" href="${x.at(PP.n)}">WAEC site</a></div>
+    ${x.n?`<div class="qs" role="group" aria-label="Questions">${q.map(k=>`<button data-pp="${k}" ${PP.n===k?'aria-current="true"':''}>${k}</button>`).join('')}<button data-pp="0" ${PP.n===0?'aria-current="true"':''}>Comments</button></div>`:'<p class="qs soft">Use the numbers on WAEC’s page to move between questions.</p>'}`}
+    <div class="rbox ${paperFull()?'':'wide'}" tabindex="0">${box}</div>
+    <div class="rfoot">${t?back:`<span>© WAEC${up&&g.wide?'. Small? Tap Turn.':''}</span>`}${paperFull()?'':'<button class="sec" data-pp="out" aria-label="Smaller">−</button><button class="sec" data-pp="in" aria-label="Bigger">+</button>'}${up&&g.wide?`<button class="sec" data-pp="turn" aria-pressed="${t}">${t?'Upright':'Turn'}</button>`:''}${nx&&PP.n?'<button class="pri" data-pp="next">Next</button>':''}</div></div>`;
 }
-// WAEC's older pages are 800 px wide: enlarge them so that the question column fills the screen, or its height when turned
-function paperZoom(){return PP.z||Math.max(.5,(PP.turn?innerHeight-190:innerWidth)/625)}
-function paperPlace(){const b=app.querySelector('.rbox.wide'),x=paperList(PP.s)[PP.i],z=paperZoom(),top=PP.n?158:120;
-  if(b&&x.old&&PP.turn){b.scrollLeft=2200*z-b.clientWidth-top*z;b.scrollTop=194*z}
-  else if(b&&x.old){b.scrollLeft=194*z;b.scrollTop=top*z}
-  else if(b)b.scrollTop=PP.n?300:0;
+function paperPlace(){const g=paperGeo(),b=app.querySelector('.rbox.wide');
+  if(b){const z=paperZoom(g);paperSize(z);if(paperTurn(g)){b.scrollLeft=(g.h-g.top)*z-b.clientWidth;b.scrollTop=g.x*z}else{b.scrollLeft=g.x*z;b.scrollTop=g.top*z}}
   app.querySelector('.qs [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'})}
-addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.z=0;PP.turn=side();render()}});
+// Bigger or smaller, without loading the page again: the part in view stays in view
+function paperScale(m){const b=app.querySelector('.rbox.wide'),t=paperTurn(paperGeo()),o=PP.k;if(!b)return;PP.k=Math.min(3,Math.max(.4,o*m));const r=PP.k/o,W=b.scrollWidth-b.scrollLeft,T=b.scrollTop,L=b.scrollLeft;
+  paperSize();b.scrollTop=T*r;b.scrollLeft=t?b.scrollWidth-W*r:L*r}
+addEventListener('resize',()=>{if(view==='paper'&&Math.abs((PP.w||0)-innerWidth)>60){PP.w=innerWidth;PP.k=1;PP.turn=side();render()}});
 
 /* ---------- screens ---------- */
 let RV='';
@@ -380,11 +391,11 @@ const ACT={
 };
 app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
-  if(d.paper){PP={s:S.subj,i:+d.paper,n:0,z:0,turn:side(),w:innerWidth};if(paperList(PP.s)[PP.i].n)PP.n=1;go('paper')}
+  if(d.paper){PP={s:S.subj,i:+d.paper,n:0,k:1,turn:side(),w:innerWidth};if(paperList(PP.s)[PP.i].n)PP.n=1;go('paper')}
   else if(d.pp){const k=d.pp;
     if(k==='back'){go('subject');document.getElementById('papers')?.scrollIntoView()}
-    else{if(k==='turn'){PP.turn=!PP.turn;PP.z=0;S.flat=!PP.turn;save()}
-      else if(k==='in'||k==='out')PP.z=Math.min(2.5,Math.max(.35,paperZoom()*(k==='in'?1.25:.8)));else PP.n=k==='next'?PP.n+1:+k;render()}}
+    else{if(k==='turn'){PP.turn=!PP.turn;PP.k=1;S.flat=!PP.turn;save()}
+      else if(k==='in'||k==='out')return paperScale(k==='in'?1.2:1/1.2);else{const q=paperList(PP.s)[PP.i].qs;PP.n=k==='next'?q[q.indexOf(PP.n)+1]:+k}render()}}
   else if(d.v!==undefined){const k=b.closest('[data-k]').dataset.k,v=+d.v;if(S.chk[k]===v)delete S.chk[k];else S.chk[k]=v;save();
     b.parentNode.querySelectorAll('button').forEach(e=>{const on=S.chk[k]===+e.dataset.v;e.className=on?'pri':'sec';e.setAttribute('aria-pressed',on)});
     const g=BANK[chkS].filter(x=>x[0]===chkOpen);b.closest('details').querySelector('summary .soft').textContent=`${g.filter(x=>S.chk[ck(chkS,x)]!==undefined).length} of ${g.length}`;
