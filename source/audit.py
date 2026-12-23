@@ -41,6 +41,9 @@ with sync_playwright() as p:
                 if g.locator('[data-act=next]').count():g.click('[data-act=next]')
                 else:break
             ck('result '+s);g.evaluate("T.go('home')")
+        g.evaluate("T.sub('typing')");ck('typing subject');g.click('[data-ty=open]');ck('typing test')
+        for i in range(9):g.select_option('#typ',str(i));ck(f'passage {i}')
+        g.locator('#tyin').press_sequentially('The makret opnes before');ck('typing now');g.click('[data-ty=stop]');ck('typing result')
         for v in ['papers','progress','about','check']:g.evaluate(f"T.go('{v}')");ck(v)
         g.evaluate("T.go('home')");g.click('.nav [data-help]');ck('assistant');g.fill('#ask','what is photosynthesis');g.press('#ask','Enter');g.wait_for_timeout(200);ck('assistant answer');g.keyboard.press('Escape');g.wait_for_timeout(200)
         for s,i in [('biology',4),('foods',0),('history',10),('maths',0)]:

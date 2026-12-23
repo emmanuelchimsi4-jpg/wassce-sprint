@@ -132,6 +132,16 @@ body.full{overflow:hidden}
 /* theory practice */
 .tq{text-align:left;display:grid;gap:6px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--sh);font-weight:500}.tq b{font-size:18px}.tq small{color:var(--red);font-weight:700;font-size:14px}
 .tp{border-top:1px solid var(--line);padding-top:16px}.tick{display:grid;grid-template-columns:26px 1fr auto;gap:12px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer;align-items:start}.tick input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--red)}.tick b{color:var(--red)}
+
+/* typing speed test */
+.tyset{display:grid;gap:12px}.tabs3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tabs3 button{border:1.5px solid var(--line);background:var(--card);font-weight:700}.tabs3 [aria-pressed=true]{background:var(--lead);color:var(--onlead);border-color:var(--lead)}
+.tybar{display:flex;justify-content:space-between;align-items:center}.tybar b{font-size:34px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.tybar [disabled]{opacity:.4}
+.typass{position:relative;height:clamp(120px,26vh,260px);overflow-y:auto;background:var(--field);border-radius:14px;padding:14px 16px;font-size:18px;line-height:1.6;user-select:none;-webkit-user-select:none}.typass p+*+p{margin-top:12px}.typass i{font-style:normal;border-radius:4px;padding:1px 2px}.typass .nl{display:none}.typass .now{background:var(--lead);color:var(--onlead)}
+#tyin{width:100%;font:inherit;font-size:18px;line-height:1.6;color:inherit;background:var(--card);border:2px solid var(--red);border-radius:14px;padding:12px 14px;resize:vertical;min-height:110px}
+.typing .nav,.typing .hero,.typing .tyset,.typing .tyinfo{display:none}.typing .tyw{padding-block:12px;gap:10px}
+.tyr{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:16px}.tyr p{display:grid;gap:4px}.tyr b{font-size:28px;line-height:1}.tyr .big{font-size:64px}.tyr span{font-size:14px;color:var(--soft)}
+.tym{line-height:1.9;overflow-wrap:anywhere}.tym del{color:var(--no);background:var(--nobg);padding:1px 3px;border-radius:4px}.tym ins{color:var(--ok);background:var(--okbg);padding:1px 3px;border-radius:4px;font-weight:650}.kbd{display:inline-grid;place-items:center;min-width:34px;height:34px;border:1.5px solid var(--line);border-bottom-width:3px;border-radius:8px;margin:2px}
+.say hr{border:0;border-top:1px solid var(--line);margin:6px 0}.say ol{padding-left:22px;display:grid;gap:6px}
 </style>
 </head>
 <body>
@@ -427,7 +437,13 @@ social:[
 ["Youth & National Development", "Which is a good way to reduce youth unemployment?", "Teaching practical and business skills", "Closing training centres", "Stopping young people from farming", "Raising the cost of schooling", "Skills help young people to find or create jobs."],
 ["Science & Technology", "Which is a way that technology has improved farming?", "Tractors and improved seeds", "More bush burning", "Use of only hoes", "Less storage", "Machines save time, and better seeds give higher yields."],
 ["Resources & Development", "Which of these is a renewable resource?", "Forest", "Gold", "Crude oil", "Bauxite", "Trees can grow again if they are managed well."],
-["Resources & Development", "The skills, knowledge and energy of the people are ______ resources.", "human", "mineral", "water", "land", "Human resources are needed to turn natural resources into wealth."]],
+["Resources & Development", "The skills, knowledge and energy of the people are ______ resources.", "human", "mineral", "water", "land", "Human resources are needed to turn natural resources into wealth."],
+["Our Nation", "Who was the first President of Ghana?", "Kwame Nkrumah", "Edward Akufo-Addo", "Kofi Busia", "J. B. Danquah", "He was Prime Minister at independence in 1957 and became President when Ghana became a republic in 1960."],
+["Our Nation", "When did Ghana gain independence?", "6 March 1957", "1 July 1960", "24 February 1966", "7 January 1993", "Kwame Nkrumah declared it at the Old Polo Grounds in Accra."],
+["Our Nation", "When did Ghana become a republic?", "1 July 1960", "6 March 1957", "31 December 1981", "28 April 1992", "On that day a President became head of state in place of the British monarch."],
+["Our Nation", "What do the colours of the flag of Ghana stand for?", "Red: blood of those who fought; gold: minerals; green: forests; black star: African freedom", "Red: anger; gold: sun; green: sea; black star: night", "Red: fire; gold: maize; green: money; black star: chiefs", "Red: war; gold: churches; green: farms; black star: the army", "The flag was designed by Theodosia Okoh."],
+["Environment", "Why should we keep our environment clean?", "To prevent disease, flooding and pollution", "To reduce the number of trees", "To make the weather hot", "To increase the price of land", "Dirty gutters hold water where mosquitoes breed, and rubbish blocks drains."],
+["Environment", "What is environmental sanitation?", "Keeping our surroundings clean and safe for health", "Cutting down trees for timber", "Building more roads", "Selling plastic waste abroad", "It includes waste disposal, clean drains, toilets and safe water."]],
 biology:[
 ["Cells", "Which organelle is the site of protein synthesis?", "Ribosome", "Lysosome", "Vacuole", "Centriole", "Ribosomes join amino acids to make proteins."],
 ["Cells", "Which type of cell division produces gametes?", "Meiosis", "Mitosis", "Binary fission", "Budding", "Meiosis halves the number of chromosomes."],
@@ -514,7 +530,9 @@ biology:[
 ["Evolution", "Wings of birds and wings of insects have the same function but different origin. They are ______.", "analogous", "homologous", "vestigial", "identical", "Homologous structures have the same origin."],
 ["Biology & Industry", "Which bacteria are used to make yoghurt?", "Lactobacillus", "Salmonella", "Vibrio", "Rhizobium", "They change milk sugar to lactic acid."],
 ["Biology & Industry", "Growing whole new plants from small pieces of tissue in the laboratory is ______.", "tissue culture", "cross breeding", "budding", "pollination", "Many identical, disease-free plants can be produced."],
-["Biology & Industry", "Why do people use DNA fingerprinting?", "To identify a person", "To cure malaria", "To measure blood pressure", "To test eyesight", "Except for identical twins, each person’s DNA is different."]],
+["Biology & Industry", "Why do people use DNA fingerprinting?", "To identify a person", "To cure malaria", "To measure blood pressure", "To test eyesight", "Except for identical twins, each person’s DNA is different."],
+["Cells", "What is the difference between mitosis and meiosis?", "Mitosis gives two identical cells for growth; meiosis gives four different sex cells with half the chromosomes", "Mitosis makes sex cells; meiosis repairs the skin", "Mitosis gives four cells; meiosis gives two", "There is no difference", "Meiosis happens in the testes, ovaries, anthers and ovules."],
+["Cells", "What is the difference between plant and animal cells?", "Plant cells have a cell wall, chloroplasts and a large vacuole; animal cells do not", "Animal cells have a cell wall; plant cells do not", "Plant cells have no nucleus", "Only animal cells have cytoplasm", "Both have a nucleus, a cell membrane, cytoplasm and mitochondria."]],
 chemistry:[
 ["Atomic Structure", "What is the electronic configuration of chlorine (atomic number 17)?", "2, 8, 7", "2, 8, 8", "2, 7, 8", "8, 8, 1", "The shells fill as 2, then 8, then the remaining 7."],
 ["Atomic Structure", "Which sub-shell can hold a maximum of 6 electrons?", "p", "s", "d", "f", "s holds 2, p holds 6, d holds 10 and f holds 14."],
@@ -1331,7 +1349,11 @@ government:[
 ["World Bodies", "The first Secretary-General of the UN from sub-Saharan Africa was ______.", "Kofi Annan", "Boutros Boutros-Ghali", "Kwame Nkrumah", "Nelson Mandela", "Boutros-Ghali of Egypt was the first from the African continent."],
 ["World Bodies", "Which is an aim of the Commonwealth?", "Cooperation among member states", "One currency for all members", "A single army", "One president", "Most members were once under British rule."],
 ["World Bodies", "What was ECOMOG?", "The ECOWAS monitoring group that kept peace", "A trade bank", "A court in The Hague", "A political party", "It served in Liberia and Sierra Leone."],
-["World Bodies", "What mainly guides a country’s foreign policy?", "Its national interest", "The colour of its flag", "Its sports teams", "The size of its schools", "Countries deal with others in ways that protect their own needs."]],
+["World Bodies", "What mainly guides a country’s foreign policy?", "Its national interest", "The colour of its flag", "Its sports teams", "The size of its schools", "Countries deal with others in ways that protect their own needs."],
+["Pre-Colonial & Colonial Rule", "What is the role of the queen mother in choosing a chief?", "She nominates a candidate from the royal family", "She commands the army", "She collects the taxes", "She writes the constitution", "The kingmakers must accept the person she names."],
+["Concepts", "What is democracy?", "Rule by the people, directly or through elected leaders", "Rule by one person with full power", "Rule by soldiers", "Rule by a few rich families", "It includes free elections, rights and respect for the law."],
+["Concepts", "What is a constitution?", "The basic rules by which a country is governed", "A list of political parties", "A meeting of ministers", "A type of election", "Ghana’s present constitution is the 1992 Constitution."],
+["Concepts", "What is the rule of law?", "Everyone is under the law and equal before it", "The police make the laws", "Only judges obey the law", "The President is above the law", "A. V. Dicey is the writer best known for explaining it."]],
 geography:[
 ["Physical Geography", "Which rock is formed when molten magma cools?", "Igneous", "Sedimentary", "Metamorphic", "Limestone", "Granite and basalt are examples."],
 ["Physical Geography", "Which layer is at the centre of the earth?", "Core", "Mantle", "Crust", "Moho", "The crust is the thin outer layer."],
@@ -2293,7 +2315,11 @@ english:[
 ["Literary Terms", "What is personification?", "Giving human actions or feelings to a thing", "Comparing two things with “like”", "Saying the opposite of what you mean", "Using words that copy sounds", "Example: The wind whispered."],
 ["Literary Terms", "What is a proverb?", "A short, wise saying that teaches a lesson", "A long story about animals", "A song for the dead", "A joke with a question", "Example: Many hands make light work."],
 ["Oral English", "What is a syllable?", "A part of a word with one vowel sound", "A word with no vowel", "A pair of rhyming words", "The loudest word in a sentence", "Water has two syllables: wa-ter."],
-["Oral English", "What is stress in a word?", "Saying one syllable louder and stronger", "Saying every syllable the same way", "Leaving out the vowels", "Raising the voice in a question", "In TEAcher, the first syllable is stressed."]],
+["Oral English", "What is stress in a word?", "Saying one syllable louder and stronger", "Saying every syllable the same way", "Leaving out the vowels", "Raising the voice in a question", "In TEAcher, the first syllable is stressed."],
+["Tenses", "What is the past tense of go?", "went", "goed", "gone", "going", "Gone is the past participle: She has gone."],
+["Tenses", "What is the difference between “has gone” and “went”?", "“Went” is for a finished past time; “has gone” links the past to now", "“Went” is for the future", "“Has gone” is for yesterday only", "There is no difference", "She went yesterday. She has gone, so she is not here now."],
+["Essay Writing", "How do you write a formal letter?", "Two addresses, date, salutation, title, body, close, signature and full name", "One address and a nickname", "A title and dialogue", "A greeting such as “Hi” and jokes", "Use Dear Sir or Madam with Yours faithfully. Be polite and direct."],
+["Essay Writing", "What is the difference between a formal and an informal letter?", "A formal letter has two addresses, a title and polite language; an informal letter has one address and a friendly tone", "A formal letter has no date", "An informal letter has a title and two addresses", "There is no difference", "Friends and family get informal letters."]],
 science:[
 ["Cells", "What is the green pigment in plant cells called?", "Chlorophyll", "Haemoglobin", "Melanin", "Carotene", "Chlorophyll traps light energy for photosynthesis."],
 ["Cells", "Which of these cells has no nucleus when mature?", "Human red blood cell", "White blood cell", "Nerve cell", "Cheek cell", "Losing the nucleus gives more room for haemoglobin."],
@@ -2458,7 +2484,22 @@ science:[
 ["Atmosphere & Climate", "Which gases are mainly linked with acid rain?", "Sulphur dioxide and nitrogen oxides", "Oxygen and argon", "Hydrogen and helium", "Nitrogen and neon", "They dissolve in rain water to form acids."],
 ["Nuclear Energy", "Splitting a heavy nucleus into smaller ones to release energy is ______.", "nuclear fission", "nuclear fusion", "electrolysis", "evaporation", "Fusion joins light nuclei, as in the sun."],
 ["Safety in the Community", "What is the first thing to do for a person whose skin is splashed with acid?", "Wash with plenty of running water", "Rub it with oil", "Cover it with cloth", "Put more acid on it", "Running water removes the acid. Then get medical help."],
-["Agriculture", "Which farm practice helps to control weeds and keep water in the soil?", "Mulching", "Overgrazing", "Bush burning", "Continuous ploughing", "A cover of dry leaves blocks light and slows evaporation."]],
+["Agriculture", "Which farm practice helps to control weeds and keep water in the soil?", "Mulching", "Overgrazing", "Bush burning", "Continuous ploughing", "A cover of dry leaves blocks light and slows evaporation."],
+["Respiration", "How does the respiratory system work?", "Air passes through the nose and windpipe to the lungs, where oxygen enters the blood", "Food passes through the stomach to the blood", "Blood carries urine to the bladder", "Air passes from the heart to the kidneys", "In the air sacs (alveoli), oxygen goes into the blood and carbon dioxide comes out."],
+["Respiration", "What is the difference between breathing and respiration?", "Breathing moves air in and out; respiration releases energy from food in cells", "They are the same thing", "Breathing happens only at night", "Respiration moves air, but breathing makes food", "Respiration takes place in every living cell."],
+["Nutrition", "Why are the leaves of plants green in colour?", "They contain chlorophyll", "They contain water", "They contain starch", "They contain salt", "Chlorophyll is the green pigment that traps sunlight for photosynthesis."],
+["Transport", "What is the difference between an artery and a vein?", "Arteries carry blood away from the heart; veins carry blood to the heart", "Arteries carry water; veins carry air", "Arteries carry blood to the heart; veins carry it away", "There is no difference", "Arteries have thick walls because the pressure is high. Most veins have valves."],
+["Transport", "What is the function of red blood cells?", "To carry oxygen round the body", "To fight germs", "To make blood clot", "To digest food", "They contain haemoglobin. White cells fight germs, and platelets help blood to clot."],
+["Transport", "What is the difference between osmosis and diffusion?", "Osmosis is the movement of water through a semi-permeable membrane; diffusion is the spreading of any particles from high to low concentration", "Osmosis needs light; diffusion needs heat", "Osmosis is for gases only; diffusion is for solids only", "There is no difference", "Diffusion does not need a membrane."],
+["Matter", "What is the difference between a physical change and a chemical change?", "A chemical change makes a new substance; a physical change does not", "A physical change makes a new substance", "A chemical change is always easy to reverse", "Only liquids have physical changes", "Melting ice is physical. Burning paper is chemical."],
+["Matter", "What is the difference between a mixture and a compound?", "A compound is joined chemically in fixed amounts; a mixture is not", "A mixture is always a liquid", "A compound can be separated by hand", "There is no difference", "Salt water is a mixture. Salt is a compound of sodium and chlorine."],
+["Electricity", "What is the difference between conductors and insulators?", "Conductors let electricity pass; insulators do not", "Insulators let electricity pass; conductors do not", "Conductors are always liquids", "Insulators are always metals", "Copper is a conductor. Rubber and dry wood are insulators."],
+["Atmosphere & Climate", "What is the difference between weather and climate?", "Weather is the state of the air for a short time; climate is the average over many years", "Weather is for a year; climate is for a day", "Weather is hot; climate is cold", "There is no difference", "Climate is worked out from records of about 30 years or more."],
+["Health & Disease", "How is malaria spread?", "By the bite of an infected female Anopheles mosquito", "By dirty drinking water only", "By shaking hands", "By eating mangoes", "The parasite is called Plasmodium. Sleeping under a treated net helps to prevent it."],
+["Health & Disease", "How is cholera spread?", "Through food or water contaminated with germs", "By mosquito bites", "By sharing a book", "Through sunlight", "Wash hands with soap, drink safe water and use a toilet."],
+["Agriculture", "How can soil erosion be prevented?", "By planting cover crops and trees, terracing and ploughing across the slope", "By burning the grass", "By removing all the trees", "By ploughing down the slope", "Plant roots hold the soil, and leaves break the force of the rain."],
+["Agriculture", "What are the main causes of soil erosion?", "Heavy rain, wind, overgrazing and removing the plants that cover the soil", "Too many earthworms", "Mulching and cover crops", "Planting trees", "Bare soil on a slope is washed away most easily."],
+["Forces & Motion", "What does Newton’s second law of motion say?", "Force = mass × acceleration", "Every action has an equal and opposite reaction", "A body stays at rest unless a force acts on it", "Energy cannot be destroyed", "F = ma. The other laws are the first (inertia) and the third (action and reaction)."]],
 maths:[
 ["Modular Arithmetic", "Find 17 (mod 5).", "2", "3", "5", "12", "17 = 3 × 5 + 2, so the remainder is 2."],
 ["Modular Arithmetic", "Evaluate 7 + 8 in modulo 9.", "6", "15", "7", "1", "7 + 8 = 15 and 15 − 9 = 6."],
@@ -2486,7 +2527,11 @@ maths:[
 ["Vectors & Transformation", "If a = (2, 5) and b = (1, −3), find a + b.", "(3, 2)", "(3, 8)", "(1, 8)", "(2, −15)", "Add the x parts and add the y parts."],
 ["Vectors & Transformation", "Find the image of the point (3, 4) after a reflection in the x-axis.", "(3, −4)", "(−3, 4)", "(−3, −4)", "(4, 3)", "A reflection in the x-axis changes the sign of y."],
 ["Vectors & Transformation", "The point (2, 1) is moved by the translation vector (4, −3). Find its image.", "(6, −2)", "(6, 4)", "(−2, 4)", "(8, −3)", "Add the vector: 2 + 4 = 6 and 1 − 3 = −2."],
-["Vectors & Transformation", "Find the length of the vector (6, 8).", "10", "14", "48", "100", "√(6² + 8²) = √100 = 10."]],
+["Vectors & Transformation", "Find the length of the vector (6, 8).", "10", "14", "48", "100", "√(6² + 8²) = √100 = 10."],
+["Polygons", "How many sides does a hexagon have?", "6", "5", "8", "7", "Triangle 3, quadrilateral 4, pentagon 5, hexagon 6, heptagon 7, octagon 8, nonagon 9, decagon 10."],
+["Polygons", "What is the sum of the interior angles of a triangle?", "180°", "360°", "90°", "270°", "For n sides the sum is (n − 2) × 180°."],
+["Trigonometry", "What does SOH CAH TOA stand for?", "sin = opp/hyp, cos = adj/hyp, tan = opp/adj", "sin = adj/hyp, cos = opp/hyp, tan = adj/opp", "sin = hyp/opp, cos = hyp/adj, tan = adj/opp", "sin = opp/adj, cos = adj/opp, tan = opp/hyp", "Use it only in right-angled triangles."],
+["Averages (Mean)", "What is the difference between mean, median and mode?", "Mean is the total ÷ how many; median is the middle; mode is the most common", "Mean is the middle; median is the total; mode is the smallest", "Mean is the most common; median is the largest; mode is the middle", "They are all the same", "Put the numbers in order before you find the median."]],
 graphic:[
 ["Scope & Careers", "Graphic design is mainly about ______.", "communicating ideas with words and pictures", "carving wood into shapes", "weaving cloth on a loom", "building houses", "It combines type, image and colour to pass on a message."],
 ["Scope & Careers", "Who draws pictures to explain or decorate the text of a book?", "An illustrator", "A binder", "A compositor", "A proofreader", "Illustrators make drawings that help the reader to understand the text."],
@@ -6247,6 +6292,7 @@ const example=(s,t)=>{const q=build(s,t,GENS[s][t]());return`<div class="work"><
 const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
 const V={
 paper:paperView,
+type:typeView,
 check:checkView,
 home(){
   const d=S.days[day()]||[0,0],k=streak(),x=S.sess;
@@ -6277,6 +6323,7 @@ subject(){
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-theory=""><b>Theory practice</b><span>${THEORY[s].length} written questions with model answers</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
+      ${TYSUB.includes(s)?`<button data-ty="open"><b>Typing speed test</b><span>${tyBest()?`Your best is ${tyBest()} words per minute`:'1, 3 or 5 minutes'}</span></button>`:''}
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
     </div>
     ${weak.length?`<h2 class="gap">Work on these</h2><div>${weak.map(t=>topicRow(t)).join('')}</div>`:''}
@@ -6372,7 +6419,7 @@ progress(){
   </div>${nav('progress')}`}
 };
 function render(){
-  clearInterval(tick);app.innerHTML=V[view]();document.body.classList.toggle('full',view==='paper');if(view==='paper')paperPlace();
+  clearInterval(tick);if(view!=='type')TY.t0=0;document.body.classList.remove('typing');app.innerHTML=V[view]();document.body.classList.toggle('full',view==='paper');if(view==='paper')paperPlace();
   const x=S.sess,c=document.getElementById('clock');
   if(view==='quiz'&&x?.end){const f=()=>{const s=Math.max(0,Math.ceil((x.end-Date.now())/1000));if(c)c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};tick=setInterval(f,500);f()}
 }
@@ -6383,18 +6430,70 @@ function render(){
 const H={el:document.getElementById('helper'),q:null,done:false,log:[],busy:false};
 let claudeAsk=null;try{self.claude?.use?.('sample').then(x=>{claudeAsk=x;if(H.el.open)drawHelp()}).catch(()=>{})}catch{}
 const FACTS=Object.entries(BANK).flatMap(([s,b])=>b.map(x=>({s,x})));
-const STOP=new Set('the a an of is are was were be to in on at for and or by with from as it its this that these those which what who whom whose when where why how does do did can could will would should has have had not no most more than then i me my you your we they he she his her tell explain mean means meaning define give name find please about called following'.split(' '));
-const words=t=>(t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(w=>w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w);
+const STOP=new Set('the a an of is are was were be to in on at for and or by with from as it its this that these those which what who whom whose when where why how does do did can could will would should has have had not no most more than then i me my you your we they he she his her tell explain mean means meaning define give name find please about called following know want need help list state mention describe say show kindly us also there been being beings human humans very difference diffrence diference between different compare versus vs example word name thing many much used use important importance keep give giving happen happens cause causes calculate calculating formula'.split(' '));
+const IRR={leaves:'leaf',leave:'leaf',lives:'life',knives:'knife',wives:'wife',feet:'foot',teeth:'tooth',men:'man',women:'woman',children:'child',mice:'mouse',colour:'color',colours:'color',won:'win',led:'lead',wrote:'write',written:'write',went:'go',made:'make',making:'make',began:'begin',founder:'found',founded:'found'},ORIG={};
+// calculate, calculated and calculating are treated as one word
+const stem=w=>{let k=IRR[w];if(!k){k=w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w;const m=k.match(/^(.*[aeiouy].*?)(ing|ed)$/);if(m&&m[1].length>3)k=m[1].replace(/([bdgmnprt])\1$/,'$1');if(k.length>4)k=k.replace(/e$/,'')}if(!ORIG[k]||w.length<ORIG[k].length)ORIG[k]=w;return k};
+const words=t=>(t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(stem);
 const DF={};FACTS.forEach(f=>{f.k=new Set(words(f.x[1]+' '+f.x[2]));f.a=new Set(words(f.x[2]));f.w=new Set(words(f.x[6]));f.q=[...new Set(words(f.x[1]))].sort().join(' ');for(const w of new Set([...f.k,...f.w]))DF[w]=(DF[w]||0)+1});
 const idf=w=>Math.log(1+FACTS.length/(DF[w]||.5));
+// words of the subject and topic names, so "plurals in twi" finds the Twi topic on plurals
+const SW={},TW=[];for(const s in SUBJ){SW[s]=new Set(words(SUBJ[s]+(s==='twi'?' akan':'')));
+  for(const t in OUTLINE[s]){const n=new Set(words(t)),k=new Set([...n,...words(OUTLINE[s][t])]);TW.push({s,t,n,k,r:new Set(words((NOTES[s]?.[t]||[]).join(' ')))})}}
+FACTS.forEach(f=>{f.n=new Set([...SW[f.s],...words(f.x[0])])});
+const VOCAB=Object.keys(DF).filter(w=>w.length>4&&/^[a-z]+$/.test(w)),FIXED={};
+// spelling: the commonest known word that is one or two letters away
+function near(a,b,max){if(Math.abs(a.length-b.length)>max)return 9;let p=Array.from({length:b.length+1},(_,i)=>i),pp;for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],pp[j-2]+1)}pp=p;p=c}return p[b.length]}
+function spell(w){
+  if(DF[w]||w.length<5||!/^[a-z]+$/.test(w)||TW.some(x=>x.k.has(w)))return w;
+  if(w in FIXED)return FIXED[w];let best=w,bs=9;const max=w.length>7?2:1;
+  for(const v of VOCAB){if(v[0]!==w[0])continue;const d=near(w,v,max);if(d<=max){const sc=d-Math.min(.5,DF[v]/200);if(sc<bs){bs=sc;best=v}}}
+  return FIXED[w]=best}
 function lookup(text,s){
-  const ws=[...new Set(words(text))];if(!ws.length)return[];
-  // Twi and French facts come second unless the student is in that subject, names it, or uses its letters
+  const raw=[...new Set(words(text))].map(spell),ws=[...new Set(raw)];if(!ws.length)return[];
+  // Language facts come second unless the student is in that subject, names it, or uses its letters
   const LANG={twi:/twi|akan|asante|[ɛɔ]/i,fante:/fant[ei]|mfantse|[ɛɔ]/i,french:/french|[éèàçêù]/i,arabic:/arab|[\u0600-\u06ff]/i},other=k=>LANG[k]&&s!==k&&!LANG[k].test(text);
-  const qs=[...ws].sort().join(' ');
-  const max=ws.reduce((a,w)=>a+idf(w),0);
-  return FACTS.map(f=>{let v=0;for(const w of ws)v+=idf(w)*(f.a.has(w)?1.15:f.k.has(w)?1:f.w.has(w)?.55:0);return{f,v:v/max+(f.s===s?.04:0)+(f.q===qs?.3:other(f.s)?-.2:0)}}).filter(r=>r.v>=.5).sort((a,b)=>b.v-a.v).slice(0,3);
+  // a subject named in the question, as in "a verb in English"
+  const said=Object.keys(SW).filter(k=>[...SW[k]].every(w=>ws.includes(w))&&ws.length>SW[k].size),bare=said.length?ws.filter(w=>!said.some(k=>SW[k].has(w))):ws;
+  const qs=[...bare].sort().join(' '),long=ws.length>3;
+  // in a long question, words the app has never seen count for less
+  const wt=w=>DF[w]?idf(w):long?2.5:idf(w),max=ws.reduce((a,w)=>a+wt(w),0);
+  return FACTS.map(f=>{let v=0,hit=0;for(const w of ws){const x=f.a.has(w)?1.15:f.k.has(w)?1:f.n.has(w)?.8:f.w.has(w)?.55:0;v+=wt(w)*x;if(x>.8)hit++}
+    const size=f.q?f.q.split(' ').length:1;
+    return{f,hit,b:v/max,v:v/max+(f.s===s?.04:0)+(f.q===qs?.3:other(f.s)?-.2:0)+(said.includes(f.s)?.15:0)+.12*Math.min(1,hit/size)}}).filter(r=>r.hit&&r.b>=(long?.44:.48)&&r.v>=.46).sort((a,b)=>b.v-a.v).slice(0,3);
 }
+// the topic whose name and rules fit the question best
+function topicOf(text,s){
+  const ws=[...new Set(words(text))].map(spell);if(!ws.length)return null;
+  const said=Object.keys(SW).filter(k=>[...SW[k]].every(w=>ws.includes(w))),wt=w=>DF[w]||ws.length<4?idf(w):3,max=ws.reduce((a,w)=>a+wt(w),0);
+  const r=TW.map(x=>{let v=0,n=0;for(const w of ws){const h=x.n.has(w)?1.1:x.k.has(w)?1:SW[x.s].has(w)?.8:x.r.has(w)?.6:0;v+=wt(w)*h;if(x.n.has(w))n++}
+    return{s:x.s,t:x.t,n,full:n>1&&n===x.n.size&&n===ws.length,v:v/max+(x.s===s?.05:0)+(said.includes(x.s)?.2:0)+(n&&n===x.n.size&&(n>1||n===ws.length)?.2:0)}}).sort((a,b)=>b.v-a.v)[0];
+  return r&&r.v>=.55?r:null}
+// sums the assistant can work out: 15% of 200, 3/4 + 1/2, 2x + 3 = 11
+function sum(t){
+  const n=x=>String(+x.toFixed(6)).replace('-','−');let m;
+  if((m=t.match(/\b(mean|average|median|mode|range)\b(?=[^\d]*[\d.\s,;-]+(?:and\s*-?[\d.]+)?[?.]*\s*$)/i))&&(t.match(/-?\d+(\.\d+)?/g)||[]).length>2){
+    const a=t.match(/-?\d+(\.\d+)?/g).map(Number),o=[...a].sort((x,y)=>x-y),k=m[1].toLowerCase(),T=a.reduce((x,y)=>x+y,0),L=o.length;
+    if(k==='mean'||k==='average')return[`Add them: ${a.map(n).join(' + ')} = ${n(T)}`,`Divide by how many there are: ${n(T)} ÷ ${L} = ${n(+(T/L).toFixed(3))}`];
+    if(k==='range')return[`Largest − smallest: ${n(o[L-1])} − ${n(o[0])} = ${n(o[L-1]-o[0])}`];
+    if(k==='median')return[`Put them in order: ${o.map(n).join(', ')}`,L%2?`The middle one is ${n(o[(L-1)/2])}`:`The two middle ones are ${n(o[L/2-1])} and ${n(o[L/2])}. Median = (${n(o[L/2-1])} + ${n(o[L/2])}) ÷ 2 = ${n((o[L/2-1]+o[L/2])/2)}`];
+    const c={};o.forEach(x=>c[x]=(c[x]||0)+1);const b=Math.max(...Object.values(c)),z=[...new Set(o)].filter(x=>c[x]===b);return b===1?['No number appears more than once, so there is no mode.']:[`${z.map(n).join(' and ')} appear${z.length>1?'':'s'} ${b} times, more than the others. Mode = ${z.map(n).join(' and ')}`]}
+  t=t.toLowerCase().replace(/[−–]/g,'-').replace(/(\d),(?=\d{3}\b)/g,'$1').replace(/[?.]+\s*$/,'').replace(/^(please |kindly )?(what is|what's|calculate|find|work out|evaluate|simplify|solve|how much is|the value of|for x|:|\s)+/,'').replace(/ percent| per cent/g,'%').trim();
+  if(m=t.match(/^(-?[\d.]+)\s*% of (?:gh₵|gh¢|ghc|₵|\$)?\s*(-?[\d.]+)$/)){const a=+m[1],b=+m[2];return isFinite(a*b)?[`${n(a)}% of ${n(b)} = ${n(a)}/100 × ${n(b)}`,n(a*b/100)]:null}
+  if(m=t.match(/^(-?[\d.]*)\s*([a-z])\s*([+-]\s*[\d.]+)?\s*=\s*(-?[\d.]+)$/)){const f=x=>+String(x).replace(/\s/g,''),a=m[1]===''?1:m[1]==='-'?-1:f(m[1]),b=m[3]?f(m[3]):0,c=f(m[4]),x=m[2];if(!a||![a,b,c].every(isFinite))return null;
+    const ax=(a===1?'':a===-1?'−':n(a))+x;return[...(b?[`${b>0?`Subtract ${n(b)} from`:`Add ${n(-b)} to`} both sides: ${ax} = ${n(c-b)}`]:[]),...(a!==1?[`Divide both sides by ${n(a)}`]:[]),`${x} = ${n((c-b)/a)}`]}
+  const e=t.replace(/(\d|\))\s*x\s*(?=\d|\()/g,'$1*').replace(/×/g,'*').replace(/÷/g,'/').replace(/²/g,'^2').replace(/³/g,'^3').replace(/√/g,'v').replace(/\bplus\b/g,'+').replace(/\bminus\b/g,'-').replace(/\btimes\b|\bmultiplied by\b/g,'*').replace(/\bdivided by\b/g,'/').replace(/\s/g,'');
+  if(!/^[\d.+\-*/^()v]+$/.test(e)||!/\d[+\-*/^]|v[\d(]/.test(e)||e.length>60)return null;
+  let i=0,bad=false;const P1=()=>{let v=P2();while(e[i]==='+'||e[i]==='-')v=e[i++]==='+'?v+P2():v-P2();return v},
+    P2=()=>{let v=P3();for(;;){if(e[i]==='*'){i++;v*=P3()}else if(e[i]==='/'){i++;v/=P3()}else if(e[i]==='('){v*=P3()}else return v}},
+    P3=()=>{if(e[i]==='-'){i++;return-P3()}const b=P4();if(e[i]==='^'){i++;return b**P3()}return b},
+    P4=()=>{if(e[i]==='v'){i++;return Math.sqrt(P4())}if(e[i]==='('){i++;const v=P1();if(e[i++]!==')')bad=true;return v}const k=e.slice(i).match(/^\d+(\.\d+)?/);if(!k){bad=true;i=99;return 0}i+=k[0].length;return+k[0]};
+  const v=P1();if(bad||i<e.length||!isFinite(v))return null;
+  const show=e.replace(/\*/g,' × ').replace(/\//g,' ÷ ').replace(/\+/g,' + ').replace(/(?<=[\d)])-/g,' − ').replace(/\^(\d)/g,'^($1)').replace(/v/g,'√');
+  const out=[show+' = '+n(v)];
+  if(/\//.test(e)&&v%1&&/^[\d+\-*/()]+$/.test(e))for(let d=2;d<=1000;d++){const u=v*d;if(Math.abs(u-Math.round(u))<1e-9){out.push(`As a fraction: ${n(Math.round(u))}/${d}`);break}}
+  if(/[+-]/.test(e.slice(1))&&/[*/]/.test(e))out.unshift('Multiply and divide before you add and subtract. Do brackets first.');
+  return out}
 // a sentence with a blank is shown again with the answer in place
 const filled=(t,ans)=>/_{3,}/.test(t)&&(t.match(/_{3,}/g).length===1)?`<p>${esc(t).replace(/_{3,}/,`<b>${esc(ans)}</b>`)}</p>`:'';
 const fact=f=>`${filled(f.x[1],f.x[2])||`<p>${esc(f.x[1])}</p><p><b>${esc(f.x[2])}</b></p>`}<p>${esc(f.x[6])}</p><p class="soft">${SUBJ[f.s]}, ${esc(f.x[0])}</p>`;
@@ -6433,10 +6532,26 @@ async function viaClaude(me,text){
   catch(e){m.h='<p>Claude could not answer just now. The answers in the app still work.</p>';if(e?.code==='not_granted')claudeAsk=null}
   H.busy=false;drawHelp();
 }
+const also=r=>r.length?`<p class="soft">Also useful:</p><ul>${r.map(({f})=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}</b></li>`).join('')}</ul>`:'';
+const rules=o=>`<p><b>${esc(o.t)}</b> <span class="soft">${SUBJ[o.s]}</span></p>${HELP.teach({s:o.s,t:o.t,q:'',e:[''],o:[],c:0})}`;
+function answerOne(t,s,many){
+  if(/\b(pass|prepare|study|revise|learn)\b.*\b(exam|exams|wassce|test|paper)\b/i.test(t)&&!/typ|proverb/i.test(t))return'<p><b>How to prepare</b></p><ol><li>Do one sheet of 20 questions every day.</li><li>Open your weakest topic, read the rules, then practise it.</li><li>Use “Fix my mistakes” until nothing is left there.</li><li>Write theory answers on paper, then mark them with the points.</li><li>Do a full mock exam each week, with the clock on.</li><li>Read the examiners’ comments in Past papers. They show why students lose marks.</li><li>Sleep well before the exam.</li></ol>';
+  const w=sum(t);if(w)return`<ol>${w.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`;
+  // the difference between A and B: answer both
+  const d=t.match(/(?:dif\w+ between|distinguish between|differentiate between|compare)\s+(.+?)\s+(?:and|with|from|to)\s+(.+?)[?.]*$/i)||t.match(/^(.+?)\s+(?:vs\.?|versus)\s+(.+?)[?.]*$/i);
+  if(d){const both=lookup(d[1]+' '+d[2],s)[0],a0=lookup(d[1],both?.f.s||s)[0],r=[a0,lookup(d[2],a0?.f.s||s)[0]];
+    if(both&&/differ|unlike|but|while/i.test(both.f.x.join(' '))&&both.v>1)return fact(both.f)+also(r.filter((x,i)=>x&&x.f!==both.f&&(i===0||x.f!==r[0]?.f)));
+    if(r[0]&&r[1]&&r[0].f!==r[1].f)return r.map(x=>fact(x.f)).join('<hr>')}
+  const r=lookup(t,s),o=topicOf(t,s),how=/^(please )?(how (do|to|can|should)|teach|explain|rules?|tell me about|notes? on|help me with|i (do not|don't|dont) understand)\b/i.test(t.trim());
+  if(o&&(!r.length||((o.full&&r[0].v<1.35||how&&o.n&&o.v>=r[0].v-.05)&&NOTES[o.s]?.[o.t])))return rules(o);
+  return r.length?fact(r[0].f)+(many?'':also(r.slice(1))):''}
 function askText(t){
-  t=t.trim().slice(0,300);if(!t)return;
-  const r=lookup(t,H.q?.s||S.subj);
-  if(r.length)reply(t,`${fact(r[0].f)}${r.length>1?`<p class="soft">Also useful:</p><ul>${r.slice(1).map(({f})=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}</b></li>`).join('')}</ul>`:''}`);
+  t=t.trim().slice(0,600);if(!t)return;const s=H.q?.s||S.subj;
+  // more than one question in a message: answer each one
+  const parts=t.split(/\?\s+|\n+|;\s+/).map(x=>x.trim()).filter(x=>words(x).length||/\d/.test(x)).slice(0,4);
+  const got=(parts.length>1?parts:[t]).map(x=>[x,answerOne(x,s,parts.length>1)]),ok=got.filter(x=>x[1]);
+  const fixed=[...new Set(words(t))].filter(w=>spell(w)!==w).map(w=>spell(w)),note=fixed.length?`<p class="soft">I read that as: ${fixed.map(w=>esc(ORIG[w]||w)).join(', ')}.</p>`:'';
+  if(ok.length)reply(t,note+(parts.length>1?got.map(([x,h],i)=>`<p class="soft">${i+1}. ${esc(x.replace(/\?*$/,'?'))}</p>${h||'<p>I do not have this one in the app.</p>'}`).join('<hr>'):ok[0][1]));
   else if(claudeAsk)viaClaude(t,prompt(null,t));
   else reply(t,`<p>I do not have an answer to that in the app. Try fewer words, such as the name of the topic.</p>${ONLINE(prompt(null,t))}`);
 }
@@ -6456,6 +6571,126 @@ H.el.addEventListener('click',e=>{
   if(k==='speak'){const t=[...H.el.querySelectorAll('.say:not(.me)')].at(-1)?.innerText||'';speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/_{3,}/g,' blank '));u.lang='en-GB';u.rate=.95;speechSynthesis.speak(u)}
 });
 
+/* ---------- typing speed test ----------
+   Speed = strokes / 5 / minutes. Errors are counted word by word against the passage. Passages were written for this app. */
+const TYPES=[
+['Market day',`The market opens before the sun is up. Women who have come from the villages set down their baskets and arrange yams, tomatoes and pepper in small heaps. By six o'clock the lorries arrive, and the noise of buyers and sellers fills the whole place.
+
+A good trader knows her customers by name. She greets them, asks about their children, and adds a little extra to what they buy. In this way she builds trust, and people come back to her week after week. She also keeps a small book in which she writes what she has sold and what she still owes.
+
+At noon the heat becomes strong, so many people rest under the big tree near the gate. Some eat, some sleep, and others count their money. Later in the day prices begin to fall, because nobody wants to carry fresh food back home.
+
+When evening comes the traders sweep the ground, tie up their goods and wait for transport. They are tired but most of them are happy. The money they have made will pay school fees, buy medicine and put food on the table. Without the market, life in the town would be very hard, and the farmers would have nowhere to sell what they grow.`],
+['The new library',`Our school opened a new library at the beginning of the term. It has two large rooms, forty chairs and more than three thousand books. The head of the school said that a school without a library is like a farm without water.
+
+Students may borrow two books at a time and keep them for one week. Anyone who returns a book late must help the librarian to arrange the shelves. This rule has worked well, and very few books have been lost so far.
+
+There are also six computers in the smaller room. They are used for research and not for games. A teacher is always present to show students how to search for facts and how to check that what they read is true. Many of us now finish our projects on time.
+
+The library is quiet, cool and clean, so it is the best place to prepare for an examination. I go there every day after classes and read for one hour. My marks in English and History have improved, and I have learned many new words. I hope that other schools in the district will soon have a library like ours, because reading opens the mind and gives every student a fair chance to do well in life.`],
+['A letter to parents',`Dear Parent,
+
+I write to invite you to the annual general meeting of the Parent Association, which will be held in the assembly hall on Saturday at nine o'clock in the morning. The meeting will last for about two hours, and light refreshment will be served at the end.
+
+We shall discuss three important matters. The first is the repair of the roof of the science block, which was damaged by the storm last month. The second is the cost of extra classes for the final year students. The third is the election of new officers, since the present ones have served for two years.
+
+Your views are very important to us. If you are not able to attend, please send a note to the school office before Friday so that your opinion can be read at the meeting. A copy of the accounts for last year is enclosed. Kindly read it and bring it with you.
+
+I would like to thank you for the support that you gave during the sports week. The students enjoyed the new kits, and the school won four cups. With your help we can do even better this year. We look forward to seeing you on Saturday.
+
+Yours faithfully,
+
+The Head`],
+['Keeping our beaches clean',`Ghana has many beautiful beaches, but some of them are covered with plastic waste. Bottles, bags and old nets lie on the sand and float on the water. This is bad for visitors, for fishermen and for the animals that live in the sea.
+
+Much of the waste does not start at the beach. It is thrown into gutters in the towns, and the rain carries it into rivers and then to the sea. Fish and turtles eat small pieces of plastic and die. When fishermen pull in their nets, they often find more plastic than fish.
+
+There are simple things that each of us can do. We can carry a basket or a cloth bag to the market. We can drink from a bottle that can be filled again. We can put our waste in a bin and teach young children to do the same. Schools can form clubs that clean the beach once every month.
+
+The government and the companies that make plastic must also play their part. They should provide more bins, pay people who collect waste and support those who turn it into useful things such as blocks and chairs. If we all work together, our beaches will be clean again, and the sea will feed us for many years to come.`],
+['The office worker',`A good office worker comes to work early and plans the day before it begins. She checks the diary, opens the letters and puts the most urgent ones on top. She knows that a small delay in the morning can become a big problem by the end of the day.
+
+She is polite on the telephone. She gives the name of the company, listens with care and writes down each message with the date and the time. If she cannot answer a question, she finds the person who can. She does not discuss private matters with visitors, because an office must keep its secrets.
+
+Filing is another part of the work. Papers that are kept in the wrong place are as good as lost. Each file should have a clear name, and old files should be moved to a safe store. Today many records are kept on computers, so it is wise to make a second copy.
+
+At the close of the day she covers the machines, locks the drawers and turns off the lights. Then she looks at the list for the next day. Good habits like these are easy to learn, and they help a young worker to grow. Employers remember people who are honest, careful and always ready to help.`],
+['Water for the village',`For many years the people of our village walked two miles to fetch water from a stream. Girls had to do this before going to school, and they were often late. In the dry season the stream became very small, and the water was not safe to drink.
+
+Last year the village decided to act. A committee of seven people was chosen, and every family gave a small amount of money. The district office sent an engineer, who tested the ground and showed us where to dig. After three weeks of hard work clean water came out, and everyone danced and sang.
+
+The pump now stands near the school. A woman called Adwoa looks after it. She opens it at five in the morning and closes it at six in the evening. Each house pays a little every month, and the money is saved for repairs. When a part broke in June, it was replaced within two days.
+
+Life has changed in many ways. Fewer children fall sick, and the girls come to school on time. Some women have started small gardens and now sell vegetables. The village learned an important lesson from this work. When people plan together, share the cost and choose honest leaders, they can solve problems that once looked too big for them.`],
+['Drill: home keys','asdf jkl; asdf jkl; fdsa ;lkj fdsa ;lkj a sad lad; a lass asks dad; all fall; a flask; ask a lad; dad falls; a sad fall; all lads ask; a salad; alfalfa; ask all lads; a lass falls; dad asks a lad; flasks fall; all ask dad; a lad adds a salad; as a lass asks; all dads fall; a sad lass; fad; add; ads; lads; falls; asks; salads; flask; '.repeat(3).trim()],
+['Drill: every letter','the quick brown fox jumps over the lazy dog. pack my box with five dozen jugs of water. six big men quickly fixed the jeep and drove away in a haze. just work for improved basic technique to maximize your typing skill. Kwame gave Zainab a very quick lift by jeep to fix the box. '.repeat(3).trim()],
+['Drill: numbers and signs','12 34 56 78 90 GH 25 (5) 100% 3/4 12:30 Kofi & Sons; 48 bags @ 75; 1,250 - 375 = 875; Order No. 6092; Tel. 0302 456 789; 15 June 2026; 8 x 7 = 56; 20% of 450 = 90; Room 14(b); pages 23-57; A4 (210 x 297); '.repeat(4).trim()]];
+const typeToks=t=>t.replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/\s*\n\s*/g,' \u00b6 ').trim().split(/\s+/).filter(Boolean);
+const typeSpeed=w=>w.replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim().length;
+// Lines up what was typed with the passage. Words after the last typed word are not counted.
+function typeMark(src,typed,cut){
+  const a=typeToks(src),b=typeToks(typed),n=a.length,m=b.length,D=Array.from({length:m+1},(_,i)=>new Uint16Array(n+1).fill(0));
+  const last=i=>cut&&i===m;
+  const same=(i,j)=>a[j-1]===b[i-1]||(last(i)&&a[j-1].startsWith(b[i-1]));
+  for(let j=0;j<=n;j++)D[0][j]=j;
+  for(let i=1;i<=m;i++){D[i][0]=i;for(let j=1;j<=n;j++)D[i][j]=Math.min(D[i-1][j-1]+(same(i,j)?0:1),D[i-1][j]+1,D[i][j-1]+1)}
+  let j=0;for(let k=1;k<=n;k++)if(D[m][k]<=D[m][j])j=k;
+  // among equal ends prefer the one nearest to the number of words typed
+  for(let k=0;k<=n;k++)if(D[m][k]===D[m][j]&&Math.abs(k-m)<Math.abs(j-m))j=k;
+  const err=D[m][j],out=[],miss={};let i=m;
+  while(i||j){
+    if(i&&j&&D[i][j]===D[i-1][j-1]+(same(i,j)?0:1)){const ok=same(i,j);out.push([ok?0:1,b[i-1],a[j-1]]);
+      if(!ok&&a[j-1].length===b[i-1].length)[...a[j-1]].forEach((c,x)=>{if(c!==b[i-1][x]&&/\S/.test(c))miss[c]=(miss[c]||0)+1});i--;j--}
+    else if(i&&D[i][j]===D[i-1][j]+1){out.push([2,b[i-1]]);i--}
+    else{out.push([3,'',a[j-1]]);j--}
+  }
+  return{err,words:m,out:out.reverse(),miss:Object.entries(miss).sort((x,y)=>y[1]-x[1]).slice(0,5).map(x=>x[0])};
+}
+let TY={n:0,m:5,t0:0,end:0,res:null};
+const TYSUB=['typing','clerical','ict'];
+const tyBest=()=>Math.max(0,...(S.ty||[]).filter(x=>x.a>=90).map(x=>x.w));
+function typeView(){
+  const head=(h,p,b='<button class="sec" data-go="subject">Back</button>')=>`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>${h}</h1>${b}</div><p class="soft">${p}</p></div></header>`;
+  const r=TY.res,hist=(S.ty||[]).slice(0,6);
+  if(r){
+    const w=x=>x==='\u00b6'?'new line':esc(x);
+    return head('Your result',`${esc(TYPES[TY.n][0])}, ${r.time}`)+`<div class="wrap narrow col has-nav">
+    <div class="tyr"><p><b class="big">${r.w}</b><span>words per minute</span></p><p><b>${r.err}</b><span>${r.err===1?'error':'errors'}</span></p><p><b>${r.a}%</b><span>words correct</span></p></div>
+    <p>${r.words<5||r.short?'This test was too short to tell your speed. Type for at least 30 seconds.':r.a<90?'Slow down a little. Get 90% of the words correct first, then build speed.':r.w>=40?'You have reached 40 words per minute, the speed of the WASSCE test. Now aim for no errors.':`The WASSCE speed test is set at 40 words per minute. You need ${40-r.w} more.`}</p>
+    ${r.miss.length?`<p>Keys to practise: ${r.miss.map(c=>`<b class="kbd">${esc(c)}</b>`).join(' ')}</p>`:''}
+    <div class="row"><button class="pri" data-ty="again">Try again</button></div>
+    ${r.err?`<h2 class="gap">Your typing, marked</h2><p class="soft">Crossed out: what you typed. Underlined: what it should be.</p><p class="tym">${r.out.map(([k,b,a])=>k===0?(b==='\u00b6'?'<br><br>':esc(b)):k===1?`<del>${w(b)}</del> <ins>${w(a)}</ins>`:k===2?`<del>${w(b)}</del>`:`<ins>${w(a)}</ins>`).join(' ')}</p>`:r.words>4?'<p><b>No errors. Well done.</b></p>':''}
+    </div>${nav('')}`}
+  return head('Typing speed test','The clock starts with your first key.')+`<div class="wrap narrow col has-nav tyw">
+    <div class="tyset"><label class="pickt">Passage<select id="typ">${TYPES.map((x,i)=>`<option value="${i}" ${i===TY.n?'selected':''}>${esc(x[0])}</option>`).join('')}</select></label>
+    <div class="tabs3" role="group" aria-label="Time">${[1,3,5].map(m=>`<button data-tym="${m}" aria-pressed="${m===TY.m}">${m} min</button>`).join('')}</div></div>
+    <div class="tybar"><b id="tyc" role="timer">${TY.m}:00</b><button class="sec" data-ty="stop" disabled>Finish</button></div>
+    <div class="typass" id="typass" tabindex="0" aria-label="Passage to type">${TYPES[TY.n][1].split('\n').filter(Boolean).map(p=>`<p>${typeToks(p).map(x=>`<i>${esc(x)}</i>`).join(' ')}</p>`).join('<i class="nl"></i>')}</div>
+    <textarea id="tyin" rows="6" aria-label="Type the passage here" placeholder="Type the passage here" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+    <div class="tyinfo"><p class="soft">Press Enter once for a new paragraph. In the WASSCE you may not correct mistakes, so try not to use the delete key. On a phone, do not tap the suggested words. A real keyboard gives the best practice.</p>
+    ${hist.length?`<h2 class="gap">Your last tests</h2><div class="kv">${hist.map(x=>`<p><b>${x.w} words per minute</b><br><span class="soft">${esc(x.d)}, ${x.n?esc(x.n)+', ':''}${x.m} min, ${x.a}% correct</span></p>`).join('')}</div>`:''}</div>
+  </div>${nav('')}`;
+}
+const typeClock=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+function typeStop(early){
+  const box=document.getElementById('tyin');if(!box||!TY.t0)return;clearInterval(tick);
+  const now=Math.min(Date.now(),TY.end),min=Math.max((now-TY.t0)/60000,.05),v=box.value,r=typeMark(TYPES[TY.n][1],v,!early);
+  r.w=Math.round(typeSpeed(v)/5/min);r.a=r.words?Math.max(0,Math.floor((1-r.err/r.words)*100)):0;const s=Math.round(min*60);r.short=s<30;r.time=s%60?`${s>59?Math.floor(s/60)+' min ':''}${s%60} sec`:`${s/60} min`;
+  if(r.words>4&&s>=30){S.ty=[{d:day(),w:r.w,a:r.a,m:+(min.toFixed(1)),n:TYPES[TY.n][0]},...(S.ty||[])].slice(0,30);save()}
+  TY.res=r;TY.t0=0;document.body.classList.remove('typing');render();scrollTo(0,0);
+}
+function typeOn(e){
+  const box=e.target;
+  if(!TY.t0){if(!box.value)return;TY.t0=Date.now();TY.end=TY.t0+TY.m*60000;document.body.classList.add('typing');app.querySelector('[data-ty=stop]').disabled=false;
+    const c=document.getElementById('tyc');clearInterval(tick);tick=setInterval(()=>{const s=Math.max(0,Math.ceil((TY.end-Date.now())/1000));c.textContent=typeClock(s);if(!s)typeStop(false)},200);scrollTo(0,0)}
+  const ws=app.querySelectorAll('#typass i'),v=box.value,k=typeToks(v).length-(/\s$/.test(v)||!v?0:1),cur=ws[Math.min(k,ws.length-1)];
+  app.querySelector('#typass .now')?.classList.remove('now');
+  if(cur){cur.classList.add('now');const p=document.getElementById('typass');p.scrollTop=cur.offsetTop-p.offsetTop-p.clientHeight*.35}
+  const all=typeToks(TYPES[TY.n][1]);if(k>=all.length-1&&typeToks(v).at(-1)===all.at(-1))typeStop(true);
+}
+app.addEventListener('input',e=>{if(e.target.id==='tyin')typeOn(e)});
+for(const n of['paste','drop'])app.addEventListener(n,e=>{if(e.target.id==='tyin')e.preventDefault()});
+app.addEventListener('change',e=>{if(e.target.id==='typ'){TY.n=+e.target.value;TY.t0=0;render()}});
 /* ---------- taps ---------- */
 const ACT={
   next(){const x=S.sess;if(x.i+1<x.qs.length){x.i++;save();render();scrollTo(0,0)}else finish()},
@@ -6478,6 +6713,8 @@ app.addEventListener('click',e=>{
     document.getElementById('chkn').textContent=chkCount(chkS);document.getElementById('chksend').innerHTML=chkSend(chkS)}
   else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
+  else if(d.ty){if(d.ty==='stop')typeStop(true);else{TY.res=null;TY.t0=0;go('type')}}
+  else if(d.tym){TY.m=+d.tym;TY.t0=0;render()}
   else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
   else if(d.theory!==undefined){TQ=d.theory===''?-1:+d.theory;TO={};go('theory')}
   else if(d.show!==undefined){const y=scrollY;TO[d.show]=1;render();scrollTo(0,y);app.querySelector(`[data-tick="${d.show}.0"]`)?.focus({preventScroll:true})}

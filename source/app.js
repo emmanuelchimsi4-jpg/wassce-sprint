@@ -174,6 +174,7 @@ const example=(s,t)=>{const q=build(s,t,GENS[s][t]());return`<div class="work"><
 const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
 const V={
 paper:paperView,
+type:typeView,
 check:checkView,
 home(){
   const d=S.days[day()]||[0,0],k=streak(),x=S.sess;
@@ -204,6 +205,7 @@ subject(){
       <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-theory=""><b>Theory practice</b><span>${THEORY[s].length} written questions with model answers</span></button>
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
+      ${TYSUB.includes(s)?`<button data-ty="open"><b>Typing speed test</b><span>${tyBest()?`Your best is ${tyBest()} words per minute`:'1, 3 or 5 minutes'}</span></button>`:''}
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
     </div>
     ${weak.length?`<h2 class="gap">Work on these</h2><div>${weak.map(t=>topicRow(t)).join('')}</div>`:''}
@@ -299,7 +301,7 @@ progress(){
   </div>${nav('progress')}`}
 };
 function render(){
-  clearInterval(tick);app.innerHTML=V[view]();document.body.classList.toggle('full',view==='paper');if(view==='paper')paperPlace();
+  clearInterval(tick);if(view!=='type')TY.t0=0;document.body.classList.remove('typing');app.innerHTML=V[view]();document.body.classList.toggle('full',view==='paper');if(view==='paper')paperPlace();
   const x=S.sess,c=document.getElementById('clock');
   if(view==='quiz'&&x?.end){const f=()=>{const s=Math.max(0,Math.ceil((x.end-Date.now())/1000));if(c)c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};tick=setInterval(f,500);f()}
 }
@@ -310,18 +312,70 @@ function render(){
 const H={el:document.getElementById('helper'),q:null,done:false,log:[],busy:false};
 let claudeAsk=null;try{self.claude?.use?.('sample').then(x=>{claudeAsk=x;if(H.el.open)drawHelp()}).catch(()=>{})}catch{}
 const FACTS=Object.entries(BANK).flatMap(([s,b])=>b.map(x=>({s,x})));
-const STOP=new Set('the a an of is are was were be to in on at for and or by with from as it its this that these those which what who whom whose when where why how does do did can could will would should has have had not no most more than then i me my you your we they he she his her tell explain mean means meaning define give name find please about called following'.split(' '));
-const words=t=>(t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(w=>w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w);
+const STOP=new Set('the a an of is are was were be to in on at for and or by with from as it its this that these those which what who whom whose when where why how does do did can could will would should has have had not no most more than then i me my you your we they he she his her tell explain mean means meaning define give name find please about called following know want need help list state mention describe say show kindly us also there been being beings human humans very difference diffrence diference between different compare versus vs example word name thing many much used use important importance keep give giving happen happens cause causes calculate calculating formula'.split(' '));
+const IRR={leaves:'leaf',leave:'leaf',lives:'life',knives:'knife',wives:'wife',feet:'foot',teeth:'tooth',men:'man',women:'woman',children:'child',mice:'mouse',colour:'color',colours:'color',won:'win',led:'lead',wrote:'write',written:'write',went:'go',made:'make',making:'make',began:'begin',founder:'found',founded:'found'},ORIG={};
+// calculate, calculated and calculating are treated as one word
+const stem=w=>{let k=IRR[w];if(!k){k=w.length>4?w.replace(/(ies|es|s)$/,m=>m==='ies'?'y':''):w;const m=k.match(/^(.*[aeiouy].*?)(ing|ed)$/);if(m&&m[1].length>3)k=m[1].replace(/([bdgmnprt])\1$/,'$1');if(k.length>4)k=k.replace(/e$/,'')}if(!ORIG[k]||w.length<ORIG[k].length)ORIG[k]=w;return k};
+const words=t=>(t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,'').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/[’']s\b/g,'').match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)&&(w.length>1||/\d/.test(w))).map(stem);
 const DF={};FACTS.forEach(f=>{f.k=new Set(words(f.x[1]+' '+f.x[2]));f.a=new Set(words(f.x[2]));f.w=new Set(words(f.x[6]));f.q=[...new Set(words(f.x[1]))].sort().join(' ');for(const w of new Set([...f.k,...f.w]))DF[w]=(DF[w]||0)+1});
 const idf=w=>Math.log(1+FACTS.length/(DF[w]||.5));
+// words of the subject and topic names, so "plurals in twi" finds the Twi topic on plurals
+const SW={},TW=[];for(const s in SUBJ){SW[s]=new Set(words(SUBJ[s]+(s==='twi'?' akan':'')));
+  for(const t in OUTLINE[s]){const n=new Set(words(t)),k=new Set([...n,...words(OUTLINE[s][t])]);TW.push({s,t,n,k,r:new Set(words((NOTES[s]?.[t]||[]).join(' ')))})}}
+FACTS.forEach(f=>{f.n=new Set([...SW[f.s],...words(f.x[0])])});
+const VOCAB=Object.keys(DF).filter(w=>w.length>4&&/^[a-z]+$/.test(w)),FIXED={};
+// spelling: the commonest known word that is one or two letters away
+function near(a,b,max){if(Math.abs(a.length-b.length)>max)return 9;let p=Array.from({length:b.length+1},(_,i)=>i),pp;for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],pp[j-2]+1)}pp=p;p=c}return p[b.length]}
+function spell(w){
+  if(DF[w]||w.length<5||!/^[a-z]+$/.test(w)||TW.some(x=>x.k.has(w)))return w;
+  if(w in FIXED)return FIXED[w];let best=w,bs=9;const max=w.length>7?2:1;
+  for(const v of VOCAB){if(v[0]!==w[0])continue;const d=near(w,v,max);if(d<=max){const sc=d-Math.min(.5,DF[v]/200);if(sc<bs){bs=sc;best=v}}}
+  return FIXED[w]=best}
 function lookup(text,s){
-  const ws=[...new Set(words(text))];if(!ws.length)return[];
-  // Twi and French facts come second unless the student is in that subject, names it, or uses its letters
+  const raw=[...new Set(words(text))].map(spell),ws=[...new Set(raw)];if(!ws.length)return[];
+  // Language facts come second unless the student is in that subject, names it, or uses its letters
   const LANG={twi:/twi|akan|asante|[ɛɔ]/i,fante:/fant[ei]|mfantse|[ɛɔ]/i,french:/french|[éèàçêù]/i,arabic:/arab|[\u0600-\u06ff]/i},other=k=>LANG[k]&&s!==k&&!LANG[k].test(text);
-  const qs=[...ws].sort().join(' ');
-  const max=ws.reduce((a,w)=>a+idf(w),0);
-  return FACTS.map(f=>{let v=0;for(const w of ws)v+=idf(w)*(f.a.has(w)?1.15:f.k.has(w)?1:f.w.has(w)?.55:0);return{f,v:v/max+(f.s===s?.04:0)+(f.q===qs?.3:other(f.s)?-.2:0)}}).filter(r=>r.v>=.5).sort((a,b)=>b.v-a.v).slice(0,3);
+  // a subject named in the question, as in "a verb in English"
+  const said=Object.keys(SW).filter(k=>[...SW[k]].every(w=>ws.includes(w))&&ws.length>SW[k].size),bare=said.length?ws.filter(w=>!said.some(k=>SW[k].has(w))):ws;
+  const qs=[...bare].sort().join(' '),long=ws.length>3;
+  // in a long question, words the app has never seen count for less
+  const wt=w=>DF[w]?idf(w):long?2.5:idf(w),max=ws.reduce((a,w)=>a+wt(w),0);
+  return FACTS.map(f=>{let v=0,hit=0;for(const w of ws){const x=f.a.has(w)?1.15:f.k.has(w)?1:f.n.has(w)?.8:f.w.has(w)?.55:0;v+=wt(w)*x;if(x>.8)hit++}
+    const size=f.q?f.q.split(' ').length:1;
+    return{f,hit,b:v/max,v:v/max+(f.s===s?.04:0)+(f.q===qs?.3:other(f.s)?-.2:0)+(said.includes(f.s)?.15:0)+.12*Math.min(1,hit/size)}}).filter(r=>r.hit&&r.b>=(long?.44:.48)&&r.v>=.46).sort((a,b)=>b.v-a.v).slice(0,3);
 }
+// the topic whose name and rules fit the question best
+function topicOf(text,s){
+  const ws=[...new Set(words(text))].map(spell);if(!ws.length)return null;
+  const said=Object.keys(SW).filter(k=>[...SW[k]].every(w=>ws.includes(w))),wt=w=>DF[w]||ws.length<4?idf(w):3,max=ws.reduce((a,w)=>a+wt(w),0);
+  const r=TW.map(x=>{let v=0,n=0;for(const w of ws){const h=x.n.has(w)?1.1:x.k.has(w)?1:SW[x.s].has(w)?.8:x.r.has(w)?.6:0;v+=wt(w)*h;if(x.n.has(w))n++}
+    return{s:x.s,t:x.t,n,full:n>1&&n===x.n.size&&n===ws.length,v:v/max+(x.s===s?.05:0)+(said.includes(x.s)?.2:0)+(n&&n===x.n.size&&(n>1||n===ws.length)?.2:0)}}).sort((a,b)=>b.v-a.v)[0];
+  return r&&r.v>=.55?r:null}
+// sums the assistant can work out: 15% of 200, 3/4 + 1/2, 2x + 3 = 11
+function sum(t){
+  const n=x=>String(+x.toFixed(6)).replace('-','−');let m;
+  if((m=t.match(/\b(mean|average|median|mode|range)\b(?=[^\d]*[\d.\s,;-]+(?:and\s*-?[\d.]+)?[?.]*\s*$)/i))&&(t.match(/-?\d+(\.\d+)?/g)||[]).length>2){
+    const a=t.match(/-?\d+(\.\d+)?/g).map(Number),o=[...a].sort((x,y)=>x-y),k=m[1].toLowerCase(),T=a.reduce((x,y)=>x+y,0),L=o.length;
+    if(k==='mean'||k==='average')return[`Add them: ${a.map(n).join(' + ')} = ${n(T)}`,`Divide by how many there are: ${n(T)} ÷ ${L} = ${n(+(T/L).toFixed(3))}`];
+    if(k==='range')return[`Largest − smallest: ${n(o[L-1])} − ${n(o[0])} = ${n(o[L-1]-o[0])}`];
+    if(k==='median')return[`Put them in order: ${o.map(n).join(', ')}`,L%2?`The middle one is ${n(o[(L-1)/2])}`:`The two middle ones are ${n(o[L/2-1])} and ${n(o[L/2])}. Median = (${n(o[L/2-1])} + ${n(o[L/2])}) ÷ 2 = ${n((o[L/2-1]+o[L/2])/2)}`];
+    const c={};o.forEach(x=>c[x]=(c[x]||0)+1);const b=Math.max(...Object.values(c)),z=[...new Set(o)].filter(x=>c[x]===b);return b===1?['No number appears more than once, so there is no mode.']:[`${z.map(n).join(' and ')} appear${z.length>1?'':'s'} ${b} times, more than the others. Mode = ${z.map(n).join(' and ')}`]}
+  t=t.toLowerCase().replace(/[−–]/g,'-').replace(/(\d),(?=\d{3}\b)/g,'$1').replace(/[?.]+\s*$/,'').replace(/^(please |kindly )?(what is|what's|calculate|find|work out|evaluate|simplify|solve|how much is|the value of|for x|:|\s)+/,'').replace(/ percent| per cent/g,'%').trim();
+  if(m=t.match(/^(-?[\d.]+)\s*% of (?:gh₵|gh¢|ghc|₵|\$)?\s*(-?[\d.]+)$/)){const a=+m[1],b=+m[2];return isFinite(a*b)?[`${n(a)}% of ${n(b)} = ${n(a)}/100 × ${n(b)}`,n(a*b/100)]:null}
+  if(m=t.match(/^(-?[\d.]*)\s*([a-z])\s*([+-]\s*[\d.]+)?\s*=\s*(-?[\d.]+)$/)){const f=x=>+String(x).replace(/\s/g,''),a=m[1]===''?1:m[1]==='-'?-1:f(m[1]),b=m[3]?f(m[3]):0,c=f(m[4]),x=m[2];if(!a||![a,b,c].every(isFinite))return null;
+    const ax=(a===1?'':a===-1?'−':n(a))+x;return[...(b?[`${b>0?`Subtract ${n(b)} from`:`Add ${n(-b)} to`} both sides: ${ax} = ${n(c-b)}`]:[]),...(a!==1?[`Divide both sides by ${n(a)}`]:[]),`${x} = ${n((c-b)/a)}`]}
+  const e=t.replace(/(\d|\))\s*x\s*(?=\d|\()/g,'$1*').replace(/×/g,'*').replace(/÷/g,'/').replace(/²/g,'^2').replace(/³/g,'^3').replace(/√/g,'v').replace(/\bplus\b/g,'+').replace(/\bminus\b/g,'-').replace(/\btimes\b|\bmultiplied by\b/g,'*').replace(/\bdivided by\b/g,'/').replace(/\s/g,'');
+  if(!/^[\d.+\-*/^()v]+$/.test(e)||!/\d[+\-*/^]|v[\d(]/.test(e)||e.length>60)return null;
+  let i=0,bad=false;const P1=()=>{let v=P2();while(e[i]==='+'||e[i]==='-')v=e[i++]==='+'?v+P2():v-P2();return v},
+    P2=()=>{let v=P3();for(;;){if(e[i]==='*'){i++;v*=P3()}else if(e[i]==='/'){i++;v/=P3()}else if(e[i]==='('){v*=P3()}else return v}},
+    P3=()=>{if(e[i]==='-'){i++;return-P3()}const b=P4();if(e[i]==='^'){i++;return b**P3()}return b},
+    P4=()=>{if(e[i]==='v'){i++;return Math.sqrt(P4())}if(e[i]==='('){i++;const v=P1();if(e[i++]!==')')bad=true;return v}const k=e.slice(i).match(/^\d+(\.\d+)?/);if(!k){bad=true;i=99;return 0}i+=k[0].length;return+k[0]};
+  const v=P1();if(bad||i<e.length||!isFinite(v))return null;
+  const show=e.replace(/\*/g,' × ').replace(/\//g,' ÷ ').replace(/\+/g,' + ').replace(/(?<=[\d)])-/g,' − ').replace(/\^(\d)/g,'^($1)').replace(/v/g,'√');
+  const out=[show+' = '+n(v)];
+  if(/\//.test(e)&&v%1&&/^[\d+\-*/()]+$/.test(e))for(let d=2;d<=1000;d++){const u=v*d;if(Math.abs(u-Math.round(u))<1e-9){out.push(`As a fraction: ${n(Math.round(u))}/${d}`);break}}
+  if(/[+-]/.test(e.slice(1))&&/[*/]/.test(e))out.unshift('Multiply and divide before you add and subtract. Do brackets first.');
+  return out}
 // a sentence with a blank is shown again with the answer in place
 const filled=(t,ans)=>/_{3,}/.test(t)&&(t.match(/_{3,}/g).length===1)?`<p>${esc(t).replace(/_{3,}/,`<b>${esc(ans)}</b>`)}</p>`:'';
 const fact=f=>`${filled(f.x[1],f.x[2])||`<p>${esc(f.x[1])}</p><p><b>${esc(f.x[2])}</b></p>`}<p>${esc(f.x[6])}</p><p class="soft">${SUBJ[f.s]}, ${esc(f.x[0])}</p>`;
@@ -360,10 +414,26 @@ async function viaClaude(me,text){
   catch(e){m.h='<p>Claude could not answer just now. The answers in the app still work.</p>';if(e?.code==='not_granted')claudeAsk=null}
   H.busy=false;drawHelp();
 }
+const also=r=>r.length?`<p class="soft">Also useful:</p><ul>${r.map(({f})=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}</b></li>`).join('')}</ul>`:'';
+const rules=o=>`<p><b>${esc(o.t)}</b> <span class="soft">${SUBJ[o.s]}</span></p>${HELP.teach({s:o.s,t:o.t,q:'',e:[''],o:[],c:0})}`;
+function answerOne(t,s,many){
+  if(/\b(pass|prepare|study|revise|learn)\b.*\b(exam|exams|wassce|test|paper)\b/i.test(t)&&!/typ|proverb/i.test(t))return'<p><b>How to prepare</b></p><ol><li>Do one sheet of 20 questions every day.</li><li>Open your weakest topic, read the rules, then practise it.</li><li>Use “Fix my mistakes” until nothing is left there.</li><li>Write theory answers on paper, then mark them with the points.</li><li>Do a full mock exam each week, with the clock on.</li><li>Read the examiners’ comments in Past papers. They show why students lose marks.</li><li>Sleep well before the exam.</li></ol>';
+  const w=sum(t);if(w)return`<ol>${w.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`;
+  // the difference between A and B: answer both
+  const d=t.match(/(?:dif\w+ between|distinguish between|differentiate between|compare)\s+(.+?)\s+(?:and|with|from|to)\s+(.+?)[?.]*$/i)||t.match(/^(.+?)\s+(?:vs\.?|versus)\s+(.+?)[?.]*$/i);
+  if(d){const both=lookup(d[1]+' '+d[2],s)[0],a0=lookup(d[1],both?.f.s||s)[0],r=[a0,lookup(d[2],a0?.f.s||s)[0]];
+    if(both&&/differ|unlike|but|while/i.test(both.f.x.join(' '))&&both.v>1)return fact(both.f)+also(r.filter((x,i)=>x&&x.f!==both.f&&(i===0||x.f!==r[0]?.f)));
+    if(r[0]&&r[1]&&r[0].f!==r[1].f)return r.map(x=>fact(x.f)).join('<hr>')}
+  const r=lookup(t,s),o=topicOf(t,s),how=/^(please )?(how (do|to|can|should)|teach|explain|rules?|tell me about|notes? on|help me with|i (do not|don't|dont) understand)\b/i.test(t.trim());
+  if(o&&(!r.length||((o.full&&r[0].v<1.35||how&&o.n&&o.v>=r[0].v-.05)&&NOTES[o.s]?.[o.t])))return rules(o);
+  return r.length?fact(r[0].f)+(many?'':also(r.slice(1))):''}
 function askText(t){
-  t=t.trim().slice(0,300);if(!t)return;
-  const r=lookup(t,H.q?.s||S.subj);
-  if(r.length)reply(t,`${fact(r[0].f)}${r.length>1?`<p class="soft">Also useful:</p><ul>${r.slice(1).map(({f})=>`<li>${esc(f.x[1].replace(/_{3,}/g,'…'))} <b>${esc(f.x[2])}</b></li>`).join('')}</ul>`:''}`);
+  t=t.trim().slice(0,600);if(!t)return;const s=H.q?.s||S.subj;
+  // more than one question in a message: answer each one
+  const parts=t.split(/\?\s+|\n+|;\s+/).map(x=>x.trim()).filter(x=>words(x).length||/\d/.test(x)).slice(0,4);
+  const got=(parts.length>1?parts:[t]).map(x=>[x,answerOne(x,s,parts.length>1)]),ok=got.filter(x=>x[1]);
+  const fixed=[...new Set(words(t))].filter(w=>spell(w)!==w).map(w=>spell(w)),note=fixed.length?`<p class="soft">I read that as: ${fixed.map(w=>esc(ORIG[w]||w)).join(', ')}.</p>`:'';
+  if(ok.length)reply(t,note+(parts.length>1?got.map(([x,h],i)=>`<p class="soft">${i+1}. ${esc(x.replace(/\?*$/,'?'))}</p>${h||'<p>I do not have this one in the app.</p>'}`).join('<hr>'):ok[0][1]));
   else if(claudeAsk)viaClaude(t,prompt(null,t));
   else reply(t,`<p>I do not have an answer to that in the app. Try fewer words, such as the name of the topic.</p>${ONLINE(prompt(null,t))}`);
 }
@@ -405,6 +475,8 @@ app.addEventListener('click',e=>{
     document.getElementById('chkn').textContent=chkCount(chkS);document.getElementById('chksend').innerHTML=chkSend(chkS)}
   else if(d.check!==undefined){chkS=d.check;chkOpen='';render();scrollTo(0,0)}
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
+  else if(d.ty){if(d.ty==='stop')typeStop(true);else{TY.res=null;TY.t0=0;go('type')}}
+  else if(d.tym){TY.m=+d.tym;TY.t0=0;render()}
   else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
   else if(d.theory!==undefined){TQ=d.theory===''?-1:+d.theory;TO={};go('theory')}
   else if(d.show!==undefined){const y=scrollY;TO[d.show]=1;render();scrollTo(0,y);app.querySelector(`[data-tick="${d.show}.0"]`)?.focus({preventScroll:true})}

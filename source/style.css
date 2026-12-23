@@ -119,3 +119,13 @@ body.full{overflow:hidden}
 /* theory practice */
 .tq{text-align:left;display:grid;gap:6px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--sh);font-weight:500}.tq b{font-size:18px}.tq small{color:var(--red);font-weight:700;font-size:14px}
 .tp{border-top:1px solid var(--line);padding-top:16px}.tick{display:grid;grid-template-columns:26px 1fr auto;gap:12px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer;align-items:start}.tick input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--red)}.tick b{color:var(--red)}
+
+/* typing speed test */
+.tyset{display:grid;gap:12px}.tabs3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tabs3 button{border:1.5px solid var(--line);background:var(--card);font-weight:700}.tabs3 [aria-pressed=true]{background:var(--lead);color:var(--onlead);border-color:var(--lead)}
+.tybar{display:flex;justify-content:space-between;align-items:center}.tybar b{font-size:34px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.tybar [disabled]{opacity:.4}
+.typass{position:relative;height:clamp(120px,26vh,260px);overflow-y:auto;background:var(--field);border-radius:14px;padding:14px 16px;font-size:18px;line-height:1.6;user-select:none;-webkit-user-select:none}.typass p+*+p{margin-top:12px}.typass i{font-style:normal;border-radius:4px;padding:1px 2px}.typass .nl{display:none}.typass .now{background:var(--lead);color:var(--onlead)}
+#tyin{width:100%;font:inherit;font-size:18px;line-height:1.6;color:inherit;background:var(--card);border:2px solid var(--red);border-radius:14px;padding:12px 14px;resize:vertical;min-height:110px}
+.typing .nav,.typing .hero,.typing .tyset,.typing .tyinfo{display:none}.typing .tyw{padding-block:12px;gap:10px}
+.tyr{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:16px}.tyr p{display:grid;gap:4px}.tyr b{font-size:28px;line-height:1}.tyr .big{font-size:64px}.tyr span{font-size:14px;color:var(--soft)}
+.tym{line-height:1.9;overflow-wrap:anywhere}.tym del{color:var(--no);background:var(--nobg);padding:1px 3px;border-radius:4px}.tym ins{color:var(--ok);background:var(--okbg);padding:1px 3px;border-radius:4px;font-weight:650}.kbd{display:inline-grid;place-items:center;min-width:34px;height:34px;border:1.5px solid var(--line);border-bottom-width:3px;border-radius:8px;margin:2px}
+.say hr{border:0;border-top:1px solid var(--line);margin:6px 0}.say ol{padding-left:22px;display:grid;gap:6px}

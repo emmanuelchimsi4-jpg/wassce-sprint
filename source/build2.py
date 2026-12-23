@@ -2,7 +2,7 @@ import json,re,collections
 SRC=open('app.html').read()
 gen=SRC[SRC.index('<script>\n{')+9:SRC.index('/* ---------- app ---------- */')]
 B={};cur=None
-for n in range(1,25):
+for n in range(1,26):
     for l in open(f'bank{n}.txt'):
         l=l.rstrip('\n')
         if not l.strip():continue
@@ -59,7 +59,7 @@ h='''<!DOCTYPE html>
 <main id="app"></main>
 <dialog id="helper" aria-label="Study assistant"></dialog>
 <script>
-'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+open('app.js').read()+'''</script>
+'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
 </body>
 </html>
 '''
