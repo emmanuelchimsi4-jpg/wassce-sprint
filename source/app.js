@@ -5,7 +5,7 @@ const KEY='wassce-sprint-2',L='ABCD';
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\^\(([^)]+)\)/g,'<sup>$1</sup>');
 const day=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{},th:{},full:null,fl:{},plan:null};
+let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{},th:{},full:null,fl:{},plan:null,who:null};
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const BANK={...EBANK,english:[...ENGLISH,...EBANK.english],science:[...SCIENCE,...EBANK.science]},GENS={maths:GEN,science:SCI_GEN,...EGEN};
@@ -325,7 +325,36 @@ function planAct(k,b){
   if(x.k==='th'){TQ=THEORY[x.s].findIndex(q=>thId(x.s,q)===x.id);TO={};return go('theory')}
   if(x.k==='fix'){S.subj=S.miss[0].s;save();return start('fix')}
   if(x.k==='mock'){FI=fullOn()?.s===x.s?'':x.s;return go('full')}}
+/* ---------- report for a parent or teacher: made on the phone from saved work, printed or saved as PDF ---------- */
+function repData(){
+  const by=Object.keys(SUBJ).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(x=>x[1]),n=t.reduce((a,x)=>a+x[1],0),ok=t.reduce((a,x)=>a+x[2],0),p=x=>x[2]/x[1];
+    const th=THEORY[s].filter(q=>S.th[thId(s,q)]&&thGot(s,q));
+    return{s,n,ok,seen:t.length,all:topics(s).length,good:t.filter(x=>x[1]>=5&&p(x)>=.7).sort((a,b)=>p(b)-p(a)||b[1]-a[1]).slice(0,3),weak:t.filter(x=>x[1]>=3&&p(x)<.6).sort((a,b)=>p(a)-p(b)||b[1]-a[1]).slice(0,3),tn:th.length,tg:th.reduce((a,q)=>a+thGot(s,q),0),tm:th.reduce((a,q)=>a+thMax(q),0)}}).filter(x=>x.n||x.tn).sort((a,b)=>CORE.includes(b.s)-CORE.includes(a.s)||b.n-a.n);
+  const D=Object.entries(S.days).filter(([,v])=>v[0]),all=D.reduce((a,[,v])=>[a[0]+v[0],a[1]+v[1]],[0,0]),wk=Array.from({length:28},(_,i)=>plusD(day(),i-27)).map(d=>[d,(S.days[d]||[0])[0]]);
+  return{by,all,days:D.length,first:D.map(x=>x[0]).sort()[0],wk,wd:wk.filter(x=>x[1]).length,k:streak()}}
+const pcOf=(a,b)=>b?Math.round(a/b*100)+'%':'–',tpList=l=>l.length?l.map(x=>`${esc(x[0])} (${pcOf(x[2],x[1])})`).join(', '):'–';
+function repText(){const r=repData(),w=S.who||{};return`WASSCE Sprint study report${w.n?`\n${w.n}`:''}${w.f||w.sc?`\n${[w.f,w.sc].filter(Boolean).join(', ')}`:''}\n${niceD(day(),1)}\n\nQuestions answered: ${r.all[0]}\nCorrect: ${pcOf(r.all[1],r.all[0])}\nDays studied in the last 4 weeks: ${r.wd} of 28\n${r.by.slice(0,10).map(x=>`\n${SUBJ[x.s]}: ${x.n?`${pcOf(x.ok,x.n)} of ${x.n} questions`:'theory only'}${x.weak.length?`\n   To work on: ${x.weak.map(t=>t[0]).join(', ')}`:''}`).join('')}${S.mocks.some(m=>m.full)?`\n\nFull mock exams\n${S.mocks.filter(m=>m.full).slice(0,5).map(m=>`${SUBJ[m.s]}: ${m.ok}% (${niceD(m.d)})`).join('\n')}`:''}\n\nMade by the student’s own app. It is not a WAEC result.`}
+function reportView(){
+  const r=repData(),w=S.who||{},P=S.plan,l=P?planLeft(P):0,ms=S.mocks.slice(0,10),empty=!r.all[0]&&!r.by.length;
+  const inp=(k,t,v,p)=>`<label class="pickt">${t}<input data-who="${k}" maxlength="50" autocomplete="off" value="${esc(v||'')}" placeholder="${p}"></label>`;
+  return`<header class="hero noprint"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>Study report</h1><button class="sec" style="flex:none" data-go="progress">Back</button></div><p class="soft">For a parent, a guardian or a teacher.</p></div></header>
+  <div class="wrap narrow col has-nav">${empty?'<p>There is nothing to report yet. Answer some questions first, then come back.</p><div><button class="pri" data-go="home">Choose a subject</button></div>':`
+    <div class="noprint col"><p class="soft">Your name is optional. It stays on this phone and goes only on your report.</p>${inp('n','Your name',w.n,'For example: Ama Mensah')}${inp('f','Class or form',w.f,'For example: Form 3 Science 1')}${inp('sc','School',w.sc,'')}
+      <div class="row"><button class="pri" data-act="rprint">Print or save as PDF</button><a class="b sec" id="repwa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(repText())}">Send on WhatsApp</a></div><p class="soft" id="rephint">To save a PDF, choose “Save as PDF” as the printer.</p></div>
+    <article class="rep"><div class="rephead"><div><b>WASSCE Sprint</b><h2>Study report</h2></div><p>${niceD(day(),1)}</p></div>
+      <p class="repwho"><b id="repn">${esc(w.n||'')}</b><span id="repc">${esc([w.f,w.sc].filter(Boolean).join(', '))}</span></p>
+      <div class="repbig">${[[r.all[0].toLocaleString('en-GB'),'questions answered'],[pcOf(r.all[1],r.all[0]),'correct'],[r.days,r.days===1?'day studied':'days studied'],[`${r.wd} of 28`,'days in the last 4 weeks']].map(([n,t])=>`<div><b>${n}</b>${t}</div>`).join('')}</div>
+      <h3>The last 4 weeks</h3><div class="repwk" role="img" aria-label="Studied on ${r.wd} of the last 28 days">${r.wk.map(([d,n])=>`<span class="${n>=20?'c3':n>=10?'c2':n?'c1':''}"><small>${pd(d).getDate()}</small>${n||'–'}</span>`).join('')}</div><p class="repnote">Each box is one day, with the number of questions answered. The goal is 20 a day.</p>
+      <h3>Subjects</h3>${r.by.map(x=>`<section class="repsub"><div><b>${SUBJ[x.s]}</b><span>${x.n?`${x.n} questions, <b>${pcOf(x.ok,x.n)}</b> correct`:'No objective questions yet'}</span></div><p>Topics tried: ${x.seen} of ${x.all}${x.tn?`. Theory: ${x.tg} of ${x.tm} marks in ${x.tn} question${x.tn>1?'s':''}, marked by the student`:''}</p>${x.good.length?`<p><b>Strong:</b> ${tpList(x.good)}</p>`:''}${x.weak.length?`<p><b>Needs work:</b> ${tpList(x.weak)}</p>`:''}</section>`).join('')}
+      ${ms.length?`<h3>Tests and mock exams</h3><table><thead><tr><th>Date</th><th>Subject</th><th>Type</th><th>Score</th></tr></thead><tbody>${ms.map(m=>`<tr><td>${niceD(m.d)}</td><td>${SUBJ[m.s]}</td><td>${m.full?'Full mock':'Objective'}</td><td><b>${m.full?m.ok+'%':pcOf(m.ok,m.n)}</b></td></tr>`).join('')}</tbody></table>`:''}
+      ${P&&l>0?`<h3>Study plan</h3><p>First paper: ${niceD(P.date,1)}, in ${l} day${l>1?'s':''}. Topics covered: ${planNum(P).join(' of ')}.</p>`:''}
+      <div class="repsign"><p>Comment</p><i></i><i></i><div><span>Teacher or parent</span><span>Date</span></div></div>
+      <p class="repnote">This report comes from the student’s own work in the WASSCE Sprint app${r.first?` since ${niceD(r.first,1)}`:''}. Theory answers are marked by the student. It is a guide for study, not a WAEC result.</p></article>`}
+  </div>${nav('')}`}
+FACT.rprint=()=>{const t=document.title,n=(S.who?.n||'').replace(/[^\p{L}\p{N} -]/gu,'').trim();document.title=`WASSCE Sprint report ${n?n+' ':''}${day()}`;
+  let done=0;addEventListener('beforeprint',()=>done=1,{once:true});try{print()}catch{}setTimeout(()=>{document.title=t;if(!done){const h=document.getElementById('rephint');if(h)h.textContent='This browser cannot print. Open the app in Chrome or Safari, or send the report on WhatsApp.'}},900)};
 const V={
+report:reportView,
 plan:planView,
 full:fullView,
 paper:paperView,
@@ -403,7 +432,7 @@ about(){return`<header class="hero"><div class="wrap col"><div class="row sp" st
     <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses.</p>
     <p><b>Who can use it.</b> Any student with a phone and a browser. There is no sign-up, and after the first visit it works without data.</p>
     <p><b>How it teaches.</b> Every question has a worked answer. The study assistant gives hints, explains answers and finds similar questions. Topics a student gets wrong come up more often.</p>
-    <p><b>Privacy.</b> Progress stays on the student’s own phone. The app does not collect names, numbers or results.</p>
+    <p><b>Privacy.</b> Progress stays on the student’s own phone. The app does not collect names, numbers or results. If a student types a name for a study report, it stays on the phone too.</p>
     <p><b>Questions.</b> They were prepared for this app with the help of AI tools and are not WAEC past questions. Teachers have not checked them all yet, so tell your teacher if an answer looks wrong. Past papers open on WAEC’s own website.</p>
     <p><b>Found a mistake?</b> Tap “Report a mistake” under the answer and send the message to the person who shared the app with you.</p>
     <p><b>Are you a teacher?</b> You can check every question and answer in your subject and send back the ones that need fixing.<br><button class="pri" data-go="check" style="margin-top:10px">Check the answers</button></p>
@@ -451,6 +480,7 @@ progress(){
   return`<header class="hero"><div class="wrap col"><h1>My progress</h1>
     <div class="row" style="gap:32px">${[[all[0],'questions done'],[(all[0]?Math.round(all[1]/all[0]*100):0)+'%','correct'],[k,k===1?'day in a row':'days in a row']].map(([n,t])=>`<span><b class="big" style="font-size:44px">${n}</b><br>${t}</span>`).join('')}</div></div></header>
   <div class="wrap narrow col has-nav">
+    <div><button class="topic plcard" data-go="report"><span>Report for a parent or teacher<small>Scores, strong and weak topics, and days studied. Print it or send it.</small></span><span class="soft">Open</span></button></div>
     ${S.mocks.length?`<h2>Tests and mock exams</h2><div>${S.mocks.slice(0,8).map(m=>topicRow([`${m.full?'Full mock: ':''}${SUBJ[m.s]}, ${m.d}`,m.n,m.ok],1)).join('')}</div>`:''}
     ${Object.keys(SUBJ).filter(s=>CORE.includes(s)||Object.keys(S.hist).some(k=>k.startsWith(s+'|'))).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]).sort((a,b)=>a[2]/a[1]-b[2]/b[1]);return`<h2 class="gap">${SUBJ[s]}</h2>${t.length?`<div>${t.map(r=>topicRow(r,1)).join('')}</div>`:'<p class="soft">Answer some questions to see your topics here.</p>'}`}).join('')}
     <p class="soft gap">Your progress is saved on this phone only.</p>
@@ -621,7 +651,7 @@ const ACT={...FACT,
   leave(){if(S.sess.mode==='sprint')S.sess=null;save();go('home')},
   drop(){S.sess=null;save();render()},
   ask(){ask=true;render()},keep(){ask=false;render()},submit:finish,
-  wipe(){S={chk:S.chk,prog:S.prog,subj:S.subj,hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,th:{},full:null,fl:{},plan:null};save();go('home')}
+  wipe(){S={chk:S.chk,prog:S.prog,subj:S.subj,hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,th:{},full:null,fl:{},plan:null,who:null};save();go('home')}
 };
 app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
@@ -658,6 +688,7 @@ app.addEventListener('click',e=>{
     if(x.mode!=='mock')mark(q,+d.pick===q.c);
     save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
 });
+app.addEventListener('input',e=>{const k=e.target.dataset.who;if(!k)return;S.who={...S.who,[k]:e.target.value.trim()};save();const w=S.who;document.getElementById('repn').textContent=w.n||'';document.getElementById('repc').textContent=[w.f,w.sc].filter(Boolean).join(', ');document.getElementById('repwa').href='https://wa.me/?text='+encodeURIComponent(repText())});
 app.addEventListener('change',e=>{const pt=e.target.dataset.pt,ps=e.target.dataset.ps,id=e.target.id;
   if(pt){const x=S.plan.td.tasks[pt];if(e.target.checked){x.done=1;if(x.k==='t')S.plan.cov[x.s+'|'+x.t]=day();if(x.k==='mock')(S.plan.mk=S.plan.mk||{})[x.s]=day()}else{delete x.done;if(x.k==='t')delete S.plan.cov[x.s+'|'+x.t];if(x.k==='mock')delete S.plan.mk[x.s]}planLog();save();planKeep();app.querySelector(`[data-pt="${pt}"]`)?.focus({preventScroll:true});return}
   if(ps){PF.subj=e.target.checked?[...PF.subj,ps]:PF.subj.filter(s=>s!==ps);planKeep();app.querySelector(`[data-ps="${ps}"]`)?.focus({preventScroll:true});return}
