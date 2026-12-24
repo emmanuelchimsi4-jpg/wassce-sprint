@@ -51,6 +51,7 @@ h='''<!DOCTYPE html>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
+<meta name="author" content="Chimsi Badimsuglo Emmanuel">
 <meta name="theme-color" content="#8a0e3c">
 <style>
 '''+open('style.css').read()+'''</style>

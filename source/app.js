@@ -349,7 +349,7 @@ function reportView(){
       ${ms.length?`<h3>Tests and mock exams</h3><table><thead><tr><th>Date</th><th>Subject</th><th>Type</th><th>Score</th></tr></thead><tbody>${ms.map(m=>`<tr><td>${niceD(m.d)}</td><td>${SUBJ[m.s]}</td><td>${m.full?'Full mock':'Objective'}</td><td><b>${m.full?m.ok+'%':pcOf(m.ok,m.n)}</b></td></tr>`).join('')}</tbody></table>`:''}
       ${P&&l>0?`<h3>Study plan</h3><p>First paper: ${niceD(P.date,1)}, in ${l} day${l>1?'s':''}. Topics covered: ${planNum(P).join(' of ')}.</p>`:''}
       <div class="repsign"><p>Comment</p><i></i><i></i><div><span>Teacher or parent</span><span>Date</span></div></div>
-      <p class="repnote">This report comes from the student’s own work in the WASSCE Sprint app${r.first?` since ${niceD(r.first,1)}`:''}. Theory answers are marked by the student. It is a guide for study, not a WAEC result.</p></article>`}
+      <p class="repnote">This report comes from the student’s own work in the WASSCE Sprint app${r.first?` since ${niceD(r.first,1)}`:''}. Theory answers are marked by the student. It is a guide for study, not a WAEC result. WASSCE Sprint was created by Chimsi Badimsuglo Emmanuel.</p></article>`}
   </div>${nav('')}`}
 FACT.rprint=()=>{const t=document.title,n=(S.who?.n||'').replace(/[^\p{L}\p{N} -]/gu,'').trim();document.title=`WASSCE Sprint report ${n?n+' ':''}${day()}`;
   let done=0;addEventListener('beforeprint',()=>done=1,{once:true});try{print()}catch{}setTimeout(()=>{document.title=t;if(!done){const h=document.getElementById('rephint');if(h)h.textContent='This browser cannot print. Open the app in Chrome or Safari, or send the report on WhatsApp.'}},900)};
@@ -377,7 +377,8 @@ home(){
     <div class="subs core">${CORE.map(chip).join('')}</div>
     <div class="gap"><h2>Courses and electives</h2><p class="soft">Tap your course to see its electives.</p></div>
     <div class="courses">${Object.entries(PROG).map(([id,[n,e,soon]])=>{const on=id===S.prog;return`<div class="course"><button data-prog="${id}" aria-expanded="${on}"><span>${n}<small>${e.length} electives</small></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg></button>${on?`<div><div class="subs">${e.map(chip).join('')}</div>${soon?`<p class="soft">Coming later: ${soon}.</p>`:''}</div>`:''}</div>`}).join('')}</div>
-    <p class="soft gap">Practice questions written for WASSCE students. Not an official WAEC app. <button class="sec" data-go="about" style="margin-left:6px">About this app</button></p>
+    <p class="gap by">Created by <b>Chimsi Badimsuglo Emmanuel</b><br><span class="soft">Jawani, North East Region, Ghana</span></p>
+    <p class="soft">Practice questions written for WASSCE students. Not an official WAEC app. <button class="sec" data-go="about" style="margin-left:6px">About this app</button></p>
   </div>${nav('home')}`},
 subject(){
   const s=S.subj,has=topics(s),n=S.miss.filter(q=>q.s===s).length;
@@ -440,6 +441,7 @@ papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><
   <p class="soft">Integrated Science, Social Studies, Cost Accounting, Business Management, Crop Husbandry, Forestry, West African Traditional Religion, Asante Twi, Fante and most of the Visual Arts electives are not on that site. <a class="b sec" target="_blank" rel="noopener" href="${GHREPORT}">WAEC Ghana examiners’ reports</a></p></div>${nav('papers')}`},
 about(){return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>About WASSCE Sprint</h1><button class="sec" data-go="home">Home</button></div><p class="soft">A revision app for senior high school students in Ghana.</p></div></header>
   <div class="wrap narrow has-nav kv">
+    <div class="rule"><p class="soft">Created by</p><h2>Chimsi Badimsuglo Emmanuel</h2><p>Emmanuel is a young developer from Jawani in the North East Region of Ghana. He sat the WASSCE in 2022. He started WASSCE Sprint so that every student can revise on an ordinary phone, even without data.</p></div>
     <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses. The four core subjects are also matched to the new SHS curriculum.</p>
     <p><b>Who can use it.</b> Any student with a phone and a browser. There is no sign-up, and after the first visit it works without data.</p>
     <p><b>How it teaches.</b> Every question has a worked answer. The study assistant gives hints, explains answers and finds similar questions. Topics a student gets wrong come up more often.</p>
