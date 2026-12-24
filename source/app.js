@@ -1,10 +1,11 @@
 /* ---------- app ---------- */
 const MOCK={maths:[50,90],english:[80,60],science:[50,60]}; // questions, minutes
+const FULL={maths:[50,90],english:[80,60],science:[50,60]}; // full mock, part 1
 const KEY='wassce-sprint-2',L='ABCD';
 const app=document.getElementById('app');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';').replace(/\^\(([^)]+)\)/g,'<sup>$1</sup>');
 const day=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{},th:{}};
+let S={prog:'',subj:'maths',hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,chk:{},th:{},full:null,fl:{}};
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const BANK={...EBANK,english:[...ENGLISH,...EBANK.english],science:[...SCIENCE,...EBANK.science]},GENS={maths:GEN,science:SCI_GEN,...EGEN};
@@ -72,11 +73,12 @@ addEventListener('popstate',()=>{
 });
 function start(mode,topic){
   const s=S.subj;let qs,mins=0;
-  if(mode==='mock'){qs=makeSet(s,MOCK[s][0]);mins=MOCK[s][1]}
+  if(mode==='full'){[qs,mins]=FULL[s]||[40,50];qs=makeSet(s,qs)}
+  else if(mode==='mock'){qs=makeSet(s,MOCK[s][0]);mins=MOCK[s][1]}
   else if(mode==='sprint'){qs=makeSet(s,45);mins=1.5}
   else if(mode==='fix')qs=shuffle(S.miss.filter(q=>q.s===s)).slice(0,10);
   else qs=makeSet(s,10,topic,true);
-  S.sess={mode,s,topic:topic||'',qs,ans:qs.map(()=>null),i:0,end:mins?Date.now()+mins*6e4:0,mins};
+  S.sess={mode:mode==='full'?'mock':mode,...(mode==='full'?{full:1}:{}),s,topic:topic||'',qs,ans:qs.map(()=>null),i:0,end:mins?Date.now()+mins*6e4:0,mins};
   save();go('quiz');
 }
 function finish(){
@@ -85,6 +87,8 @@ function finish(){
   x.qs=x.qs.slice(0,done);x.ans=x.ans.slice(0,done);
   if(x.mode==='mock'||x.mode==='sprint')x.qs.forEach((q,i)=>{if(x.ans[i]!==null)mark(q,x.ans[i]===q.c)});
   const ok=x.qs.filter((q,i)=>x.ans[i]===q.c).length;
+  if(x.full){ // part 1 is over: choose the theory paper and keep the score hidden until the end
+    const th=fullPick(x.s);S.fl[x.s]=th;S.full={s:x.s,step:'break',x,th,tk:th.map(()=>({})),k:0,end:0};S.sess=null;FI='';save();go('full');return}
   if(x.mode==='mock')S.mocks=[{s:x.s,ok,n:done,d:day()},...S.mocks].slice(0,20);
   x.record=x.mode==='sprint'&&ok>(S.best[x.s]||0);if(x.record)S.best[x.s]=ok;
   S.last=x;S.sess=null;save();go('result');
@@ -172,22 +176,82 @@ const thGot=(s,q)=>{const m=S.th[thId(s,q)]||{};return q[2].reduce((n,p,i)=>n+p[
 const thScore=(s,q)=>`Your marks: ${thGot(s,q)} out of ${thMax(q)}`;
 const example=(s,t)=>{const q=build(s,t,GENS[s][t]());return`<div class="work"><b>Worked example</b><p>${esc(q.q)}</p>${pic(q)}${work(q)}<p>Answer: <b>${esc(q.o[q.c])}</b></p><button class="sec" data-ex="${esc(t)}">Show another</button></div>`};
 const cards=s=>BANK[s].filter(x=>!/^(Choose the|Which word)|[Ww]hich of (these|the following)|\bNOT\b/.test(x[1]));
+const wrongOf=x=>x.qs.map((q,i)=>[q,x.ans[i],i]).filter(([q,a])=>a!==q.c);
+const wrongList=x=>`<div>${wrongOf(x).map(([q,a,i])=>`<details><summary>${esc(q.q)}</summary><div class="col" style="padding-top:12px">${pic(q)}<p>Correct answer: <b>${esc(q.o[q.c])}</b><br><span class="soft">${a===null?'You left it blank.':'You chose '+esc(q.o[a])+'.'}</span></p><div class="work">${work(q)}</div><div class="row">${askBtn(i,'Explain more')}${report(q)}</div></div></details>`).join('')}</div>`;
+/* ---------- full mock exam: objective part, break, theory part, marking, one score ---------- */
+let FI='',FT=0; // the subject whose instructions are open; 1 when the time ran out
+const stemQ=(s,q)=>`<p class="q${s==='arabic'?' ar':''}" style="font-size:20px">${esc(q[1]).replace(/\n(.+)$/,'<span class="pas" dir="rtl" lang="ar" style="margin:10px 0 0">$1</span>')}</p>`;
+const pMax=p=>p[1].reduce((n,x)=>n+x[1],0),mks=n=>`[${n} mark${n===1?'':'s'}]`,abc=i=>'abcdefghijkl'[i];
+const thMin=l=>Math.ceil(l.reduce((n,q)=>n+thMax(q),0)*1.5/5)*5;
+const fullQs=F=>F.th.map(id=>THEORY[F.s].find(q=>thId(F.s,q)===id));
+const fullOn=()=>{const F=S.full;return F&&F.step!=='done'&&SUBJ[F.s]&&fullQs(F).every(Boolean)?F:null};
+function fullPick(s){ // different topics, and not the questions of the last full mock
+  const old=S.fl[s]||[],l=shuffle([...THEORY[s]]).sort((a,b)=>old.includes(thId(s,a))-old.includes(thId(s,b))),out=[];
+  if(s==='english')for(const t of['Essay Writing','Comprehension','Summary'])out.push(l.find(q=>q[0]===t));
+  else{for(const q of l)if(out.length<4&&!out.some(o=>o[0]===q[0]))out.push(q);for(const q of l)if(out.length<4&&!out.includes(q))out.push(q)}
+  return out.map(q=>thId(s,q))}
+const fullGot=(F,i)=>{const q=fullQs(F)[i],m=F.tk[i]||{};return q[2].reduce((n,p,a)=>n+p[1].reduce((k,x,b)=>k+(m[a+'.'+b]?x[1]:0),0),0)};
+function fullScore(F){
+  const Q=fullQs(F),ok=F.x.qs.filter((q,i)=>F.x.ans[i]===q.c).length,n=F.x.qs.length,got=Q.reduce((a,_,i)=>a+fullGot(F,i),0),max=Q.reduce((a,q)=>a+thMax(q),0),by={};
+  F.x.qs.forEach((q,i)=>{const b=by[q.t]=by[q.t]||[0,0];b[0]++;if(F.x.ans[i]===q.c)b[1]++});Q.forEach((q,i)=>{const b=by[q[0]]=by[q[0]]||[0,0];b[0]+=thMax(q);b[1]+=fullGot(F,i)});
+  return{ok,n,got,max,by,p:Math.round((ok/n+got/max)*50)}}
+const FACT={
+  fintro(){FI='';start('full')},
+  fpaper(){const F=S.full;F.step='write';F.end=Date.now()+thMin(fullQs(F))*6e4;FT=0;save();go('full')},
+  fpens(){const F=S.full;F.step='mark';F.k=0;save();go('full')},
+  fnext(){const F=S.full;if(F.k+1<F.th.length)F.k++;else{F.step='done';F.d=day();const r=fullScore(F);S.mocks=[{s:F.s,ok:r.p,n:100,d:F.d,full:1},...S.mocks].slice(0,20)}save();go('full')},
+  fprev(){S.full.k=Math.max(0,S.full.k-1);save();go('full')},
+  fdrop(){S.full=null;save();go('home')}
+};
+function fullView(){
+  const head=(h,p,b='')=>`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>${h}</h1>${b}</div><p class="soft">${p}</p></div></header>`;
+  if(FI){const s=FI,[n,m]=FULL[s]||[40,50],F=fullOn(),k=s==='english'?3:4;
+    return head('Full mock exam',SUBJ[s],'<button class="sec" data-go="subject">Back</button>')+`<div class="wrap narrow col has-nav">
+      <h2>How it works</h2><ol style="padding-left:22px" class="col"><li><b>Part 1: objective.</b> ${n} questions in ${m} minutes.</li><li><b>Part 2: theory.</b> ${k} questions. You write the answers on paper, against the clock.</li><li><b>Marking.</b> You tick the points that are in your answers.</li><li><b>Result.</b> One final score, and the topics to revise first.</li></ol>
+      <div class="work"><b>Get ready</b><p>You need a pen, paper and a quiet place. You can take a break between the two parts.${s==='maths'||s==='emaths'?' Have a ruler and graph paper too.':s==='techdraw'?' Have your drawing instruments too.':''}</p></div>
+      ${F?`<p><b>You have not finished your ${SUBJ[F.s]} exam.</b> It will be removed if you start this one.</p>`:''}
+      <div class="row"><button class="pri" data-act="fintro">Start Part 1</button>${F?'<button class="sec" data-go="full">Continue the old one</button>':''}</div></div>${nav('')}`}
+  const F=S.full;if(!F||!SUBJ[F.s]||!fullQs(F).every(Boolean)){S.full=null;return V.home()}
+  const Q=fullQs(F),s=F.s,leave='<button class="sec" style="flex:none" data-go="home">Leave</button>';
+  if(F.step==='break')return head('Part 1 is done',`${SUBJ[s]} full mock exam`,leave)+`<div class="wrap narrow col"><p>Well done. You will see your score at the end, with your theory marks.</p>
+    <h2>Next: Part 2, theory</h2><p>${Q.length} questions, ${Q.reduce((n,q)=>n+thMax(q),0)} marks, ${thMin(Q)} minutes. Answer all of them on paper.</p><p class="soft">Take a short break if you need one. The clock starts when you tap the button.</p><div class="row"><button class="pri" data-act="fpaper">Start Part 2</button></div></div>`;
+  if(F.step==='write')return`<div class="top"><div class="wrap narrow row sp" style="flex-wrap:nowrap"><span style="min-width:0"><b>${SUBJ[s]}</b><br><span class="soft">Part 2</span></span><b id="clock" style="flex:none;font-size:20px;font-variant-numeric:tabular-nums"></b>${leave}</div></div>
+    <div class="wrap narrow col"><p>Answer all ${Q.length} questions on paper. Write the question number beside each answer.</p>
+    ${Q.map((q,i)=>`<section class="col gap"><h2>Question ${i+1} <span class="soft" style="font-size:16px;font-weight:400">${mks(thMax(q))}</span></h2>${stemQ(s,q)}${q[2].map((p,j)=>/^Check /.test(p[0])?'':`<p class="tp"><b>${q[2].length>1?`(${abc(j)}) `:''}${esc(p[0])}</b> <span class="soft">${mks(pMax(p))}</span></p>`).join('')}</section>`).join('')}
+    ${ask?'<div class="work gap"><b>Stop writing and mark your paper? You cannot go back to the clock.</b><div class="row"><button class="pri" data-act="fpens">Mark my paper</button><button class="sec" data-act="keep">Keep writing</button></div></div>':'<div class="gap"><button class="pri" data-act="ask">I have finished</button></div>'}</div>`;
+  if(F.step==='mark'){const i=F.k,q=Q[i],m=F.tk[i];
+    return head(`Mark question ${i+1}`,`${SUBJ[s]}, question ${i+1} of ${Q.length}, ${esc(q[0])}`,leave)+`<div class="wrap narrow col">${FT&&!i?'<div class="work" role="status"><b>Time is up. Put your pen down.</b></div>':''}
+      <p class="soft">Tick each point that is in your answer. Your own words are fine if the meaning is the same.</p>${stemQ(s,q)}
+      ${q[2].map((p,a)=>`<div class="col tp"><p><b>${q[2].length>1?`(${abc(a)}) `:''}${esc(p[0])}</b> <span class="soft">${mks(pMax(p))}</span></p><div class="rule">${p[1].map((x,b)=>`<label class="tick"><input type="checkbox" data-ft="${a}.${b}" ${m[a+'.'+b]?'checked':''}><span>${esc(x[0])}</span><b>${x[1]}</b></label>`).join('')}</div></div>`).join('')}
+      <div class="work" role="status"><b id="fgot">${fullGot(F,i)} out of ${thMax(q)}</b></div>
+      <div class="row">${i?'<button class="sec" data-act="fprev">Back</button>':''}<button class="pri" data-act="fnext">${i+1<Q.length?'Next question':'See my result'}</button></div></div>`}
+  const r=fullScore(F),part=(t,a,b)=>`<div class="topic"><span>${t}</span><span class="soft">${a} of ${b}</span><span class="bar"><u style="width:${a/b*100}%"></u></span></div>`;S.last=F.x;
+  const has=t=>NOTES[s]?.[t]||cards(s).some(x=>x[0]===t),fix=Object.entries(r.by).map(([t,[n,k]])=>[t,n-k,k/n]).filter(x=>x[1]&&x[2]<.7).sort((a,b)=>b[1]-a[1]||a[2]-b[2]).slice(0,5),wr=wrongOf(F.x).length;
+  return`<header class="hero"><div class="wrap narrow col"><span>${SUBJ[s]} full mock exam</span><div class="big">${r.p}%</div><h2>That is about grade ${grade(r.p)}.</h2><p class="soft">${F.d?`Taken on ${F.d}. `:''}This is only an estimate. Here each part counts half. WAEC sets the real split and the grade limits.</p>
+    <div class="row"><button class="pri" data-full="${s}">Take another</button><button class="sec" data-go="subject">${SUBJ[s]}</button><button class="sec" data-go="home">Home</button><a class="b sec" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(`I got ${r.p}% in a full ${SUBJ[s]} mock exam on WASSCE Sprint. Can you beat me? https://emmanuelchimsi4-jpg.github.io/wassce-sprint/`)}">Share on WhatsApp</a></div></div></header>
+  <div class="wrap narrow col"><h2>Your two parts</h2><div>${part('Part 1: objective',r.ok,r.n)}${part('Part 2: theory',r.got,r.max)}</div>
+    <h2 class="gap">${fix.length?'Revise these first':'No weak topic this time'}</h2>${fix.length?`<p class="soft">You lost the most marks here. Tap a topic to open it.</p><div>${fix.map(([t,l])=>`<button class="topic" ${has(t)?`data-revise="${esc(t)}"`:`data-topic="${esc(t)}"`}><span>${esc(t)}</span><span class="soft">${l} mark${l>1?'s':''} lost</span></button>`).join('')}</div>`:'<p>You got 70% or more in every topic. Keep it up.</p>'}
+    <h2 class="gap">All topics in this exam</h2><div>${Object.entries(r.by).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).map(([t,b])=>topicRow([t,...b],1)).join('')}</div>
+    <h2 class="gap">Your theory answers</h2><div>${Q.map((q,i)=>`<details><summary>Question ${i+1}: ${esc(q[0])} <span class="soft">${fullGot(F,i)} of ${thMax(q)}</span></summary><div class="col" style="padding-top:12px">${stemQ(s,q)}${q[2].map((p,a)=>`<p><b>${q[2].length>1?`(${abc(a)}) `:''}${esc(p[0])}</b></p><ul style="padding-left:20px">${p[1].map((x,b)=>`<li>${esc(x[0])} <span class="soft">${F.tk[i][a+'.'+b]?mks(x[1]):'(not in your answer)'}</span></li>`).join('')}</ul>`).join('')}</div></details>`).join('')}</div>
+    <h2 class="gap">${wr?'Objective questions to look at again':'You got every objective question right.'}</h2>${wrongList(F.x)}</div>`;
+}
 const V={
+full:fullView,
 paper:paperView,
 type:typeView,
 check:checkView,
 home(){
-  const d=S.days[day()]||[0,0],k=streak(),x=S.sess;
+  const d=S.days[day()]||[0,0],k=streak(),x=S.sess,F=x?null:fullOn();
   const cells=Array.from({length:20},(_,i)=>`<div>${i+1}${[0,1,2,3].map(j=>`<i class="${i<d[0]&&j===(i*7+3)%4?'on':''}"></i>`).join('')}</div>`).join('');
   return`<header class="hero home"><div class="wrap">
     <div class="col">${brand}<h1>Prepare for the WASSCE, one sheet a day.</h1>
       <p>Practice, mock exams and worked answers for every SHS course in Ghana. It works without data.</p>
-      <div class="row">${x?`<button class="pri" data-go="quiz">Continue ${SUBJ[x.s]}</button><button class="sec" data-act="drop">Remove it</button>`:`<button class="pri" data-start="practice">Practise ${SUBJ[S.subj]}</button><button class="sec" data-help="open">Ask the assistant</button>`}</div></div>
+      <div class="row">${x?`<button class="pri" data-go="quiz">Continue ${SUBJ[x.s]}</button><button class="sec" data-act="drop">Remove it</button>`:F?`<button class="pri" data-go="full">Continue ${SUBJ[F.s]}</button><button class="sec" data-act="fdrop">Remove it</button>`:`<button class="pri" data-start="practice">Practise ${SUBJ[S.subj]}</button><button class="sec" data-help="open">Ask the assistant</button>`}</div></div>
     <div class="sheet" role="img" aria-label="${Math.min(20,d[0])} of 20 questions done today"><p><span>Today’s sheet</span><span>${d[0]>=20?`Done: ${d[0]}`:`${d[0]} of 20`}${k>1?`, day ${k}`:''}</span></p>${cells}</div>
   </div></header>
   <div class="facts"><div class="wrap"><span><b>${Object.keys(SUBJ).length}</b>subjects</span><span><b>${WRITTEN.toLocaleString('en-GB')}+</b>questions</span><span><b>${YEARS}</b>WAEC papers linked</span></div></div>
   <div class="wrap col has-nav">
-    ${x?`<p class="soft">You did not finish your ${x.mode==='mock'?'mock exam':'practice'} in ${SUBJ[x.s]}.</p>`:''}
+    ${x||F?`<p class="soft">You did not finish your ${F||x.full?'full mock exam':x.mode==='mock'?'objective test':'practice'} in ${SUBJ[(x||F).s]}.</p>`:''}
     <div><h2>Core subjects</h2><p class="soft">Every student takes these four.</p></div>
     <div class="subs core">${CORE.map(chip).join('')}</div>
     <div class="gap"><h2>Courses and electives</h2><p class="soft">Tap your course to see its electives.</p></div>
@@ -202,8 +266,9 @@ subject(){
     <div class="modes">
       <button class="pri" data-start="practice"><b>Practise 10</b><span>See the working after each answer</span></button>
       ${cards(s).length>9||NOTES[s]?`<button data-revise=""><b>Revise key points</b><span>${NOTES[s]?`Rules, examples and ${cards(s).length} cards`:`${cards(s).length} cards. Read, remember, then tap to check.`}</span></button>`:''}
-      <button data-start="mock"><b>Mock exam</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
+      <button data-start="mock"><b>Objective test</b><span>${MOCK[s][0]} questions, ${MOCK[s][1]} minutes</span></button>
       <button data-theory=""><b>Theory practice</b><span>${THEORY[s].length} written questions with model answers</span></button>
+      ${(F=>F?`<button data-go="full"><b>Full mock exam</b><span>Continue: ${F.step==='mark'?'mark your theory answers':'Part 2, theory'}</span></button>`:`<button data-full="${s}"><b>Full mock exam</b><span>${(m=>m?`Your last score was ${m.ok}%`:'Objective and theory, with one final score')(S.mocks.find(m=>m.full&&m.s===s))}</span></button>`)(fullOn()?.s===s?S.full:null)}
       <button data-start="sprint"><b>90-second sprint</b><span>${S.best[s]?`Your best is ${S.best[s]} correct`:'How many can you get?'}</span></button>
       ${TYSUB.includes(s)?`<button data-ty="open"><b>Typing speed test</b><span>${tyBest()?`Your best is ${tyBest()} words per minute`:'1, 3 or 5 minutes'}</span></button>`:''}
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
@@ -233,7 +298,7 @@ theory(){
   const m=S.th[thId(s,q)]||{},all=q[2].every((_,i)=>TO[i]);
   return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>${esc(q[0])}</h1><button class="sec" data-theory="">Back</button></div><p class="soft">${SUBJ[s]}, question ${TQ+1} of ${list.length}, ${thMax(q)} marks</p></div></header>
   <div class="wrap narrow col has-nav"><p class="q${s==='arabic'?' ar':''}" style="font-size:20px">${esc(q[1]).replace(/\n(.+)$/,'<span class="pas" dir="rtl" lang="ar" style="margin:10px 0 0">$1</span>')}</p>
-    ${q[2].map((p,i)=>`<div class="col tp"><p><b>${q[2].length>1?`(${'abcdefghijkl'[i]}) `:''}${esc(p[0])}</b> <span class="soft">[${p[1].reduce((n,x)=>n+x[1],0)} mark${p[1].reduce((n,x)=>n+x[1],0)>1?'s':''}]</span></p>
+    ${q[2].map((p,i)=>`<div class="col tp"><p><b>${q[2].length>1?`(${abc(i)}) `:''}${esc(p[0])}</b> <span class="soft">[${p[1].reduce((n,x)=>n+x[1],0)} mark${p[1].reduce((n,x)=>n+x[1],0)>1?'s':''}]</span></p>
       ${TO[i]?`<div class="rule"><p class="soft">Tick each point that is in your answer.</p>${p[1].map((x,j)=>`<label class="tick"><input type="checkbox" data-tick="${i}.${j}" ${m[i+'.'+j]?'checked':''}><span>${esc(x[0])}</span><b>${x[1]}</b></label>`).join('')}</div>`:`<button class="sec" data-show="${i}">I have written it. Show the answer</button>`}</div>`).join('')}
     ${all?`<div class="work" role="status"><b id="thn">${thScore(s,q)}</b><p>Be honest with yourself. Your own words are fine if the meaning is the same.</p></div>`:'<p class="soft">Write your answer on paper before you open the model answer.</p>'}
     <div class="row">${TQ+1<list.length?`<button class="${all?'pri':'sec'}" data-theory="${TQ+1}">Next question</button>`:''}<button class="sec" data-theory="">All questions</button></div>
@@ -287,14 +352,14 @@ result(){
   <div class="wrap narrow col">
     ${x.mode==='mock'?`<h2>By topic</h2><div>${Object.entries(by).sort((a,b)=>a[1][1]/a[1][0]-b[1][1]/b[1][0]).map(([t,b])=>topicRow([t,...b],1)).join('')}</div>`:''}
     <h2>${wrong.length?'Questions to look at again':'You got every question right.'}</h2>
-    <div>${wrong.map(([q,a,i])=>`<details><summary>${esc(q.q)}</summary><div class="col" style="padding-top:12px">${pic(q)}<p>Correct answer: <b>${esc(q.o[q.c])}</b><br><span class="soft">${a===null?'You left it blank.':'You chose '+esc(q.o[a])+'.'}</span></p><div class="work">${work(q)}</div><div class="row">${askBtn(i,'Explain more')}${report(q)}</div></div></details>`).join('')}</div>
+    ${wrongList(x)}
   </div>`},
 progress(){
   const all=Object.values(S.days).reduce((a,b)=>[a[0]+b[0],a[1]+b[1]],[0,0]),k=streak();
   return`<header class="hero"><div class="wrap col"><h1>My progress</h1>
     <div class="row" style="gap:32px">${[[all[0],'questions done'],[(all[0]?Math.round(all[1]/all[0]*100):0)+'%','correct'],[k,k===1?'day in a row':'days in a row']].map(([n,t])=>`<span><b class="big" style="font-size:44px">${n}</b><br>${t}</span>`).join('')}</div></div></header>
   <div class="wrap narrow col has-nav">
-    ${S.mocks.length?`<h2>Mock exams</h2><div>${S.mocks.slice(0,8).map(m=>topicRow([`${SUBJ[m.s]}, ${m.d}`,m.n,m.ok],1)).join('')}</div>`:''}
+    ${S.mocks.length?`<h2>Tests and mock exams</h2><div>${S.mocks.slice(0,8).map(m=>topicRow([`${m.full?'Full mock: ':''}${SUBJ[m.s]}, ${m.d}`,m.n,m.ok],1)).join('')}</div>`:''}
     ${Object.keys(SUBJ).filter(s=>CORE.includes(s)||Object.keys(S.hist).some(k=>k.startsWith(s+'|'))).map(s=>{const t=topics(s).map(t=>[t,...rec(s,t)]).filter(t=>t[1]).sort((a,b)=>a[2]/a[1]-b[2]/b[1]);return`<h2 class="gap">${SUBJ[s]}</h2>${t.length?`<div>${t.map(r=>topicRow(r,1)).join('')}</div>`:'<p class="soft">Answer some questions to see your topics here.</p>'}`}).join('')}
     <p class="soft gap">Your progress is saved on this phone only.</p>
     ${ask?'<div class="work"><b>Delete all your progress on this phone?</b><div class="row"><button class="pri" data-act="wipe">Delete</button><button class="sec" data-act="keep">Keep it</button></div></div>':'<div><button class="sec" data-act="ask">Start afresh</button></div>'}
@@ -303,7 +368,9 @@ progress(){
 function render(){
   clearInterval(tick);if(view!=='type')TY.t0=0;document.body.classList.remove('typing');app.innerHTML=V[view]();document.body.classList.toggle('full',view==='paper');if(view==='paper')paperPlace();
   const x=S.sess,c=document.getElementById('clock');
-  if(view==='quiz'&&x?.end){const f=()=>{const s=Math.max(0,Math.ceil((x.end-Date.now())/1000));if(c)c.textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s)finish()};tick=setInterval(f,500);f()}
+  const run=(end,over)=>{const f=()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);if(c)c.textContent=`${h?h+':'+String(m).padStart(2,'0'):m}:${String(s%60).padStart(2,'0')}`;if(!s){clearInterval(tick);over()}};tick=setInterval(f,500);f()};
+  if(view==='full'&&!FI&&S.full?.step==='write')run(S.full.end,()=>{FT=1;FACT.fpens()});
+  if(view==='quiz'&&x?.end)run(x.end,finish);
 }
 
 /* ---------- study assistant ----------
@@ -456,13 +523,13 @@ H.el.addEventListener('click',e=>{
 });
 
 /* ---------- taps ---------- */
-const ACT={
+const ACT={...FACT,
   next(){const x=S.sess;if(x.i+1<x.qs.length){x.i++;save();render();scrollTo(0,0)}else finish()},
   prev(){S.sess.i=Math.max(0,S.sess.i-1);save();render();scrollTo(0,0)},
   leave(){if(S.sess.mode==='sprint')S.sess=null;save();go('home')},
   drop(){S.sess=null;save();render()},
   ask(){ask=true;render()},keep(){ask=false;render()},submit:finish,
-  wipe(){S={chk:S.chk,prog:S.prog,subj:S.subj,hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null};save();go('home')}
+  wipe(){S={chk:S.chk,prog:S.prog,subj:S.subj,hist:{},miss:[],days:{},mocks:[],best:{},seen:[],sess:null,th:{},full:null,fl:{}};save();go('home')}
 };
 app.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
@@ -479,7 +546,8 @@ app.addEventListener('click',e=>{
   else if(d.help){if(d.help==='open')openHelp(null);else if(d.help==='quiz')openHelp(S.sess.qs[S.sess.i],S.sess.ans[S.sess.i]!==null);else openHelp(S.last.qs[+d.help],true)}
   else if(d.ty){if(d.ty==='stop')typeStop(true);else{TY.res=null;TY.t0=0;go('type')}}
   else if(d.tym){TY.m=+d.tym;TY.t0=0;render()}
-  else if(d.go){if(d.go==='check')chkS='';if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
+  else if(d.full){FI=S.subj=d.full;save();go('full')}
+  else if(d.go){if(d.go==='check')chkS='';FI='';if(d.go==='full'&&S.full)S.subj=S.full.s;if(d.go==='quiz'&&S.sess)S.subj=S.sess.s;go(d.go)}
   else if(d.theory!==undefined){TQ=d.theory===''?-1:+d.theory;TO={};go('theory')}
   else if(d.show!==undefined){const y=scrollY;TO[d.show]=1;render();scrollTo(0,y);app.querySelector(`[data-tick="${d.show}.0"]`)?.focus({preventScroll:true})}
   else if(d.ex){const y=scrollY,e=document.getElementById('ex');e.innerHTML=example(S.subj,d.ex);scrollTo(0,y);e.querySelector('[data-ex]').focus({preventScroll:true})}
@@ -497,7 +565,8 @@ app.addEventListener('click',e=>{
     if(x.mode!=='mock')mark(q,+d.pick===q.c);
     save();render();if(x.mode!=='mock')app.querySelector('[data-act=next]')?.scrollIntoView({block:'nearest'})}
 });
-app.addEventListener('change',e=>{const k=e.target.dataset.tick;if(k){const q=THEORY[S.subj][TQ],id=thId(S.subj,q),m=S.th[id]=S.th[id]||{};if(e.target.checked)m[k]=1;else delete m[k];save();const n=document.getElementById('thn');if(n)n.textContent=thScore(S.subj,q);return}
+app.addEventListener('change',e=>{const ft=e.target.dataset.ft;if(ft){const F=S.full,m=F.tk[F.k];if(e.target.checked)m[ft]=1;else delete m[ft];save();document.getElementById('fgot').textContent=`${fullGot(F,F.k)} out of ${thMax(fullQs(F)[F.k])}`;return}
+  const k=e.target.dataset.tick;if(k){const q=THEORY[S.subj][TQ],id=thId(S.subj,q),m=S.th[id]=S.th[id]||{};if(e.target.checked)m[k]=1;else delete m[k];save();const n=document.getElementById('thn');if(n)n.textContent=thScore(S.subj,q);return}
   if(e.target.id==='rvt'){RV=e.target.value;render();document.getElementById('rvt').focus({preventScroll:true})}});
 // a topic's questions are drawn only when the teacher opens it
 app.addEventListener('toggle',e=>{const d=e.target,t=d.dataset?.group;if(!t||!d.open||view!=='check')return;
