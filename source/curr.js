@@ -31,6 +31,46 @@ science:[
 ['Vigour behind life','Consumer electronics','1, 2, 3','Electronic components, doping, diodes, transistors, amplifiers and everyday devices',['Electronics'],'Build the circuits in class.'],
 ['Relationships with the environment','The human body and health','1, 2, 3','Hazards, lifestyle diseases, drugs, infections, heredity',['Safety in the Community','Lifestyle Diseases & Drugs','Health & Disease','Genetics']],
 ['Relationships with the environment','Technology in local industries','1, 2, 3','Soap, gari, kenkey, drying and local drinks',['Local Industries']]],
+emaths:[
+['Modelling with algebra','Number and algebraic patterns','1, 2','Binary operations, sets, surds, indices, logarithms, binomial expansion, sequences and series',['Algebra & Functions','Binomial Theorem','Sequences & Series']],
+['Modelling with algebra','Applications of algebra','1, 2, 3','Functions, polynomials, quadratics, inequalities, partial fractions, matrices, logic',['Algebra & Functions','Polynomials & Partial Fractions','Matrices','Logical Reasoning']],
+['Geometric reasoning and measurement','Spatial reasoning','1, 2, 3','Straight lines, circles, loci, parabolas and vectors',['Coordinate Geometry','Vectors']],
+['Geometric reasoning and measurement','Measurement of triangles','1, 2, 3','Ratios, radians, identities, equations, sine and cosine rules, graphs, compound angles',['Trigonometry']],
+['Calculus','Principles of calculus','1, 2, 3','Limits, continuity, rules of differentiation, integration, trapezium rule',['Limits & Continuity','Calculus']],
+['Calculus','Applications of calculus','1, 2, 3','Tangents, normals, rates of change, maximum and minimum, areas and volumes',['Calculus']],
+['Handling data','Organising and interpreting data','1, 2, 3','Collecting data, histograms, ogives, averages, spread, correlation and regression',['Statistics','Correlation & Regression'],'Do the surveys in class.'],
+['Handling data','Making predictions with data','1, 2, 3','Counting, permutations, combinations, laws of probability, conditional and binomial probability',['Permutations & Combinations','Probability']]],
+physics:[
+['Mechanics and matter','Introduction to physics','1, 2, 3','Units, errors, vectors, dimensions, density, flotation, moments, gravitation and astronomy',['Mechanics','Practical Physics','Gravitational Field','Astronomy']],
+['Mechanics and matter','Matter','1, 2','States of matter, Hooke’s law, stress, strain and Young’s modulus',['Matter & Heat']],
+['Mechanics and matter','Kinematics','1, 2, 3','Equations of motion, graphs, projectiles, circular motion, simple harmonic motion',['Mechanics']],
+['Mechanics and matter','Dynamics','1, 2, 3','Newton’s laws, pressure, friction, momentum, impulse and collisions',['Mechanics']],
+['Energy','Heat','1, 2, 3','Thermometers, temperature scales, heat capacity, latent heat and expansion',['Matter & Heat']],
+['Energy','Waves','1, 2, 3','Mirrors, refraction, lenses, properties of waves, sound, resonance and lasers',['Waves & Optics']],
+['Electric field, magnetic field and electronics','Electrostatics','1, 2','Charges, electroscope, electric fields, Coulomb’s law and capacitors',['Electricity & Magnetism']],
+['Electric field, magnetic field and electronics','Magnetism and electromagnetism','1, 2','Magnets, fields round currents, force on a current, motors and galvanometers',['Electricity & Magnetism','Electromagnetism']],
+['Electric field, magnetic field and electronics','Direct and alternating current','3','Internal resistance, Kirchhoff’s laws, meters, r.m.s. values, impedance and resonance',['Circuits: D.C. & A.C.']],
+['Electric field, magnetic field and electronics','Electromagnetic induction','3','Faraday’s and Lenz’s laws, generators, transformers and eddy currents',['Electromagnetism']],
+['Electric field, magnetic field and electronics','Electronics','1, 2, 3','Diodes, transistors, sensors, logic gates, integrated circuits and rectifiers',['Electronics'],'Build the circuits in class.'],
+['Atomic and nuclear physics','Atomic physics','1, 2, 3','Models of the atom, energy levels and the photoelectric effect',['Modern Physics']],
+['Atomic and nuclear physics','Nuclear physics','1, 2, 3','Radioactivity, half-life, dating and nuclear energy',['Modern Physics']]],
+chemistry:[
+['Physical chemistry','Matter and its properties','1, 2','Safety, atomic structure, the mole, gas laws, energy changes and rates of reaction',['Atomic Structure','Moles & Solutions','States of Matter','Energy Changes','Rates & Equilibrium','Practical Chemistry'],'Do the practical work in the laboratory.'],
+['Physical chemistry','Equilibria','1, 2, 3','Solubility, equilibrium, acids, bases, salts, pH, buffers, redox, cells and electrolysis',['Rates & Equilibrium','Acids & Salts','Moles & Solutions','Redox & Electrolysis']],
+['Systematic chemistry of the elements','Periodicity','1, 2, 3','Periodic trends, period 3, halogens and transition elements',['Periodic Table','Transition Metals']],
+['Systematic chemistry of the elements','Bonding','1, 2','Ionic, covalent and metallic bonds, forces between molecules, shapes and hybridisation',['Bonding']],
+['Chemistry of carbon compounds','Characterisation of organic compounds','1, 2','Purification, chromatography, tests for elements, empirical formula',['Separation Techniques','Moles & Solutions','Organic Chemistry']],
+['Chemistry of carbon compounds','Organic functional groups','1, 2, 3','Hydrocarbons, benzene, alkanols, alkanoic acids, esters, fats, proteins, sugars and polymers',['Organic Chemistry','Fats, Proteins & Polymers']]],
+biology:[
+['Exploring biology in society','Biology as the science of life','1, 2','Branches of biology, microscope, symmetry, fungi, mosses and ferns',['Cells','Classification'],'Practise with a microscope in class.'],
+['Exploring biology in society','Biology and entrepreneurship','1, 2, 3','Fish farming, crops, animals, fermented foods, tissue culture and genetic technology',['Biology & Industry']],
+['Life in the fundamental unit','Movement of substances','1','Diffusion, osmosis and bulk transport',['Cells']],
+['Life in the fundamental unit','Cell structure and functions','2, 3','Cells, DNA, protein synthesis, cell division, heredity, blood groups, variation and evolution',['Cells','DNA & Cell Division','Genetics','Evolution']],
+['Diversity of living things and their environment','Living organisms','1, 2, 3','Keys, lower organisms, life cycles of insects, gecko, tilapia, toad and domestic fowl',['Classification','Insects & Animals']],
+['Diversity of living things and their environment','Ecology','1, 2, 3','Food webs, sampling, energy flow, habitats and relationships between organisms',['Ecology'],'Do the field work with your class.'],
+['Diversity of living things and their environment','Diseases and infections','1, 2, 3','Parasites, vaccination, new diseases, and diseases of plants and animals',['Diseases & Prevention','Microorganisms & Health']],
+['Systems of life','Mammalian systems','1, 2, 3','Digestion, heart, excretion, breathing, reproduction, muscles, nerves and hormones',['Human Biology']],
+['Systems of life','Plant systems','1, 2, 3','Plant structure, growth, transport, photosynthesis, reproduction and excretion',['Plants']]],
 social:[
 ['Identity, significance and purpose','A geographical and historical sketch of Africa','1','Physical features, climate and early settlement',['Africa’s Land & People']],
 ['Identity, significance and purpose','Identity and national cohesion','2','Ghanaian values, false identity and living together',['Culture & Socialisation','Our Nation','Ethics & the Media']],
@@ -54,4 +94,4 @@ social:[
 ['Production, exchange and creativity','Financial literacy','1, 2, 3','Budgeting, saving and safe use of money',['Money & Saving']],
 ['Production, exchange and creativity','Globalisation','3','Links between countries, and their good and bad effects',['Trade & Globalisation']]]};
 // the names the subjects have in the new curriculum
-const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies'};
+const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies',emaths:'Additional Mathematics',physics:'Physics',chemistry:'Chemistry',biology:'Biology'};

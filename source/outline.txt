@@ -131,6 +131,10 @@ Statistics|Data; mean, variance and standard deviation; rank correlation
 Probability|Laws of probability; binomial distribution
 Vectors|Addition; unit vectors; dot product; projection
 Mechanics|Statics; moments; friction; motion; impulse and momentum; projectiles
+Polynomials & Partial Fractions|Remainder and factor theorems; roots of quadratics; partial fractions
+Binomial Theorem|Pascal’s triangle; finding a term; approximations
+Limits & Continuity|Limits; continuity; differentiation from first principles
+Correlation & Regression|Scatter plots; Spearman’s rank correlation; line of best fit
 #physics
 Mechanics|Quantities and units; motion; projectiles; simple harmonic motion; Newton’s laws; circular motion; work, energy and power; machines; equilibrium; fluids
 Matter & Heat|Elasticity; surface tension; temperature; heat capacity; latent heat; gas laws; heat transfer
@@ -140,6 +144,9 @@ Electricity & Magnetism|Electric fields; capacitors; circuits; electrolysis; mag
 Electronics|Semiconductors; diodes; transistors; amplifiers; logic gates
 Modern Physics|Models of the atom; energy levels; photoelectric effect; X-rays; radioactivity; fission and fusion; lasers
 Practical Physics|Measurement; graphs; errors and precautions
+Circuits: D.C. & A.C.|E.m.f. and internal resistance; Kirchhoff’s laws; meters; r.m.s.; impedance; resonance
+Electromagnetism|Force on a current; Lenz’s law; mutual induction; transformers; generators
+Astronomy|The universe; galaxies; stars; comets and meteorites; weightlessness
 #chemistry
 Atomic Structure|Particles; isotopes; electron configuration; mass spectrometer; radioactivity
 Separation Techniques|Filtration, distillation, chromatography; tests of purity
@@ -154,6 +161,8 @@ Redox & Electrolysis|Oxidation numbers; cells; electrolysis; corrosion
 Organic Chemistry|Hydrocarbons; alkanols; alkanoic acids; esters; benzene; polymers; biochemistry
 Industry & Environment|Chemical industry; pollution; biotechnology; cement
 Practical Chemistry|Volumetric analysis; tests for ions and gases
+Transition Metals|Oxidation states; coloured compounds; complex ions; catalysts
+Fats, Proteins & Polymers|Esters; fats and oils; soap; proteins; sugars; plastics
 #biology
 Cells|Cell structure; movement in and out of cells; cell division; levels of organisation
 Classification|Kingdoms; naming; Amoeba to mammals; insect orders; biological keys
@@ -164,6 +173,9 @@ Ecology|Ecosystems; food webs; energy flow; cycles; populations; conservation
 Genetics|Mendel’s laws; chromosomes; DNA, RNA and protein synthesis; sex linkage
 Evolution|Variation; natural selection; evidence; adaptation
 Biology & Industry|Water, food and fishing industries; biotechnology; biofuels
+DNA & Cell Division|DNA and RNA; protein synthesis; cell cycle; mitosis and meiosis
+Insects & Animals|Life cycles of insects; gecko, tilapia, toad and domestic fowl
+Diseases & Prevention|Malaria, worms, COVID-19, Ebola; diseases of plants and animals; vaccination
 #accounting
 Basics|Nature and users of accounting; accounting equation; concepts and conventions
 Books of Account|Source documents; journals; ledger; cash book; trial balance; errors; bank reconciliation

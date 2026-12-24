@@ -1,0 +1,277 @@
+#physics
+Mechanics|What does Pascal’s principle say about pressure on a liquid in a closed container?|It is passed on equally in all directions|It acts only on the bottom of the container|It acts only on the walls of the container|It is lost as soon as the liquid moves|Hydraulic brakes and the hydraulic press use this principle.
+Mechanics|A hydraulic press has pistons of area 0.01 m² and 0.5 m². A force of 100 N acts on the small piston. Find the force on the large one.|5,000 N|500 N|200 N|50 N|Pressure = 100/0.01 = 10,000 Pa, and 10,000 × 0.5 = 5,000 N.
+Mechanics|What are the dimensions of force?|MLT⁻²|ML²T⁻²|MLT⁻¹|ML⁻¹T⁻²|Force = mass × acceleration, so M × LT⁻².
+Mechanics|Which equation is wrong when its dimensions are checked?|v = u + at²|v² = u² + 2as|s = ut + ½at²|v = u + at|at² has the dimension of length, but v is a velocity.
+Mechanics|Why are roads banked at bends?|To give part of the centripetal force needed|To make the vehicles slow down and then stop|To increase the weight of the vehicle|To let vehicles move without any friction|The normal reaction of the banked road has a part that points to the centre of the bend.
+Mechanics|A block of weight 50 N just begins to slide when a horizontal force of 20 N acts on it. Find the coefficient of static friction.|0.4|2.5|0.3|1,000|μ = F/R = 20/50 = 0.4.
+Mechanics|A 2 kg mass moves in a circle of radius 4 m at 6 m/s. Find the centripetal force.|18 N|3 N|12 N|48 N|F = mv²/r = 2 × 36/4 = 18 N.
+Mechanics|In simple harmonic motion, where is the kinetic energy greatest?|At the centre of the motion|At the two ends of the motion|Half way to the end|It is the same everywhere|The speed is greatest at the centre. At the ends all the energy is potential.
+Mechanics|A 0.5 kg ball moving at 8 m/s is stopped in 0.1 s. Find the average force on it.|40 N|4 N|0.4 N|80 N|Force = change in momentum ÷ time = (0.5 × 8)/0.1 = 40 N.
+Mechanics|A uniform metre rule balances at the 50 cm mark. A 2 N weight hangs at 20 cm. Where must a 3 N weight hang to balance it?|70 cm|80 cm|60 cm|95 cm|2 × 30 = 3 × d, so d = 20 cm from the middle.
+Mechanics|An object of volume 0.002 m³ is fully under water of density 1,000 kg/m³. Find the upthrust. [g = 10 m/s²]|20 N|2 N|200 N|5 N|Upthrust = weight of water displaced = 0.002 × 1,000 × 10 = 20 N.
+Matter & Heat|What is Young’s modulus?|Tensile stress ÷ tensile strain|Tensile strain ÷ tensile stress|Force ÷ extension|Extension ÷ force|It is measured in N/m² (Pa).
+Matter & Heat|A spring of force constant 200 N/m is stretched by 0.1 m. Find the energy stored.|1 J|10 J|20 J|2 J|Energy = ½ke² = ½ × 200 × 0.01 = 1 J.
+Matter & Heat|Change 25 °C to Fahrenheit.|77 °F|45 °F|57 °F|298 °F|F = 9/5 × 25 + 32 = 45 + 32 = 77.
+Matter & Heat|Which property does a thermocouple thermometer use?|The e.m.f. between two different metals|The expansion of mercury in a glass tube|The colour change of a hot wire|The pressure of a gas in a flask|It is useful for very high temperatures that change quickly.
+Matter & Heat|Why does a bimetallic strip bend when it is heated?|The two metals expand by different amounts|The two metals melt at the same time|One of the metals loses all its weight|The strip is pulled by the earth’s magnetism|It is used in fire alarms, thermostats and circuit breakers.
+Matter & Heat|A metal rod 2 m long is heated through 50 °C. Its linear expansivity is 1.2 × 10⁻⁵ per °C. Find the increase in length.|1.2 mm|12 mm|0.6 mm|2.4 mm|2 × 1.2 × 10⁻⁵ × 50 = 1.2 × 10⁻³ m.
+Matter & Heat|How much heat changes 0.2 kg of ice at 0 °C to water at 0 °C? [Specific latent heat = 3.36 × 10⁵ J/kg]|67,200 J|1,680,000 J|336,000 J|6,720 J|Q = mL = 0.2 × 336,000.
+Matter & Heat|What does a cooling curve show while a liquid is freezing?|A flat part where the temperature stays the same|A sharp rise in temperature|A steady fall in temperature to zero|No change from the start to the end|Latent heat is given out as the liquid becomes solid.
+Waves & Optics|Two plane mirrors are at 60° to each other. How many images are formed of an object between them?|5|6|3|4|n = 360/60 − 1 = 5.
+Waves & Optics|An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.|15 cm|20 cm|7.5 cm|40 cm|1/v = 1/10 − 1/30 = 2/30, so v = 15 cm.
+Waves & Optics|A ship sends sound to the sea bed and hears the echo after 2 s. The speed of sound in water is 1,500 m/s. How deep is the sea?|1,500 m|3,000 m|750 m|6,000 m|Depth = speed × time ÷ 2 = 1,500 × 2 ÷ 2.
+Waves & Optics|What is resonance?|Large vibration when the driving frequency equals the natural one|The bending of a wave when it goes round the edge of an obstacle|Loss of sound energy when it is absorbed by a soft wall in a room|The change of a sound wave into a light wave in air|It is used in tuning a radio and in musical instruments.
+Waves & Optics|Which of these is true of laser light?|It has one colour and its waves are in step|It is a mixture of all the colours|It spreads out in all directions like a bulb|It is a kind of sound wave|Laser light is monochromatic, coherent, bright and nearly parallel.
+Waves & Optics|What must happen before a laser can work?|More atoms are in the excited state than in the ground state|All the atoms lose their electrons and become a cold gas|The atoms all stop moving and stay at absolute zero|The atoms join and form one large nucleus|This is called population inversion. It allows stimulated emission.
+Waves & Optics|What happens when two wave crests meet at a point?|Constructive interference|Destructive interference|Total internal reflection|Polarisation|The two displacements add to give a larger one.
+Circuits: D.C. & A.C.|A cell of e.m.f. 6 V and internal resistance 1 Ω is joined to a 5 Ω resistor. Find the current.|1 A|1.2 A|6 A|0.5 A|I = E/(R + r) = 6/(5 + 1) = 1 A.
+Circuits: D.C. & A.C.|What are the “lost volts” of a cell?|The voltage used inside the cell itself|The voltage across the bulb|The e.m.f. when no current flows|The voltage left in the wire after use|Lost volts = Ir, where r is the internal resistance.
+Circuits: D.C. & A.C.|State Kirchhoff’s current law.|Current into a junction equals current out of it|The voltage is the same at every point|The current is always zero in a closed loop|Resistance is the same in all parts|It follows from conservation of charge.
+Circuits: D.C. & A.C.|Kirchhoff’s voltage law comes from the conservation of ______.|energy|charge|mass|momentum|Round any closed loop, the sum of the e.m.f.s equals the sum of the voltage drops.
+Circuits: D.C. & A.C.|How is a galvanometer changed into an ammeter?|A small resistance is connected in parallel|A large resistance is connected in series|A large capacitor is connected in series|A second cell is connected in series|This small resistance is called a shunt.
+Circuits: D.C. & A.C.|How is a galvanometer changed into a voltmeter?|A large resistance is connected in series|A small resistance is connected in parallel|A diode is connected in parallel|A cell is connected in series|This resistance is called a multiplier.
+Circuits: D.C. & A.C.|The peak voltage of an a.c. supply is 100 V. Find the r.m.s. voltage.|70.7 V|141.4 V|50 V|100 V|V(r.m.s.) = peak ÷ √2 = 0.707 × 100.
+Circuits: D.C. & A.C.|A series circuit has resistance 3 Ω and total reactance 4 Ω. Find the impedance.|5 Ω|7 Ω|1 Ω|12 Ω|Z = √(3² + 4²) = 5 Ω.
+Circuits: D.C. & A.C.|What is true at resonance in a series RLC circuit?|Inductive and capacitive reactance are equal|The resistance is equal to zero|The current is at its smallest|The impedance is as large as it can be|The impedance is then equal to R, so the current is greatest.
+Circuits: D.C. & A.C.|A circuit has resistance 6 Ω and impedance 10 Ω. Find the power factor.|0.6|1.67|0.8|16|Power factor = R/Z = 6/10.
+Circuits: D.C. & A.C.|A wire of length 2 m and area 1 × 10⁻⁶ m² has a resistance of 1 Ω. Find its resistivity.|5 × 10⁻⁷ Ω m|2 × 10⁻⁶ Ω m|2 × 10⁶ Ω m|5 × 10⁻⁶ Ω m|ρ = RA/l = 1 × 10⁻⁶/2.
+Electromagnetism|A wire 0.5 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.|0.4 N|4 N|0.04 N|1.6 N|F = BIl = 0.2 × 4 × 0.5.
+Electromagnetism|Which rule gives the direction of the force on a current in a magnetic field?|Fleming’s left-hand rule|Fleming’s right-hand rule|Hooke’s law|Boyle’s law|The right-hand rule is for the direction of an induced current.
+Electromagnetism|Two parallel wires carry currents in the same direction. What do they do?|Attract each other|Repel each other|Have no effect|Turn at right angles|Currents in opposite directions make the wires repel.
+Electromagnetism|What does Lenz’s law say about an induced current?|It opposes the change that causes it|It helps the change that causes it|It flows only when nothing changes|It is always equal to the e.m.f.|This agrees with the conservation of energy.
+Electromagnetism|How are eddy currents reduced in a transformer?|The core is made of thin insulated sheets|The core is made from one solid block|The coils are made of plastic|The core is kept in water|The thin sheets are called laminations.
+Electromagnetism|What is mutual induction?|A changing current in one coil gives an e.m.f. in another|A steady current in one coil gives a steady current in another|Two magnets lose all their magnetism when they are close|A charge moves from one coil to another through the air|Transformers work by mutual induction.
+Electromagnetism|A transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.|60 V|960 V|120 V|48 V|V₂ = 240 × 50/200.
+Electromagnetism|Which device changes mechanical energy into electrical energy?|Generator|Electric motor|Galvanometer|Loudspeaker|A bicycle dynamo is a small generator.
+Electricity & Magnetism|What does a gold leaf electroscope detect?|Electric charge|Magnetic fields|Temperature|Light intensity|The leaf rises because like charges repel.
+Electricity & Magnetism|Why does a lightning conductor have a sharp point?|Charge collects at sharp points and leaks away|Sharp points stop rain from falling|Sharp points become magnets in a storm|It makes the building stronger|It carries the charge safely to the earth.
+Electricity & Magnetism|A 2 μF capacitor is charged to 100 V. Find the energy stored.|0.01 J|0.02 J|200 J|0.1 J|E = ½CV² = ½ × 2 × 10⁻⁶ × 10,000.
+Electricity & Magnetism|How can the capacitance of a parallel-plate capacitor be increased?|Bring the plates closer together|Move the plates further apart|Use smaller plates|Take out the dielectric|C = εA/d, so a small d gives a large C.
+Electricity & Magnetism|How does the force between two charges change when their distance is doubled?|It becomes one quarter|It becomes one half|It becomes double|It becomes four times|Coulomb’s law is an inverse square law.
+Electronics|What is a Zener diode mainly used for?|Keeping a voltage steady|Storing electric charge|Giving out sound|Measuring temperature|It works in reverse bias at its breakdown voltage.
+Electronics|What happens to the resistance of an LDR when light falls on it?|It decreases|It increases|It stays the same|It becomes infinite|LDR means light-dependent resistor. It is used in street lights that switch on at night.
+Electronics|What is the output of a NAND gate when both inputs are 1?|0|1|2|It keeps changing|NAND is the opposite of AND.
+Electronics|Which gate gives an output of 1 only when both inputs are 0?|NOR|OR|AND|NAND|NOR is the opposite of OR.
+Electronics|What is the difference between analogue and digital signals?|Analogue changes smoothly, digital has fixed levels|Analogue has only two levels, digital has many|Analogue is always faster than digital|Digital signals cannot be stored at all|A digital signal is usually 0 or 1.
+Electronics|What is an integrated circuit (IC)?|Many components on one small chip|A long wire with many bulbs on it|A large battery with many cells|A magnet with two coils|Phones, radios and computers use ICs.
+Modern Physics|A sample has a half-life of 5 days. What fraction is left after 15 days?|1/8|1/3|1/4|1/15|15 days = 3 half-lives, and ½ × ½ × ½ = 1/8.
+Modern Physics|Which isotope is used to find the age of old bones and wood?|Carbon-14|Uranium-238|Cobalt-60|Iodine-131|Living things take in carbon-14, and it decays after they die.
+Modern Physics|What happens in the photoelectric effect if the frequency of light is below the threshold?|No electrons are given out|More electrons are given out|The metal melts|The electrons move faster|Making the light brighter does not help if the frequency is too low.
+Modern Physics|What is the mass defect of a nucleus?|The mass of its separate nucleons minus its own mass|The mass of all its electrons added together|The mass that it gains when it is heated|The mass of its neutrons minus the mass of its protons|The lost mass becomes binding energy: E = mc².
+Astronomy|What is at the centre of our solar system?|The sun|The earth|The moon|Jupiter|Eight planets move round the sun.
+Astronomy|What is the name of our galaxy?|Milky Way|Andromeda|Orion|Big Dipper|It is a spiral galaxy with billions of stars.
+Astronomy|What is a comet?|A body of ice and dust with a tail near the sun|A burning star that moves round the earth|A small moon that moves round the planet Mars|A hole in space that takes in light|The sun’s heat turns some of its ice into gas, which forms the tail.
+Astronomy|What do we call a piece of space rock that reaches the ground?|Meteorite|Meteor|Asteroid|Nebula|A meteor is the streak of light seen as the rock burns in the air.
+Astronomy|Lake Bosomtwe in Ghana was formed by ______.|a meteorite impact|a volcano|a river dam|an earthquake only|The impact was about one million years ago.
+Astronomy|What is a nebula?|A cloud of gas and dust in space|A small planet without a sun|A satellite made by people|A group of eight planets|New stars can form inside a nebula.
+Astronomy|Why does an astronaut in orbit feel weightless?|The astronaut and the craft fall together|There is no gravity at all in orbit|The astronaut has lost all mass|The air in the craft pushes up|Gravity is still strong there. It keeps the craft in orbit.
+Astronomy|How did farmers and fishermen in the past use the stars and the moon?|To know seasons, tides and direction|To measure the temperature|To find the weight of their goods|To make electricity|This is indigenous knowledge of astronomy.
+Gravitational Field|What happens to the force between two masses when the distance is made three times as large?|It becomes one ninth|It becomes one third|It becomes three times|It becomes nine times|F = Gm₁m₂/r², and 1/3² = 1/9.
+#chemistry
+Atomic Structure|Which experiment showed that the atom has a small, dense nucleus?|Alpha particle scattering|Cathode ray deflection|Oil drop|Mass spectrometry|Most alpha particles passed straight through the gold foil, but a few bounced back.
+Atomic Structure|Which part of Dalton’s theory was shown to be wrong by isotopes?|All atoms of an element are identical|Matter is made of atoms|Atoms join in simple ratios|Atoms are very small|Isotopes have the same number of protons but different masses.
+Atomic Structure|What does the principal quantum number (n) describe?|The main energy level of an electron|The number of neutrons it has|The direction of spin|The mass of the atom|n = 1, 2, 3 and so on, moving away from the nucleus.
+Atomic Structure|How many electrons can a set of p orbitals hold?|6|2|10|3|There are three p orbitals, with two electrons in each.
+Moles & Solutions|2 mol of H₂ is mixed with 2 mol of O₂ to make water. Which is the limiting reagent?|Hydrogen|Oxygen|Water|Neither|2H₂ + O₂ → 2H₂O. 2 mol of H₂ needs only 1 mol of O₂.
+Moles & Solutions|A reaction should give 20 g of product, but 15 g is obtained. Find the percentage yield.|75%|133%|25%|15%|15/20 × 100 = 75%.
+Moles & Solutions|A compound has 40% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Find its empirical formula. [C = 12, H = 1, O = 16]|CH₂O|CHO|C₂H₄O|CH₄O|40/12 = 3.33, 6.7/1 = 6.7 and 53.3/16 = 3.33, so the ratio is 1 : 2 : 1.
+Moles & Solutions|What mass of NaOH is needed to make 250 cm³ of 0.2 mol/dm³ solution? [NaOH = 40 g/mol]|2 g|8 g|10 g|0.5 g|0.25 × 0.2 = 0.05 mol, and 0.05 × 40 = 2 g.
+Moles & Solutions|What is a supersaturated solution?|It holds more solute than it normally can at that temperature|It holds very little solute and can dissolve much more|It is made only from water and oil mixed together|It cannot be made in a school laboratory|A small crystal makes the extra solute come out quickly.
+Moles & Solutions|How does the solubility of a gas in water change when the temperature rises?|It decreases|It increases|It stays the same|It doubles each time|This is why warm water holds less oxygen for fish.
+States of Matter|Which gas diffuses fastest at the same temperature and pressure?|Hydrogen|Oxygen|Carbon dioxide|Nitrogen|Graham’s law: a lighter gas diffuses faster.
+States of Matter|A mixture has 2 mol of N₂ and 3 mol of O₂ at a total pressure of 100 kPa. Find the partial pressure of N₂.|40 kPa|60 kPa|50 kPa|20 kPa|2/5 × 100 = 40 kPa.
+States of Matter|When does a real gas behave most like an ideal gas?|High temperature and low pressure|Low temperature and high pressure|Low temperature and low volume|High pressure and small volume|The particles are then far apart, so the forces between them hardly matter.
+Periodic Table|What happens to atomic size across a period from left to right?|It decreases|It increases|It stays the same|It doubles|The nuclear charge increases while the number of shells stays the same.
+Periodic Table|Why is the first ionisation energy of oxygen lower than that of nitrogen?|Paired electrons in a 2p orbital repel each other|Oxygen has fewer protons than nitrogen has|Oxygen has one more shell of electrons|Nitrogen has no electrons in its 2p orbitals|Nitrogen has a stable half-filled 2p subshell.
+Periodic Table|Which oxide of period 3 is amphoteric?|Al₂O₃|Na₂O|SO₃|MgO|It reacts with both acids and alkalis.
+Periodic Table|What is seen when chlorine is passed into potassium bromide solution?|The solution turns orange-brown|A white solid forms at once|The solution becomes colourless and cold|Nothing at all is seen|Chlorine is more reactive, so it displaces bromine.
+Periodic Table|Which hydrogen halide forms the strongest acid in water?|HI|HF|HCl|HBr|The H–I bond is the weakest, so it breaks most easily.
+Transition Metals|Which property is typical of transition metals?|Variable oxidation states|Only one oxidation state|Very low density|No reaction with other elements|Iron, for example, forms Fe²⁺ and Fe³⁺.
+Transition Metals|Why are many transition metal compounds coloured?|Electrons move between split d orbitals|They always contain a dye|Their nuclei give out light|They have no electrons in the d orbitals|They take in some colours of light, and we see the rest.
+Transition Metals|What is the shape of the complex ion [Fe(CN)₆]³⁻?|Octahedral|Tetrahedral|Square planar|Linear|Six ligands give an octahedral shape.
+Transition Metals|What is the oxidation number of iron in [Fe(CN)₆]³⁻?|+3|+2|−3|+6|x + 6(−1) = −3, so x = +3.
+Transition Metals|Which transition metal is the catalyst in the Haber process?|Iron|Nickel|Copper|Zinc|Nickel is used to harden vegetable oil into margarine.
+Transition Metals|What is a ligand?|A particle that gives a lone pair to a metal ion|A metal ion that gives away all its electrons|A solid that does not dissolve in water|An atom that takes neutrons from a metal|Water, ammonia and chloride ions can be ligands.
+Transition Metals|Which substance is paramagnetic?|One with unpaired electrons|One with all its electrons paired|One with no electrons at all|One that is always a gas|It is weakly attracted by a magnetic field.
+Bonding|What is the shape of the methane molecule?|Tetrahedral|Linear|Trigonal planar|Bent|It has four bonding pairs and an angle of 109.5°.
+Bonding|What is the hybridisation of carbon in ethene?|sp²|sp³|sp|sp³d|Each carbon has three sigma bonds. The double bond has one sigma and one pi bond.
+Bonding|How many sigma and pi bonds are in ethyne, C₂H₂?|3 sigma and 2 pi|2 sigma and 3 pi|5 sigma and 0 pi|4 sigma and 1 pi|The triple bond has 1 sigma and 2 pi, and there are 2 C–H sigma bonds.
+Bonding|Why does water have a higher boiling point than hydrogen sulphide?|It has hydrogen bonds between its molecules|It has a larger relative molecular mass|It has ionic bonds between its ions|It has metallic bonds in its structure|Oxygen is very electronegative, so O–H bonds are very polar.
+Bonding|Why is carbon dioxide non-polar although its bonds are polar?|Its shape is linear, so the dipoles cancel|It has no electrons between its atoms|Its molecule is bent like water|Oxygen and carbon have the same electronegativity|The two bond dipoles are equal and opposite.
+Energy Changes|What does a Born–Haber cycle help us to find?|Lattice energy|Rate of reaction|pH of a salt|Melting point|It applies Hess’s law to the formation of an ionic compound.
+Energy Changes|When is a reaction feasible, according to Gibbs free energy?|ΔG is negative|ΔG is positive|ΔG is greater than ΔH|ΔG is equal to 1|ΔG = ΔH − TΔS.
+Energy Changes|Breaking bonds needs 800 kJ and forming bonds gives out 950 kJ. Find ΔH.|−150 kJ|+150 kJ|−1,750 kJ|+1,750 kJ|ΔH = 800 − 950 = −150 kJ, so the reaction is exothermic.
+Rates & Equilibrium|For rate = k[A]²[B], what is the overall order?|3|2|1|4|Add the powers: 2 + 1 = 3.
+Rates & Equilibrium|For rate = k[A]², what happens to the rate when [A] is doubled?|It becomes four times|It becomes double|It stays the same|It becomes eight times|2² = 4.
+Rates & Equilibrium|How does a catalyst increase the rate of a reaction?|It gives a path with a lower activation energy|It increases the energy given out|It increases the mass of the reactants|It moves the equilibrium to the right|More particles then have enough energy to react.
+Rates & Equilibrium|For N₂ + 3H₂ ⇌ 2NH₃, which expression is Kc?|[NH₃]² ÷ [N₂][H₂]³|[N₂][H₂]³ ÷ [NH₃]²|[NH₃] ÷ [N₂][H₂]|2[NH₃] ÷ 3[N₂][H₂]|Products go on top, and each is raised to its number in the equation.
+Rates & Equilibrium|What is the catalyst in the Contact process?|Vanadium(V) oxide|Iron|Platinum wire only|Nickel|2SO₂ + O₂ ⇌ 2SO₃. The product is used to make sulphuric acid.
+Acids & Salts|What is a Brønsted–Lowry acid?|A proton donor|A proton acceptor|An electron donor|A hydroxide donor only|A Lewis acid accepts a pair of electrons.
+Acids & Salts|Find the pH of 0.01 mol/dm³ hydrochloric acid.|2|1|12|0.01|pH = −log 0.01 = 2.
+Acids & Salts|A solution has [OH⁻] = 1 × 10⁻³ mol/dm³ at 25 °C. Find its pH.|11|3|14|7|pOH = 3, and pH = 14 − 3 = 11.
+Acids & Salts|Which acid is the strongest?|pKa = 1.3|pKa = 4.8|pKa = 6.4|pKa = 9.2|A smaller pKa means a larger Ka and a stronger acid.
+Acids & Salts|Which mixture is a buffer?|Ethanoic acid and sodium ethanoate|Hydrochloric acid and sodium chloride|Sodium hydroxide and water|Sulphuric acid and water|A buffer resists change in pH when a little acid or alkali is added.
+Acids & Salts|Which indicator is best for a strong acid and a weak base?|Methyl orange|Phenolphthalein|Starch|Any indicator|The end point is below pH 7. Methyl orange changes at about pH 3 to 4.
+Redox & Electrolysis|E° for Zn²⁺/Zn is −0.76 V and for Cu²⁺/Cu is +0.34 V. Find the e.m.f. of the cell.|+1.10 V|−1.10 V|+0.42 V|−0.42 V|E(cell) = 0.34 − (−0.76) = 1.10 V.
+Redox & Electrolysis|How many faradays are needed to deposit 1 mol of aluminium from Al³⁺?|3|1|2|6|Al³⁺ + 3e⁻ → Al.
+Redox & Electrolysis|A current of 2 A flows for 965 s through copper(II) sulphate. What mass of copper is deposited? [Cu = 64, F = 96,500 C/mol]|0.64 g|1.28 g|0.32 g|6.4 g|Q = 1,930 C = 0.02 mol of electrons, which gives 0.01 mol of Cu.
+Redox & Electrolysis|Why does galvanising protect iron?|Zinc corrodes instead of the iron|Zinc makes the iron melt slowly|Zinc turns the iron into steel|Zinc takes in water from the air|Zinc is more reactive. This is sacrificial protection.
+Redox & Electrolysis|Which cell can be charged again?|Lithium-ion|Ordinary dry cell|Alkaline throw-away cell|Lemon cell|The lead–acid accumulator can also be charged again.
+Practical Chemistry|Aqueous sodium hydroxide gives a blue precipitate that does not dissolve in excess. Which ion is present?|Cu²⁺|Fe²⁺|Zn²⁺|Al³⁺|With excess ammonia the precipitate dissolves to give a deep blue solution.
+Practical Chemistry|Which ion gives a white precipitate with sodium hydroxide that dissolves in excess sodium hydroxide and in excess ammonia?|Zn²⁺|Al³⁺|Ca²⁺|Fe³⁺|The precipitate from Al³⁺ dissolves in excess NaOH but not in excess ammonia.
+Practical Chemistry|What does a skull and crossbones sign on a bottle mean?|Toxic|Flammable|Corrosive|Explosive|Do not breathe it in, swallow it or let it touch the skin.
+Practical Chemistry|Which reagent tests for sulphate ions?|Barium chloride with dilute hydrochloric acid|Silver nitrate with dilute nitric acid|Lime water with carbon dioxide|Iodine solution with starch|A white precipitate of barium sulphate forms.
+Separation Techniques|A spot moves 4 cm and the solvent moves 10 cm on a chromatogram. Find the Rf value.|0.4|2.5|6|40|Rf = distance moved by the spot ÷ distance moved by the solvent.
+Organic Chemistry|What is a homologous series?|A family with the same general formula and similar reactions|A group of compounds with exactly the same molecular mass|A set of elements in the same period|A mixture of acids and bases in water|Each member differs from the next by CH₂.
+Organic Chemistry|Which reagent shows the difference between an alkane and an alkene?|Bromine water|Lime water|Sodium chloride|Distilled water|An alkene turns it from orange-brown to colourless.
+Organic Chemistry|Why does benzene react mostly by substitution and not addition?|It keeps its stable delocalised ring|It has no hydrogen atoms at all|It is a saturated compound like an alkane|It has only ionic bonds|Addition would break the ring of delocalised electrons.
+Organic Chemistry|What is the name of CH₃CH(OH)CH₃?|Propan-2-ol|Propan-1-ol|Ethanol|Propanoic acid|The OH group is on the second carbon.
+Fats, Proteins & Polymers|What is formed when ethanol reacts with ethanoic acid?|Ethyl ethanoate|Methyl propanoate|Sodium ethanoate|Ethanamide|An ester and water are formed, with concentrated H₂SO₄ as catalyst.
+Fats, Proteins & Polymers|What does a high iodine number tell you about an oil?|It has many double bonds|It is fully saturated|It has a lot of water in it|It is a solid at room temperature|Iodine adds across the C=C bonds.
+Fats, Proteins & Polymers|How is vegetable oil changed into margarine?|Adding hydrogen with a nickel catalyst|Boiling it with sodium hydroxide|Passing oxygen through it|Mixing it with ethanoic acid|This is hydrogenation. It reduces the number of double bonds.
+Fats, Proteins & Polymers|What is one advantage of soapless detergents over soap?|They lather well in hard water|They are always made from palm oil|They never pollute rivers|They need no water|Soap forms scum with the calcium and magnesium ions in hard water.
+Fats, Proteins & Polymers|Which bond joins amino acids in a protein?|Peptide bond|Ionic bond|Glycosidic bond|Ester bond|It forms between –COOH and –NH₂, and a molecule of water is lost.
+Fats, Proteins & Polymers|Which sugar does not give a red precipitate with Benedict’s solution?|Sucrose|Glucose|Fructose|Maltose|Sucrose is a non-reducing sugar. It must first be hydrolysed.
+Fats, Proteins & Polymers|Which polymer is made by condensation polymerisation?|Nylon|Polythene|PVC|PTFE (Teflon)|A small molecule is lost when each link forms.
+Fats, Proteins & Polymers|Why are most plastics a problem in the environment?|Microbes cannot break them down easily|They dissolve quickly in rain water|They turn into food for fish|They rust after some weeks|They are non-biodegradable, so they block gutters and harm animals.
+Fats, Proteins & Polymers|What causes fats to become rancid?|Oxidation and hydrolysis|Freezing and drying|Filtration|Adding salt|Keep fats cool, dark and closed to slow it down.
+#biology
+Cells|What is the difference between endocytosis and exocytosis?|Endocytosis takes materials in, exocytosis sends them out|Endocytosis happens only in plants, exocytosis only in animals|Endocytosis needs no energy, exocytosis needs light energy|Endocytosis copies DNA, exocytosis makes protein|Both use small sacs of membrane called vesicles.
+Cells|An eyepiece is ×10 and the objective lens is ×40. What is the total magnification?|×400|×50|×4|×30|Multiply the two: 10 × 40.
+Cells|Which kind of symmetry does the human body have?|Bilateral|Radial|None|Spherical|One cut down the middle gives two matching halves.
+Cells|What is a transverse section?|A cut across the body or organ|A cut along the length|A drawing of the outside|A photograph of a whole plant|A cut along the length is a longitudinal section.
+DNA & Cell Division|Which bases pair in DNA?|A with T, and C with G|A with C, and T with G|A with G, and C with T|A with U, and C with T|In RNA, uracil (U) takes the place of thymine (T).
+DNA & Cell Division|What is the shape of DNA in the Watson–Crick model?|Double helix|Single straight chain|Flat ring|Triple helix|Two strands are held together by hydrogen bonds between the bases.
+DNA & Cell Division|One strand of DNA reads ATC GGA. What is the matching DNA strand?|TAG CCT|UAG CCU|ATC GGA|GCT AAG|A pairs with T, and C pairs with G.
+DNA & Cell Division|What is transcription?|Making mRNA from DNA|Making protein from mRNA|Copying DNA into DNA|Breaking down protein|Translation comes next, on the ribosome.
+DNA & Cell Division|How many bases code for one amino acid?|3|1|2|4|A group of three bases on mRNA is a codon.
+DNA & Cell Division|In which part of the cell cycle is DNA copied?|S phase|G1 phase|G2 phase|Telophase|S stands for synthesis. G1, S and G2 make up interphase.
+DNA & Cell Division|A cell with 46 chromosomes divides by meiosis. How many chromosomes does each new cell have?|23|46|92|12|Meiosis makes gametes with half the number.
+DNA & Cell Division|Which statement about mitosis is correct?|It makes two identical cells|It makes four different cells|It makes only sperm and eggs|It halves the chromosome number|Mitosis is for growth and repair.
+Genetics|A man of blood group AB marries a woman of group O. Which groups can their children have?|A or B|AB or O|O only|AB only|The parents are Iᴬ Iᴮ and ii, so the children are Iᴬ i or Iᴮ i.
+Genetics|Which blood group can give red cells to people of any ABO group?|O|A|B|AB|Group O red cells have no A or B antigens. Rhesus type must also be checked.
+Genetics|When can the Rhesus factor cause a problem in pregnancy?|Mother is Rh negative and the baby is Rh positive|Mother is Rh positive and the baby is Rh negative|Mother and baby are both Rh negative|Mother and baby are both Rh positive|The mother may make antibodies that harm a later Rh positive baby. An injection can prevent this.
+Genetics|What does Mendel’s law of segregation state?|The two alleles of a gene separate into different gametes|All genes on one chromosome are always lost together|Both alleles always go into the same gamete|Alleles mix and form a new gene in each parent|Each gamete therefore carries one allele of each gene.
+Genetics|Two plants, both Tt, are crossed. T (tall) is dominant. What is the ratio of tall to short plants?|3 : 1|1 : 1|1 : 3|All tall|TT, Tt, Tt are tall and tt is short.
+Classification|Which organism moves with a flagellum and can also make its own food?|Euglena|Amoeba|Rhizopus|Tapeworm|Euglena has chloroplasts.
+Classification|How does Amoeba move?|With pseudopodia|With cilia|With wings|With a flagellum|The cytoplasm flows into false feet.
+Classification|Which organism is a green alga with spiral chloroplasts?|Spirogyra|Rhizopus|Fern|Euglena|It grows as threads in ponds.
+Classification|What is a dichotomous key?|A tool that uses pairs of statements to name organisms|A list of all the organisms that live in a forest|A drawing that shows the food chain in a pond|A machine that makes small organisms look larger|You choose one of two statements at each step.
+Classification|How does Rhizopus (bread mould) feed?|It digests food outside its body and absorbs it|It makes its food from sunlight and water|It swallows small insects whole|It takes blood from living animals|This is saprophytic nutrition.
+Classification|Where are the spores of a fern usually found?|In sori under the leaves|In flowers at the top|In cones on the roots|In seeds inside a fruit|Ferns have no flowers or seeds.
+Insects & Animals|What is the correct order in the life cycle of a butterfly?|Egg, larva, pupa, adult|Egg, pupa, larva, adult|Larva, egg, pupa, adult|Egg, nymph, adult, pupa|This is complete metamorphosis. The larva is the caterpillar.
+Insects & Animals|How do houseflies spread disease?|They carry germs on their legs, body and vomit|They inject germs into the blood when they bite|They give out a poison gas while flying|They make germs inside their eggs only|Cover food and keep refuse away from the home.
+Insects & Animals|Which bee lays the eggs in a honeybee colony?|Queen|Worker|Drone|Soldier|Workers collect nectar and care for the young. Drones mate with the queen.
+Insects & Animals|How does the grain weevil harm farmers?|It eats stored grain from inside|It sucks sap from young leaves|It cuts the roots of cassava|It carries malaria to cattle|Dry the grain well and keep it in sealed containers.
+Insects & Animals|How does a wall gecko hold on to a smooth wall?|With pads under its toes|With sharp teeth|With a sticky tongue|With its tail|Its tail can break off to help it escape.
+Insects & Animals|Which feature helps tilapia to move well in water?|A streamlined body|Dry scales with feathers|Long legs|Lungs filled with water|Its fins give balance and direction, and the tail pushes it forward.
+Insects & Animals|What does a tadpole use to breathe when it first hatches?|Gills|Lungs|A trachea with spiracles|Feathers|The adult toad uses its lungs, its skin and the lining of its mouth.
+Insects & Animals|Which feature of the domestic fowl helps it to crush food?|Gizzard|Crop|Beak with teeth|Cloaca|Small stones in the gizzard help to grind the grain.
+Human Biology|What is a ruminant?|A mammal with a stomach of four chambers|A mammal that eats only meat|A bird that has two separate stomachs|A mammal that lays eggs|Cows, goats and sheep are examples. Microbes in the rumen digest cellulose.
+Human Biology|How do the biceps and triceps work?|One contracts while the other relaxes|Both contract at the same time|Both relax to bend the arm|Only one of them is ever used|They are an antagonistic pair.
+Human Biology|Where does glycolysis take place?|Cytoplasm|Mitochondrion|Nucleus|Ribosome|Glucose is broken down into pyruvate, and no oxygen is needed.
+Human Biology|Which method of contraception also reduces the risk of sexually transmitted infections?|Condom|Pill|Injection|Implant|The other three prevent pregnancy but give no protection from infection.
+Human Biology|Which treatment does the work of the kidneys when they fail?|Dialysis|Vaccination|Blood grouping|Insulin injection|A machine removes urea and extra water. A transplant is another treatment.
+Human Biology|What causes a heart attack?|A blocked coronary artery|A blocked trachea|Too much water in the kidney|A broken rib|The heart muscle does not get enough oxygen.
+Plants|What does the ringing experiment show?|Phloem carries food down the stem|Xylem carries food up the stem|Roots make food from soil|Leaves take in water from air|The bark above the ring swells because food collects there.
+Plants|What is double fertilisation?|One male nucleus joins the egg, the other joins the polar nuclei|Two male nuclei join the same egg to form two embryos|Two pollen grains land on the same stigma at the same time|A flower is fertilised twice in the same season|The first gives the zygote and the second gives the endosperm.
+Plants|Which is a feature of a monocot plant?|Parallel leaf veins|Net-like leaf veins|Two seed leaves|A tap root|Maize and rice are monocots. Beans and mango are dicots.
+Plants|How do flowering plants get rid of carbon dioxide and extra water?|By diffusion through the stomata|Through kidneys in the root|By sweating through the flowers|Through the seeds only|Some wastes are also stored in leaves and bark that later fall off.
+Plants|In a floral formula, what does K stand for?|Calyx|Corolla|Androecium|Gynoecium|C is corolla, A is androecium and G is gynoecium.
+Diseases & Prevention|How does a person get infected with Schistosoma (bilharzia)?|Larvae in fresh water go through the skin|Eating pork that is not well cooked|A bite from a female Anopheles mosquito|Breathing in dust from a farm|Water snails carry the young stage of the parasite.
+Diseases & Prevention|How does a hookworm usually enter the body?|Through the skin of bare feet|Through a mosquito bite|By breathing in droplets|Through a blood transfusion only|Wear shoes and use toilets. Hookworms can cause anaemia.
+Diseases & Prevention|How can people avoid getting tapeworm?|Cook meat well|Sleep under a net|Wear a mask|Take an injection every year|The young worms live in the muscles of pigs and cattle.
+Diseases & Prevention|What is the main way COVID-19 spreads?|Droplets and small particles in the air from infected people|Bites from mosquitoes that carry the virus in their blood|Eating food that was grown in wet soil|Water from a river where snails live|Good ventilation, masks, washing hands and vaccines help to prevent it.
+Diseases & Prevention|How does Ebola spread from person to person?|Contact with the blood or body fluids of a sick person|Bites from houseflies that have sat on a sick person|Looking at a person who has the disease|Drinking water that was boiled|Safe burial and protective clothing help to stop it.
+Diseases & Prevention|What does Buruli ulcer mainly attack?|Skin|Lungs|Heart|Eyes|It is caused by a bacterium. Early treatment with antibiotics works well.
+Diseases & Prevention|What is vaccination?|Giving a safe form of a germ to build protection|Giving strong antibiotics to kill a virus|Washing a wound with clean water|Removing a germ with a machine|The body makes antibodies and memory cells before the real germ comes.
+Diseases & Prevention|Which disease can people catch by drinking raw milk from infected cattle?|Brucellosis|Malaria|Bilharzia|Sickle cell disease|Boil or pasteurise the milk. Bovine tuberculosis can spread in this way too.
+Ecology|What tool is used to sample plants in a field?|Quadrat|Sweep net|Pooter|Pitfall trap|Count the plants in several quadrats thrown at random.
+Ecology|40 fish are caught, marked and put back. Later 50 are caught and 10 of them have marks. Estimate the population.|200|90|100|2,000|Lincoln index: 40 × 50 ÷ 10 = 200.
+Ecology|A pyramid of energy is never upside down. Why?|Energy is lost at each level|Animals make new energy|Plants are always smaller than animals|There are more consumers than producers|Only about 10% passes to the next level.
+Ecology|An orchid grows on a tree without harming it. What is this plant called?|Epiphyte|Parasite|Saprophyte|Predator|The orchid gets light and support, but it makes its own food.
+Ecology|What kind of relationship do legumes have with bacteria in their root nodules?|Mutualism|Parasitism|Predation|Commensalism|The bacteria fix nitrogen, and the plant gives them sugar.
+Ecology|Where does an estuary form?|Where a river meets the sea|On top of a mountain|In the middle of a desert|Under a rainforest|The salt level changes with the tide, so organisms must adapt.
+Ecology|How does a mangrove tree get oxygen in wet mud?|Through breathing roots above the mud|Through its flowers at night|From salt on its leaves|From fish in the water|These roots are called pneumatophores.
+Biology & Industry|What is tissue culture?|Growing new plants from small pieces of tissue|Cutting down old trees to plant new ones|Drying leaves so that they last longer|Mixing two soils to grow a crop|It gives many identical plants free from disease.
+Biology & Industry|What is a genetically modified organism?|One whose DNA was changed by adding or altering a gene|One that was grown without any fertiliser or water|One that has lost all of its genes after birth|One that was born with a twin|Some maize has a gene that protects it from insects.
+Biology & Industry|What is bioremediation?|Using living things to clean up pollution|Using chemicals to kill all bacteria|Using machines to dig out gold|Using plastic to cover the soil|Some bacteria break down spilled oil.
+Biology & Industry|Which micro-organisms change milk into yoghurt?|Lactic acid bacteria|Baker’s yeast cells|Viruses|Plasmodium|They change lactose into lactic acid, which thickens the milk.
+Biology & Industry|Why must young fish not be caught from the sea?|They have not yet bred, so the stock falls|They are too heavy for the canoe|They contain poison for people|They cannot swim away from the net|Nets with larger mesh and closed seasons protect the stock.
+Biology & Industry|What is selective breeding?|Choosing parents with good features to produce young|Letting all animals breed without control|Feeding animals with grass only|Changing DNA in a test tube|It has given cows with more milk and maize with larger cobs.
+Biology & Industry|What is flushing in animal production?|Giving females better feed before mating|Washing the animals with cold water|Removing worms with medicine|Selling the old animals|It helps to increase the number of eggs released, and so the number of young.
+Evolution|Which of these is evidence for evolution?|Fossils in layers of rock|The number of people in a town|The colour of the sky|The price of animals|Comparing the bones and the embryos of animals also gives evidence.
+#emaths
+Algebra & Functions|If a * b = a + b − ab, find 3 * 2.|−1|11|1|5|3 + 2 − 6 = −1.
+Algebra & Functions|The operation * is a * b = a + b + 2 on real numbers. Find the identity element.|−2|0|2|1|a + e + 2 = a, so e = −2.
+Algebra & Functions|f(x) = 2x + 1 and g(x) = x². Find f(g(3)).|19|49|13|37|g(3) = 9 and f(9) = 19.
+Algebra & Functions|Find the inverse of f(x) = 3x − 5.|(x + 5)/3|(x − 5)/3|3x + 5|5 − 3x|Let y = 3x − 5 and make x the subject.
+Algebra & Functions|For what value of x does (x + 2)/(x − 4) have no value?|4|−2|−4|2|The denominator is zero when x = 4.
+Algebra & Functions|Simplify 1/(√3 − 1).|(√3 + 1)/2|(√3 − 1)/2|√3 + 1|(√3 + 1)/4|Multiply top and bottom by √3 + 1. The denominator becomes 3 − 1 = 2.
+Polynomials & Partial Fractions|Find the remainder when x³ − 2x + 5 is divided by x − 2.|9|1|5|13|Put x = 2: 8 − 4 + 5 = 9.
+Polynomials & Partial Fractions|x − 1 is a factor of x³ + kx − 4. Find k.|3|−3|5|4|1 + k − 4 = 0, so k = 3.
+Polynomials & Partial Fractions|Write 1/[(x + 1)(x + 2)] in partial fractions.|1/(x + 1) − 1/(x + 2)|1/(x + 1) + 1/(x + 2)|1/(x + 2) − 1/(x + 1)|2/(x + 1) − 1/(x + 2)|A = 1 and B = −1.
+Polynomials & Partial Fractions|The roots of 2x² − 6x + 1 = 0 are α and β. Find α + β.|3|−3|1/2|6|Sum of roots = −b/a = 6/2.
+Polynomials & Partial Fractions|The roots of 2x² − 6x + 1 = 0 are α and β. Find αβ.|1/2|3|−1/2|2|Product of roots = c/a.
+Polynomials & Partial Fractions|For what value of k does x² + 6x + k = 0 have equal roots?|9|6|36|3|b² − 4ac = 0: 36 − 4k = 0.
+Polynomials & Partial Fractions|Which form is right for (2x + 3)/(x − 1)²?|A/(x − 1) + B/(x − 1)²|A/(x − 1) + B/(x + 1)|A/(x − 1)² only|Ax/(x − 1) − B|A repeated factor needs one fraction for each power.
+Polynomials & Partial Fractions|What is the degree of 4x³ − x⁵ + 7?|5|3|4|7|The degree is the highest power of x.
+Polynomials & Partial Fractions|Factorise x³ − 6x² + 11x − 6 completely.|(x − 1)(x − 2)(x − 3)|(x + 1)(x + 2)(x + 3)|(x − 1)(x + 2)(x − 3)|(x − 1)(x − 1)(x − 6)|x = 1 gives 0. Divide by x − 1 to get x² − 5x + 6.
+Binomial Theorem|Find the coefficient of x² in (1 + x)⁵.|10|5|20|25|⁵C₂ = 10.
+Binomial Theorem|How many terms are in the expansion of (a + b)⁸?|9|8|16|7|There are n + 1 terms.
+Binomial Theorem|Find the coefficient of x³ in (1 + 2x)⁴.|32|4|8|16|⁴C₃ × 2³ = 4 × 8 = 32.
+Binomial Theorem|Which row of Pascal’s triangle gives the coefficients of (x + y)⁴?|1, 4, 6, 4, 1|1, 3, 3, 1|1, 5, 10, 10, 5, 1|1, 4, 4, 1|Add the two numbers above to get each new number.
+Binomial Theorem|Use the first three terms of (1 + x)⁵ to estimate 1.02⁵.|1.104|1.100|1.020|1.400|1 + 5(0.02) + 10(0.0004) = 1.104.
+Binomial Theorem|Find the constant term in (x + 1/x)⁴.|6|4|1|12|The middle term is ⁴C₂ x² × 1/x² = 6.
+Binomial Theorem|Find the third term in the expansion of (2 + x)⁴, in rising powers of x.|24x²|6x²|12x²|32x|⁴C₂ × 2² × x² = 6 × 4 × x².
+Sequences & Series|Find the sum to infinity of 8 + 4 + 2 + …|16|14|32|12|S = a/(1 − r) = 8/(1 − ½).
+Sequences & Series|When does an infinite geometric series converge?|When −1 < r < 1|When r > 1|When r = 1|When r < −1|The terms must get closer and closer to 0.
+Sequences & Series|Write 0.777… as a fraction.|7/9|7/10|77/100|7/11|a = 0.7 and r = 0.1, so S = 0.7/0.9.
+Coordinate Geometry|Find the centre and radius of x² + y² − 4x + 6y − 12 = 0.|(2, −3) and 5|(−2, 3) and 5|(2, −3) and 25|(4, −6) and 12|(x − 2)² + (y + 3)² = 12 + 4 + 9 = 25.
+Coordinate Geometry|Find the distance from (3, 4) to the line 3x + 4y − 5 = 0.|4|5|20|2|(9 + 16 − 5)/√(3² + 4²) = 20/5.
+Coordinate Geometry|The point P divides A(1, 2) and B(7, 8) in the ratio 1 : 2 internally. Find P.|(3, 4)|(5, 6)|(4, 5)|(2, 3)|P = A + ⅓(B − A) = (1 + 2, 2 + 2).
+Coordinate Geometry|Find the focus of the parabola y² = 12x.|(3, 0)|(0, 3)|(12, 0)|(−3, 0)|y² = 4ax, so 4a = 12 and a = 3.
+Coordinate Geometry|What is the directrix of the parabola y² = 8x?|x = −2|x = 2|y = −2|x = 8|4a = 8, so a = 2, and the directrix is x = −a.
+Matrices|Find the determinant of the matrix with rows (3, 2) and (1, 4).|10|14|5|12|3 × 4 − 2 × 1 = 10.
+Matrices|Which matrix is singular? (Rows are given.)|(2, 4) and (1, 2)|(1, 0) and (0, 1)|(3, 1) and (1, 2)|(2, 1) and (1, 4)|Its determinant is 2 × 2 − 4 × 1 = 0, so it has no inverse.
+Matrices|What does the matrix with rows (1, 0) and (0, −1) do to a point?|Reflects it in the x-axis|Reflects it in the y-axis|Turns it through 90°|Makes it two times larger|(x, y) goes to (x, −y).
+Matrices|Transformation P is done first and then Q. Which matrix gives the combined transformation?|QP|PQ|P + Q|Q − P|The one done first is written on the right.
+Trigonometry|Which is the formula for sin (A + B)?|sin A cos B + cos A sin B|sin A cos B − cos A sin B|cos A cos B − sin A sin B|sin A sin B + cos A cos B|cos (A + B) = cos A cos B − sin A sin B.
+Trigonometry|Write 3 cos θ + 4 sin θ in the form R cos (θ − α). What is R?|5|7|1|25|R = √(3² + 4²) = 5.
+Trigonometry|What is the maximum value of 3 cos θ + 4 sin θ?|5|7|3|4|The largest value of R cos (θ − α) is R.
+Trigonometry|What is the period of y = sin 2x?|180°|360°|90°|720°|360° ÷ 2 = 180°.
+Trigonometry|In triangle ABC, b = 5, c = 8 and A = 60°. Find a.|7|13|9.4|6|a² = 25 + 64 − 2 × 5 × 8 × ½ = 49.
+Limits & Continuity|Find the limit of (x² − 9)/(x − 3) as x tends to 3.|6|0|3|9|(x − 3)(x + 3)/(x − 3) = x + 3, which tends to 6.
+Limits & Continuity|Find the limit of (2x + 1)/(x − 5) as x tends to infinity.|2|0|1|−1/5|Divide the top and the bottom by x.
+Limits & Continuity|When does the limit of f(x) at x = a exist?|The left-hand and right-hand limits are equal|The value f(a) must be equal to zero|The graph must be a straight line|The left-hand limit is larger than the right|f(a) itself need not be equal to the limit.
+Limits & Continuity|Where is f(x) = 1/(x + 2) not continuous?|x = −2|x = 2|x = 0|x = 1|The function is not defined there.
+Limits & Continuity|A function f is continuous at x = a if ______.|the limit at a equals f(a)|f(a) is not defined|the graph has a gap at a|the limit at a does not exist|You can draw the graph through a without lifting the pen.
+Limits & Continuity|What does the limit of [f(x + h) − f(x)]/h as h tends to 0 give?|The derivative of f(x)|The integral of f(x)|The value f(0)|The inverse of f(x)|This is differentiation from first principles.
+Limits & Continuity|Find the limit of (√(x + 4) − 2)/x as x tends to 0.|1/4|0|1/2|4|Multiply top and bottom by √(x + 4) + 2 to get 1/(√(x + 4) + 2).
+Limits & Continuity|Which function is continuous at x = 0 but has no derivative there?|y = ∣x∣|y = x²|y = 1/x|y = 3x + 1|The graph has a sharp corner at x = 0.
+Calculus|Differentiate (3x + 1)⁴.|12(3x + 1)³|4(3x + 1)³|3(3x + 1)³|12(3x + 1)⁴|Chain rule: 4(3x + 1)³ × 3.
+Calculus|Differentiate x² sin x.|2x sin x + x² cos x|2x cos x|2x sin x − x² cos x|x² cos x|Product rule: u′v + uv′.
+Calculus|Find dy/dx if x² + y² = 25.|−x/y|x/y|−y/x|2x + 2y|2x + 2y dy/dx = 0.
+Calculus|Find the gradient of the normal to y = x² at x = 1.|−1/2|2|−2|1/2|The tangent has gradient 2, and the normal has −1/2.
+Calculus|Find the area under y = 3x² from x = 0 to x = 2.|8|12|6|4|[x³] from 0 to 2 = 8.
+Calculus|The area under y = x from x = 0 to x = 3 is turned round the x-axis. Find the volume.|9π|3π|27π|9π/2|V = π∫x² dx = π × 27/3.
+Calculus|What is the derivative of e^(2x)?|2e^(2x)|e^(2x)|½e^(2x)|2xe^(2x−1)|Multiply by the derivative of 2x.
+Calculus|When is the trapezium rule useful?|When an integral cannot be found exactly|When a function has no graph|When we want to find the gradient|When the area is always zero|It uses strips to estimate the area. More strips give a better answer.
+Correlation & Regression|Spearman’s rank correlation is −0.95. What does this mean?|Strong negative relationship|Weak positive relationship|No relationship at all|Strong positive relationship|The value is always between −1 and 1.
+Correlation & Regression|For 5 pairs of ranks, Σd² = 4. Find Spearman’s coefficient.|0.8|0.2|0.96|−0.8|1 − (6 × 4)/(5 × 24) = 1 − 0.2.
+Correlation & Regression|What is a line of best fit used for?|To estimate one variable from another|To find the median of one variable|To count the number of points|To find the area under a graph|The least squares method gives the best line.
+Correlation & Regression|A line of best fit is y = 2x + 5. Estimate y when x = 10.|25|20|15|30|2 × 10 + 5.
+Correlation & Regression|What is bivariate data?|Data with two variables for each item|Data with one variable for each item|Data that has only two values in all|Data copied from two books|Height and mass of each student is an example.
+Correlation & Regression|Two variables have a high correlation. Which statement is correct?|One does not have to cause the other|One must always cause the other|They must have the same units|Their means must be equal|Something else may affect both of them.
+Correlation & Regression|Through which point does the least squares regression line always pass?|The point of the two means|The origin|The highest point|The first point in the table|It passes through (mean of x, mean of y).
+Permutations & Combinations|In how many ways can 5 people sit round a circular table?|24|120|60|25|(5 − 1)! = 24.
+Permutations & Combinations|How many arrangements are there of the letters of the word LEVEL?|30|120|60|20|5!/(2! × 2!) = 120/4.
+Permutations & Combinations|A committee of 3 is chosen from 7 people. How many ways are there?|35|210|21|42|⁷C₃ = 35.
+Probability|A fair coin is tossed 4 times. Find the probability of exactly 2 heads.|3/8|1/2|1/4|1/16|⁴C₂ × (½)⁴ = 6/16.
+Probability|P(A) = 0.6 and P(A and B) = 0.3. Find P(B given A).|0.5|0.18|0.9|0.3|0.3 ÷ 0.6 = 0.5.
+Vectors|Find the dot product of 2i + 3j and 4i − j.|5|11|8|−5|2 × 4 + 3 × (−1) = 5.
+Vectors|Find the unit vector in the direction of 3i + 4j.|(3i + 4j)/5|(3i + 4j)/7|3i + 4j|(4i + 3j)/5|The magnitude is √(9 + 16) = 5.
+Vectors|Two vectors have a dot product of zero, and neither is zero. What does this mean?|They are perpendicular|They are parallel|They are equal|They point in opposite directions|a · b = ab cos θ, and cos 90° = 0.
+Statistics|What is drawn on the vertical axis of a histogram with unequal class widths?|Frequency density|Cumulative frequency|Class mark|Percentage error|Frequency density = frequency ÷ class width.
+Logical Reasoning|When is “P if and only if Q” true?|P and Q have the same truth value|P is true and Q is false|P is false and Q is true|Only when both are false|It is true for T, T and for F, F.

@@ -1,0 +1,48 @@
+#physics
+=Circuits: D.C. & A.C.|A battery of e.m.f. 12 V and internal resistance 1 Ω is connected to resistors of 2 Ω and 3 Ω in series.
+a|Find the total resistance and the current.|2 + 3 + 1 = 6 Ω @1|I = 12/6 = 2 A @2
+b|Find the terminal voltage and the lost volts.|Lost volts = 2 × 1 = 2 V @1|Terminal voltage = 12 − 2 = 10 V @1
+c|State Kirchhoff’s two laws.|The total current into a junction equals the total current out of it @2|Round a closed loop, the sum of the e.m.f.s equals the sum of the voltage drops @2
+d|Explain how a galvanometer is changed into an ammeter.|A small resistance (shunt) is connected in parallel with it, so that most of the current goes through the shunt @2
+=Electromagnetism|This question is about electromagnetic induction.
+a|State Faraday’s law and Lenz’s law.|The induced e.m.f. is proportional to the rate of change of magnetic flux @2|The induced current flows in a direction that opposes the change that causes it @2
+b|A transformer has 1,000 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.|240 × 50/1,000 @1|= 12 V @1
+c|State two causes of energy loss in a transformer and how each is reduced.|Eddy currents: use a laminated core @2|Heat in the coils: use thick copper wire @2
+=Astronomy|This question is about the universe.
+a|What is a galaxy? Name ours.|A very large group of stars, gas and dust held by gravity @2|The Milky Way @1
+b|Distinguish between a comet, a meteor and a meteorite.|Comet: a body of ice and dust that moves round the sun @1|Meteor: the light seen when a space rock burns in the air @1|Meteorite: a space rock that reaches the ground @1
+c|Explain why an astronaut in orbit feels weightless.|The astronaut and the craft fall towards the earth with the same acceleration, so there is no reaction force @2
+#chemistry
+=Transition Metals|This question is about transition metals.
+a|State three typical properties of transition metals.|Variable oxidation states @1|Coloured compounds @1|They act as catalysts, or form complex ions @1
+b|What is a ligand? Give one example.|A particle that gives a lone pair of electrons to a metal ion @1|Water, ammonia, chloride ion or cyanide ion @1
+c|Find the oxidation number of copper in [Cu(NH₃)₄]²⁺ and state the number of ligands.|+2, because ammonia has no charge @2|4 @1
+d|Name the metal catalyst used in the Haber process and the one used to harden vegetable oil.|Iron @1|Nickel @1
+=Fats, Proteins & Polymers|This question is about large molecules.
+a|What is saponification?|The hydrolysis of a fat or oil with an alkali to give soap and glycerol @2
+b|Explain why soap does not lather well in hard water.|It reacts with calcium or magnesium ions in the water @1|and forms scum, which does not dissolve @1
+c|Distinguish between addition and condensation polymerisation, with one example of each.|Addition: monomers with double bonds join and nothing is lost, such as polythene or PVC @2|Condensation: monomers join and a small molecule such as water is lost, such as nylon or terylene @2
+d|Describe a test for a reducing sugar.|Warm it with Benedict’s or Fehling’s solution @1|A red-brown precipitate forms @1
+#biology
+=DNA & Cell Division|This question is about DNA and cell division.
+a|Describe the Watson–Crick model of DNA.|Two strands twisted into a double helix @1|Each strand is a chain of nucleotides @1|The strands are joined by bases: A with T, and C with G @1
+b|State three differences between mitosis and meiosis.|Mitosis gives two cells; meiosis gives four @1|Mitosis keeps the chromosome number; meiosis halves it @1|Mitosis gives identical cells; meiosis gives cells that differ @1
+c|Explain the two main steps of protein synthesis.|Transcription: mRNA is made from DNA in the nucleus @2|Translation: ribosomes read the mRNA and join amino acids in the right order @2
+=Diseases & Prevention|This question is about diseases.
+a|Copy and complete for malaria: cause, vector, two ways to prevent it.|Cause: Plasmodium @1|Vector: female Anopheles mosquito @1|Sleep under a treated net, and remove standing water @2
+b|State two ways to prevent hookworm.|Wear shoes @1|Use toilets, so that the soil is not made dirty with faeces @1
+c|State how COVID-19 and Ebola are spread.|COVID-19: droplets and small particles in the air from infected people @1|Ebola: contact with the blood or body fluids of a sick or dead person @1
+d|Explain how vaccination protects a person.|A safe form or part of the germ is given @1|The body makes antibodies and memory cells, and acts fast when the real germ comes @2
+#emaths
+=Polynomials & Partial Fractions|f(x) = x³ − 4x² + x + 6.
+a|Show that x − 2 is a factor of f(x).|f(2) = 8 − 16 + 2 + 6 = 0 @2
+b|Factorise f(x) completely.|f(x) = (x − 2)(x² − 2x − 3) @2|= (x − 2)(x − 3)(x + 1) @1
+c|Write (5x − 1)/[(x − 1)(x + 1)] in partial fractions.|5x − 1 = A(x + 1) + B(x − 1) @1|x = 1 gives A = 2 @1|x = −1 gives B = 3 @1|2/(x − 1) + 3/(x + 1) @1
+=Binomial Theorem|This question is about the expansion of (1 + 2x)⁵.
+a|Write the first four terms in rising powers of x.|1 + 10x @1|+ 40x² @1|+ 80x³ @1
+b|Use x = 0.01 to estimate 1.02⁵, correct to four decimal places.|1 + 0.1 + 0.004 + 0.00008 @2|= 1.1041 @1
+c|How many terms are in the full expansion?|6 @1
+=Correlation & Regression|Five students were ranked in Maths (1, 2, 3, 4, 5) and in Physics (2, 1, 3, 5, 4), in the same order of students.
+a|Find Σd².|d = −1, 1, 0, −1, 1 @1|Σd² = 4 @1
+b|Find Spearman’s rank correlation coefficient.|1 − 6 × 4/[5(25 − 1)] @2|= 1 − 24/120 = 0.8 @1
+c|Explain your answer.|There is a strong positive relationship: students who do well in Maths also tend to do well in Physics @2
