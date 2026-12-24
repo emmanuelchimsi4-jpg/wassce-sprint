@@ -1,0 +1,317 @@
+#agric
+=Crop Protection|This question is about weeds, pests and farm chemicals.
+a|What is a weed? State three ways in which weeds harm crops.|A plant that grows where it is not wanted @1|Weeds take water, light and nutrients from crops @1|They hide pests and diseases @1|They make harvesting hard, or lower the quality of the produce @1
+b|State one example each of cultural, mechanical and chemical weed control.|Cultural: mulching or crop rotation @1|Mechanical: hoeing or slashing @1|Chemical: spraying a herbicide @1
+c|State four safety rules for spraying chemicals on a farm.|Read and follow the label @1|Wear gloves, a mask and boots @1|Do not spray against the wind @1|Wash the body and clothes after work, and do not eat while spraying @1
+=Farm Machinery|This question is about farm power and irrigation.
+a|Name four sources of farm power.|Human power @1|Animal power @1|Machines (engines) @1|Electricity, solar or wind power @1
+b|State two advantages and two disadvantages of using a tractor on a small farm.|It works fast @1|It makes the work less tiring @1|It is costly to buy and repair @1|It can press the soil down and make it hard @1
+c|State four things to do to care for a tractor.|Check the oil and water each day @1|Keep the tyres at the correct pressure @1|Clean it after work @1|Grease moving parts and service it on time @1
+d|What is irrigation? Name two methods.|Supplying water to crops when rain is not enough @1|Drip and sprinkler, or surface irrigation @1
+=Soil & Crops|A farmer needs to give 100 kg of nitrogen to each hectare of maize. The fertiliser is marked N.P.K. 20-10-10.
+a|What do the numbers 20-10-10 mean?|The bag holds 20% nitrogen, 10% phosphorus (as P₂O₅) and 10% potassium (as K₂O) @2
+b|How many kilograms of the fertiliser are needed for one hectare?|100 ÷ 20 × 100 @1|= 500 kg @1
+c|How many 50 kg bags are needed for 2 hectares?|2 × 500 = 1,000 kg @1|1,000 ÷ 50 = 20 bags @1
+d|State two advantages of organic manure over chemical fertiliser.|It makes the soil hold more water and improves its structure @1|It is cheap, and its nutrients last longer @1
+e|State the sign that a crop lacks: (i) nitrogen; (ii) phosphorus.|Nitrogen: the older leaves turn yellow and growth is slow @1|Phosphorus: the leaves turn purple and the roots are weak @1
+=Farm Basics|This question is about land tenure in Ghana.
+a|What is land tenure?|The way in which land is owned and used @1|and the rights that people have over it @1
+b|Explain three ways in which a farmer can get land.|By inheritance from the family @1|By renting (leasing) it for some years @1|By sharecropping such as abunu or abusa, where the crop is shared with the owner @2
+c|Explain two problems of land tenure that affect farming.|Land is divided into small pieces, so machines are hard to use @2|Farmers on short leases do not plant tree crops or improve the soil @2
+d|State two ways in which the government helps farmers.|It gives extension advice @1|It supplies fertiliser at a lower price, or builds roads and dams @1
+#animal
+=Animal Nutrition|A farmer wants to make 100 kg of poultry feed with 18% crude protein. Maize has 10% and soya bean meal has 42% crude protein.
+a|Use the Pearson square method to find the parts of maize and of soya bean meal.|Maize: 42 − 18 = 24 parts @1|Soya bean meal: 18 − 10 = 8 parts @1|Total = 32 parts @1
+b|Calculate the weight of each feed in 100 kg.|Maize = 24 ÷ 32 × 100 = 75 kg @1|Soya bean meal = 8 ÷ 32 × 100 = 25 kg @1
+c|Distinguish between a maintenance ration and a production ration.|Maintenance: keeps the animal alive and healthy with no gain or loss of weight @1|Production: extra feed for growth, milk, eggs or work @1
+d|State three points of a good ration.|It has all the nutrients in the right amounts @1|It is easy to digest and tastes good to the animal @1|It is cheap and free from mould @1
+=Genetics & Improvement|This question is about improving farm animals.
+a|Define selection and crossbreeding.|Selection: choosing the best animals to be parents @1|Crossbreeding: mating animals of different breeds @1
+b|State two advantages of crossbreeding and one disadvantage of inbreeding.|The young may grow faster or be stronger than the parents (hybrid vigour) @1|It joins the good points of two breeds @1|Inbreeding can bring out weak or harmful characters @1
+c|What is artificial insemination?|Putting semen from a male into the female with an instrument, without mating @2
+d|State three advantages and one disadvantage of artificial insemination.|One good male can serve many females @1|Diseases spread by mating are reduced @1|The farmer does not need to keep a male @1|It needs trained people and equipment @1
+=Pigs & Pets|This question is about keeping pigs.
+a|State three reasons why pigs are good to keep.|They give birth to many young at a time @1|They grow fast @1|They eat many types of feed, such as kitchen waste @1
+b|What is farrowing? State three things to do before a sow farrows.|Farrowing is giving birth in pigs @1|Wash and disinfect the pen @1|Give clean, dry bedding @1|Fit a guard rail so that she does not lie on the piglets @1
+c|Why are piglets given iron soon after birth?|The sow’s milk has very little iron @1|Without iron they get anaemia @1
+d|State two signs of African swine fever and one way to control it.|High fever, and loss of appetite @1|Red or blue patches on the skin, and sudden death @1|Kill and bury or burn sick pigs and disinfect the pens. There is no cure @1
+=Non-Traditional Animals|A young farmer wants to keep grasscutters or rabbits.
+a|State three advantages of keeping these small animals.|They need little space and money @1|They breed quickly @1|Their meat sells well @1
+b|State three points to consider when building a hutch.|It must let in fresh air @1|It must keep out rain, dogs and snakes @1|It must be easy to clean, with a floor that lets droppings fall through @1
+c|Name two feeds for each animal.|Grasscutter: elephant grass and sugar cane @1|Rabbit: fresh green leaves and pellets @1
+d|State four records that the farmer should keep.|Births and deaths @1|Feed given @1|Sickness and treatment @1|Sales and expenses @1
+#crop
+=Roots & Tubers|This question is about growing cassava and yam.
+a|Name the part used to plant each: (i) cassava; (ii) yam.|Cassava: stem cutting @1|Yam: sett or seed yam @1
+b|Describe how to plant and care for cassava.|Clear the land and make ridges or mounds @1|Cut healthy stems to about 20 to 30 cm @1|Plant at about 1 m × 1 m, at a slant, with buds facing up @1|Weed early and apply fertiliser if the soil is poor @1
+c|Name one disease and one pest of cassava, and a control for each.|Cassava mosaic disease: plant resistant varieties @2|Mealybug or variegated grasshopper: use natural enemies or a suitable insecticide @2
+d|State two reasons why yam is staked.|The leaves get more sunlight @1|The vines stay off the ground, so there is less disease @1
+=Breeding & Planting Materials|This question is about seed quality.
+a|State four qualities of a good seed.|It is whole and not broken @1|It is free from pests and diseases @1|It is true to its type @1|It has a high rate of germination @1
+b|A farmer tests 200 seeds and 170 of them germinate. Find the germination percentage.|170 ÷ 200 × 100 @1|= 85% @1
+c|What is seed dormancy? State two ways to break it.|A state in which a live seed does not germinate even in good conditions @1|Soak it in water, or in hot water for a short time @1|Scratch the hard coat (scarification) @1
+d|State three aims of crop improvement.|Higher yield @1|Resistance to pests, diseases or drought @1|Better quality or early maturity @1
+=Fruit Crops|This question is about citrus and pineapple.
+a|Why is sweet orange often budded on rough lemon?|Rough lemon has strong roots that resist disease and drought @1|The tree bears earlier and gives true fruit @1
+b|Describe the steps in budding.|Make a T-shaped cut in the bark of the rootstock @1|Cut a healthy bud from the scion @1|Put the bud into the cut and tie it with budding tape, leaving the bud free @1|Remove the tape after about 3 weeks, then cut back the rootstock above the bud @1
+c|Name three planting materials for pineapple.|Suckers @1|Slips @1|Crowns @1
+d|Why do farmers treat pineapple plants to make them flower at the same time?|So that all the fruits are ready together for harvest and sale @1
+=Harvesting & Marketing|Farmers in Ghana lose a lot of food after harvest.
+a|State four causes of loss after harvest.|Harvesting too early or too late @1|Rough handling and poor packing @1|Attack by insects, rats or moulds @1|Bad roads and lack of cold stores @1
+b|Explain why maize must be dried to about 13% moisture before storage.|Wet grain grows mould @1|Moulds can make aflatoxin, which is a poison @1
+c|State three benefits of grading farm produce.|The farmer gets a better price for the best grade @1|Buyers know what they are getting @1|It is easier to pack and sell @1
+d|State three problems of marketing farm produce and one solution.|Prices fall at harvest time @1|Transport costs are high @1|Middlemen pay low prices @1|Farmers can form cooperatives, or process the produce @1
+#fisheries
+=Feeding & Growth|A farmer gave 300 kg of feed to tilapia. The total weight of the fish rose from 50 kg to 250 kg.
+a|What is the feed conversion ratio (FCR)?|The weight of feed given divided by the gain in weight of the fish @1
+b|Calculate the FCR for this pond.|Gain = 250 − 50 = 200 kg @1|300 ÷ 200 = 1.5 @1
+c|Is a low FCR or a high FCR better? Explain.|A low FCR @1|Less feed is used for each kilogram of fish @1
+d|State three rules for feeding fish.|Feed at the same time and place each day @1|Give only what they finish quickly @1|Feed less when the water is cold or when oxygen is low @1
+=Fish Health|This question is about diseases of fish in ponds.
+a|State four signs of a sick fish.|It swims near the surface or in circles @1|It stops eating @1|It has sores or white spots @1|Its fins are torn or its colour changes @1
+b|State four ways to prevent fish diseases.|Keep the water clean @1|Do not put too many fish in the pond @1|Buy healthy fingerlings @1|Remove dead fish at once and disinfect nets @1
+c|Name two predators of fish and one way to control them.|Birds and snakes, or frogs @1|Cover the pond with nets, or clear the bushes around it @1
+=Management & Conservation|Fish catches in Ghana are falling.
+a|What is overfishing?|Catching fish faster than they can breed and grow @1
+b|Explain four ways to protect fish stocks.|A closed season lets fish breed @1|A legal mesh size lets small fish escape @1|A ban on light, dynamite and chemicals stops the killing of young fish @1|Boat licences limit the number of boats @1
+c|State three ways in which water pollution harms fishing.|It kills fish and their eggs @1|It makes fish unsafe to eat @1|Plastic waste tears or fills nets @1
+d|Name the body that manages fisheries in Ghana.|The Fisheries Commission @1
+#forestry
+=Ecological Zones|This question is about the vegetation of Ghana.
+a|Name three vegetation zones of Ghana.|Rain forest or semi-deciduous forest @1|Guinea savanna @1|Coastal savanna, or Sudan savanna @1
+b|Describe the three layers of trees in a tropical forest.|Upper layer: very tall trees that stand above the others @1|Middle layer: trees that make a closed canopy @1|Lower layer: short trees and shrubs that live in the shade @1
+c|State three ways in which savanna trees are suited to dry places.|Thick bark protects them from fire @1|Long roots reach deep water @1|Small leaves, or leaves that drop in the dry season, reduce water loss @1
+d|State two factors that affect vegetation.|Rainfall @1|Soil, temperature or human activity @1
+=Wildlife|This question is about wildlife in Ghana.
+a|What is wildlife?|Animals and plants that live in their natural place without human care @1
+b|Name two national parks in Ghana and the region of each.|Mole National Park: Savannah Region @2|Kakum National Park: Central Region @2
+c|State three reasons for protecting wildlife.|Tourists come and spend money @1|It keeps the balance of nature @1|It is used for study and medicine @1
+d|State three threats to wildlife and one solution.|Hunting without control @1|Cutting down forests @1|Bush fires @1|Enforce the hunting laws and the closed season @1
+=Plantations & Agroforestry|This question is about growing trees on farms.
+a|What is the taungya system?|Farmers plant food crops between young forest trees @1|They care for the trees until these shade out the crops @1
+b|State three benefits of agroforestry to a farmer.|Food and wood come from the same land @1|Tree leaves make the soil fertile @1|Trees protect the soil and crops from wind and rain @1
+c|Trees are planted at 3 m × 3 m on one hectare (10,000 m²). How many trees are needed?|Each tree has 3 × 3 = 9 m² @1|10,000 ÷ 9 = about 1,111 trees @1
+d|What is the purpose of: (i) pruning; (ii) thinning?|Pruning: cutting lower branches to get clean, knot-free wood @1|Thinning: removing some trees so that the best ones have more space and light @1
+#living
+=Clothing the Family|This question is about choosing and caring for clothes.
+a|State four points to consider when buying clothes for a family.|The money that is available @1|The age and size of the person @1|The occasion and the weather @1|How strong the cloth is and how easy it is to wash @1
+b|Describe how to remove each stain from white cotton: (i) fresh blood; (ii) palm oil.|Blood: soak in cold salty water, then wash with soap @2|Palm oil: rub in soap or detergent, then wash in hot water @2
+c|State three rules for storing clothes.|Wash and dry them well first @1|Keep them in a clean, dry place @1|Use something that keeps insects away, and air them often @1
+=Child & Consumer|This question is about pregnancy and consumer education.
+a|State three early signs of pregnancy.|Menstruation stops @1|Sickness, mostly in the morning @1|The breasts are tender, or the woman feels very tired @1
+b|State four benefits of antenatal care.|The health of mother and baby is checked @1|The mother gets iron tablets and vaccines @1|Problems are found early @1|She learns about food, birth and care of the baby @1
+c|State three rights and two duties of a consumer.|The right to safe goods @1|The right to be told the truth about goods @1|The right to complain and get a refund or an exchange @1|The duty to check goods and expiry dates before buying @1|The duty to keep receipts @1
+=Entrepreneurship|A student wants to sell liquid soap made at home.
+a|State four things she should find out before she starts.|Who will buy it @1|What other sellers charge @1|How much money she needs @1|Which permits or safety rules apply @1
+b|She spends GH₵240 to make 60 bottles and sells each at GH₵6. Find her profit and her percentage profit.|Sales = 60 × 6 = GH₵360 @1|Profit = 360 − 240 = GH₵120 @1|120 ÷ 240 × 100 = 50% @1
+c|State three ways to keep customers.|Make a good product each time @1|Be polite and honest @1|Give fair prices, or deliver on time @1
+=Family Relationships|This question is about family life.
+a|State the main stages of the family life cycle.|The beginning stage: a couple without children @1|The expanding stage: children are born and grow up @1|The contracting stage: children leave home and the parents grow old @1
+b|State four causes of conflict in a family.|Money problems @1|Poor communication @1|Unfaithfulness @1|Alcohol or drugs, or interference by relatives @1
+c|Explain three ways in which a family can care for an old person.|Give soft, balanced meals @1|Take the person for health checks @1|Spend time with him or her, so that there is no loneliness @1
+d|State two ways in which a family can settle a quarrel.|Listen to each other and talk calmly @1|Ask a trusted elder or counsellor to help @1
+#foods
+=Food Commodities|This question is about eggs, fish and vegetables.
+a|State three ways to tell that an egg is fresh.|It sinks and lies flat in water @1|The yolk is firm and round when the egg is broken @1|There is no bad smell @1
+b|State three uses of eggs in cooking, with an example of each.|Binding: fish cakes @1|Raising: sponge cake @1|Coating or glazing: fried fish or bread @1
+c|State three signs of fresh fish.|Bright, clear eyes @1|Red gills @1|Firm flesh with a fresh smell @1
+d|State four rules for cooking vegetables so that they keep their vitamins.|Wash them before cutting @1|Cut them just before cooking @1|Use little water and cook for a short time with a lid @1|Serve at once and use the water in soup or stew @1
+=Kitchen & Equipment|This question is about the kitchen.
+a|What is the work triangle in a kitchen?|The path between the cooker, the sink and the food store or refrigerator @2
+b|Name three kitchen plans.|One-wall @1|L-shaped @1|U-shaped, or corridor (galley) @1
+c|State four points to consider when buying kitchen equipment.|The price @1|How often it will be used and the size of the family @1|How easy it is to clean and to repair @1|How safe and strong it is @1
+d|State three safety rules for using a gas cooker.|Light the match before opening the gas @1|Turn the cylinder off after use @1|Keep the cylinder in a place with fresh air, and check for leaks with soapy water @1
+=Beverages & Special Dishes|This question is about drinks and leftovers.
+a|What is a beverage? Name the three classes, with one example of each.|A drink @1|Refreshing: fruit juice @1|Stimulating: tea or coffee @1|Nourishing: cocoa drink with milk @1
+b|State three rules for using leftover food safely.|Cool it quickly and keep it covered in a refrigerator @1|Heat it until it is very hot all through @1|Do not reheat it more than once @1
+c|State two advantages and two disadvantages of convenience foods.|They save time @1|They are easy to store @1|They may cost more @1|They may have a lot of salt, sugar or fat @1
+d|Name a festive dish from two ethnic groups in Ghana and the festival of each.|Kpokpoi (kpekple): Homowo of the Ga @1|Eto (mashed yam with eggs): Akan festivals such as Odwira or Akwasidae @1
+=Nutrients|This question is about vitamins, minerals and digestion.
+a|State the main function, one source and one deficiency disease of: (i) vitamin A; (ii) vitamin C; (iii) iron.|Vitamin A: good sight. Palm oil or carrots. Night blindness @3|Vitamin C: healthy gums and skin. Oranges. Scurvy @3|Iron: makes red blood cells. Liver or kontomire. Anaemia @3
+b|State the end products of the digestion of starch, protein and fat.|Starch: glucose @1|Protein: amino acids @1|Fat: fatty acids and glycerol @1
+c|Why is dietary fibre important?|It helps food to move through the body and prevents constipation @1
+#clothing
+=Patterns & Measurement|This question is about paper patterns.
+a|State three rules for taking body measurements.|Use a good tape that does not stretch @1|The person should stand straight in light clothes @1|Do not pull the tape too tight, and write each number down @1
+b|State the meaning of these pattern markings: (i) notches; (ii) grain line; (iii) place on fold.|Notches: show where pieces must match @1|Grain line: lay it along the straight threads of the cloth @1|Place on fold: put this edge on the folded cloth, and do not cut there @1
+c|State four rules for laying out and cutting cloth.|Press the cloth and the pattern first @1|Lay all the pieces before you cut @1|Pin the pieces flat, with the grain correct @1|Cut with long, sharp strokes and keep the cloth on the table @1
+=Fullness, Edges & Openings|This question is about shaping clothes.
+a|Explain these terms and say where each is used: dart, gathers, pleats.|Dart: a stitched fold that comes to a point, used at the bust or waist @2|Gathers: small soft folds drawn up on a thread, used on skirts or sleeves @2|Pleats: flat folds of cloth, used on skirts @2
+b|Name three ways of finishing the edge of a garment.|Hemming @1|Binding @1|Facing @1
+c|Name three fastenings, and state one point to think about when choosing them.|Buttons @1|Zip @1|Hooks and eyes, or press studs @1|They should suit the cloth and the person, such as easy ones for a child @1
+=Clothing Design|This question is about elements and principles of design.
+a|Name four elements of design.|Line @1|Colour @1|Texture @1|Shape or form @1
+b|State the effect of each on a figure: (i) vertical lines; (ii) horizontal lines; (iii) large, bright prints.|Vertical lines make a person look taller and slimmer @1|Horizontal lines make a person look shorter and wider @1|Large, bright prints make a person look bigger @1
+c|Suggest a style for a short, plump person and give reasons.|A plain dress in a dark or soft colour with vertical lines @2|It leads the eye up and down, so the person looks taller @1
+d|Explain balance and emphasis in design.|Balance: the two sides look equal in weight @1|Emphasis: one part catches the eye first @1
+=Fabrics & Finishes|This question is about making and finishing fabrics.
+a|Distinguish between the warp and the weft.|Warp threads run along the length of the cloth @1|Weft threads go across from side to side @1
+b|State three differences between woven and knitted fabrics.|Woven cloth has threads that cross, but knitted cloth has loops @1|Knitted cloth stretches more @1|Woven cloth frays at cut edges, but knitted cloth can ladder @1
+c|What is a fabric finish? State the purpose of: (i) mercerising; (ii) waterproofing; (iii) flame-proofing.|A treatment that improves the look or use of a cloth @1|Mercerising makes cotton stronger and shiny @1|Waterproofing keeps water out @1|Flame-proofing makes the cloth hard to burn @1
+#ict
+=Computer Basics|This question is about data storage and number systems.
+a|Distinguish between data and information, with one example.|Data are raw facts that have not been processed, such as a list of marks @1|Information is data that has been processed and has meaning, such as the average mark @1
+b|Convert 13 in decimal to binary, and 10110 in binary to decimal.|13 = 1101 in binary @2|10110 = 16 + 4 + 2 = 22 @2
+c|State three differences between RAM and ROM.|RAM loses its contents when power goes off, but ROM keeps them @1|RAM can be read and written, but ROM is mostly only read @1|RAM holds programs in use, but ROM holds start-up instructions @1
+d|How many 5 MB photos can fit on a 4 GB memory card? [1 GB = 1,000 MB]|4 GB = 4,000 MB @1|4,000 ÷ 5 = 800 photos @1
+=Internet & Networks|This question is about computer security and ethics.
+a|What is a computer virus? State two signs that a computer has one.|A harmful program that copies itself and spreads @1|The computer becomes slow @1|Files disappear or strange messages show @1
+b|State three ways to protect a computer from viruses.|Install an antivirus program and keep it updated @1|Do not open strange e-mail attachments @1|Scan pen drives before use @1
+c|What is phishing, and how can you avoid it?|Fake messages or websites that trick people into giving passwords or bank details @1|Do not click strange links and never share a password or PIN @1
+d|State three examples of bad behaviour with computers.|Copying software without a licence (piracy) @1|Bullying people online @1|Using someone’s work as your own (plagiarism), or hacking @1
+=Software|This question is about databases and word processing.
+a|Explain these database terms: field, record, primary key.|Field: one type of fact, such as name @1|Record: all the facts about one person or thing @1|Primary key: a field that is different for every record, such as an index number @1
+b|State three advantages of a database over paper files.|It is quick to search @1|It is easy to update @1|It takes little space, and copies can be kept safe @1
+c|State the function of an operating system. Name two examples.|It controls the hardware and runs other programs @1|Windows and Linux, or Android @1
+d|What is mail merge? Give one use.|Joining one letter with a list of names, so that each person gets a personal copy @1|Sending letters to all parents of a school @1
+=Programming|This question is about program development.
+a|State the main stages of developing a program.|Define the problem @1|Design the solution with an algorithm or flowchart @1|Write the code @1|Test and correct errors, then write the documentation @1
+b|State the use of each flowchart symbol: oval, parallelogram, rectangle, diamond.|Oval: start or stop @1|Parallelogram: input or output @1|Rectangle: process @1|Diamond: decision @1
+c|Distinguish between a syntax error and a logic error.|Syntax error: a rule of the language is broken, so the program will not run @1|Logic error: the program runs but gives a wrong result @1
+d|Write an algorithm that reads two numbers and prints the larger one.|Start. Read A and B @1|If A > B then print A, else print B @1|Stop @1
+#techdraw
+=Vector Geometry|Do this drawing on paper with your instruments. Two forces of 30 N (due east) and 40 N (due north) act at a point.
+a|Choose a scale and draw the parallelogram (here a rectangle) of forces.|A scale such as 1 cm to 5 N is stated @1|Lines of 6 cm and 8 cm are drawn at 90° @1|The rectangle is completed with thin lines @1
+b|Draw the diagonal and find the size of the resultant.|The diagonal from the point measures 10 cm @1|Resultant = 50 N @1
+c|Measure the angle between the resultant and the 30 N force.|About 53° @2
+d|What is the equilibrant of these forces?|A force of 50 N in the opposite direction to the resultant @2
+=Building Drawing|This question is about drawings for a small house.
+a|State what each drawing shows: (i) floor plan; (ii) front elevation; (iii) section; (iv) site plan.|Floor plan: the rooms seen from above, with walls, doors and windows @1|Front elevation: the view of the front of the building @1|Section: the inside of the building as if it were cut through @1|Site plan: where the building stands on the land @1
+b|A wall 6 m long is drawn to a scale of 1 : 50. How long is the line on paper?|6,000 ÷ 50 @1|= 120 mm @1
+c|State four items that must be on every drawing sheet.|A title @1|The scale @1|Dimensions @1|The name of the person who drew it, and the date @1
+=Mechanical Drawing|This question is about screw threads and fasteners.
+a|Define these thread terms: pitch, major diameter, minor diameter.|Pitch: the distance from a point on one thread to the same point on the next @1|Major diameter: the largest diameter of the thread @1|Minor diameter: the smallest diameter of the thread @1
+b|What does M12 × 1.75 mean?|A metric thread @1|with a major diameter of 12 mm and a pitch of 1.75 mm @1
+c|State the difference between a bolt and a stud.|A bolt has a head at one end and a thread at the other @1|A stud has no head and has a thread at both ends @1
+d|What is an assembly drawing? State two things that it shows.|A drawing of all the parts put together @1|The position of each part @1|A parts list with numbers and materials @1
+=Computer-Aided Drawing|This question is about drawing with a computer.
+a|What does CAD mean?|Computer-Aided Design (or Drawing) @1
+b|State three advantages and one disadvantage of CAD over drawing by hand.|Mistakes are easy to correct @1|Drawings are neat and exact @1|Drawings can be stored, copied and sent @1|The computer and software cost money, or power is needed @1
+c|State the use of these CAD commands: LINE, TRIM, MIRROR, OFFSET.|LINE: draws a straight line between points @1|TRIM: cuts off a part of a line that is not needed @1|MIRROR: makes a reflected copy @1|OFFSET: draws a parallel copy at a set distance @1
+#building
+=Foundations & Excavation|This question is about foundations.
+a|State three functions of a foundation.|It carries the load of the building to the ground @1|It stops uneven settling @1|It gives a level base for the walls @1
+b|Name three types of foundation and a suitable use of each.|Strip: walls of small houses on firm soil @1|Pad: under a single column @1|Raft: weak soil. Pile, for very weak soil or tall buildings, is also correct @1
+c|State three factors that affect the choice of foundation.|The type of soil @1|The weight of the building @1|The level of the water table @1
+d|Why are the sides of a deep trench supported with timber?|To stop the soil from falling in on the workers @1|and to keep the trench in shape @1
+=Doors, Windows & Stairs|A straight staircase rises 3,000 mm from floor to floor. Each riser is 150 mm and each going (tread) is 250 mm.
+a|Calculate the number of risers and the number of treads.|3,000 ÷ 150 = 20 risers @1|Treads = 20 − 1 = 19 @1
+b|Calculate the total length of the flight on plan (total going).|19 × 250 = 4,750 mm @2
+c|Explain these terms: nosing, handrail, landing.|Nosing: the front edge of a tread @1|Handrail: the rail that people hold @1|Landing: a flat platform between flights or at the top @1
+d|State four functions of a window.|It lets in light @1|It lets in fresh air @1|It gives a view @1|It keeps out rain and thieves @1
+=Services|This question is about drainage and water supply.
+a|Describe how a septic tank works.|Waste from the toilet flows into the tank @1|Solids sink and bacteria break them down @1|A scum forms at the top and the liquid flows out @1|to a soakaway in the ground @1
+b|State three rules for placing a septic tank.|Keep it away from wells and other water sources @1|Put it at a distance from the building @1|Make sure that a truck can reach it to empty it @1
+c|State the purpose of: (i) a trap under a sink; (ii) an inspection chamber; (iii) a stop valve.|Trap: holds water that stops bad smells @1|Inspection chamber: lets workers reach and clean the drain @1|Stop valve: shuts off the water for repairs @1
+=Finishes & External Works|This question is about plastering and painting. A wall is 6 m long and 3 m high.
+a|Blocks are laid at 10 per square metre. Find the number of blocks for the wall, adding 5% for waste.|Area = 6 × 3 = 18 m² @1|18 × 10 = 180 blocks @1|180 + 9 = 189 blocks @1
+b|State three reasons for plastering a wall.|It gives a smooth surface @1|It covers faults @1|It protects the wall from weather and dirt @1
+c|Describe how to prepare a new plastered wall and paint it.|Let it dry well @1|Rub it down and dust it @1|Apply a primer or sealing coat @1|Apply undercoat and then the finishing coats @1
+d|State two causes of cracks in plaster.|Too much cement in the mix @1|Drying too fast, with no curing @1
+#wood
+=Manufactured Boards|This question is about plywood and other boards.
+a|How is plywood made?|Thin sheets of wood (veneers) are glued together @1|with the grain of each at 90° to the next @1|in an odd number of layers, under pressure @1
+b|State three advantages of plywood over solid wood.|It comes in wide sheets @1|It does not split or warp easily @1|It is strong in both directions @1
+c|Distinguish between blockboard and chipboard.|Blockboard has a core of wooden strips between veneers @1|Chipboard is made of wood chips and glue pressed together @1
+d|State two ways to finish the edges of a board.|Glue on a strip of solid wood (lipping) @1|Iron or glue on edging tape or veneer @1
+=Hand Tools|This question is about planes, saws and chisels.
+a|State the use of each: (i) jack plane; (ii) smoothing plane; (iii) try square; (iv) marking gauge.|Jack plane: planing wood roughly to size @1|Smoothing plane: making the surface smooth @1|Try square: testing and marking right angles @1|Marking gauge: marking lines parallel to an edge @1
+b|State two differences between a rip saw and a cross-cut saw.|A rip saw cuts along the grain, but a cross-cut saw cuts across it @1|Rip saw teeth are like chisels, but cross-cut teeth are like knives @1
+c|Describe how to sharpen a chisel.|Grind the edge to about 25° @1|Sharpen it on an oilstone at about 30° @1|Rub the flat side on the stone to remove the burr @1
+d|State two safety rules for using a chisel.|Keep both hands behind the cutting edge @1|Hold the work firmly in a vice or with a clamp @1
+=Finishing|This question is about finishing wood.
+a|State three reasons for applying a finish to wood.|To protect it from water, dirt and insects @1|To make it look good @1|To make it easy to clean @1
+b|Describe how to prepare a surface for varnish.|Plane or scrape the surface smooth @1|Fill holes with wood filler @1|Sand along the grain with coarse and then fine paper @1|Dust it well @1
+c|State one difference between paint and varnish.|Paint hides the grain, but clear varnish shows it @1
+d|State two causes of a poor finish and how to avoid them.|Dust on the wet surface: work in a clean room @1|Runs: apply thin coats @1
+e|Why should finishing be done in a place with fresh air?|The fumes are harmful and can catch fire @1
+=Non-wood Materials|This question is about nails, screws and glue.
+a|State three advantages of screws over nails.|They hold more strongly @1|They can be taken out without damage @1|They pull the parts tightly together @1
+b|Describe how to join two pieces of wood with a countersunk screw.|Drill a clearance hole in the top piece @1|Drill a smaller pilot hole in the lower piece @1|Countersink the top hole for the head @1|Drive the screw with a screwdriver that fits @1
+c|State three rules for making a strong glued joint.|The surfaces must be clean, dry and close-fitting @1|Spread the glue evenly @1|Clamp the joint until the glue sets @1
+d|Name three types of hinge or fitting used in furniture.|Butt hinge @1|Drawer handle or knob @1|Lock or catch @1
+#metal
+=Machine Tools|A hole of diameter 10 mm is to be drilled in mild steel. The cutting speed is 30 m/min. [Take π = 3.14]
+a|Calculate the speed of the drill in revolutions per minute.|N = (1,000 × V) ÷ (π × d) @1|= 30,000 ÷ 31.4 @1|= about 955 rev/min @1
+b|State four safety rules for using a drilling machine.|Clamp the work firmly @1|Wear goggles @1|Tie back loose hair and clothes @1|Remove the chuck key before starting @1
+c|State three functions of a coolant.|It carries heat away from the tool and the work @1|It gives a better finish @1|It washes away chips and makes the tool last longer @1
+=Sheet Metalwork|A cylindrical can has a diameter of 70 mm and a height of 100 mm. [Take π = 22/7]
+a|Find the length of sheet needed to go round the can.|πd = 22/7 × 70 @1|= 220 mm @1
+b|A seam allowance of 10 mm is added. State the size of the sheet for the body.|230 mm × 100 mm @1
+c|What is a pattern development?|The flat shape of an object drawn before it is cut and bent @1
+d|State the use of: (i) snips; (ii) a mallet; (iii) a scriber.|Snips: cutting thin sheet @1|Mallet: bending sheet without marking it @1|Scriber: marking lines on metal @1
+e|State three reasons for making a safe edge or a wired edge.|It removes the sharp edge @1|It makes the edge stiff @1|It looks better @1
+=Metals & Properties|This question is about metals and their properties.
+a|Distinguish between ferrous and non-ferrous metals, with two examples of each.|Ferrous metals contain iron, such as mild steel and cast iron @2|Non-ferrous metals contain no iron, such as copper and aluminium @2
+b|Explain these properties: ductility, malleability, toughness.|Ductility: can be pulled into a wire @1|Malleability: can be hammered into a sheet @1|Toughness: can take a blow without breaking @1
+c|State the effect of more carbon on steel.|It becomes harder and stronger @1|but more brittle @1
+d|Name an alloy used for each: (i) kitchen sinks; (ii) soldering.|Stainless steel @1|Solder (tin with lead, or tin with copper) @1
+=Bench Work & Hand Tools|This question is about filing, threading and marking out.
+a|State the use of: (i) a centre punch; (ii) odd-leg calipers; (iii) a surface plate.|Centre punch: makes a small dent to start a drill @1|Odd-leg calipers: mark lines parallel to an edge @1|Surface plate: a flat surface for marking out and testing @1
+b|Name the tools used to cut an internal thread and an external thread.|Internal: taps @1|External: a die @1
+c|Describe how to cut an internal thread by hand.|Drill a hole of the correct tapping size @1|Start with the taper tap, held straight in a tap wrench @1|Turn forward and then back half a turn to break the chips, using oil @1|Follow with the second and plug taps @1
+d|State three rules for the care of files.|Fit a handle before use @1|Clean the teeth with a file card (wire brush) @1|Do not throw files together or use them as hammers @1
+#elec
+=A.C. Circuits|A coil has a resistance of 30 Ω and an inductive reactance of 40 Ω. It is connected to a 100 V, 50 Hz supply.
+a|Calculate the impedance of the coil.|Z = √(30² + 40²) @1|= 50 Ω @1
+b|Calculate the current.|100 ÷ 50 = 2 A @1
+c|Calculate the power factor and the true power.|cos φ = 30 ÷ 50 = 0.6 lagging @1|P = VI cos φ = 100 × 2 × 0.6 @1|= 120 W @1
+d|State one bad effect of a low power factor and one way to improve it.|A larger current flows, so more power is lost in the cables @1|Connect a capacitor in parallel with the load @1
+e|A supply has a peak voltage of 340 V. Find the r.m.s. value.|340 × 0.707 = about 240 V @2
+=Measuring Instruments|A moving-coil meter has a resistance of 5 Ω and gives full-scale deflection with 10 mA.
+a|Calculate the shunt needed to read up to 1 A.|Voltage across the meter = 0.01 × 5 = 0.05 V @1|Shunt current = 1 − 0.01 = 0.99 A @1|Shunt = 0.05 ÷ 0.99 = about 0.0505 Ω @1
+b|Calculate the multiplier needed to read up to 10 V.|Total resistance = 10 ÷ 0.01 = 1,000 Ω @1|Multiplier = 1,000 − 5 = 995 Ω @1
+c|How are an ammeter and a voltmeter connected in a circuit?|Ammeter: in series @1|Voltmeter: in parallel @1
+d|State one advantage and one disadvantage of a moving-coil meter compared with a moving-iron meter.|It has an even scale and is more accurate @1|It reads d.c. only, unless a rectifier is added @1
+=Magnetism & Capacitors|This question is about capacitors and induction.
+a|State three factors that affect the capacitance of a parallel-plate capacitor.|The area of the plates @1|The distance between the plates @1|The type of insulator (dielectric) @1
+b|Two capacitors of 6 µF and 3 µF are connected in series. Find the total capacitance.|1/C = 1/6 + 1/3 = 1/2 @1|C = 2 µF @1
+c|Find their total capacitance in parallel.|6 + 3 = 9 µF @1
+d|State Faraday’s law and Lenz’s law of electromagnetic induction.|Faraday: the induced e.m.f. depends on how fast the magnetic flux changes @2|Lenz: the induced current flows in the direction that opposes the change that causes it @2
+=Semiconductors & Logic|This question is about diodes and logic gates.
+a|What is the difference between forward bias and reverse bias of a diode?|Forward bias: the p-side is joined to the positive, and current flows @1|Reverse bias: the p-side is joined to the negative, and almost no current flows @1
+b|Write the truth table of a two-input NAND gate.|Inputs 00, 01 and 10 give output 1 @2|Input 11 gives output 0 @1
+c|Convert 25 in decimal to binary.|25 = 16 + 8 + 1 @1|= 11001 @1
+d|State the use of: (i) an LED; (ii) a Zener diode; (iii) a transistor.|LED: gives light when current flows @1|Zener diode: keeps a voltage steady @1|Transistor: works as a switch or an amplifier @1
+#electron
+=Circuit Analysis|A resistor has the colour bands yellow, violet, red and gold. It is one of the parts in a d.c. circuit.
+a|Find the value and the tolerance of the resistor.|Yellow = 4, violet = 7, red = × 100 @1|Value = 4,700 Ω (4.7 kΩ) @1|Gold = ± 5% @1
+b|Resistors of 2 kΩ and 4 kΩ are connected in series to a 12 V battery. Find the current and the voltage across each.|Total = 6 kΩ, so I = 12 ÷ 6,000 = 2 mA @2|Voltage across 2 kΩ = 4 V @1|Voltage across 4 kΩ = 8 V @1
+c|State Kirchhoff’s two laws.|The total current into a junction equals the total current out @1|In a closed loop, the sum of the e.m.f.s equals the sum of the voltage drops @1
+=Transistors & Other Devices|A transistor in common-emitter connection has a base current of 0.05 mA and a collector current of 5 mA.
+a|Calculate the current gain (β) and the emitter current.|β = 5 ÷ 0.05 = 100 @2|Emitter current = 5 + 0.05 = 5.05 mA @1
+b|Name the three terminals of a bipolar transistor and the two types.|Emitter, base and collector @1|npn and pnp @1
+c|State the condition of each junction when a transistor works as an amplifier.|The base-emitter junction is forward biased @1|The base-collector junction is reverse biased @1
+d|State two advantages of an integrated circuit over separate parts, and one use of a thermistor.|It is smaller and lighter @1|It uses less power and is cheaper to make in large numbers @1|A thermistor senses temperature, as in a fire alarm @1
+=Oscillators & Multivibrators|This question is about circuits that produce signals.
+a|What is an oscillator?|A circuit that changes d.c. into an a.c. signal, with no outside input signal @1
+b|State two conditions needed for oscillation.|The feedback must be positive (in phase with the input) @1|The loop gain must be at least 1 @1
+c|How do the Hartley and Colpitts oscillators differ?|Hartley uses a tapped coil (two inductors) in its tuned circuit @1|Colpitts uses two capacitors @1
+d|Describe the three types of multivibrator.|Astable: has no stable state and keeps switching @1|Monostable: has one stable state and gives one pulse when triggered @1|Bistable: has two stable states and changes when triggered (flip-flop) @1
+e|A signal has a period of 2 ms. Find its frequency.|1 ÷ 0.002 @1|= 500 Hz @1
+=Communication Systems|This question is about radio communication.
+a|What is modulation, and why is it needed?|Changing a high-frequency carrier wave to carry a signal @1|Sound signals alone cannot travel far, and they would need very long aerials @1
+b|State three differences between AM and FM.|In AM the amplitude changes, but in FM the frequency changes @1|FM has less noise @1|AM can travel farther, but FM needs a wider bandwidth @1
+c|State the function of these parts of a radio receiver: aerial, tuner, detector, loudspeaker.|Aerial: picks up radio waves @1|Tuner: chooses one station @1|Detector: takes the sound signal from the carrier @1|Loudspeaker: changes the signal to sound @1
+d|State two advantages of fibre optic cables over copper cables.|They carry much more data @1|They are not affected by electrical noise, or they lose less signal @1
+#auto
+=Transmission|This question is about the clutch and the gearbox.
+a|State three functions of the clutch.|It joins the engine to the gearbox @1|It cuts off the drive so that gears can be changed @1|It lets the vehicle start smoothly @1
+b|A driving gear has 15 teeth and the driven gear has 45 teeth. Find the gear ratio and the speed of the driven gear when the driving gear turns at 3,000 rev/min.|Ratio = 45 ÷ 15 = 3 : 1 @1|3,000 ÷ 3 = 1,000 rev/min @1
+c|Which gear is used to climb a steep hill, and why?|A low gear, such as first @1|It gives a large turning force (torque) at low speed @1
+d|State two causes of clutch slip, and the function of the differential.|Worn or oily clutch lining @1|Weak springs, or no free play in the pedal @1|The differential lets the outer wheel turn faster than the inner wheel in a bend @1
+=Wheels, Steering & Suspension|This question is about tyres and steering.
+a|State the effect of: (i) low tyre pressure; (ii) high tyre pressure.|Low: the outer edges wear and the steering is heavy @1|High: the centre wears and the ride is hard @1
+b|What does 185/65 R14 on a tyre mean?|The tyre is 185 mm wide @1|Its height is 65% of its width @1|R means radial, and the rim diameter is 14 inches @1
+c|State three functions of the suspension system.|It takes up shocks from the road @1|It keeps the tyres on the road @1|It gives a comfortable ride @1
+d|State two causes of steering wobble and one way to correct each.|Wheels not balanced: balance them @1|Worn ball joints or loose wheel nuts: replace or tighten them @1
+=Fuel & Exhaust Systems|This question is about fuel supply in petrol and diesel engines.
+a|Name the main parts of a petrol fuel system in the order in which fuel flows.|Tank and fuel pump @1|Filter @1|Carburettor or injectors, then the inlet manifold @1
+b|State three differences between petrol and diesel engines.|Petrol is lit by a spark plug, but diesel is lit by the heat of compressed air @1|Diesel engines have a higher compression ratio @1|Diesel engines use less fuel for the same work @1
+c|State two functions of the exhaust system.|It carries burnt gases away @1|It reduces noise @1
+d|What does each smoke colour suggest: (i) black; (ii) blue; (iii) thick white?|Black: too much fuel @1|Blue: oil is burning @1|Thick white: water is entering the cylinder @1
+=Workshop Safety & Tools|This question is about safety in the auto workshop.
+a|State four safety rules in an auto workshop.|Support a raised vehicle on axle stands @1|Do not smoke near fuel @1|Clean up spilt oil at once @1|Do not run an engine in a closed room @1
+b|Why is it dangerous to run an engine in a closed garage?|The exhaust has carbon monoxide @1|It is a poisonous gas with no smell and can kill @1
+c|Name the right extinguisher for a petrol fire and say why water must not be used.|Foam or dry powder @1|Petrol floats on water, so water spreads the fire @1
+d|State the use of: (i) a feeler gauge; (ii) a torque wrench; (iii) a micrometer.|Feeler gauge: measures small gaps such as valve clearance @1|Torque wrench: tightens bolts to the correct force @1|Micrometer: measures small sizes very exactly @1
