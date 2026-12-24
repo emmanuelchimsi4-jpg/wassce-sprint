@@ -1,0 +1,64 @@
+#social
+=African Civilisations|Great empires grew in the Western Sudan long ago.
+a|Name three empires of the Western Sudan, in order of time.|Ghana, Mali and Songhai @2|In the correct order @1
+b|State three common features of ancient civilisations.|Organised government @1|Towns, trade or farming @1|Religion, writing or special skills @1
+c|Explain two reasons why the empires became rich.|They controlled the trade in gold and salt @2|They taxed traders and goods that passed through @2
+d|Give two reasons for the fall of Songhai.|Quarrels over who should rule @1|The invasion from Morocco in 1591, by soldiers with guns @1
+=Colonialism & Pan-Africanism|European powers divided and ruled most of Africa.
+a|Give three motives of Europeans for coming to Africa.|Trade and raw materials @1|Spreading Christianity @1|Power and competition with other European countries @1
+b|Explain two effects of the partition of Africa.|Borders divided people of the same ethnic group @2|African economies were made to serve Europe with raw materials @2
+c|What is Pan-Africanism?|A movement for the unity and freedom of African people and people of African descent @2
+d|Suggest two ways African countries can reduce neo-colonialism.|Process raw materials at home and trade more with each other @1|Borrow less, and use resources honestly @1
+=Wars & the Cold War|Two world wars and the Cold War changed the world.
+a|State the years of the First World War and the Second World War.|1914 to 1918 @1|1939 to 1945 @1
+b|Explain two effects of the Second World War on Africa.|Ex-servicemen returned with ideas of freedom, and nationalism grew @2|Colonial powers were weakened, so it was harder for them to keep colonies @2
+c|What was the Cold War, and which two powers led it?|A long rivalry without direct fighting between the main powers @2|USA and the Soviet Union @1
+=Law & Justice|A country needs law and order.
+a|Name three institutions that keep law and order in Ghana.|The Police Service @1|The courts (judiciary) @1|The Prisons Service, CHRAJ or another correct one @1
+b|Explain two challenges that law enforcement faces in Ghana.|Too few officers, vehicles and tools @2|Bribery, or people who refuse to report crime @2
+c|Explain two ways citizens can help.|Report crime and give evidence @1|Obey the law and refuse to pay bribes @1
+d|State one way the judiciary controls the government.|It can declare an unlawful act or law invalid @1
+=Road Safety|Many people are injured or killed on Ghana’s roads.
+a|What is road safety?|Actions and rules that prevent accidents and protect road users @2
+b|State four causes of road accidents.|Speeding or careless overtaking @1|Drunk or tired driving @1|Bad roads or faulty vehicles @1|Using a phone, or ignoring road signs @1
+c|Explain two effects of road accidents on the nation.|Loss of workers and of family income @2|High cost of health care and damage to property @2
+=Consumer Rights|Every person who buys goods or services is a consumer.
+a|State three rights of a consumer.|The right to safety @1|The right to information @1|The right to choose, to be heard or to be repaid @1
+b|State three responsibilities of a consumer.|Read labels and check expiry dates @1|Keep receipts and complain about bad goods @1|Use goods safely, and reuse or recycle waste @1
+c|Name two institutions that protect consumers in Ghana and state what each does.|Food and Drugs Authority: checks food and medicines @2|Ghana Standards Authority: sets standards and checks weights and measures @2
+=Money & Saving|Kwame earns GH₵1,200 a month. He spends GH₵500 on food, GH₵200 on transport and GH₵300 on rent.
+a|How much is left each month?|500 + 200 + 300 = GH₵1,000 @1|1,200 − 1,000 = GH₵200 @1
+b|He saves everything that is left. How long will it take him to save GH₵2,400?|2,400 ÷ 200 @1|= 12 months @1
+c|Give three reasons why saving is important.|To pay for emergencies @1|To reach goals such as school fees or a business @1|To avoid debt @1
+d|Suggest two ways he can save more.|Reduce spending on things that are not needed @1|Earn extra income, or save first before spending @1
+=Taxes & Nation Building|Governments need money to develop the country.
+a|What is a tax?|A compulsory payment to the government by people and businesses @2
+b|Give two examples of direct tax and two of indirect tax.|Direct: income tax and company tax @2|Indirect: VAT, import duty or excise duty @2
+c|State two ways taxes help to build the nation.|They pay for schools, hospitals and roads @1|They pay public workers and security services @1
+d|Explain one problem of tax collection in Ghana.|Many small businesses are not registered and keep no records, so they are hard to tax @2
+#science
+=Local Industries|This question is about local industries.
+a|List the main steps for making gari.|Peel, wash and grate the cassava @1|Leave it to ferment, and press out the water @1|Sieve and roast @1
+b|Give two reasons for fermenting the cassava.|It reduces the poisonous cyanide @1|It gives the sour taste @1
+c|What is saponification?|The reaction of a fat or oil with an alkali to give soap and glycerol @2
+d|Explain how alcohol is separated from palm wine.|The palm wine is heated, and alcohol vapour comes off first because it has a lower boiling point @2|The vapour is cooled and becomes liquid @1
+=Lifestyle Diseases & Drugs|This question is about health.
+a|What is a lifestyle disease? Give two examples.|A disease linked to the way a person lives, which is not passed from person to person @1|Hypertension, type 2 diabetes, or another correct example, one mark each @2
+b|State three ways to prevent lifestyle diseases.|Eat a balanced diet with less salt, sugar and fat @1|Exercise regularly @1|Do not smoke, and avoid too much alcohol @1
+c|State two effects of drug abuse on a person and two on society.|Person: poor health, and dependence or mental illness @2|Society: crime or accidents, and high health costs @2
+#maths
+=Data & Charts|The ages of 40 people are: 10–19 (6 people), 20–29 (10 people), 30–39 (14 people), 40–49 (7 people) and 50–59 (3 people).
+a|Write the cumulative frequencies.|6, 16, 30, 37, 40 @2
+b|At which cumulative frequencies do you read the median and the two quartiles?|Median: 40 ÷ 2 = 20 @1|Lower quartile: 10 @1|Upper quartile: 30 @1
+c|In which class is the median?|30–39 @1
+d|Find the angle for the class 20–29 on a pie chart.|10/40 × 360° @1|= 90° @1
+=Similar Shapes|Triangles PQR and XYZ are similar. PQ = 6 cm, QR = 8 cm and XY = 9 cm.
+a|Find the scale factor from PQR to XYZ.|9 ÷ 6 = 1.5 @1
+b|Find YZ.|8 × 1.5 @1|= 12 cm @1
+c|The area of triangle PQR is 24 cm². Find the area of triangle XYZ.|Area scale factor = 1.5² = 2.25 @1|24 × 2.25 = 54 cm² @2
+#english
+=Active & Passive Voice|This question is about active and passive sentences.
+a|Change to the passive: “The students cleaned the hall.”|The hall was cleaned by the students. @2
+b|Change to the passive: “The farmer is selling the maize.”|The maize is being sold by the farmer. @2
+c|Change to the active: “The song was sung by the choir.”|The choir sang the song. @2
+d|State one reason for using the passive voice.|When the doer is not known, or is not important @1

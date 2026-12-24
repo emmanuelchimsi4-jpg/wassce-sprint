@@ -394,10 +394,21 @@ subject(){
       ${TYSUB.includes(s)?`<button data-ty="open"><b>Typing speed test</b><span>${tyBest()?`Your best is ${tyBest()} words per minute`:'1, 3 or 5 minutes'}</span></button>`:''}
       <button data-start="fix" ${n?'':'disabled'}><b>Fix my mistakes</b><span>${n?`${n} to get right`:'Nothing to fix yet'}</span></button>
     </div>
+    ${CUR[s]?`<button class="topic plcard" data-go="cur"><span>New SHS curriculum<small>See each part of the new curriculum and practise it</small></span><span class="soft">Open</span></button>`:''}
     ${weak.length?`<h2 class="gap">Work on these</h2><div>${weak.map(t=>topicRow(t)).join('')}</div>`:''}
-    <div class="gap"><h2>Topics</h2><p class="soft">Follows the WASSCE syllabus. Tap a topic to practise it.</p></div>
+    <div class="gap"><h2>Topics</h2><p class="soft">Follows the WASSCE syllabus${CUR[s]?' and the new SHS curriculum':''}. Tap a topic to practise it.</p></div>
     <div>${Object.entries(OUTLINE[s]).map(([t,sub])=>topicRow([t,...rec(s,t)],!has.includes(t),sub)).join('')}</div>
     ${papers(s)}
+  </div>${nav('')}`},
+cur(){
+  const s=CUR[S.subj]?S.subj:'maths',rows=CUR[s],used=new Set(rows.flatMap(r=>r[4])),rest=Object.keys(OUTLINE[s]).filter(t=>!used.has(t));let last='';
+  const bt=t=>`<button data-topic="${esc(t)}">${esc(t)}</button>`;
+  return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>New SHS curriculum</h1><button class="sec" data-go="subject">Back</button></div><p class="soft">${CURN[s]}, SHS 1 to 3</p></div></header>
+  <div class="wrap narrow col has-nav cur">
+    <p>All ${rows.length} parts of the new ${CURN[s]} curriculum are listed here. Tap a topic to practise it.</p>
+    ${rows.map(r=>{const h=r[0]!==last?`<h2 class="gap">${esc(last=r[0])}</h2>`:'';return`${h}<div class="cpart"><p><b>${esc(r[1])}</b> <span class="soft">SHS ${r[2]}</span></p><p>${esc(r[3])}.</p><div class="ctop">${r[4].map(bt).join('')}</div>${r[5]?`<p class="soft">${esc(r[5])}</p>`:''}</div>`}).join('')}
+    ${rest.length?`<h2 class="gap">Other topics</h2><div class="cpart"><p>These are in the WASSCE syllabus, but we did not find them as a part of the new curriculum. Ask your teacher if your school will be examined on them.</p><div class="ctop">${rest.map(bt).join('')}</div></div>`:''}
+    <p class="soft gap">Matched by us from the curriculum of the National Council for Curriculum and Assessment (NaCCA), September 2023. NaCCA has not checked or approved this list. <a href="https://curriculumresources.edu.gh" target="_blank" rel="noopener">Read the official curriculum</a></p>
   </div>${nav('')}`},
 revise(){
   const s=S.subj,all=cards(s),ts=Object.keys(OUTLINE[s]).filter(t=>all.some(x=>x[0]===t)||NOTES[s]?.[t]);
@@ -429,7 +440,7 @@ papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><
   <p class="soft">Integrated Science, Social Studies, Cost Accounting, Business Management, Crop Husbandry, Forestry, West African Traditional Religion, Asante Twi, Fante and most of the Visual Arts electives are not on that site. <a class="b sec" target="_blank" rel="noopener" href="${GHREPORT}">WAEC Ghana examiners’ reports</a></p></div>${nav('papers')}`},
 about(){return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>About WASSCE Sprint</h1><button class="sec" data-go="home">Home</button></div><p class="soft">A revision app for senior high school students in Ghana.</p></div></header>
   <div class="wrap narrow has-nav kv">
-    <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses.</p>
+    <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses. The four core subjects are also matched to the new SHS curriculum.</p>
     <p><b>Who can use it.</b> Any student with a phone and a browser. There is no sign-up, and after the first visit it works without data.</p>
     <p><b>How it teaches.</b> Every question has a worked answer. The study assistant gives hints, explains answers and finds similar questions. Topics a student gets wrong come up more often.</p>
     <p><b>Privacy.</b> Progress stays on the student’s own phone. The app does not collect names, numbers or results. If a student types a name for a study report, it stays on the phone too.</p>

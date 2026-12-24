@@ -33,6 +33,8 @@ Speed & Distance|Speed, distance and time; travel graphs
 Averages (Mean)|Mean, median and mode; frequency tables; histograms; quartiles; standard deviation
 Probability|Single and combined events; “and” and “or” rules
 Vectors & Transformation|Vectors in a plane; reflection, rotation, translation and enlargement
+Data & Charts|Collecting data; pie charts, ogives, box plots and scatter graphs; spread
+Similar Shapes|Similar triangles; scale factor; areas and volumes of similar shapes
 #english
 Parts of Speech & Sentences|Nouns, verbs, adjectives and the other word classes; clauses; sentence types
 Concord|Subject and verb agreement
@@ -49,6 +51,11 @@ Literary Terms|Figures of speech; prose, drama and poetry
 Essay Writing|Letters, speeches, articles, reports, stories, debates
 Comprehension|Reading passages; meaning, grammar and figures of speech in context
 Summary|Finding main points and writing them in your own words
+Punctuation|Commas, apostrophes, quotation marks, colons and capital letters
+Active & Passive Voice|Changing sentences from active to passive and back
+Phrases & Clauses|Noun, adjectival and adverbial clauses; simple, compound and complex sentences
+Listening & Speaking|Formal and informal speech; polite requests; main ideas; giving a talk
+Writing at Work|E-mails, memos, minutes, CVs and proposals; linking words; naming sources
 #science
 Measurement|Science and scientists; units; instruments; density
 Rocks & Earth Movements|Types of rock; weathering; soil and its conservation; earthquakes and volcanoes
@@ -80,6 +87,9 @@ Electronics|Diodes, transistors, capacitors and simple circuits
 Atmosphere & Climate|Air movement; nitrogen and water cycles; climate change
 Nuclear Energy|Radioactivity; uses and safety
 Safety in the Community|Hazard symbols; fire and electrical safety; first aid
+Local Industries|Soap, gari, local drinks and drying food
+Oil & Gas|How oil and gas form; uses; fracking; preparing oxygen and carbon dioxide
+Lifestyle Diseases & Drugs|High blood pressure, diabetes; safe use of medicines; drug abuse
 #social
 Adolescence|Self-identity; adolescent reproductive health; chastity; peer pressure
 Culture & Socialisation|Our culture and national identity; socialisation
@@ -95,6 +105,19 @@ Science & Technology|How science and technology help development
 Resources & Development|Human and natural resources; community and sustainable development
 Economy & Work|World of work; entrepreneurship; productivity; tourism
 Population|Population growth; census; migration
+Africa’s Land & People|Physical features; early settlement; African technology
+African Civilisations|Egypt; Ghana, Mali and Songhai; trade across the Sahara
+Colonialism & Pan-Africanism|Partition of Africa; colonial rule; African unity; neo-colonialism
+Wars & the Cold War|The two World Wars; the Cold War; their effects on Africa
+Revolutions that Changed the World|The Scientific Revolution and the Industrial Revolution
+Law & Justice|Police, courts and other institutions; how justice is given
+Road Safety|Causes of accidents; road signs; institutions
+Ethics & the Media|Right conduct; false news; the media and democracy
+Consumer Rights|Rights and responsibilities of buyers; FDA and Ghana Standards Authority
+Money & Saving|Budgeting; saving; safe use of money
+Taxes & Nation Building|Kinds of tax; why we pay; taking part in decisions
+Trade & Globalisation|Early trade; made-in-Ghana goods; links between countries
+Leisure & Tourism|Recreation; tourist sites; why tourism matters
 #emaths
 Algebra & Functions|Sets; surds; binary operations; functions; polynomials; rational functions; binomial theorem; indices and logs
 Logical Reasoning|Statements; truth tables; valid arguments

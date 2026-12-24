@@ -33,6 +33,8 @@ Speed & Distance|Speed = distance ÷ time.|Average speed = total distance ÷ tot
 Averages (Mean)|Mean = total ÷ how many. With frequencies, mean = Σfx ÷ Σf.|Median is the middle value when in order. Mode is the most common value.|Range = highest − lowest.
 Probability|Probability = number of ways you want ÷ total number of ways.|P(not A) = 1 − P(A).|“And” for independent events: multiply. “Or” for events that cannot happen together: add.
 Vectors & Transformation|Reflection in the x-axis: (x, y) → (x, −y). In the y-axis: (x, y) → (−x, y).|Rotation of 180° about the origin: (x, y) → (−x, −y). Anticlockwise 90°: (x, y) → (−y, x).|Magnitude of (x, y) = √(x² + y²).
+Data & Charts|Angle on a pie chart = number ÷ total × 360°.|On an ogive, read the median at half of the total, and the quartiles at one quarter and three quarters.|Interquartile range = Q₃ − Q₁. Quartile deviation is half of it.
+Similar Shapes|Similar shapes have equal angles, and matching sides in the same ratio.|If the ratio of the sides is k, the ratio of the areas is k².|The ratio of the volumes is k³.
 #emaths
 Algebra & Functions|Remainder theorem: when f(x) is divided by x − a, the remainder is f(a).|If α and β are the roots of ax² + bx + c = 0, then α + β = −b/a and αβ = c/a.|b² − 4ac: more than 0 gives two real roots, 0 gives equal roots, less than 0 gives no real roots.
 Logical Reasoning|“P and Q” is true only when both are true.|“P or Q” is false only when both are false.|“If P then Q” is false only when P is true and Q is false.

@@ -1,0 +1,57 @@
+/* ---------- the new SHS curriculum (NaCCA, September 2023), matched to the topics of the app ----------
+   [strand, sub-strand, years, what it covers in our own words, topics in the app, what the app cannot do] */
+const CUR={
+maths:[
+['Numbers for everyday life','Real number system','1, 2','Types of numbers, sets, surds, indices, logarithms and modular arithmetic',['Sets','Surds','Indices','Logarithms','Modular Arithmetic']],
+['Numbers for everyday life','Proportional reasoning','1, 2, 3','Fractions, percentages, money, ratio and rates, similar triangles, logic and variation',['Percentages & Profit','Discount','Simple Interest','Ratio & Sharing','Speed & Distance','Standard Form','Similar Shapes','Logical Reasoning','Variation']],
+['Algebraic reasoning','Expressions, equations and inequalities','1, 2','Expanding, factorising, algebraic fractions, linear and simultaneous equations, inequalities',['Algebraic Expressions','Linear Equations','Inequalities','Simultaneous Equations']],
+['Algebraic reasoning','Patterns and relationships','1, 2, 3','Mappings and functions, straight lines, sequences, quadratic equations and graphs',['Functions & Graphs','Coordinate Geometry','Sequences','Quadratic Equations']],
+['Geometry around us','Spatial sense','1, 2, 3','Angles, polygons, Pythagoras, transformations, circle theorems, construction and loci',['Polygons','Pythagoras','Vectors & Transformation','Circle Theorems','Construction & Loci']],
+['Geometry around us','Measurement','1, 2, 3','Vectors, bearings, trigonometry and its graphs, perimeter, area, surface area and volume',['Vectors & Transformation','Bearings','Trigonometry','Circles','Volume']],
+['Making sense of data','Statistical reasoning','1, 2, 3','Collecting data, charts, averages, spread, ogives, box plots and scatter graphs',['Data & Charts','Averages (Mean)'],'Do the data projects in class.'],
+['Making sense of data','Probability','1, 2, 3','Sample spaces, independent and dependent events, conditional probability',['Probability']]],
+english:[
+['Oral language','English speech sounds','1, 2, 3','Vowels, diphthongs, consonants, clusters, stress and intonation',['Oral English'],'Practise saying the sounds aloud with your teacher.'],
+['Oral language','Listening comprehension','1, 2, 3','Main ideas, the purpose of a talk, questions and opinions',['Listening & Speaking'],'The app has no sound recordings yet.'],
+['Oral language','Conversation','1, 2, 3','Formal and informal language, polite requests and refusals, giving a talk',['Listening & Speaking']],
+['Reading','Reading comprehension','1, 2, 3','Finding facts, reading between the lines, meaning from context',['Comprehension']],
+['Reading','Summarising','1, 2, 3','Finding main points and writing them briefly',['Summary']],
+['Grammar','Grammar usage','1, 2, 3','Word classes, tenses, agreement, voice, phrases, clauses, sentence types, reported speech',['Parts of Speech & Sentences','Tenses','Concord','Active & Passive Voice','Phrases & Clauses','Reported Speech','Prepositions','Question Tags']],
+['Grammar','Vocabulary','1, 2, 3','Synonyms, antonyms, idioms, proverbs and the right word for the situation',['Same Meaning','Opposites','Idioms']],
+['Grammar','Punctuation and capital letters','1','Commas, question marks, quotation marks, apostrophes and capitals',['Punctuation','Spelling']],
+['Writing','Paragraphs and essays','1, 2, 3','Topic sentences, linking words, introductions and conclusions',['Essay Writing','Writing at Work']],
+['Writing','Text types','1, 2, 3','Stories, letters, debates, articles, e-mails, memos, minutes, reports, CVs and proposals',['Essay Writing','Writing at Work']],
+['Writing','Building knowledge','1, 2, 3','Research, and naming your sources',['Writing at Work'],'Do the research projects in class.'],
+['Literature','Poetry, narrative and drama','1, 2, 3','Plot, character, setting, themes, imagery and types of poem',['Literary Terms'],'Read the poems and plays your teacher chooses.']],
+science:[
+['Exploring materials','Science and materials in nature','1, 2, 3','Nature of science, solids, compounds, acids, bases, salts, air, oil and gas',['Measurement','Matter','Atoms & Elements','Metals & Alloys','Acids & Bases','Gases','Oil & Gas']],
+['Processes for living','Essentials for survival','1, 2, 3','Diffusion and osmosis, reproduction, excretion, respiration, nerves, skeleton and muscles',['Transport','Cells','Reproduction','Excretion','Respiration','Nervous System','Skeletal System']],
+['Vigour behind life','Energy forms','1, 2, 3','Solar energy, circuits, electricity bills, transformers, light, lenses and optical fibres',['Energy','Electricity','Work, Energy & Power','Light & Sound'],'Build the solar panel and the simple cell in class.'],
+['Vigour behind life','Forces','1, 2, 3','Motion, pressure, upthrust and flotation, momentum, friction, collisions, simple machines',['Forces & Motion','Density & Pressure']],
+['Vigour behind life','Consumer electronics','1, 2, 3','Electronic components, doping, diodes, transistors, amplifiers and everyday devices',['Electronics'],'Build the circuits in class.'],
+['Relationships with the environment','The human body and health','1, 2, 3','Hazards, lifestyle diseases, drugs, infections, heredity',['Safety in the Community','Lifestyle Diseases & Drugs','Health & Disease','Genetics']],
+['Relationships with the environment','Technology in local industries','1, 2, 3','Soap, gari, kenkey, drying and local drinks',['Local Industries']]],
+social:[
+['Identity, significance and purpose','A geographical and historical sketch of Africa','1','Physical features, climate and early settlement',['Africa’s Land & People']],
+['Identity, significance and purpose','Identity and national cohesion','2','Ghanaian values, false identity and living together',['Culture & Socialisation','Our Nation','Ethics & the Media']],
+['Environment and sustainability','Environmental literacy','2','People and the environment, sanitation, sustainable development',['Environment','Resources & Development']],
+['Environment and sustainability','Environmental policies and laws','3','Laws and institutions that protect the environment',['Environment','Law & Justice']],
+['Law and order in society','Civic ideals and practices','1','Road safety: causes of accidents, signs and institutions',['Road Safety']],
+['Law and order in society','Law enforcement in Ghana','2','Institutions that keep law and order, and their challenges',['Law & Justice']],
+['Law and order in society','Wars and conflicts','3','The two World Wars and the Cold War',['Wars & the Cold War','Conflict & Peace']],
+['Law and order in society','Legal frameworks','3','How justice is given in Ghana, and the work of the judiciary',['Law & Justice']],
+['Nationalism and nationhood','European encounter and neo-colonialism','2, 3','Exploration, the partition of Africa, colonial rule and its effects',['Colonialism & Pan-Africanism']],
+['Nationalism and nationhood','Nationalism, citizenship and nation building','2, 3','Pan-Africanism, taxes, democracy and community action',['Colonialism & Pan-Africanism','Taxes & Nation Building','Our Nation','Leadership & Followership']],
+['Ethics and human development','Indigenous knowledge','1','African technology before the Europeans came',['Africa’s Land & People','Science & Technology']],
+['Ethics and human development','Ethics and human values','1, 3','Right conduct, the media and false information',['Ethics & the Media']],
+['Ethics and human development','Civilisations of Africa','1','Ancient civilisations and the Western Sudan empires',['African Civilisations']],
+['Ethics and human development','Leisure and tourism','2','Recreation, and how tourism helps the country',['Leisure & Tourism']],
+['Ethics and human development','Revolutions that changed the world','1, 2','The Industrial Revolution and the Scientific Revolution',['Revolutions that Changed the World']],
+['Ethics and human development','Youth and national development','2','What young people can do, and their challenges',['Youth & National Development']],
+['Production, exchange and creativity','Economic activities in Africa and Ghana','1, 2','Early trade, local production and made-in-Ghana goods',['Trade & Globalisation']],
+['Production, exchange and creativity','Entrepreneurship and work','1, 2, 3','Starting a business, and good habits at work',['Economy & Work']],
+['Production, exchange and creativity','Consumer rights','1, 2','Rights and responsibilities of buyers',['Consumer Rights']],
+['Production, exchange and creativity','Financial literacy','1, 2, 3','Budgeting, saving and safe use of money',['Money & Saving']],
+['Production, exchange and creativity','Globalisation','3','Links between countries, and their good and bad effects',['Trade & Globalisation']]]};
+// the names the subjects have in the new curriculum
+const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies'};

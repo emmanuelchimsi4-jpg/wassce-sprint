@@ -2,7 +2,7 @@ import json,re,collections
 SRC=open('app.html').read()
 gen=SRC[SRC.index('<script>\n{')+9:SRC.index('/* ---------- app ---------- */')]
 B={};cur=None
-for n in range(1,28):
+for n in range(1,29):
     for l in open(f'bank{n}.txt'):
         l=l.rstrip('\n')
         if not l.strip():continue
@@ -25,7 +25,7 @@ for l in open('notes.txt'):
     if cur=='arabic':l=l.replace('{','\u2067').replace('}','\u2069').replace('⏎','\n')
     v=l.replace('|a||b|','∣a∣∣b∣').split('|');assert len(v)==4,l;assert v[0] not in NOTES[cur],l;assert v[0] in OUT[cur],(cur,v[0]);NOTES[cur][v[0]]=v[1:]
 TH={};cur=None
-for f in ('theory1.txt','theory2.txt','theory3.txt','theory4.txt','theory5.txt','theory6.txt','theory7.txt','theory8.txt','theory9.txt','theory10.txt','theory11.txt','theory12.txt'):
+for f in ('theory1.txt','theory2.txt','theory3.txt','theory4.txt','theory5.txt','theory6.txt','theory7.txt','theory8.txt','theory9.txt','theory10.txt','theory11.txt','theory12.txt','theory13.txt'):
     for l in open(f):
         l=l.rstrip('\n')
         if not l:continue
@@ -59,7 +59,7 @@ h='''<!DOCTYPE html>
 <main id="app"></main>
 <dialog id="helper" aria-label="Study assistant"></dialog>
 <script>
-'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+'const mathsAnswer=(()=>{\n'+open('solver.js').read()+open('solver2.js').read()+open('solver3.js').read()+open('solver4.js').read()+open('solver5.js').read()+'return t=>mathsFive(t)||mathsPlus(t)||mathsFour(t)||mathsMore(t)||mathsAnswer(t)})();\n'+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
+'''+gen+subj.rstrip()+'\n'+data+pap+open('gens.js').read()+open('figs.js').read()+open('curr.js').read()+'const mathsAnswer=(()=>{\n'+open('solver.js').read()+open('solver2.js').read()+open('solver3.js').read()+open('solver4.js').read()+open('solver5.js').read()+'return t=>mathsFive(t)||mathsPlus(t)||mathsFour(t)||mathsMore(t)||mathsAnswer(t)})();\n'+open('app.js').read().replace('/* ---------- taps ---------- */',open('typing.js').read()+'/* ---------- taps ---------- */')+'''</script>
 </body>
 </html>
 '''
