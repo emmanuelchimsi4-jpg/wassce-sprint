@@ -232,8 +232,8 @@ theory(){
   <p class="soft">These questions were written for this app. They are not WAEC past questions. For real theory papers, open Past papers.</p></div>${nav('')}`;
   const m=S.th[thId(s,q)]||{},all=q[2].every((_,i)=>TO[i]);
   return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>${esc(q[0])}</h1><button class="sec" data-theory="">Back</button></div><p class="soft">${SUBJ[s]}, question ${TQ+1} of ${list.length}, ${thMax(q)} marks</p></div></header>
-  <div class="wrap narrow col has-nav"><p class="q" style="font-size:20px">${esc(q[1])}</p>
-    ${q[2].map((p,i)=>`<div class="col tp"><p><b>${q[2].length>1?`(${'abcdef'[i]}) `:''}${esc(p[0])}</b> <span class="soft">[${p[1].reduce((n,x)=>n+x[1],0)} mark${p[1].reduce((n,x)=>n+x[1],0)>1?'s':''}]</span></p>
+  <div class="wrap narrow col has-nav"><p class="q${s==='arabic'?' ar':''}" style="font-size:20px">${esc(q[1]).replace(/\n(.+)$/,'<span class="pas" dir="rtl" lang="ar" style="margin:10px 0 0">$1</span>')}</p>
+    ${q[2].map((p,i)=>`<div class="col tp"><p><b>${q[2].length>1?`(${'abcdefghijkl'[i]}) `:''}${esc(p[0])}</b> <span class="soft">[${p[1].reduce((n,x)=>n+x[1],0)} mark${p[1].reduce((n,x)=>n+x[1],0)>1?'s':''}]</span></p>
       ${TO[i]?`<div class="rule"><p class="soft">Tick each point that is in your answer.</p>${p[1].map((x,j)=>`<label class="tick"><input type="checkbox" data-tick="${i}.${j}" ${m[i+'.'+j]?'checked':''}><span>${esc(x[0])}</span><b>${x[1]}</b></label>`).join('')}</div>`:`<button class="sec" data-show="${i}">I have written it. Show the answer</button>`}</div>`).join('')}
     ${all?`<div class="work" role="status"><b id="thn">${thScore(s,q)}</b><p>Be honest with yourself. Your own words are fine if the meaning is the same.</p></div>`:'<p class="soft">Write your answer on paper before you open the model answer.</p>'}
     <div class="row">${TQ+1<list.length?`<button class="${all?'pri':'sec'}" data-theory="${TQ+1}">Next question</button>`:''}<button class="sec" data-theory="">All questions</button></div>

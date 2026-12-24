@@ -1,0 +1,266 @@
+#gka
+=Elements & Principles|This question is about colour.
+a|Name the three primary colours and the three secondary colours.|Red, yellow and blue @1|Orange, green and violet @1
+b|State how each secondary colour is made from paint.|Red + yellow = orange @1|Yellow + blue = green @1|Blue + red = violet @1
+c|Explain these terms: tint, shade, complementary colours.|Tint: a colour with white added @1|Shade: a colour with black added @1|Complementary colours: opposites on the colour wheel, such as red and green @1
+d|State what each colour stands for in Ghanaian culture: red, white, gold.|Red: danger, or serious mourning @1|White: joy, purity or victory @1|Gold: wealth and royalty @1
+=Ghanaian Art|This question is about adinkra symbols and craft centres.
+a|What is adinkra cloth, and how is it made?|A cloth printed with symbols that have meanings @1|The symbols are cut from calabash, dipped in dark dye and stamped on the cloth @2
+b|Give the meaning of each symbol: Gye Nyame, Sankofa, Dwennimmen.|Gye Nyame: the supreme power of God @1|Sankofa: go back and take what is good from the past @1|Dwennimmen (ram’s horns): strength with humility @1
+c|Name the craft that each town is known for: (i) Bonwire; (ii) Ahwiaa; (iii) Ntonso; (iv) Bolgatanga.|Bonwire: kente weaving @1|Ahwiaa: wood carving @1|Ntonso: adinkra printing @1|Bolgatanga: straw baskets and leather work @1
+=Materials & Art History|This question is about art of the past.
+a|State three reasons why early people painted on the walls of caves.|To bring luck in hunting (magic) @1|To teach the young how to hunt @1|To record events, or to decorate the cave @1
+b|State three features of ancient Egyptian art.|The head and legs are shown from the side, but the eye and shoulders from the front @1|Important people are drawn bigger @1|Much of it was made for tombs and life after death @1
+c|What does “Renaissance” mean? Name two artists of the period.|Rebirth of learning and art in Europe @1|Leonardo da Vinci and Michelangelo @2
+d|State two ways in which traditional African art is different from modern art made for sale.|It had a use in religion or daily life @1|The artist followed the rules of the community and was often not named @1
+=Art Appreciation|You are asked to appreciate a painting in a gallery.
+a|State the four steps of art appreciation and what you do in each.|Description: say what you see and give the title, artist, size and materials @2|Analysis: say how line, colour, shape and space are used @2|Interpretation: say what the work means @1|Judgement: say how good it is, with reasons @1
+b|State three benefits of art appreciation to a student.|It trains the eye to see well @1|It increases knowledge of culture and history @1|It improves the student’s own art work @1
+c|State one difference between a museum and a gallery.|A museum keeps objects of history and culture for study @1|A gallery mainly shows works of art, often for sale @1
+#graphic
+=Tools & Materials|This question is about tools for graphic design.
+a|Name a tool or material for each task: (i) drawing curves; (ii) cutting card in a straight line; (iii) laying a flat, even spray of colour; (iv) drawing thin ink lines.|French curve @1|Craft knife with a steel rule and cutting mat @1|Airbrush @1|Technical pen @1
+b|State four rules for the care of brushes.|Wash them at once after use @1|Do not leave them standing on their hairs @1|Shape the tip after washing @1|Store them flat or with the hairs up @1
+c|State two safety rules for a craft knife.|Cut away from your fingers @1|Cover the blade, or push it in, after use @1
+=Colour|A firm wants colours for the package of a new fruit drink.
+a|Explain these colour schemes: monochromatic, analogous, complementary.|Monochromatic: tints and shades of one colour @1|Analogous: colours that are next to each other on the wheel @1|Complementary: two colours opposite each other on the wheel @1
+b|Suggest a colour scheme for the drink and give two reasons.|Orange with green, or another suitable scheme @1|Orange reminds buyers of ripe fruit @1|The contrast makes the package stand out on a shelf @1
+c|What is CMYK, and when is RGB used instead?|Cyan, magenta, yellow and black: the inks for printing @1|RGB (red, green, blue) is used for screens @1
+=Computer Graphics|This question is about images on a computer.
+a|State three differences between vector and bitmap images.|Vector images are made of lines and shapes, but bitmaps are made of pixels @1|Vectors stay sharp when made bigger, but bitmaps become blurred @1|Vectors suit logos, but bitmaps suit photographs @1
+b|A photograph is to be printed 4 inches by 6 inches at 300 pixels per inch. Find the size in pixels.|4 × 300 = 1,200 @1|6 × 300 = 1,800, so 1,200 × 1,800 pixels @1
+c|Name one program for each: (i) drawing logos; (ii) editing photographs; (iii) laying out a magazine.|CorelDRAW or Illustrator @1|Photoshop @1|InDesign or PageMaker @1
+d|State one use each of JPEG, PNG and PDF files.|JPEG: photographs @1|PNG: images with a clear background @1|PDF: sending finished work to a printer @1
+=Drawing & Illustration|This question is about drawing.
+a|Explain one-point perspective and the terms horizon line and vanishing point.|One-point perspective: lines going away meet at one point @1|Horizon line: the line at the level of the eye @1|Vanishing point: the point on the horizon where the lines meet @1
+b|Name and describe three methods of shading.|Hatching: lines side by side @1|Cross-hatching: lines that cross @1|Stippling: many dots. Smudging is also correct @1
+c|State three uses of illustration in graphic design.|It explains the words in a book @1|It attracts attention in an advert @1|It helps people who cannot read well @1
+#picture
+=Printmaking|This question is about lino printing.
+a|What is relief printing?|Printing from a raised surface. The parts that are cut away do not print @2
+b|Describe the steps in making a one-colour lino print.|Draw the design and transfer it to the lino in reverse @1|Cut away the parts that should not print @1|Roll ink evenly on the block @1|Press paper on the block, rub it and lift it off @1
+c|State one difference each between relief, intaglio and screen printing.|Relief: ink is on the raised parts @1|Intaglio: ink is in the cut lines @1|Screen printing: ink is pushed through a mesh with a stencil @1
+d|What does “3/20” mean on a print?|It is the 3rd print out of an edition of 20 @1
+=Design & Composition|This question is about composing a picture.
+a|What is composition?|The way in which the parts of a picture are arranged @1
+b|Explain these principles: balance, rhythm, emphasis, unity.|Balance: the parts look equal in weight @1|Rhythm: repeated shapes, lines or colours lead the eye @1|Emphasis: one part stands out as the centre of interest @1|Unity: all the parts belong together @1
+c|State four things to do when drawing a still life.|Arrange objects of different sizes, with some in front of others @1|Sketch the whole group lightly first @1|Check the proportions of the objects @1|Shade from one source of light and add shadows @1
+=History of Painting|This question is about painters and movements.
+a|Name an artist and one feature for each movement: (i) Impressionism; (ii) Cubism; (iii) Renaissance.|Impressionism: Monet. Quick strokes that show light @2|Cubism: Picasso. Objects broken into flat shapes @2|Renaissance: Leonardo da Vinci. Real-looking figures with perspective @2
+b|Name two Ghanaian painters.|Ablade Glover @1|Kofi Antubam @1
+c|State two ways in which African art influenced modern European artists.|They copied the simple, strong shapes of masks @1|They began to change the human form to show feeling @1
+#textiles
+=Textile Calculations & Business|A weaver wants to weave a cloth 90 cm wide with 20 warp threads per centimetre. The warp is 10 m long.
+a|Find the number of warp threads (ends).|90 × 20 = 1,800 ends @2
+b|Find the total length of warp yarn.|1,800 × 10 = 18,000 m @2
+c|A cone of 500 g holds 9,000 m of yarn. How many cones and what weight of yarn are needed?|18,000 ÷ 9,000 = 2 cones @1|2 × 500 = 1,000 g, or 1 kg @1
+d|Yarn costs GH₵120 a cone, other costs are GH₵160 and the profit is 25% of the total cost. Find the selling price.|Total cost = 240 + 160 = GH₵400 @1|400 + 100 = GH₵500 @1
+=Looms & Weaving|This question is about looms.
+a|State the function of these parts of a loom: heddles, reed (beater), shuttle, treadles.|Heddles: lift and lower the warp threads @1|Reed: beats the weft into place and spaces the warp @1|Shuttle: carries the weft across @1|Treadles: foot pedals that move the heddles @1
+b|State the three main motions of weaving, in order.|Shedding: opening the warp @1|Picking: passing the weft through @1|Beating-up: pushing the weft into place @1
+c|State two differences between a traditional narrow loom and a broadloom.|The narrow loom weaves strips about 10 cm wide, but the broadloom weaves wide cloth @1|Narrow strips must be sewn together, but broadloom cloth is ready to use @1
+d|State two ways of caring for a loom.|Oil moving parts and tighten loose ones @1|Keep it clean, dry and covered @1
+=Finishing & Care|This question is about finishing cloth.
+a|Distinguish between a mechanical finish and a chemical finish, with one example of each.|Mechanical: done with machines, heat or pressure, such as calendering @2|Chemical: done with chemicals, such as bleaching or mercerising @2
+b|State the purpose of: (i) scouring; (ii) bleaching; (iii) calendering; (iv) starching.|Scouring: removes oil, wax and dirt @1|Bleaching: removes natural colour and makes the cloth white @1|Calendering: makes the surface smooth and shiny @1|Starching: makes the cloth stiff and heavier @1
+c|State three rules for looking after a batik cloth.|Wash it alone in cold water the first few times @1|Use mild soap and do not bleach @1|Dry it in the shade and iron it on the back @1
+#ceramics
+=Scope & Pottery in Ghana|This question is about pottery in Ghana.
+a|Name three pottery centres in Ghana.|Vume @1|Pankrono @1|Shai Hills area, or Sirigu @1
+b|State four uses of pottery in Ghana.|Cooking and serving food @1|Storing and cooling water @1|Rituals and shrines @1|Decoration, tiles and sanitary wares @1
+c|State three careers in ceramics.|Studio potter @1|Teacher or lecturer @1|Brick, tile or glass technologist @1
+d|State two problems of traditional potters and one solution to each.|Pots break easily in open firing: use a simple kiln @2|Plastic and metal goods take their buyers: make new designs for tourists and homes @2
+=Tools & Equipment|This question is about equipment in a ceramic studio.
+a|State the use of each: (i) pug mill; (ii) ball mill; (iii) turning tool; (iv) wire cutter.|Pug mill: mixes clay and removes air @1|Ball mill: grinds glaze materials to fine powder @1|Turning tool: trims leather-hard pots @1|Wire cutter: cuts clay, or cuts a pot off the wheel @1
+b|A clay tile 10 cm long becomes 9 cm after firing. Find the percentage shrinkage.|(10 − 9) ÷ 10 × 100 @1|= 10% @1
+c|How long should the wet tile be if the fired tile must be 18 cm?|18 ÷ 0.9 @1|= 20 cm @1
+d|State three ways to care for a potter’s wheel.|Clean off clay after use @1|Oil or grease the moving parts @1|Do not let water enter the motor @1
+=Studio Safety & Environment|This question is about safety and the environment.
+a|Why is clay dust dangerous, and how can it be reduced?|It holds silica, which harms the lungs @1|Wet the floor before cleaning, and mop instead of sweeping @1|Wear a dust mask when mixing dry materials @1
+b|State three safety rules for using a kiln.|Do not open it until it is cool @1|Wear gloves and goggles @1|Keep things that burn away from it and let in fresh air @1
+c|State two effects of digging clay on the land and two ways to repair the damage.|Open pits collect water and breed mosquitoes @1|Farmland is lost @1|Fill the pits with soil @1|Plant trees or grass, or use the pits as fish ponds @1
+#sculpture
+=Scope & History|This question is about the meaning and history of sculpture.
+a|What is sculpture?|Art that has three dimensions, or stands out from a flat surface @1
+b|Distinguish between sculpture in the round and relief sculpture.|In the round: it stands free and can be seen from all sides @1|Relief: it stands out from a background and is seen from the front @1
+c|State what each African art is known for: (i) Nok; (ii) Ife; (iii) Benin.|Nok: terracotta heads @1|Ife: heads that look real, in bronze (brass) and terracotta @1|Benin: bronze (brass) plaques and heads of the court @1
+d|State the use of each Ghanaian work: (i) akuaba; (ii) the linguist staff top; (iii) stools.|Akuaba: a doll linked with fertility and beauty @1|Linguist staff: shows a proverb and the authority of the chief @1|Stools: for sitting and as a sign of the owner’s soul or office @1
+=Materials|This question is about sculpture materials.
+a|State one advantage and one disadvantage of each: wood, clay, cement.|Wood: strong and easy to find, but insects and damp can spoil it @2|Clay: soft and easy to shape, but it breaks easily @2|Cement: strong outdoors, but heavy and quick to set @2
+b|How is plaster of Paris mixed?|Sprinkle the plaster into water, not water into plaster @1|Let it soak, then stir gently without making bubbles @1|Use it quickly before it sets @1
+c|State two types of wood used for carving in Ghana.|Sese @1|Ebony, or cedar @1
+=Safety & Studio|This question is about working safely in a sculpture studio.
+a|Name four pieces of protective wear and what each protects.|Goggles: the eyes @1|Dust mask: the lungs @1|Gloves: the hands @1|Boots: the feet. An apron, for the body, is also correct @1
+b|State three rules for using carving tools safely.|Keep the tools sharp @1|Hold the work firmly on a bench or with clamps @1|Cut away from the body, with both hands behind the edge @1
+c|State two hazards of welding a metal sculpture and how to avoid them.|Bright light can harm the eyes: wear a welding shield @2|Fire from sparks: keep things that burn away and have an extinguisher near @2
+#leather
+=Hides, Skins & Structure|This question is about raw materials for leather.
+a|Distinguish between a hide and a skin, with one example of each.|Hide: from a large animal such as a cow @1|Skin: from a small animal such as a goat or sheep @1
+b|Name the three layers of a hide and say which is used for leather.|Epidermis, corium (dermis) and flesh layer @2|The corium is used for leather @1
+c|State four faults that lower the value of a hide.|Cuts made during flaying @1|Marks from branding or scars @1|Holes made by ticks or insects @1|Decay from poor preservation @1
+d|State three ways of preserving a fresh hide.|Salting @1|Drying in the shade @1|Freezing, or pickling @1
+=Designing & Patterns|A student is to design a leather sandal.
+a|State the steps from idea to pattern.|Find ideas and make sketches @1|Choose the best one and draw it full size @1|Measure the foot @1|Cut a card template and mark it with names and sizes @1
+b|State four points to think about when laying patterns on leather.|Put the main parts on the best part of the leather @1|Avoid holes and scars @1|Place the pieces close together to save leather @1|Follow the direction in which the leather stretches least @1
+c|State two reasons for making a card template first.|It can be used many times @1|Mistakes are found before leather is cut @1
+=Business & Exhibition|A leather worker makes 10 bags. Leather costs GH₵900, fittings and thread GH₵150, labour GH₵350 and other costs GH₵100.
+a|Find the total cost and the cost of one bag.|900 + 150 + 350 + 100 = GH₵1,500 @1|1,500 ÷ 10 = GH₵150 @1
+b|He wants a profit of 40% on cost. Find the selling price of one bag.|40% × 150 = GH₵60 @1|150 + 60 = GH₵210 @1
+c|State three functions of packaging.|It protects the goods @1|It attracts buyers @1|It gives information about the goods @1
+d|State three things to do before an exhibition of leather goods.|Choose a place and a date @1|Advertise it @1|Select, finish and label the works @1
+#basketry
+=History & Centres|This question is about basketry in Ghana.
+a|How may early people have got the idea of basketry?|From nature, such as birds’ nests and spiders’ webs @1|From the need to carry and store food @1
+b|Name two basketry centres in Ghana and the main material used at each.|Bolgatanga: straw (elephant grass or vetiver grass) @2|Enyiresi: cane or rattan @2
+c|State three uses of basketry in traditional life.|Carrying farm produce @1|Catching fish with basket traps @1|Fencing, building or storing grain @1
+d|State two ways in which modern basketry is different from that of the past.|New materials such as plastic strips and wire are used @1|Many works are made for export and decoration @1
+=Tools|This question is about basketry tools.
+a|State the use of each: (i) bodkin; (ii) side cutters; (iii) rapping iron; (iv) round-nosed pliers.|Bodkin: opens spaces in the weave @1|Side cutters: cut cane @1|Rapping iron: taps the weave down to make it tight @1|Round-nosed pliers: squeeze cane so that it bends without breaking @1
+b|State three ways to care for the tools.|Clean them after use @1|Oil metal parts to stop rust @1|Keep blades sharp and store them safely @1
+c|State three safety rules for the basketry workshop.|Do not point sharp tools at others @1|Keep cane ends away from the eyes @1|Clean up water and waste on the floor @1
+=Sustainable Basketry|Rattan is becoming hard to find in the forests of Ghana.
+a|State three reasons why rattan is becoming scarce.|Too much is cut @1|Forests are cleared for farms and timber @1|People do not replant it @1
+b|What is meant by sustainable use of materials?|Using them in a way that leaves enough for the future @2
+c|Suggest four ways to solve the problem.|Plant rattan and bamboo on farms @1|Cut only mature stems @1|Use other materials, such as bamboo, straw or used plastic @1|Form cooperatives that share and control the harvest @1
+d|State two advantages of baskets over plastic bags.|They rot and do not harm the land @1|They last long and can be used many times @1
+#jewellery
+=Making Processes|This question is about shaping metal.
+a|What is annealing, and why is it done?|Heating metal and cooling it to make it soft again @1|Metal becomes hard and may crack when it is hammered, bent or drawn @1
+b|Describe how wire is made with a draw plate.|Point one end of the rod with a file @1|Grease it and pull it through a hole in the plate with tongs @1|Repeat with smaller holes @1|Anneal it when it becomes hard @1
+c|A ring of 18 carat gold weighs 8 g. Find the weight of pure gold in it.|Pure gold is 24 carat, so the part is 18/24 @1|18/24 × 8 = 6 g @1
+d|State the use of a mandrel and a piercing saw.|Mandrel: shapes and sizes rings @1|Piercing saw: cuts fine shapes from sheet metal @1
+=Gemstones & Other Materials|This question is about stones and natural materials.
+a|State three qualities of a good gemstone.|Beauty @1|Hardness, so that it lasts @1|It is rare @1
+b|Name a stone of each colour: red, green, blue, and clear.|Ruby and emerald @1|Sapphire and diamond @1
+c|Name four natural materials, other than stones and metals, that are used for jewellery in Ghana.|Seeds @1|Shells such as cowries @1|Bone or horn @1|Wood or coconut shell @1
+d|Why should jewellers not use ivory?|Elephants are killed for it, and the trade is against the law @2
+=Workshop & Safety|This question is about safety in the jewellery workshop.
+a|State three safety rules for soldering with a torch.|Wear goggles and tie back hair @1|Work on a surface that does not burn @1|Close the gas after use and work in fresh air @1
+b|State three rules for using acid (pickle).|Always add acid to water, never water to acid @1|Wear gloves and goggles @1|Use copper or plastic tongs, and keep the container covered @1
+c|What first aid would you give if acid touches the skin?|Wash it with plenty of running water for many minutes @1|Take off wet clothes and get medical help @1
+d|State two ways to avoid losing precious metal in the workshop.|Use a bench skin or tray to catch filings @1|Weigh the metal before and after work @1
+#music
+=Time Signatures|This question is about time and rhythm.
+a|Explain the two numbers in the time signature 3/4.|3: there are three beats in each bar @1|4: each beat is a crotchet @1
+b|Distinguish between simple time and compound time, with one example of each.|Simple time: each beat divides into two, such as 2/4 @2|Compound time: each beat divides into three, such as 6/8 @2
+c|How many quavers can fill: (i) a bar of 3/4; (ii) a bar of 6/8; (iii) a dotted minim?|6 @1|6 @1|6 @1
+d|What is syncopation?|Putting the accent on a weak beat or between beats @1
+=Intervals & Transposition|This question is about intervals.
+a|Name these intervals: (i) C up to E; (ii) C up to G; (iii) E up to G; (iv) F up to B.|Major 3rd @1|Perfect 5th @1|Minor 3rd @1|Augmented 4th @1
+b|What does each become when it is inverted: a major 3rd and a perfect 5th?|Major 3rd becomes a minor 6th @1|Perfect 5th becomes a perfect 4th @1
+c|Transpose the notes C, D, E, G up a perfect 5th.|G, A, B, D @2
+d|State one reason for transposing a piece of music.|To suit the range of a singer or an instrument @1
+=Popular & Diaspora Music|This question is about popular music.
+a|State three features of highlife music.|It mixes African rhythms with Western instruments and harmony @1|It is good for dancing @1|It is often sung in a Ghanaian language @1
+b|Name two highlife musicians and one hiplife pioneer from Ghana.|E. T. Mensah @1|Nana Ampadu, or C. K. Mann @1|Reggie Rockstone @1
+c|State one feature of each: (i) blues; (ii) reggae; (iii) gospel.|Blues: sad songs, often on a 12-bar pattern @1|Reggae: a strong off-beat, from Jamaica @1|Gospel: Christian words with strong feeling @1
+d|State two ways in which African music influenced music in the Americas.|Call and response @1|Syncopated rhythms, or making up music on the spot @1
+#watr
+=Religious Personalities|This question is about people who serve in the religion.
+a|State the work of each: (i) a priest; (ii) a diviner; (iii) a herbalist.|Priest: serves a divinity and leads worship at the shrine @1|Diviner: finds hidden causes and the will of the spirits @1|Herbalist: treats sick people with plants @1
+b|State three ways in which a person can become a priest or priestess.|By a call, often shown by possession @1|By inheritance in the family @1|By being chosen and trained by an older priest @1
+c|State four things that a trainee learns.|Songs, dances and prayers @1|Names and use of herbs @1|The taboos of the divinity @1|How to serve and advise people @1
+d|State two ways in which priests help the community today.|They settle disputes and give advice @1|They keep culture and knowledge of herbs alive @1
+=Worship|This question is about worship in West African Traditional Religion.
+a|What is libation, and to whom is it offered?|Pouring drink on the ground with prayer @1|To God, the divinities and the ancestors @1
+b|State three occasions on which libation is poured.|Naming ceremonies @1|Festivals @1|Funerals, marriages or the installation of a chief @1
+c|State four reasons for offering sacrifices.|To give thanks @1|To ask for help or protection @1|To ask for forgiveness and remove a wrong @1|To keep a vow @1
+d|State three sacred places and why they matter.|Shrines, groves and rivers @2|People believe that spirits are present there, so they are kept clean and quiet @1
+=Contemporary Society|This question is about the religion in modern Ghana.
+a|State three ways in which modern life has changed traditional religion.|Many people have become Christians or Muslims @1|Schools and science have changed some beliefs @1|Young people move to towns and do not learn the rites @1
+b|State three ways in which traditional beliefs protect the environment.|Sacred groves keep trees and animals safe @1|Days of rest let the land and the sea recover @1|Taboos stop people from polluting rivers or killing some animals @1
+c|Explain two practices that harm human rights and should be changed.|Trokosi, because it takes away the freedom of girls @2|Accusing old women of witchcraft, because they are beaten or driven away @2
+d|State two ways to keep peace between different religions.|Respect the beliefs of other people @1|Hold talks, and work together on community projects @1
+#clerical
+=Payments & Wages|A clerk keeps petty cash on the imprest system. The imprest is GH₵500. In the week she paid: stamps GH₵120, taxi fares GH₵85, tea and sugar GH₵60 and envelopes GH₵45.
+a|What is the imprest system?|A fixed amount is given at the start of a period, and what is spent is paid back at the end @2
+b|Find the total spent and the cash left.|120 + 85 + 60 + 45 = GH₵310 @1|500 − 310 = GH₵190 @1
+c|How much will the cashier give her to restore the imprest?|GH₵310 @1
+d|What is a petty cash voucher? State two things written on it.|A form that shows that petty cash was paid out @1|The date and the amount @1|The purpose, and the signature of the person who received it @1
+e|Name two statutory deductions from wages in Ghana.|Income tax (PAYE) @1|SSNIT contribution @1
+=Office Machines & Computers|This question is about machines in the office.
+a|State the use of each: (i) photocopier; (ii) shredder; (iii) scanner; (iv) laminator.|Photocopier: makes copies of documents @1|Shredder: cuts up secret papers that are not needed @1|Scanner: puts a paper document into a computer @1|Laminator: covers a document with plastic to protect it @1
+b|State three points to consider before buying an office machine.|The cost of buying and running it @1|How much work it will do @1|If repairs and spare parts are easy to get @1
+c|State three advantages of e-mail over ordinary letters.|It is delivered in seconds @1|It costs little @1|Files can be attached, and one message can go to many people @1
+d|State two ways to protect office data on a computer.|Use passwords @1|Keep backup copies @1
+=People, Safety & Work|This question is about applying for a job.
+a|State five things to put in a curriculum vitae (CV).|Full name and contact details @1|Education, with dates @1|Qualifications @1|Work experience and skills @1|Names of referees @1
+b|State three things to do before an interview and two things to do during it.|Learn about the company @1|Prepare your certificates @1|Dress neatly and arrive early @1|Speak clearly and politely @1|Listen well before you answer @1
+c|State three causes of accidents in an office.|Wet floors @1|Loose electric cables @1|Open drawers, or files left on the floor @1
+#french
+=Future, Conditional & Subjunctive|Mettez les verbes au temps qui convient. (Put the verbs in the right form.)
+a|Demain, nous (aller) au marché. (futur simple)|irons @1
+b|Si j’avais de l’argent, je (acheter) une voiture.|achèterais @2
+c|S’il pleut, nous (rester) à la maison.|resterons @2
+d|Il faut que tu (faire) tes devoirs.|fasses @2
+e|Je veux que vous (être) à l’heure.|soyez @2
+f|State the rule for “si” sentences with the present and with the imparfait.|Si + présent: the other verb is in the futur @1|Si + imparfait: the other verb is in the conditionnel présent @1
+=Comprehension|Lisez le texte, puis répondez en français. « Kwame habite à Tamale avec ses grands-parents. Tous les matins, il se lève à cinq heures pour aider son grand-père au champ. Ensuite, il va à l’école à pied avec sa sœur Afia. Il aime les mathématiques, mais il n’aime pas l’histoire. Le samedi, il vend des légumes au marché. Avec l’argent, il achète des cahiers. Plus tard, il voudrait devenir ingénieur. »
+a|Où habite Kwame, et avec qui ?|Il habite à Tamale @1|avec ses grands-parents @1
+b|À quelle heure se lève-t-il ?|Il se lève à cinq heures @1
+c|Comment va-t-il à l’école ?|Il va à l’école à pied @1
+d|Quelle matière n’aime-t-il pas ?|Il n’aime pas l’histoire @1
+e|Que fait-il le samedi ?|Il vend des légumes au marché @1
+f|Pourquoi a-t-il besoin d’argent ?|Pour acheter des cahiers @1
+g|Quel métier voudrait-il faire ?|Il voudrait devenir ingénieur @1
+=Pronouns|Remplacez les mots entre parenthèses par un pronom. (Use a pronoun in place of the words in brackets.)
+a|Je vois (Marie).|Je la vois @1
+b|Nous parlons (à nos parents).|Nous leur parlons @1
+c|Il va (au marché).|Il y va @1
+d|Elle mange (du riz).|Elle en mange @1
+e|J’ai acheté (les livres).|Je les ai achetés, with -s on the participle @2
+f|Join with qui, que or où: C’est la ville. Je suis né dans cette ville.|C’est la ville où je suis né @2
+g|Join with qui or que: Voici le livre. J’ai lu ce livre.|Voici le livre que j’ai lu @2
+#twi
+=Negation|This question is about the negative in Twi.
+a|Write the negative of each sentence: (i) Mepɛ; (ii) Ɔkɔ; (iii) Mewɔ sika; (iv) Menim.|Mempɛ @1|Ɔnkɔ @1|Menni sika @1|Mennim @1
+b|State the rule for choosing m- or n-.|m- is used before p, b, m and f @1|n- is used before the other consonants @1
+c|What change do you see in bu (break), di (eat) and gye (take) in the negative?|bu becomes mmu @1|di becomes nni @1|gye becomes nnye @1
+d|Give the English meaning: (i) Mankɔ; (ii) Ɔremma; (iii) Nkɔ!|I did not go @1|He or she will not come @1|Do not go! @1
+=Oral & Written Literature|This question is about oral literature.
+a|What is oral literature? Name four types.|Literature passed on by word of mouth @1|Folktales (anansesɛm) and dirges @1|Songs and drum language. Libation, riddles and proverbs are also correct @1
+b|State three features of an Akan folktale.|Animals such as Ananse act like people @1|There are songs, and the audience joins in @1|It ends with a lesson @1
+c|State three things that are said in a dirge.|Praise for the dead person @1|Names of the family and the ancestors @1|The sorrow of the singer @1
+d|Name the figure of speech in each: (i) Kofi yɛ gyata; (ii) Owuo bɛbɔɔ me pono mu.|Metaphor @1|Personification @1
+#fante
+=Nouns & Plurals|This question is about Fante nouns.
+a|Write the plural of: abofra, dan, dua, banyin.|mbofra @1|adan @1|ndua @1|mbanyin @1
+b|What do the endings -nyi, -fo and -nom show? Give one example of each.|-nyi: one person, as in Mfantsenyi @2|-fo: many people, as in Mfantsefo @2|-nom: family words, as in egyanom @2
+c|In “dan kɛse”, what happens to kɛse when dan becomes plural?|It becomes akɛse: adan akɛse @1
+=Names, Puberty & Marriage|This question is about names and marriage among the Fante.
+a|Write the male and the female day names for Sunday, Tuesday and Friday.|Kwesi and Esi @1|Kobina and Araba @1|Kofi and Efua @1
+b|What do these names tell you: Panyin, Kakra, Tawia, Mensa?|Panyin: the elder twin @1|Kakra: the younger twin @1|Tawia: the child born after twins @1|Mensa: the third-born boy @1
+c|State four steps in a customary marriage.|The two families find out about each other @1|The man’s family sends people to ask for the woman @1|Gifts and drinks are given and accepted @1|The couple are advised and blessed @1
+d|State two good effects of puberty rites.|They teach a girl about adult life @1|They encourage good behaviour @1
+#typing
+=Paper, Margins & Spacing|You are to centre a heading of 22 characters and spaces on A4 paper. A4 paper has 82 pica spaces across and 70 lines down.
+a|Find the space at which the heading begins.|82 − 22 = 60 @1|60 ÷ 2 = 30, so 30 spaces are left before the heading @1
+b|A notice of 20 lines, including blank lines, is to be centred down the page. How many lines are left at the top?|70 − 20 = 50 @1|50 ÷ 2 = 25 lines @1
+c|State the difference between pica and elite type.|Pica: 10 characters to an inch @1|Elite: 12 characters to an inch @1
+d|Name the three common line spacings and one use of each.|Single: letters @1|One and a half: long letters, reports or forms @1|Double: drafts and literary work @1
+=Forms & Financial Work|You are to type an invoice for 5 reams of paper at GH₵45 each and 10 pens at GH₵3 each. A trade discount of 10% is given.
+a|Work out the amounts to be typed.|Paper = 5 × 45 = GH₵225 @1|Pens = 10 × 3 = GH₵30 @1|Total = GH₵255 @1
+b|Work out the discount and the amount due.|10% × 255 = GH₵25.50 @1|255 − 25.50 = GH₵229.50 @1
+c|State the column headings for the invoice.|Quantity and Description @1|Unit Price and Amount @1
+d|State three rules for typing figures in columns.|Units are typed under units and tens under tens @1|Decimal points are in a straight line @1|The total has a single line above it and a double line below it @1
+e|What do the letters “E & O E” mean on an invoice?|Errors and omissions excepted @1
+=Headings & Paragraphs|This question is about headings and paragraphs.
+a|Describe the three types of paragraph.|Blocked: every line begins at the left margin @1|Indented: the first line begins about five spaces in @1|Hanging: the first line begins at the margin and the others are two spaces in @1
+b|Distinguish between a shoulder heading, a paragraph heading and a side heading.|Shoulder: typed at the left margin on a line of its own above the text @1|Paragraph: typed at the start of the first line of the paragraph @1|Side: typed in the margin at the left of the text @1
+c|State three ways of making a heading stand out.|Closed or spaced capitals @1|Underlining @1|Bold type, or centring @1
+#arabic
+=Nouns: Gender & Number|{اُكْتُبْ المُثَنَّى وَالجَمْعَ} (Write the dual and the plural.)
+a|Write the dual of {كِتَابٌ} and {مُعَلِّمَةٌ}.|{كِتَابَانِ} @1|{مُعَلِّمَتَانِ} @1
+b|Write the plural of {مُعَلِّمٌ}, {مُعَلِّمَةٌ}, {كِتَابٌ} and {قَلَمٌ}.|{مُعَلِّمُونَ} @1|{مُعَلِّمَاتٌ} @1|{كُتُبٌ} @1|{أَقْلَامٌ} @1
+c|What are the three types of plural in Arabic?|Sound masculine plural, with {ـُونَ} @1|Sound feminine plural, with {ـَاتٌ} @1|Broken plural, where the word changes inside @1
+d|State the sign that most feminine nouns have.|The letter tāʾ marbūṭah {ة} at the end @1
+=Comprehension|Read, then answer in Arabic.⏎{أَحْمَدُ طَالِبٌ فِي المَدْرَسَةِ. يَسْكُنُ فِي كُومَاسِي مَعَ أُسْرَتِهِ. يَذْهَبُ إِلَى المَدْرَسَةِ كُلَّ صَبَاحٍ. يُحِبُّ اللُّغَةَ العَرَبِيَّةَ.}
+a|{مَنْ أَحْمَدُ؟} (Who is Ahmad?)|{أَحْمَدُ طَالِبٌ} @2
+b|{أَيْنَ يَسْكُنُ أَحْمَدُ؟} (Where does Ahmad live?)|{يَسْكُنُ فِي كُومَاسِي} @2
+c|{مَتَى يَذْهَبُ إِلَى المَدْرَسَةِ؟} (When does he go to school?)|{يَذْهَبُ كُلَّ صَبَاحٍ} @2
+d|{مَاذَا يُحِبُّ أَحْمَدُ؟} (What does Ahmad like?)|{يُحِبُّ اللُّغَةَ العَرَبِيَّةَ} @2
+e|Translate the first two sentences into English.|Ahmad is a student at the school @1|He lives in Kumasi with his family @1
+=Particles & Negation|This question is about words that make a sentence negative.
+a|Make {يَكْتُبُ الوَلَدُ} negative in the past with {لَمْ} and in the future with {لَنْ}.|{لَمْ يَكْتُبِ الوَلَدُ} @2|{لَنْ يَكْتُبَ الوَلَدُ} @2
+b|State the effect of {لَمْ} and of {لَنْ} on the verb.|{لَمْ} puts the verb in the jussive, with sukūn (it becomes kasrah before al-) @1|{لَنْ} puts the verb in the subjunctive, with fatḥah @1
+c|Translate into Arabic: (i) I do not know; (ii) Do not write!|{لَا أَعْرِفُ} @2|{لَا تَكْتُبْ} @2
