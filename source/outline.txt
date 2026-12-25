@@ -213,6 +213,11 @@ International Trade|Trade; balance of payments; economic integration; globalisat
 People & Marketing|Human resources; marketing; production; purchasing and supply
 Information Technology|Management information systems; communication
 Entrepreneurship|Small businesses; business plan
+Decisions & Communication|Steps in decision-making; delegation; channels and barriers; SWOT and PESTEL
+Risk & Insurance|Kinds of risk; ways to manage risk; principles and kinds of insurance
+Production & Procurement|Job, batch and mass production; quality control; buying from suppliers
+Global Business|Multinationals; joint ventures; licensing; trade documents; trade barriers
+E-Business|Online selling; digital marketing; payment systems; risks
 #economics
 Basic Concepts|Scarcity and choice; economic systems; factors of production; tools of analysis
 Demand & Supply|Demand; supply; elasticity; price determination; price control
@@ -265,16 +270,28 @@ Colonial Ghana|Social and economic change from 1900; cocoa; education; world war
 Road to Independence|Nationalism, 1948 to 1957; the First Republic
 Post-Independence Ghana|Governments and coups up to 1991
 Ghana in the World|Commonwealth, UN, OAU and ECOWAS
+Studying History|Meaning, branches and value of history; testing sources
+Human Origins & Early Civilisation|Origins of human beings; early farming; first states and civilisations
+Life Before Colonial Rule|Rulers and queen mothers; health; crafts; farming; trade
+Religion & Change|Indigenous religion; arrival and effects of Islam and Christianity
+Slave Trade & Resistance|The Atlantic slave trade; African resistance; direct and indirect rule
+Fourth Republic|Return to multi-party rule; developments from 1993 to 2007
 #literature
 Figures of Speech|Metaphor, irony, symbolism and other devices
 Drama|Dramatic terms; African and non-African drama; Shakespeare
 Poetry & Prose|Forms of poetry; narrative technique; character, theme and setting
 Unseen Prose & Poetry|Reading and answering on passages you have not seen
 Set Books|African and non-African prose, drama and poetry chosen by WAEC. The list changes, so check with your teacher
+Studying Literature|What literature is; genres; oral and written; fiction and non-fiction; context
+Writing about Literature|Point, evidence and explanation; quotations; comparing characters
 #crs
 Old Testament|Creation; leadership; Saul, David and Solomon; Elijah; reforms; Ezra and Nehemiah; Amos; Hosea; Isaiah
 New Testament|Birth, ministry, miracles, trials and resurrection of Jesus; early Church; Paul’s journeys
 Epistles|James and 1 Peter: faith and works; good citizenship; Christian living
+Religion & Christianity in Ghana|Meaning of religion; early Church; missions; independent and Pentecostal churches
+God & Christian Beliefs|Trinity; attributes of God; creation and sin; how churches differ
+Worship, Music & Prayer|Kinds of worship; music; kinds of prayer; misuse of prayer
+Faith & Society|Environment; pluralism; women; sexual morality; fraud
 #irs
 History of Islam|Arabia before Islam; life of the Prophet (S.A.W.); the rightly guided Caliphs; Islam in West Africa
 Qur’an & Hadith|Revelation and preservation; selected surahs; collection of Hadith; selected Hadith
@@ -282,6 +299,10 @@ Worship|Tawhid; articles of faith; five pillars
 Moral Lessons|Teachings on honesty, parents, neighbours and good character
 Family & Law|Sources of Shari’ah; marriage; divorce; inheritance
 Islamic Civilisation|Learning, science and Muslim scholars
+Islam in Ghana|Meaning of Islam; how it came; Muslim groups and communities; contributions
+Beliefs & Names of Allah|Forms of Tawhid; articles of faith; Beautiful Names; Adam and Hawa
+Worship & Development|How prayer, Zakah, fasting and Hajj help society
+Islam & Society|Environment; pluralism; women; sexual morality; fraud
 #agric
 Farm Basics|Importance and problems of agriculture; land tenure; government and NGOs
 Soil & Crops|Soil formation and types; fertilisers; propagation; crop production; crop improvement

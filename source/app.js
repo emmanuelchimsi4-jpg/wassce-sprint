@@ -402,7 +402,7 @@ subject(){
     ${papers(s)}
   </div>${nav('')}`},
 cur(){
-  const s=CUR[S.subj]?S.subj:'maths',rows=CUR[s],used=new Set(rows.flatMap(r=>r[4])),rest=Object.keys(OUTLINE[s]).filter(t=>!used.has(t));let last='';
+  const s=CUR[S.subj]?S.subj:'maths',rows=CUR[s],used=new Set(rows.flatMap(r=>r[4])),rest=topics(s).filter(t=>!used.has(t));let last='';
   const bt=t=>{const m=t.match(/^@(\w+)\/(.*)/);return m?`<button data-ts="${m[1]}" data-topic="${esc(m[2])}">${esc(m[2])}</button>`:`<button data-topic="${esc(t)}">${esc(t)}</button>`};
   return`<header class="hero"><div class="wrap narrow col"><div class="row sp" style="flex-wrap:nowrap"><h1>New SHS curriculum</h1><button class="sec" data-go="subject">Back</button></div><p class="soft">${CURN[s]}, SHS 1 to 3</p></div></header>
   <div class="wrap narrow col has-nav cur">
@@ -443,7 +443,7 @@ papers(){return`<header class="hero"><div class="wrap col"><h1>Past papers</h1><
 about(){return`<header class="hero"><div class="wrap col"><div class="row sp" style="flex-wrap:nowrap"><h1>About WASSCE Sprint</h1><button class="sec" data-go="home">Home</button></div><p class="soft">A revision app for senior high school students in Ghana.</p></div></header>
   <div class="wrap narrow has-nav kv">
     <div class="rule"><p class="soft">Created by</p><h2>Chimsi Badimsuglo Emmanuel</h2><p>Emmanuel is a young developer from Jawani in the North East Region of Ghana. He sat the WASSCE in 2022. He started WASSCE Sprint so that every student can revise on an ordinary phone, even without data.</p></div>
-    <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses. The four core subjects, Physics, Chemistry, Biology, Elective Maths, Accounting, Costing, Economics, Government and Geography are also matched to the new SHS curriculum.</p>
+    <p><b>What it covers.</b> The 4 core subjects and ${Object.keys(SUBJ).length-4} electives, across all 7 SHS courses. ${Object.values(OUTLINE).reduce((a,o)=>a+Object.keys(o).length,0)} topics follow the published WASSCE syllabuses. The four core subjects, Physics, Chemistry, Biology, Elective Maths, Accounting, Costing, Economics, Business Management, Government, Geography, History, Literature, CRS and IRS are also matched to the new SHS curriculum.</p>
     <p><b>Who can use it.</b> Any student with a phone and a browser. There is no sign-up, and after the first visit it works without data.</p>
     <p><b>How it teaches.</b> Every question has a worked answer. The study assistant gives hints, explains answers and finds similar questions. Topics a student gets wrong come up more often.</p>
     <p><b>Privacy.</b> Progress stays on the student’s own phone. The app does not collect names, numbers or results. If a student types a name for a study report, it stays on the phone too.</p>

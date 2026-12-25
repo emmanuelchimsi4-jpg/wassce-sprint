@@ -110,6 +110,54 @@ geography:[
 ['People and the environment','Economic activities','1, 2, 3','Farming, lumbering, mining, manufacturing, tourism, trade, transport',['Human & Economic Geography','Tourism, Trade & Transport']],
 ['People and the environment','Damage to the environment','1, 2, 3','Air, water and soil pollution, land degradation, waste',['Pollution & Waste']],
 ['People and the environment','Hazards and how to manage them','1, 2, 3','Floods, drought, fires, earthquakes, desert encroachment, landslides',['Hazards & Disasters','Landforms']]],
+busmgt:[
+['Managing businesses and the law','Forms of business','1','Kinds of business, registration, state-owned enterprises',['Ownership']],
+['Managing businesses and the law','Functional areas of management','1, 2, 3','Planning, organising, leading, controlling, decisions, delegation, communication, people, production, buying',['Management','Decisions & Communication','People & Marketing','Production & Procurement']],
+['Managing businesses and the law','Legal environment and risk','2','Contracts and how they end, business risk, insurance',['Legal Environment','Risk & Insurance']],
+['Business at home and abroad','International business and e-business','1, 2, 3','Globalisation, multinationals, entering foreign markets, trade documents, marketing, digital marketing',['Global Business','International Trade','E-Business','People & Marketing']],
+['Business at home and abroad','Business development','1, 3','Business environment, ethics, social responsibility, entrepreneurs, business plans',['Business & Society','Entrepreneurship','Decisions & Communication']]],
+history:[
+['Historical inquiry and writing','Nature and scope of history','1','Meaning, value, branches and wrong ideas about history',['Studying History']],
+['Historical inquiry and writing','Sources and methods','2, 3','Primary and secondary sources, testing sources, comparing evidence',['Studying History','African History & Pre-history']],
+['States and societies before colonial rule','How states and societies began','1, 3','Human origins, Stone Ages, migrations, rise and fall of states, women in government, health, art',['Human Origins & Early Civilisation','African History & Pre-history','Peopling of Ghana','Early States','Life Before Colonial Rule']],
+['States and societies before colonial rule','Economy before colonial rule','1, 3','Farming, crafts, trade within Ghana and across the Sahara',['Life Before Colonial Rule','Early States']],
+['The age of encounter','Religion and religious change','1, 3','Indigenous beliefs, the coming and effects of Islam and Christianity',['Religion & Change']],
+['The age of encounter','Global connections','2, 3','European arrival, why they came, the Atlantic slave trade and resistance to it',['Contact with Europe','Slave Trade & Resistance']],
+['The age of encounter','Towards colonial rule','2, 3','How colonial rule began, the Berlin Conference, direct and indirect rule, the World Wars',['Contact with Europe','Colonial Ghana','Slave Trade & Resistance']],
+['The age of encounter','Response to colonial rule','2, 3','Resistance, protest movements, nationalism and independence',['Road to Independence','Slave Trade & Resistance']],
+['Independence and after','Ghana from 1957 to 2007','2','Governments, coups, the economy and the Fourth Republic',['Post-Independence Ghana','Fourth Republic']]],
+literature:[
+['Exploring literature','General knowledge in literature','1','What literature is, genres, oral and written literature, tools of analysis',['Studying Literature','Figures of Speech']],
+['Prose','Narrative elements','1, 2, 3','Plot, setting, character, theme, style, fiction and non-fiction',['Poetry & Prose','Studying Literature']],
+['Prose','Appreciation','1, 2, 3','Narrative devices, themes, writing a critique with evidence',['Poetry & Prose','Writing about Literature','Unseen Prose & Poetry'],'Read the set books that your teacher chooses.'],
+['Prose','From narrative to craft','1, 2, 3','Summarising, writing and reviewing stories',['Writing about Literature'],'Write your own stories and share them in class.'],
+['Drama','Dramatic elements','1, 2, 3','Plot, conflict, character, tragedy, comedy and tragicomedy',['Drama']],
+['Drama','Appreciation','1, 2, 3','Soliloquy, aside, irony, themes and key speeches',['Drama'],'Read the set books that your teacher chooses.'],
+['Drama','From script to stage','1, 2, 3','Writing and performing plays',['Drama'],'Perform the plays with your class.'],
+['Poetry','Poetic elements','1, 2, 3','Narrative and lyric poems, sonnet, ode, elegy, haiku, rhyme, rhythm',['Poetry & Prose','Figures of Speech']],
+['Poetry','Appreciation','1, 2, 3','Meaning, word choice, tone, theme, comparing poems',['Unseen Prose & Poetry','Writing about Literature'],'Read the set books that your teacher chooses.'],
+['Poetry','From verse to performance','1, 2, 3','Writing and performing poems',['Poetry & Prose'],'Write and perform your own poems in class.']],
+crs:[
+['God, creation and humankind','Study of religion and Christianity','1, 2','Meaning of religion, history of the Church, Christianity in Ghana, different kinds of churches',['Religion & Christianity in Ghana']],
+['God, creation and humankind','Nature of God and creation','2, 3','Trinity, attributes of God, the two creation accounts, the origin of sin',['God & Christian Beliefs','Old Testament']],
+['Beliefs, practices and moral values','Major beliefs of Christianity','1','Core beliefs, how churches differ, wrong use of beliefs',['God & Christian Beliefs']],
+['Beliefs, practices and moral values','Worship and moral values','2','Kinds of worship, Bible basis of worship, values from worship',['Worship, Music & Prayer']],
+['Beliefs, practices and moral values','Christian music','3','Kinds of music, indigenous influence, music and the nation',['Worship, Music & Prayer']],
+['Beliefs, practices and moral values','Prayer','3','Kinds of prayer, prayer at public events, misuse of prayer',['Worship, Music & Prayer']],
+['Religious communities and the nation','Christian communities','1','Origins and features of Christian communities, changing roles of churches',['Religion & Christianity in Ghana']],
+['Religious communities and the nation','Religion and nation building','2','Living with people of other religions',['Faith & Society']],
+['Religious communities and the nation','Gender and development','3','Women in the Bible, the church and society',['Faith & Society']],
+['Religion and today’s issues','Environment, sexual morality and fraud','1, 2, 3','Care for creation, respect and self-control, honesty',['Faith & Society']]],
+irs:[
+['God, creation and humankind','Study of religion and Islam','1, 2','Arabia before Islam, life of the Prophet (S.A.W.), Islam in Ghana, Muslim groups',['History of Islam','Islam in Ghana']],
+['God, creation and humankind','Nature of God and creation','2, 3','Signs of Allah, Beautiful Names, creation in the Qur’an, Adam and Hawa',['Beliefs & Names of Allah']],
+['Beliefs, practices and moral values','Major beliefs of Islam','1','Tawhid, articles of faith, Shari’ah and schools of law',['Beliefs & Names of Allah','Family & Law']],
+['Beliefs, practices and moral values','Worship and moral values','2, 3','Five pillars, parts of worship and their basis, values from worship',['Worship','Moral Lessons']],
+['Beliefs, practices and moral values','Muslim practices and development','3','Zakah, Sadaqah, Hajj and Salah in the life of the nation',['Worship & Development']],
+['Religious communities and the nation','Islamic communities','1','Origins, features and roles of Muslim communities',['Islam in Ghana']],
+['Religious communities and the nation','Religion and nation building','2','Living with people of other religions',['Islam & Society']],
+['Religious communities and the nation','Gender and development','3','Women in early Islam and today',['Islam & Society']],
+['Religion and today’s issues','Environment, sexual morality and fraud','1, 2, 3','Trusteeship of the earth, modesty and self-control, honesty',['Islam & Society']]],
 social:[
 ['Identity, significance and purpose','A geographical and historical sketch of Africa','1','Physical features, climate and early settlement',['Africa’s Land & People']],
 ['Identity, significance and purpose','Identity and national cohesion','2','Ghanaian values, false identity and living together',['Culture & Socialisation','Our Nation','Ethics & the Media']],
@@ -133,4 +181,4 @@ social:[
 ['Production, exchange and creativity','Financial literacy','1, 2, 3','Budgeting, saving and safe use of money',['Money & Saving']],
 ['Production, exchange and creativity','Globalisation','3','Links between countries, and their good and bad effects',['Trade & Globalisation']]]};
 // the names the subjects have in the new curriculum
-const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies',emaths:'Additional Mathematics',physics:'Physics',chemistry:'Chemistry',biology:'Biology',accounting:'Accounting',costing:'Accounting',economics:'Economics',government:'Government',geography:'Geography'};
+const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies',emaths:'Additional Mathematics',physics:'Physics',chemistry:'Chemistry',biology:'Biology',accounting:'Accounting',costing:'Accounting',economics:'Economics',government:'Government',geography:'Geography',busmgt:'Business Management',history:'History',literature:'Literature-in-English',crs:'Christian Religious Studies',irs:'Islamic Religious Studies'};

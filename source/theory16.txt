@@ -1,0 +1,60 @@
+#busmgt
+=Risk & Insurance|This question is about business risk and insurance.
+a|State three kinds of business risk, with an example of each.|Financial risk, such as not being able to repay a loan @2|Operational risk, such as a machine breaking down @2|Market risk, such as a fall in demand @2
+b|Explain the principles of indemnity and insurable interest.|Indemnity: the insured is put back in the position before the loss and makes no profit from it @2|Insurable interest: a person can insure only what he or she would lose by if it were damaged @2
+c|State two reasons why a business should have insurance.|It can continue after a loss @1|Lenders and owners feel safer @1
+=Global Business|A Ghanaian firm that makes shea butter wants to sell in other countries.
+a|Explain three ways it can enter a foreign market.|Exporting: making the goods in Ghana and selling them abroad @2|Joint venture: owning a business with a firm in the other country @2|Licensing or franchising: letting a foreign firm use its product or name for a fee @2
+b|Name three documents used in foreign trade.|Bill of lading @1|Letter of credit @1|Commercial invoice or certificate of origin @1
+c|State two barriers it may face.|Tariffs, quotas or embargoes @1|Different currency, language or quality rules @1
+=Decisions & Communication|This question is about decisions and communication.
+a|List the steps in making a decision.|Identify the problem and collect facts @2|List and compare the options @1|Choose the best one and carry it out @1|Review the result @1
+b|State two benefits and two limits of delegation.|Benefits: managers save time, and workers gain skill @2|Limits: mistakes may be made, and some managers fear losing control @2
+c|State two barriers to communication and how to remove each.|Technical language: use simple words @2|Noise or distance: choose a quiet place or a better channel @2
+#history
+=Studying History|This question is about the study of history.
+a|What is history?|The study of past human events, based on evidence, and of their causes and effects @2
+b|State three reasons for studying history.|It helps us to understand the present @1|It teaches lessons from past mistakes and success @1|It gives national identity and pride @1
+c|Explain two ways to test if a source can be trusted.|Find out who made it, when and why @2|Compare it with other sources @2
+=Slave Trade & Resistance|This question is about resistance in Africa.
+a|State three ways in which Africans resisted the slave trade.|They fought against raiders @1|They built walls or moved to safer places @1|They rebelled on ships or ran away @1
+b|Explain two reasons why Africans resisted colonial rule.|To keep their land and independence @2|To oppose taxes, forced labour or disrespect for their rulers @2
+c|Name two leaders of resistance and the power each one fought.|Yaa Asantewaa, against the British @2|Samori Touré, against the French, or Menelik II, against Italy @2
+=Fourth Republic|This question is about Ghana from 1981 to 2007.
+a|State two events that led to the Fourth Republic.|Groups in Ghana and lenders abroad called for a return to multi-party rule @1|A new constitution was approved in the referendum of April 1992 @1
+b|Why was the change of government in January 2001 important?|Power passed peacefully from one elected party to another @2
+c|Describe three developments between 1993 and 2007.|The National Health Insurance Scheme was set up in 2003 @2|The cedi was redenominated in 2007 @2|Oil was found in large quantity in 2007 @2
+#literature
+=Studying Literature|This question is about kinds of literature.
+a|Name the three main genres and give one feature of each.|Prose: written in sentences and paragraphs @2|Drama: written to be acted, with dialogue and stage directions @2|Poetry: written in lines, often with rhythm and imagery @2
+b|State two differences between oral and written literature.|Oral literature is performed, and written literature is read @1|Oral literature can change each time, but a written text stays the same @1
+=Writing about Literature|Read this original passage, then answer. “Yaw counted the coins again. Outside, the sky had folded its arms and refused to rain.”
+a|Name the device in “the sky had folded its arms”.|Personification @1
+b|Write a PEE paragraph on how the writer shows Yaw’s worry.|Point: the writer shows that Yaw is worried about money @2|Evidence: he “counted the coins again” @2|Explanation: “again” suggests that he hopes the amount will change, so he is anxious @2
+c|How does the setting support the mood?|The dry sky seems unkind, so the mood is tense and without hope @2
+#crs
+=Religion & Christianity in Ghana|This question is about Christianity in Ghana.
+a|Name three missions that worked in Ghana.|Basel Mission @1|Wesleyan (Methodist) Mission @1|Catholic Mission or Bremen Mission @1
+b|State four contributions of the churches to Ghana.|Schools @1|Hospitals and clinics @1|Written local languages, and Bible translation @1|Farming, crafts or moral training @1
+c|Explain two reasons for the rise of African Independent Churches.|People wanted to worship with their own music, language and dress @2|They wanted African leaders and more attention to healing and prophecy @2
+=God & Christian Beliefs|This question is about the nature of God.
+a|Explain the doctrine of the Trinity.|There is one God @1|in three Persons: Father, Son and Holy Spirit @2
+b|Give the meaning of omnipotent, omniscient and omnipresent.|All-powerful @1|All-knowing @1|Present everywhere @1
+c|State two differences between Genesis 1 and Genesis 2.|In Genesis 1 creation takes six days; Genesis 2 does not count days @2|In Genesis 1 man and woman are made together at the end; in Genesis 2 the man is made first @2
+=Faith & Society|This question is about faith and society.
+a|What is religious pluralism?|People of different religions living together with respect @2
+b|State three ways in which Christians can care for the environment.|Plant trees @1|Do not pollute water or land, and join clean-up work @1|Teach the idea of stewardship in church @1
+c|Explain two effects of fraud on society and one Christian teaching against it.|People lose money and trust @2|The good name of the country is damaged, and business suffers @2|“You shall not steal” (Exodus 20:15), or Proverbs 11:1 on false weights @2
+#irs
+=Beliefs & Names of Allah|This question is about Muslim beliefs.
+a|Explain the three forms of Tawhid.|Rububiyyah: Allah alone is Lord and Creator @2|Uluhiyyah: worship is for Allah alone @2|Asma wa Sifat: His names and attributes are unique @2
+b|List the six articles of faith.|Belief in Allah and in His angels @2|Belief in His books and His messengers @2|Belief in the Last Day and in the divine decree @2
+c|Give two names of Allah, with their meanings and a moral lesson from one.|Ar-Rahman, the Most Merciful @1|Al-‘Adl, the Just @1|A Muslim should be merciful, or fair, to other people @2
+=Worship & Development|This question is about worship and national development.
+a|Explain how Zakah and Sadaqah reduce poverty.|Zakah moves a fixed share of wealth to those in need @2|Sadaqah lets everyone give freely at any time to help others @2
+b|State two values that Salah teaches.|Punctuality @1|Discipline, or unity @1
+c|Explain two ways in which Hajj promotes peace.|Pilgrims of all races wear simple clothes and are equal @2|Quarrels and fighting are forbidden during Hajj @2
+=Islam & Society|This question is about Islam and society.
+a|Explain the idea of khalifah and how it guides care for the environment.|Human beings are trustees of the earth for Allah @2|They must not waste or destroy it, because they will answer for it @2
+b|Name two women of early Islam and state what each did.|Khadijah: the first to accept Islam, and supported the Prophet (S.A.W.) with her wealth @2|Aishah: passed on many Hadith and taught others @2
+c|State two teachings of Islam against fraud.|Al-Mutaffifin warns those who give less than the full measure @2|The Prophet (S.A.W.) said that whoever cheats us is not one of us @2
