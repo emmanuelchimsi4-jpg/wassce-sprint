@@ -1,0 +1,52 @@
+#accounting
+=Accounting Ratios|A trader has these figures for the year: sales GH₵200,000; cost of sales GH₵140,000; expenses GH₵30,000; average inventory GH₵20,000; current assets GH₵50,000; current liabilities GH₵25,000.
+a|Find the gross profit and the gross profit margin.|200,000 − 140,000 = GH₵60,000 @1|60,000/200,000 × 100 = 30% @1
+b|Find the net profit and the net profit margin.|60,000 − 30,000 = GH₵30,000 @1|30,000/200,000 × 100 = 15% @1
+c|Find the inventory turnover and the current ratio.|140,000 ÷ 20,000 = 7 times @2|50,000 ÷ 25,000 = 2 : 1 @2
+d|State two limitations of accounting ratios.|They use past figures, which may not show the future @1|Firms may use different methods, so ratios are hard to compare @1
+=Ethics & Standards|This question is about ethics in accounting.
+a|State and explain three ethical principles for accountants.|Integrity: being honest and straightforward @2|Objectivity: not letting bias or pressure change your judgement @2|Confidentiality: not giving out private information without permission or a legal duty @2
+b|State two threats to these principles.|Self-interest, such as owning shares in the client @1|Intimidation, such as a threat of dismissal, or familiarity with the client @1
+c|Give two reasons why accounting standards are needed.|Accounts of different firms can be compared @1|Users can trust and understand the accounts @1
+#economics
+=Macroeconomic Links|In a country C = GH₵600m, I = GH₵200m, G = GH₵250m, exports = GH₵150m and imports = GH₵200m.
+a|Calculate the GDP by the expenditure method.|GDP = C + I + G + (X − M) @1|= 600 + 200 + 250 − 50 = GH₵1,000m @2
+b|The marginal propensity to consume is 0.75. Calculate the multiplier.|1/(1 − 0.75) @1|= 4 @1
+c|Investment rises by GH₵30m. Find the rise in national income.|30 × 4 @1|= GH₵120m @1
+d|Explain how a fall in the value of the currency can cause inflation.|Imports cost more in the local currency @1|The cost of production and the prices of goods then rise @2
+=Taxes & Public Debt|Governments raise money through tax and borrowing.
+a|State the four principles of taxation given by Adam Smith.|Equity and certainty @2|Convenience and economy @2
+b|Distinguish between progressive and regressive taxes.|A progressive tax takes a higher percentage from higher incomes @1|A regressive tax takes a higher percentage from lower incomes @1
+c|A tax of GH₵8 raises the price of a good from GH₵40 to GH₵46. Find the share of the tax borne by the consumer and by the producer.|Consumer: 46 − 40 = GH₵6 @1|Producer: 8 − 6 = GH₵2 @1
+d|Explain two effects of a large national debt.|Interest payments leave less money for schools, health and roads @2|Future taxes may rise, or the currency may lose value when foreign debt is paid @2
+#government
+=1992 Constitution|This question is about the 1992 Constitution of Ghana.
+a|State four main features of the constitution.|A President elected for four years, for not more than two terms @1|A single house of Parliament @1|An independent judiciary @1|Protection of human rights, or another correct feature @1
+b|What is meant by checks and balances?|Each arm of government has some power to limit the others, so that none becomes too strong @2
+c|Describe three examples of checks and balances in Ghana.|Parliament approves the budget and the ministers @2|The President may refuse to sign a bill at first @2|The Supreme Court can declare a law or an act unconstitutional @2
+=Globalisation & Diplomacy|This question is about Ghana and the world.
+a|What is globalisation?|The growing links between countries through trade, travel, technology and culture @2
+b|Explain two good effects and two bad effects of globalisation on Ghana.|Good: wider markets, and new technology and ideas @4|Bad: local industries face cheap imports, and local culture may weaken @4
+c|State three factors that shape Ghana’s foreign policy.|National interest and security @1|Geography and neighbours @1|History, economic needs or membership of world bodies @1
+=Chieftaincy Today|Chieftaincy is protected by the 1992 Constitution.
+a|State four roles of chiefs in Ghana today.|They settle disputes @1|They lead development projects @1|They look after stool or skin land @1|They protect culture and unite the people @1
+b|Explain two democratic features of indigenous rule.|Chiefs ruled with a council of elders and took advice @2|A chief who broke his oath could be removed @2
+c|State two challenges facing chieftaincy.|Disputes over who should be chief @1|Disputes over land, or a lack of money @1
+#geography
+=Climate Change|This question is about climate change.
+a|What is climate change?|A long-term change in average weather conditions such as temperature and rainfall @2
+b|State three human causes.|Burning fossil fuels @1|Cutting down forests @1|Gases from farming, factories or waste @1
+c|Describe two effects on Ghana.|Rainfall is less regular, so harvests fall @2|The sea rises and wears away the coast, as at Keta @2
+d|Explain two ways Ghana can adapt.|Irrigation, and crops that need less water @2|Sea defence walls, early warning, or planting trees @2
+=Landforms|This question is about mass wasting.
+a|What is mass wasting? Name two types.|The movement of soil and rock down a slope by gravity @2|Landslide, rock fall, mudflow or soil creep: any two @2
+b|Explain three factors that cause it.|Steep slopes increase the pull of gravity down the slope @2|Heavy rain makes the soil heavy and slippery @2|Removing plants leaves no roots to hold the soil @2
+c|State two ways to prevent landslides.|Plant trees and grass on slopes @1|Drain the slope, build walls, or stop building on it @1
+=Earth & Solar System|This question is about the earth.
+a|State two pieces of evidence that the earth is a sphere.|Ships disappear from the hull upwards as they sail away @1|Photographs from space, or the round shadow on the moon in an eclipse @1
+b|State two effects of rotation and two of revolution.|Rotation: day and night, and differences in time @2|Revolution, with the tilt of the earth: the seasons, and changes in the length of day and night @2
+c|It is 2 p.m. at Tema (0°). Find the time at a place on longitude 45° E.|45 ÷ 15 = 3 hours @1|The place is to the east, so add: 5 p.m. @2
+=Hazards & Disasters|This question is about environmental hazards.
+a|Distinguish between a hazard and a disaster.|A hazard is a danger that may cause harm @1|A disaster is an event that has caused serious loss of life or property @1
+b|State three causes of floods in towns in Ghana.|Waste that blocks the drains @1|Building in waterways and on wetlands @1|Heavy rain, or small and few drains @1
+c|Explain three ways to manage floods.|Clear drains and collect waste regularly @2|Enforce the laws on building in waterways @2|Give early warnings and plan safe places for people @2

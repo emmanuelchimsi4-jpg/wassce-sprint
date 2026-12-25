@@ -189,6 +189,8 @@ Departmental & Branch Accounts|Departmental results; branch records
 Public Sector Accounting|Government revenue and expenditure; funds
 Value Added Tax|VAT accounts and calculation
 Calculations|Capital, cost of sales, gross profit and depreciation
+Ethics & Standards|Accounting standards; ethical principles; threats to ethics
+Accounting Ratios|Profit, liquidity and efficiency ratios; what they mean and their limits
 #costing
 Cost Terms|Nature and purpose of cost accounting; cost classification; cost behaviour
 Materials & Labour|Purchasing; store records; stock levels; valuation; time keeping; wages; payroll; labour turnover
@@ -223,6 +225,9 @@ National Income|GDP; measurement; uses and problems
 Money & Trade|Money; inflation; banks; public finance; international trade; balance of payments
 Economic Development|Growth and development; planning; economic integration; ECOWAS
 Calculations|Elasticity and average cost
+Distribution & Services|Channels of distribution; problems; the service sector; e-commerce
+Taxes & Public Debt|Principles and types of tax; who bears a tax; spending and national debt
+Macroeconomic Links|Multiplier; exchange rates; inflation; how they affect each other
 #government
 Concepts|Meaning and scope; power, authority, legitimacy, sovereignty; rule of law
 Systems|Constitutions; organs of government; federal and unitary; presidential and parliamentary; elections
@@ -232,6 +237,12 @@ Citizenship|Rights, duties and how citizenship is gained
 Pre-Colonial & Colonial Rule|Traditional systems; British and French colonial policy
 Ghana’s Politics|Nationalism; constitutions from 1916 to 1992; republics; military rule
 World Bodies|Foreign policy; UN, AU, ECOWAS, Commonwealth
+Good Governance|Democracy; accountability; equality and equity; consensus building
+Chieftaincy Today|Indigenous rule; roles of chiefs; challenges
+1992 Constitution|Main features; separation of powers; checks and balances
+Elections & Local Government|Types of election; Electoral Commission; decentralisation
+E-Government & Public Service|Online services; the Public Service and its challenges
+Globalisation & Diplomacy|Diplomacy; Ghana’s foreign policy; effects of globalisation
 #geography
 Maps & Weather|Map reading; scale; contours; weather instruments; time and longitude
 Statistical Geography|Graphs, charts and statistical maps
@@ -239,6 +250,12 @@ Surveying & GIS|Chain and compass surveying; GIS and remote sensing; field work
 Physical Geography|Earth structure; rocks; landforms; rivers; climate; vegetation; soils; hazards
 Human & Economic Geography|Population; settlement; agriculture; mining; industry; transport; trade
 Ghana & Africa|Location, relief, climate, population and economy of Ghana; Africa
+Earth & Solar System|Planets; shape and movement of the earth; continental drift
+Landforms|Mountains, plains and rivers; soil formation; mass wasting
+Climate Change|Causes; evidence in Ghana; effects; adaptation
+Pollution & Waste|Air, water and land pollution; managing waste
+Hazards & Disasters|Floods, drought, fires, earthquakes, desert encroachment
+Tourism, Trade & Transport|Their role and challenges in Ghana
 #history
 African History & Pre-history|Sources of history; Egypt; Nubia; Axum; Stone Age and Iron Age
 Early States|Western Sudan empires; forest and coastal states; Christianity and Islam

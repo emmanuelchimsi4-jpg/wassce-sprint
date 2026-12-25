@@ -71,6 +71,45 @@ biology:[
 ['Diversity of living things and their environment','Diseases and infections','1, 2, 3','Parasites, vaccination, new diseases, and diseases of plants and animals',['Diseases & Prevention','Microorganisms & Health']],
 ['Systems of life','Mammalian systems','1, 2, 3','Digestion, heart, excretion, breathing, reproduction, muscles, nerves and hormones',['Human Biology']],
 ['Systems of life','Plant systems','1, 2, 3','Plant structure, growth, transport, photosynthesis, reproduction and excretion',['Plants']]],
+accounting:[
+['Financial accounting','Conceptual framework','1, 2, 3','Purpose and users of accounts, concepts and conventions, standards and ethics',['Basics','Ethics & Standards']],
+['Financial accounting','Financial data analysis','1, 2, 3','Accounting equation, double entry, day books, trial balance, errors, bank reconciliation, control accounts, ratios',['Books of Account','Control Accounts','Accounting Ratios']],
+['Financial accounting','Financial reporting','1, 2, 3','Accounts of sole traders, clubs, incomplete records, partnerships and companies',['Final Accounts','Incomplete Records','Partnership Accounts','Company Accounts','Calculations']],
+['Cost accounting','Controlling cost','1, 2, 3','Nature of cost accounting, cost classes, materials, labour, payroll, overheads, activity-based costing',['@costing/Cost Terms','@costing/Materials & Labour','@costing/Overheads','@costing/Activity Based Costing']],
+['Cost accounting','Finding the cost of operations','1, 2, 3','Job, batch, contract, process and service costing, budgets, material and labour variances',['@costing/Methods','@costing/Budgeting','@costing/Standard Costing']],
+['Cost accounting','Using cost information for decisions','1, 2, 3','Marginal and absorption costing, break-even, make or buy, special orders',['@costing/Marginal Costing']]],
+costing:[
+['Cost accounting','Controlling cost','1, 2, 3','Nature of cost accounting, cost classes, materials, labour, payroll, overheads, activity-based costing',['Cost Terms','Materials & Labour','Overheads','Activity Based Costing']],
+['Cost accounting','Finding the cost of operations','1, 2, 3','Job, batch, contract, process and service costing, budgets, material and labour variances',['Methods','Budgeting','Standard Costing']],
+['Cost accounting','Using cost information for decisions','1, 2, 3','Marginal and absorption costing, break-even, make or buy, special orders',['Marginal Costing','Calculations']]],
+economics:[
+['Rational choices of consumers','Introduction to economics','1, 2','Scarcity, choice, opportunity cost, tables, graphs and simple algebra, careers',['Basic Concepts','Calculations']],
+['Rational choices of consumers','Demand for goods and services','1, 2, 3','Law of demand, kinds of demand, what affects it, elasticity',['Demand & Supply','Calculations']],
+['Rational choices of consumers','Consumer behaviour','1, 2, 3','Utility, equilibrium of the consumer, income and substitution effects',['Consumer Behaviour']],
+['Decisions of firms','Production','1, 2, 3','Factors of production, products, costs, revenue, economies of scale, location of industry',['Production & Markets','Agriculture & Industry']],
+['Decisions of firms','Supply of goods and services','1, 2, 3','Law of supply, what affects it, elasticity of supply',['Demand & Supply']],
+['Decisions of firms','Market analysis','1, 2, 3','Physical and online markets, market structures, profit, channels of distribution',['Production & Markets','Distribution & Services']],
+['Price analysis','Price and equilibrium','1, 2, 3','Equilibrium from graphs and functions, price floors and ceilings',['Demand & Supply']],
+['Government policy, money, agriculture and trade','The whole economy','1, 2, 3','National income, inflation, unemployment, exchange rates, the multiplier',['National Income','Macroeconomic Links','Population & Labour']],
+['Government policy, money, agriculture and trade','Money, financial institutions and public finance','1, 2, 3','Money, banks, taxes, government spending, national debt',['Money & Trade','Taxes & Public Debt']],
+['Government policy, money, agriculture and trade','Agriculture, industry and trade','1, 2, 3','Role and problems of farming, industry and services, trade at home and abroad',['Agriculture & Industry','Distribution & Services','Money & Trade']]],
+government:[
+['Government and development','Basics of government','1, 2, 3','State, power, authority, rule of law, citizenship, rights, systems of government',['Concepts','Citizenship','Systems','Good Governance']],
+['Government and development','Indigenous and modern governance in Ghana','1, 2, 3','Traditional rule, chieftaincy, democracy and good governance',['Pre-Colonial & Colonial Rule','Chieftaincy Today','Good Governance']],
+['Constitution, institutions and administration','Constitution and organs of government','1, 2, 3','Kinds of constitution, the three arms, the 1992 Constitution, checks and balances',['Systems','1992 Constitution']],
+['Constitution, institutions and administration','State and non-state actors in Ghana','1, 2, 3','Parties, pressure groups, media, elections, local government, Public Service, e-government',['Political Parties & Groups','Elections & Local Government','Public Administration','E-Government & Public Service']],
+['Ghana in the global system','Ghana among the nations','1, 2, 3','Diplomacy, foreign policy, good neighbourliness, ECOWAS, AU, EU and UN',['World Bodies','Globalisation & Diplomacy']],
+['Ghana in the global system','Globalisation and development','2, 3','Kinds of globalisation, its effects on Ghana, reducing the bad effects',['Globalisation & Diplomacy']]],
+geography:[
+['The earth and its neighbourhood','The earth and its features','1, 2, 3','Solar system, latitude and longitude, inside the earth, continental drift, mountains, plains, rivers',['Earth & Solar System','Landforms','Physical Geography']],
+['The earth and its neighbourhood','Rocks, weathering, soil and mass wasting','1, 2, 3','Kinds of rock, weathering, how soil forms, movement of soil down slopes',['Physical Geography','Landforms']],
+['The earth and its neighbourhood','The atmosphere','1, 2, 3','Weather, climate, rainfall, vegetation, climate change',['Maps & Weather','Climate Change']],
+['Navigating our environment','Maps','1, 2, 3','Scale, relief, distance, bearings, gradient, cross-sections, reading features',['Maps & Weather'],'Practise with a real map sheet in class.'],
+['Navigating our environment','Collecting and showing data','1, 2, 3','Surveying, remote sensing, GIS, GPS, drones, dot maps and flow maps',['Surveying & GIS','Statistical Geography'],'Do the field work with your class.'],
+['People and the environment','Places and people','1, 2, 3','Ghana, West Africa and Africa: relief, climate, population, settlement, migration',['Ghana & Africa','Human & Economic Geography']],
+['People and the environment','Economic activities','1, 2, 3','Farming, lumbering, mining, manufacturing, tourism, trade, transport',['Human & Economic Geography','Tourism, Trade & Transport']],
+['People and the environment','Damage to the environment','1, 2, 3','Air, water and soil pollution, land degradation, waste',['Pollution & Waste']],
+['People and the environment','Hazards and how to manage them','1, 2, 3','Floods, drought, fires, earthquakes, desert encroachment, landslides',['Hazards & Disasters','Landforms']]],
 social:[
 ['Identity, significance and purpose','A geographical and historical sketch of Africa','1','Physical features, climate and early settlement',['Africa’s Land & People']],
 ['Identity, significance and purpose','Identity and national cohesion','2','Ghanaian values, false identity and living together',['Culture & Socialisation','Our Nation','Ethics & the Media']],
@@ -94,4 +133,4 @@ social:[
 ['Production, exchange and creativity','Financial literacy','1, 2, 3','Budgeting, saving and safe use of money',['Money & Saving']],
 ['Production, exchange and creativity','Globalisation','3','Links between countries, and their good and bad effects',['Trade & Globalisation']]]};
 // the names the subjects have in the new curriculum
-const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies',emaths:'Additional Mathematics',physics:'Physics',chemistry:'Chemistry',biology:'Biology'};
+const CURN={maths:'Mathematics',english:'English Language',science:'General Science',social:'Social Studies',emaths:'Additional Mathematics',physics:'Physics',chemistry:'Chemistry',biology:'Biology',accounting:'Accounting',costing:'Accounting',economics:'Economics',government:'Government',geography:'Geography'};
